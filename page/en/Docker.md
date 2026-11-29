@@ -1,16 +1,16 @@
 # Docker
 
-A total of 156 projects, 100 active projects in the last six months, 1 teams, and 167917 stars.
+A total of 156 projects, 99 active projects in the last six months, 1 teams, and 168059 stars.
 
 Top 3 Languages: Go, TypeScript, Shell
 
-Statistics Date: 2026-11-28 16:42:44
+Statistics Date: 2026-11-29 16:49:21
 
 | Project | Description | Language | Number of Stars | License | Creation Date | Last Updated Date | Last Pushed Date |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [docker-py](https://github.com/docker/docker-py) | A Python library for the Docker Engine API | Python | 7223 | Apache License 2.0 | 2013-05-23 | 2026-11-27 | 2026-11-19 |
-| [compose](https://github.com/docker/compose) | Define and run multi-container applications with Docker | Go | 38968 | Apache License 2.0 | 2013-12-09 | 2026-11-28 | 2026-11-27 |
-| [docker-bench-security](https://github.com/docker/docker-bench-security) | The Docker Bench for Security is a script that checks for dozens of common best-practices around deploying Docker containers in production. | Shell | 9716 | Apache License 2.0 | 2015-05-11 | 2026-11-27 | 2026-06-04 |
+| [docker-py](https://github.com/docker/docker-py) | A Python library for the Docker Engine API | Python | 7222 | Apache License 2.0 | 2013-05-23 | 2026-11-28 | 2026-11-19 |
+| [compose](https://github.com/docker/compose) | Define and run multi-container applications with Docker | Go | 39074 | Apache License 2.0 | 2013-12-09 | 2026-11-29 | 2026-11-27 |
+| [docker-bench-security](https://github.com/docker/docker-bench-security) | The Docker Bench for Security is a script that checks for dozens of common best-practices around deploying Docker containers in production. | Shell | 9717 | Apache License 2.0 | 2015-05-11 | 2026-11-29 | 2026-06-04 |
 | [whalesay](https://github.com/docker/whalesay) | A repository in support of the Docker's official whalesay image | Perl | 39 | Other | 2015-06-01 | 2026-05-27 | 2017-06-22 |
 | [hub-feedback](https://github.com/docker/hub-feedback) | Feedback and bug reports for the Docker Hub | None | 250 | - | 2015-06-03 | 2026-11-08 | 2026-06-04 |
 | [opensource](https://github.com/docker/opensource) | Contains documentation and scripts related to the management of Open Source at Docker | Go | 65 | - | 2015-06-07 | 2026-10-29 | 2022-12-07 |
@@ -22,22 +22,22 @@ Statistics Date: 2026-11-28 16:42:44
 | [docker-credential-helpers](https://github.com/docker/docker-credential-helpers) | Programs to keep Docker login credentials safe by storing in platform keystores | Go | 1329 | MIT License | 2016-02-08 | 2026-11-24 | 2026-11-25 |
 | [go-events](https://github.com/docker/go-events) | Composable event distribution for Go | Go | 135 | Apache License 2.0 | 2016-03-23 | 2026-10-30 | 2026-09-28 |
 | [code-of-conduct](https://github.com/docker/code-of-conduct) | None | None | 52 | - | 2016-04-22 | 2026-11-24 | 2024-11-19 |
-| [for-mac](https://github.com/docker/for-mac) | Bug reports for Docker Desktop for Mac | None | 2529 | - | 2016-07-28 | 2026-11-24 | 2026-03-02 |
-| [for-win](https://github.com/docker/for-win) | Bug reports for Docker Desktop for Windows | None | 1948 | - | 2016-07-28 | 2026-11-24 | 2026-02-26 |
+| [for-mac](https://github.com/docker/for-mac) | Bug reports for Docker Desktop for Mac | None | 2528 | - | 2016-07-28 | 2026-11-29 | 2026-03-02 |
+| [for-win](https://github.com/docker/for-win) | Bug reports for Docker Desktop for Windows | None | 1948 | - | 2016-07-28 | 2026-11-29 | 2026-02-26 |
 | [go-metrics](https://github.com/docker/go-metrics) | Package for metrics collection in Docker projects | Go | 89 | Apache License 2.0 | 2016-08-05 | 2026-10-15 | 2026-08-26 |
-| [docs](https://github.com/docker/docs) | Source repo for Docker's Documentation | Markdown | 4698 | Apache License 2.0 | 2016-08-15 | 2026-11-27 | 2026-11-28 |
-| [cli](https://github.com/docker/cli) | The Docker CLI | Go | 6149 | Apache License 2.0 | 2017-04-12 | 2026-11-27 | 2026-11-25 |
+| [docs](https://github.com/docker/docs) | Source repo for Docker's Documentation | Markdown | 4700 | Apache License 2.0 | 2016-08-15 | 2026-11-29 | 2026-11-29 |
+| [cli](https://github.com/docker/cli) | The Docker CLI | Go | 6151 | Apache License 2.0 | 2017-04-12 | 2026-11-29 | 2026-11-25 |
 | [for-linux](https://github.com/docker/for-linux) | Docker Engine for Linux | None | 778 | - | 2017-05-15 | 2026-11-23 | 2022-12-13 |
 | [docker-ce-packaging](https://github.com/docker/docker-ce-packaging) | ⚠️ DEPRECATED: This repository is no longer used for packaging Docker CE. The new location for packaging is https://github.com/docker/packaging | Makefile | 212 | Apache License 2.0 | 2017-05-20 | 2026-11-17 | 2026-11-06 |
-| [docker-install](https://github.com/docker/docker-install) | Docker installation script | Shell | 3201 | Apache License 2.0 | 2017-06-16 | 2026-11-28 | 2026-11-06 |
+| [docker-install](https://github.com/docker/docker-install) | Docker installation script | Shell | 3202 | Apache License 2.0 | 2017-06-16 | 2026-11-29 | 2026-11-06 |
 | [golang-cross](https://github.com/docker/golang-cross) | None | Dockerfile | 96 | - | 2017-07-05 | 2026-11-09 | 2020-12-06 |
 | [containerd-packaging](https://github.com/docker/containerd-packaging) | :warning: DEPRECATED: This repository is no longer used for containerd packaging.  The new location for containerd packaging is https://github.com/docker/packaging | Shell | 69 | Apache License 2.0 | 2018-04-23 | 2026-05-21 | 2025-12-01 |
 | [HttpOverStream](https://github.com/docker/HttpOverStream) | .NET library for using HTTP 1.1 over streams, especially Windows Named Pipes | C# | 38 | Apache License 2.0 | 2018-12-11 | 2026-05-27 | 2023-11-10 |
-| [buildx](https://github.com/docker/buildx) | Docker CLI plugin for extended build capabilities with BuildKit | Go | 4552 | Apache License 2.0 | 2019-03-22 | 2026-11-26 | 2026-11-27 |
+| [buildx](https://github.com/docker/buildx) | Docker CLI plugin for extended build capabilities with BuildKit | Go | 4554 | Apache License 2.0 | 2019-03-22 | 2026-11-29 | 2026-11-27 |
 | [getting-started](https://github.com/docker/getting-started) | Getting started with Docker | JavaScript | 3095 | Apache License 2.0 | 2020-02-03 | 2026-11-27 | 2026-11-19 |
-| [awesome-compose](https://github.com/docker/awesome-compose) | Awesome Docker Compose samples | HTML | 46783 | Creative Commons Zero v1.0 Universal | 2020-02-13 | 2026-11-28 | 2026-11-19 |
+| [awesome-compose](https://github.com/docker/awesome-compose) | Awesome Docker Compose samples | HTML | 46791 | Creative Commons Zero v1.0 Universal | 2020-02-13 | 2026-11-29 | 2026-11-19 |
 | [build-push-action](https://github.com/docker/build-push-action) | GitHub Action to build and push Docker images with Buildx | TypeScript | 5445 | Apache License 2.0 | 2020-02-17 | 2026-11-28 | 2026-11-27 |
-| [roadmap](https://github.com/docker/roadmap) | Welcome to the Public Roadmap for All Things Docker! We welcome your ideas.  | None | 1928 | Creative Commons Zero v1.0 Universal | 2020-03-05 | 2026-11-27 | 2025-04-23 |
+| [roadmap](https://github.com/docker/roadmap) | Welcome to the Public Roadmap for All Things Docker! We welcome your ideas.  | None | 1929 | Creative Commons Zero v1.0 Universal | 2020-03-05 | 2026-11-28 | 2025-04-23 |
 | [login-action](https://github.com/docker/login-action) | GitHub Action to login against a Docker registry | TypeScript | 1513 | Apache License 2.0 | 2020-08-15 | 2026-11-28 | 2026-11-23 |
 | [setup-buildx-action](https://github.com/docker/setup-buildx-action) | GitHub Action to set up Docker Buildx | TypeScript | 1400 | Apache License 2.0 | 2020-08-18 | 2026-11-28 | 2026-11-12 |
 | [setup-qemu-action](https://github.com/docker/setup-qemu-action) | GitHub Action to install QEMU static binaries | TypeScript | 603 | Apache License 2.0 | 2020-08-18 | 2026-11-27 | 2026-11-12 |
@@ -111,32 +111,32 @@ Statistics Date: 2026-11-28 16:42:44
 | [ghaction-dump-context](https://github.com/docker/ghaction-dump-context) | GitHub Action composite to dump context | None | 2 | MIT License | 2025-01-15 | 2026-06-04 | 2026-06-04 |
 | [setup-compose-action](https://github.com/docker/setup-compose-action) | GitHub Action to set up Docker Compose | TypeScript | 45 | Apache License 2.0 | 2025-01-20 | 2026-11-24 | 2026-11-12 |
 | [model-cards](https://github.com/docker/model-cards) | None | None | 9 | Apache License 2.0 | 2025-03-17 | 2026-04-13 | 2026-02-11 |
-| [desktop-feedback](https://github.com/docker/desktop-feedback) | Feedback tracker for Docker Desktop on Windows, macOS, and Linux | None | 50 | - | 2025-03-17 | 2026-11-24 | 2026-06-02 |
+| [desktop-feedback](https://github.com/docker/desktop-feedback) | Feedback tracker for Docker Desktop on Windows, macOS, and Linux | None | 51 | - | 2025-03-17 | 2026-11-29 | 2026-06-02 |
 | [docker-language-server](https://github.com/docker/docker-language-server) | Language server for Dockerfiles, Compose files, and Bake files | Go | 202 | Apache License 2.0 | 2025-03-17 | 2026-11-19 | 2026-11-19 |
 | [vscode-extension](https://github.com/docker/vscode-extension) | Docker DX extension for Visual Studio Code | TypeScript | 61 | Apache License 2.0 | 2025-03-18 | 2026-11-07 | 2026-11-19 |
 | [model-spec](https://github.com/docker/model-spec) | None | None | 21 | Apache License 2.0 | 2025-03-19 | 2026-03-02 | 2025-10-02 |
 | [go-sdk](https://github.com/docker/go-sdk) | None | Go | 135 | Other | 2025-03-26 | 2026-11-19 | 2026-10-27 |
 | [hello-genai](https://github.com/docker/hello-genai) | Very simple GenAI application to try the Docker Model Runner | HTML | 221 | Apache License 2.0 | 2025-03-28 | 2026-11-16 | 2026-06-21 |
-| [model-runner](https://github.com/docker/model-runner) | Docker Model Runner | Go | 668 | Apache License 2.0 | 2025-03-28 | 2026-11-26 | 2026-11-27 |
+| [model-runner](https://github.com/docker/model-runner) | Docker Model Runner | Go | 671 | Apache License 2.0 | 2025-03-28 | 2026-11-29 | 2026-11-27 |
 | [ai-reviewer](https://github.com/docker/ai-reviewer) | None | JavaScript | 12 | Apache License 2.0 | 2025-03-31 | 2026-10-22 | 2026-06-21 |
 | [aws-kms-sign-csr](https://github.com/docker/aws-kms-sign-csr) | Re-sign a CSR with a KMS asymmetric private key | Python | 1 | MIT License | 2025-04-19 | 2025-09-12 | 2026-03-17 |
-| [mcp-gateway](https://github.com/docker/mcp-gateway) | docker mcp CLI plugin / MCP Gateway | Go | 1652 | MIT License | 2025-04-22 | 2026-11-28 | 2026-11-19 |
+| [mcp-gateway](https://github.com/docker/mcp-gateway) | docker mcp CLI plugin / MCP Gateway | Go | 1655 | MIT License | 2025-04-22 | 2026-11-29 | 2026-11-19 |
 | [secrets-engine](https://github.com/docker/secrets-engine) | None | Go | 97 | Apache License 2.0 | 2025-04-25 | 2026-11-11 | 2026-11-27 |
 | [keyring](https://github.com/docker/keyring) | Repository hosting the public cosign image signing keys | None | 2 | - | 2025-05-01 | 2026-05-27 | 2025-05-01 |
 | [mcp-obsidian](https://github.com/docker/mcp-obsidian) | MCP server that interacts with Obsidian via the Obsidian rest API community plugin | None | 66 | MIT License | 2025-05-05 | 2026-11-21 | 2025-05-05 |
-| [compose-for-agents](https://github.com/docker/compose-for-agents) | Build and run AI agents using Docker Compose. A collection of ready-to-use examples for orchestrating open-source LLMs, tools, and agent runtimes. | TypeScript | 1081 | Apache License 2.0 | 2025-05-09 | 2026-11-27 | 2026-10-23 |
+| [compose-for-agents](https://github.com/docker/compose-for-agents) | Build and run AI agents using Docker Compose. A collection of ready-to-use examples for orchestrating open-source LLMs, tools, and agent runtimes. | TypeScript | 1083 | Apache License 2.0 | 2025-05-09 | 2026-11-28 | 2026-10-23 |
 | [agentic-blueprint](https://github.com/docker/agentic-blueprint) | None | None | 4 | - | 2025-05-13 | 2026-05-27 | 2025-05-13 |
 | [turboencabulator](https://github.com/docker/turboencabulator) | Featuring a retro-encabulated nofer trunion and reversible unilateral phase detractors, this repo defies modern physics — and good taste. | None | 1 | - | 2025-05-15 | 2025-05-16 | 2025-05-15 |
 | [.github](https://github.com/docker/.github) | None | None | 9 | - | 2025-05-19 | 2026-11-27 | 2026-11-19 |
 | [compose-bridge-transformer](https://github.com/docker/compose-bridge-transformer) | transformer image to be used by Docker Compose bridge | Go Template | 5 | Apache License 2.0 | 2025-05-27 | 2026-08-03 | 2026-08-03 |
 | [model-test](https://github.com/docker/model-test) | None | Go | 34 | - | 2025-06-02 | 2026-09-27 | 2025-06-14 |
 | [oidc-action](https://github.com/docker/oidc-action) | Official OIDC action for authenticating with Docker | TypeScript | 3 | Apache License 2.0 | 2025-06-03 | 2026-10-24 | 2026-11-24 |
-| [mcp-registry](https://github.com/docker/mcp-registry) | Official Docker MCP registry  | Go | 590 | MIT License | 2025-06-09 | 2026-11-27 | 2026-11-28 |
+| [mcp-registry](https://github.com/docker/mcp-registry) | Official Docker MCP registry  | Go | 592 | MIT License | 2025-06-09 | 2026-11-29 | 2026-11-29 |
 | [nvim-dap-docker](https://github.com/docker/nvim-dap-docker) | Neovim DAP plugin for Docker Buildx | Lua | 68 | Apache License 2.0 | 2025-06-11 | 2026-10-07 | 2026-04-15 |
 | [hub-mcp](https://github.com/docker/hub-mcp) | Docker Hub MCP Server | TypeScript | 172 | Apache License 2.0 | 2025-06-12 | 2026-11-27 | 2026-10-14 |
 | [github-builder](https://github.com/docker/github-builder) | Official Docker-maintained reusable GitHub Actions workflows to securely build container images | None | 94 | Apache License 2.0 | 2025-08-18 | 2026-11-24 | 2026-11-27 |
 | [go-winjob](https://github.com/docker/go-winjob) | Go bindings for Windows Job Objects | Go | 1 | MIT License | 2025-08-29 | 2026-07-31 | 2026-07-31 |
-| [docker-agent](https://github.com/docker/docker-agent) | AI Agent Builder and Runtime by Docker Engineering | Go | 4724 | Apache License 2.0 | 2025-09-01 | 2026-11-28 | 2026-11-28 |
+| [docker-agent](https://github.com/docker/docker-agent) | AI Agent Builder and Runtime by Docker Engineering | Go | 4727 | Apache License 2.0 | 2025-09-01 | 2026-11-29 | 2026-11-28 |
 | [node-sdk](https://github.com/docker/node-sdk) | None | TypeScript | 106 | Apache License 2.0 | 2025-09-10 | 2026-11-10 | 2026-06-16 |
 | [docker-model-runner-and-mcp-with-promptfoo](https://github.com/docker/docker-model-runner-and-mcp-with-promptfoo) | Examples of how to use Docker Model Runner, Docker MCP Toolkit, and Promptfoo together to evaluate models, agents, and MCP servers | None | 4 | Apache License 2.0 | 2025-09-19 | 2026-03-13 | 2025-09-19 |
 | [homebrew-tap](https://github.com/docker/homebrew-tap) | Homebrew tap of Docker products and tools | Ruby | 6 | Other | 2025-09-20 | 2026-11-12 | 2026-11-27 |
@@ -149,11 +149,11 @@ Statistics Date: 2026-11-28 16:42:44
 | [autobuilds-actions](https://github.com/docker/autobuilds-actions) | Docker Hub Autobuilds as GitHub Actions | Shell | 1 | Apache License 2.0 | 2025-10-23 | 2026-06-03 | 2026-06-03 |
 | [zeldaplatformer](https://github.com/docker/zeldaplatformer) | vibecoded platformer with Docker Gordon | HTML | 1 | - | 2025-11-21 | 2025-11-21 | 2025-11-21 |
 | [winget-pkgs](https://github.com/docker/winget-pkgs) | The Microsoft community Windows Package Manager manifest repository | None | 1 | MIT License | 2026-02-20 | 2026-06-04 | 2026-06-04 |
-| [sbx-releases](https://github.com/docker/sbx-releases) | Docker Sandboxes run AI coding agents in isolated environments on your machine or on Docker-managed cloud infrastructure | None | 545 | Other | 2026-03-03 | 2026-11-28 | 2026-11-27 |
-| [skills](https://github.com/docker/skills) | A collection of Docker skills for AI coding agents to help them build, test, debug, and optimize containerized apps with consistent, reusable workflows. | Python | 658 | Apache License 2.0 | 2026-03-27 | 2026-11-27 | 2026-11-27 |
+| [sbx-releases](https://github.com/docker/sbx-releases) | Docker Sandboxes run AI coding agents in isolated environments on your machine or on Docker-managed cloud infrastructure | None | 546 | Other | 2026-03-03 | 2026-11-29 | 2026-11-27 |
+| [skills](https://github.com/docker/skills) | A collection of Docker skills for AI coding agents to help them build, test, debug, and optimize containerized apps with consistent, reusable workflows. | Python | 660 | Apache License 2.0 | 2026-03-27 | 2026-11-29 | 2026-11-27 |
 | [iceberg-go](https://github.com/docker/iceberg-go) | Apache Iceberg - Go | Go | 1 | Apache License 2.0 | 2026-03-30 | 2026-10-27 | 2026-10-27 |
 | [oci](https://github.com/docker/oci) | This repository holds functionality related to OCI (Open Container Initiative). | Go | 6 | Apache License 2.0 | 2026-04-03 | 2026-11-16 | 2026-09-04 |
-| [sbx-kits-contrib](https://github.com/docker/sbx-kits-contrib) | Community repository for sbx kits | Go | 220 | Apache License 2.0 | 2026-04-23 | 2026-11-26 | 2026-11-27 |
+| [sbx-kits-contrib](https://github.com/docker/sbx-kits-contrib) | Community repository for sbx kits | Go | 221 | Apache License 2.0 | 2026-04-23 | 2026-11-29 | 2026-11-27 |
 | [portcullis](https://github.com/docker/portcullis) | A tiny Go library to detect and redact API tokens, cloud credentials, and other secret material in arbitrary text. | Go | 17 | Apache License 2.0 | 2026-05-08 | 2026-11-13 | 2026-11-20 |
 | [aijson](https://github.com/docker/aijson) | Forgiving JSON parser for LLM output. | Go | 3 | Apache License 2.0 | 2026-05-18 | 2026-11-10 | 2026-05-18 |
 | [docker-agent-action](https://github.com/docker/docker-agent-action) | A GitHub Action for running Docker Agent AI agents in your workflows. | TypeScript | 10 | Apache License 2.0 | 2026-06-11 | 2026-11-20 | 2026-11-27 |
@@ -161,6 +161,6 @@ Statistics Date: 2026-11-28 16:42:44
 | [clipboardbridge](https://github.com/docker/clipboardbridge) | Bridge host clipboard images into a sandboxed Linux environment over a minimal Wayland data-control server | Go | 1 | Apache License 2.0 | 2026-06-29 | 2026-10-21 | 2026-10-21 |
 | [gpac](https://github.com/docker/gpac) | golang parser for pac file | Go | 0 | MIT License | 2026-07-09 | 2026-07-10 | 2026-07-10 |
 | [docs-toolkit](https://github.com/docker/docs-toolkit) | None | Shell | 0 | Apache License 2.0 | 2026-09-09 | 2026-09-10 | 2026-10-12 |
-| [sandbox-kit-spec](https://github.com/docker/sandbox-kit-spec) | Docker Sandbox Kit Specification v3 - the kit descriptor grammar, the OCI artifact, the build frontend, and the conformance suites | Go | 204 | Apache License 2.0 | 2026-09-16 | 2026-11-27 | 2026-11-27 |
+| [sandbox-kit-spec](https://github.com/docker/sandbox-kit-spec) | Docker Sandbox Kit Specification v3 - the kit descriptor grammar, the OCI artifact, the build frontend, and the conformance suites | Go | 207 | Apache License 2.0 | 2026-09-16 | 2026-11-29 | 2026-11-27 |
 | [harbor](https://github.com/docker/harbor) | Framework for evaluating and improving agents  | Python | 1 | Apache License 2.0 | 2026-10-01 | 2026-11-17 | 2026-11-16 |
 | [dockside-releases](https://github.com/docker/dockside-releases) | Dockside releases (CLI + console for MCP Gateway Enterprise), owned by @docker/relok8s-maintainers | None | 0 | Other | 2026-10-03 | 2026-10-07 | 2026-11-24 |
