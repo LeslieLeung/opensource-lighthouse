@@ -1,10 +1,10 @@
 # Cloudflare
 
-共 583 个项目，近半年内活跃项目 140 个，1 个团队， 387313 个 Star。
+共 583 个项目，近半年内活跃项目 139 个，1 个团队， 387724 个 Star。
 
 语言 Top 3：TypeScript, Go, JavaScript
 
-统计时间：2026-12-04 16:43:32
+统计时间：2026-12-05 16:54:22
 
 | 项目 | 简介 | 语言 | Star 数 | 协议 | 创建时间 | 最后更新时间 | 最后提交时间 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12,7 +12,7 @@
 | [SortaSQL](https://github.com/cloudflare/SortaSQL) | An extension to PostgreSQL allowing Kyoto Cabinets to be used as a backing data store. | C | 51 | - | 2011-04-12 | 2026-10-17 | 2024-09-25 |
 | [instaflare](https://github.com/cloudflare/instaflare) | None | JavaScript | 3 | - | 2012-04-19 | 2026-10-17 | 2026-04-24 |
 | [dnschanger_detector](https://github.com/cloudflare/dnschanger_detector) | Detect DNSChanger and Notify Visitors | JavaScript | 15 | MIT License | 2012-04-27 | 2026-10-17 | 2026-04-24 |
-| [mod_cloudflare](https://github.com/cloudflare/mod_cloudflare) | None | C | 262 | Apache License 2.0 | 2012-06-17 | 2026-11-25 | 2026-04-24 |
+| [mod_cloudflare](https://github.com/cloudflare/mod_cloudflare) | None | C | 263 | Apache License 2.0 | 2012-06-17 | 2026-12-04 | 2026-04-24 |
 | [claire](https://github.com/cloudflare/claire) | A Cloudflare WebExtension | JavaScript | 98 | Other | 2012-07-24 | 2026-11-12 | 2023-09-08 |
 | [collapsify](https://github.com/cloudflare/collapsify) | Collapsify inlines all the resources of a page into a single document | JavaScript | 212 | MIT License | 2012-07-29 | 2026-10-17 | 2024-02-21 |
 | [spdget](https://github.com/cloudflare/spdget) | A curl-like utility that connects over SPDY. | Go | 15 | - | 2012-08-02 | 2026-10-17 | 2026-04-24 |
@@ -26,7 +26,7 @@
 | [gokabinet](https://github.com/cloudflare/gokabinet) | Go bindings for Kyoto Cabinet library. | Go | 37 | Other | 2013-05-08 | 2026-10-17 | 2026-04-24 |
 | [lua-cmsgpack](https://github.com/cloudflare/lua-cmsgpack) | A self contained Lua MessagePack C implementation. | C | 13 | - | 2013-06-23 | 2026-10-17 | 2013-07-17 |
 | [Cloudflare-Policies](https://github.com/cloudflare/Cloudflare-Policies) | None | None | 21 | - | 2013-08-21 | 2026-10-17 | 2026-04-24 |
-| [cloudflare.github.io](https://github.com/cloudflare/cloudflare.github.io) | Cloudflare ❤️ Open Source | CSS | 472 | Apache License 2.0 | 2013-08-29 | 2026-11-30 | 2026-04-24 |
+| [cloudflare.github.io](https://github.com/cloudflare/cloudflare.github.io) | Cloudflare ❤️ Open Source | CSS | 473 | Apache License 2.0 | 2013-08-29 | 2026-12-05 | 2026-04-24 |
 | [salt](https://github.com/cloudflare/salt) | Central system and configuration manager  | Python | 11 | Other | 2013-09-18 | 2026-10-17 | 2026-04-24 |
 | [golog](https://github.com/cloudflare/golog) | A high performance wrapper around Syslog. | Go | 96 | BSD 2-Clause "Simplified" License | 2013-09-25 | 2026-10-17 | 2026-04-24 |
 | [go-stream](https://github.com/cloudflare/go-stream) | None | Go | 161 | BSD 2-Clause "Simplified" License | 2013-09-30 | 2026-10-17 | 2026-04-24 |
@@ -58,7 +58,7 @@
 | [gosession2](https://github.com/cloudflare/gosession2) | Code for GoSF: Go Session 2 | Go | 7 | BSD 3-Clause "New" or "Revised" License | 2014-05-14 | 2026-10-17 | 2026-04-24 |
 | [lua-aho-corasick](https://github.com/cloudflare/lua-aho-corasick) | None | C++ | 157 | BSD 3-Clause "New" or "Revised" License | 2014-05-28 | 2026-10-17 | 2026-04-24 |
 | [go-metrics](https://github.com/cloudflare/go-metrics) | Go port of Coda Hale's Metrics library | Go | 22 | Other | 2014-07-07 | 2026-10-17 | 2026-04-24 |
-| [cfssl](https://github.com/cloudflare/cfssl) | CFSSL: Cloudflare's PKI and TLS toolkit | Go | 9529 | BSD 2-Clause "Simplified" License | 2014-07-07 | 2026-12-04 | 2026-11-19 |
+| [cfssl](https://github.com/cloudflare/cfssl) | CFSSL: Cloudflare's PKI and TLS toolkit | Go | 9529 | BSD 2-Clause "Simplified" License | 2014-07-07 | 2026-12-05 | 2026-11-19 |
 | [cfssl_trust](https://github.com/cloudflare/cfssl_trust) | CFSSL's CA trust store repository | Go | 330 | BSD 2-Clause "Simplified" License | 2014-07-09 | 2026-12-02 | 2026-11-25 |
 | [homebrew-cloudflare](https://github.com/cloudflare/homebrew-cloudflare) | None | Ruby | 118 | - | 2014-07-11 | 2026-11-15 | 2026-11-12 |
 | [luajit2](https://github.com/cloudflare/luajit2) | OpenResty's Fork of LuaJIT 2 | C | 3 | Other | 2014-07-11 | 2026-10-17 | 2024-10-16 |
@@ -142,7 +142,7 @@
 | [salt-cloudflare](https://github.com/cloudflare/salt-cloudflare) | Cloudflare salt module allows you to manage zones on Cloudflare from salt. | Python | 36 | MIT License | 2016-10-06 | 2026-10-17 | 2024-09-25 |
 | [certmgr](https://github.com/cloudflare/certmgr) | Automated certificate management using a CFSSL CA. | Go | 231 | BSD 2-Clause "Simplified" License | 2016-10-17 | 2026-12-02 | 2026-04-24 |
 | [typical.design](https://github.com/cloudflare/typical.design) | A website feature common design tropes for testing Eager apps. | Stylus | 2 | MIT License | 2016-10-20 | 2026-10-17 | 2026-04-24 |
-| [gokey](https://github.com/cloudflare/gokey) | A simple vaultless password manager in Go | Go | 2440 | BSD 3-Clause "New" or "Revised" License | 2016-10-21 | 2026-12-04 | 2026-12-02 |
+| [gokey](https://github.com/cloudflare/gokey) | A simple vaultless password manager in Go | Go | 2440 | BSD 3-Clause "New" or "Revised" License | 2016-10-21 | 2026-12-05 | 2026-12-02 |
 | [pal](https://github.com/cloudflare/pal) | PAL: A secret bootstrapping tool for Docker | Go | 84 | Other | 2016-10-24 | 2026-10-17 | 2026-04-24 |
 | [logshare](https://github.com/cloudflare/logshare) | logshare is a library & CLI client for retrieving logs from Cloudflare's Enterprise Log Share service. | Go | 82 | BSD 3-Clause "New" or "Revised" License | 2016-11-05 | 2026-11-29 | 2026-04-24 |
 | [fourq](https://github.com/cloudflare/fourq) | Package fourq implements FourQ, a high-speed elliptic curve at the 128-bit security level. | Go | 53 | BSD 3-Clause "New" or "Revised" License | 2016-11-15 | 2026-10-17 | 2026-04-24 |
@@ -162,7 +162,7 @@
 | [ui-migration-stats](https://github.com/cloudflare/ui-migration-stats) | Migrating between frameworks can be hard. Having some way to quantify the migration can help with the process. ui-migration-stats provides the specific dependency feedback and numbers related to each your frameworks. | JavaScript | 6 | BSD 3-Clause "New" or "Revised" License | 2017-04-20 | 2026-10-17 | 2026-04-24 |
 | [buffer](https://github.com/cloudflare/buffer) | Circular buffer backed by MMAPed file for golang | Go | 89 | ISC License | 2017-04-26 | 2026-10-17 | 2026-04-24 |
 | [certinel](https://github.com/cloudflare/certinel) | A sentry for zero-hit TLS certificate changes in Go | Go | 55 | BSD 3-Clause "New" or "Revised" License | 2017-05-16 | 2026-10-17 | 2026-04-24 |
-| [terraform-provider-cloudflare](https://github.com/cloudflare/terraform-provider-cloudflare) | Cloudflare Terraform Provider | Go | 1365 | Apache License 2.0 | 2017-06-05 | 2026-12-03 | 2026-11-30 |
+| [terraform-provider-cloudflare](https://github.com/cloudflare/terraform-provider-cloudflare) | Cloudflare Terraform Provider | Go | 1365 | Apache License 2.0 | 2017-06-05 | 2026-12-03 | 2026-12-05 |
 | [ng-showdown](https://github.com/cloudflare/ng-showdown) | Angular integration for Showdown | JavaScript | 0 | BSD 3-Clause "New" or "Revised" License | 2017-06-22 | 2026-10-17 | 2026-04-24 |
 | [badupnp](https://github.com/cloudflare/badupnp) | Web service to test if SSDP/UPnP is exposed to the internet | Makefile | 17 | - | 2017-06-28 | 2026-10-17 | 2026-04-24 |
 | [promsaint](https://github.com/cloudflare/promsaint) | Nagios to Prometheus integration | Go | 21 | BSD 3-Clause "New" or "Revised" License | 2017-06-28 | 2026-10-17 | 2026-04-24 |
@@ -175,12 +175,12 @@
 | [bn256](https://github.com/cloudflare/bn256) | Package bn256 implements a particular bilinear group. | Go | 132 | BSD 3-Clause "New" or "Revised" License | 2017-09-26 | 2026-10-17 | 2026-09-09 |
 | [GCS-Logshare-Setup-Script](https://github.com/cloudflare/GCS-Logshare-Setup-Script) | Script to automate Cloudflare ELS logs into Google BigQuery and Google Data Studio | Shell | 13 | BSD 2-Clause "Simplified" License | 2017-10-11 | 2026-10-17 | 2026-04-24 |
 | [cloudflare-gcp](https://github.com/cloudflare/cloudflare-gcp) | Google Cloud Function to push json files from GC Storage to Big Query | JavaScript | 87 | Apache License 2.0 | 2017-10-11 | 2026-10-17 | 2026-04-24 |
-| [cloudflared](https://github.com/cloudflare/cloudflared) | Cloudflare Tunnel client | Go | 16918 | Apache License 2.0 | 2017-10-13 | 2026-12-04 | 2026-12-04 |
+| [cloudflared](https://github.com/cloudflare/cloudflared) | Cloudflare Tunnel client | Go | 16927 | Apache License 2.0 | 2017-10-13 | 2026-12-05 | 2026-12-04 |
 | [authr](https://github.com/cloudflare/authr) | :key: a flexible and expressive approach to access-control | PHP | 53 | BSD 3-Clause "New" or "Revised" License | 2017-10-19 | 2026-11-07 | 2026-04-24 |
 | [mitm.watch](https://github.com/cloudflare/mitm.watch) | None | Go | 14 | MIT License | 2017-10-31 | 2026-10-17 | 2025-01-21 |
 | [cloudflare-ingress-controller](https://github.com/cloudflare/cloudflare-ingress-controller) | A Kubernetes ingress controller for Cloudflare's Argo Tunnels | Go | 366 | Apache License 2.0 | 2017-11-22 | 2026-11-19 | 2023-03-21 |
 | [gatelogic](https://github.com/cloudflare/gatelogic) | Gatelogic - Somewhat reactive programming framework in Python | Python | 10 | BSD 3-Clause "New" or "Revised" License | 2017-11-27 | 2026-10-17 | 2026-04-24 |
-| [templates](https://github.com/cloudflare/templates) | Templates for Cloudflare Workers | TypeScript | 2186 | MIT License | 2017-12-19 | 2026-12-01 | 2026-12-04 |
+| [templates](https://github.com/cloudflare/templates) | Templates for Cloudflare Workers | TypeScript | 2187 | MIT License | 2017-12-19 | 2026-12-04 | 2026-12-04 |
 | [go-saml](https://github.com/cloudflare/go-saml) | A just good enough SAML client library written in Go. | Go | 0 | MIT License | 2018-02-13 | 2026-10-17 | 2023-09-08 |
 | [py-mmdb-encoder](https://github.com/cloudflare/py-mmdb-encoder) | Create mmdb files to encode prefix lists. | Python | 29 | BSD 3-Clause "New" or "Revised" License | 2018-02-22 | 2026-10-17 | 2026-04-24 |
 | [goflow](https://github.com/cloudflare/goflow) | The high-scalability sFlow/NetFlow/IPFIX collector used internally at Cloudflare. | Go | 917 | BSD 3-Clause "New" or "Revised" License | 2018-03-02 | 2026-11-19 | 2025-02-19 |
@@ -191,7 +191,7 @@
 | [sslsaas-examples](https://github.com/cloudflare/sslsaas-examples) | Cloudflare's SSL for SaaS examples in various programming languages. | Java | 17 | - | 2018-03-21 | 2026-11-23 | 2026-04-24 |
 | [json-schema-tools](https://github.com/cloudflare/json-schema-tools) | Packages for working with JSON Schema and JSON Hyper-Schema | JavaScript | 338 | BSD 3-Clause "New" or "Revised" License | 2018-04-05 | 2026-11-12 | 2026-04-24 |
 | [mmproxy](https://github.com/cloudflare/mmproxy) | mmproxy, the magical PROXY protocol gateway | C | 518 | BSD 3-Clause "New" or "Revised" License | 2018-04-16 | 2026-11-09 | 2026-04-24 |
-| [ebpf_exporter](https://github.com/cloudflare/ebpf_exporter) | Prometheus exporter for custom eBPF metrics | Go | 2666 | MIT License | 2018-04-24 | 2026-12-03 | 2026-12-01 |
+| [ebpf_exporter](https://github.com/cloudflare/ebpf_exporter) | Prometheus exporter for custom eBPF metrics | Go | 2665 | MIT License | 2018-04-24 | 2026-12-05 | 2026-12-01 |
 | [GHC-Errbot](https://github.com/cloudflare/GHC-Errbot) | A Google Hangouts Chat Backend for Errbot | Python | 22 | BSD 3-Clause "New" or "Revised" License | 2018-04-24 | 2026-10-17 | 2026-04-24 |
 | [cloudflare-access-for-atlassian](https://github.com/cloudflare/cloudflare-access-for-atlassian) | Authenticate Atlasssian products when using Cloudflare Access | Java | 52 | Other | 2018-05-06 | 2026-08-01 | 2026-04-24 |
 | [workers-webpack-example](https://github.com/cloudflare/workers-webpack-example) | An example of building a Cloudflare Worker with Webpack | JavaScript | 32 | - | 2018-06-01 | 2026-10-17 | 2026-04-24 |
@@ -204,22 +204,22 @@
 | [serverless-cloudflare-workers](https://github.com/cloudflare/serverless-cloudflare-workers) | Serverless provider plugin for Cloudflare Workers | JavaScript | 181 | BSD 3-Clause "New" or "Revised" License | 2018-08-21 | 2026-10-20 | 2026-04-23 |
 | [workers-graphql-gateway-example](https://github.com/cloudflare/workers-graphql-gateway-example) | GraphQL running on Cloudflare Workers | JavaScript | 84 | BSD 3-Clause "New" or "Revised" License | 2018-08-24 | 2026-11-29 | 2026-04-23 |
 | [roughtime](https://github.com/cloudflare/roughtime) | A secure clock-synchronization protocol for when rough is enough. | Go | 180 | Apache License 2.0 | 2018-08-31 | 2026-12-04 | 2026-04-28 |
-| [circl](https://github.com/cloudflare/circl) | CIRCL: Cloudflare Interoperable Reusable Cryptographic Library | Go | 1762 | Other | 2018-09-08 | 2026-12-04 | 2026-11-20 |
+| [circl](https://github.com/cloudflare/circl) | CIRCL: Cloudflare Interoperable Reusable Cryptographic Library | Go | 1764 | Other | 2018-09-08 | 2026-12-05 | 2026-11-20 |
 | [tableflip](https://github.com/cloudflare/tableflip) | Graceful process restarts in Go | Go | 3226 | BSD 3-Clause "New" or "Revised" License | 2018-09-14 | 2026-11-26 | 2026-04-23 |
 | [ngtcp2](https://github.com/cloudflare/ngtcp2) | ngtcp2 project is an effort to implement IETF QUIC protocol | C | 11 | MIT License | 2018-09-19 | 2026-10-17 | 2026-04-23 |
 | [cloudflare-workers-wasm-demo](https://github.com/cloudflare/cloudflare-workers-wasm-demo) | None | C | 153 | Other | 2018-09-28 | 2026-10-17 | 2026-04-23 |
-| [quiche](https://github.com/cloudflare/quiche) | 🥧 Savoury implementation of the QUIC transport protocol and HTTP/3 | Rust | 12908 | BSD 2-Clause "Simplified" License | 2018-09-29 | 2026-12-04 | 2026-12-04 |
+| [quiche](https://github.com/cloudflare/quiche) | 🥧 Savoury implementation of the QUIC transport protocol and HTTP/3 | Rust | 12907 | BSD 2-Clause "Simplified" License | 2018-09-29 | 2026-12-05 | 2026-12-04 |
 | [helm-charts](https://github.com/cloudflare/helm-charts) | None | Smarty | 143 | Apache License 2.0 | 2018-10-08 | 2026-11-12 | 2026-04-23 |
-| [boringtun](https://github.com/cloudflare/boringtun) | Userspace WireGuard® Implementation in Rust | Rust | 7293 | BSD 3-Clause "New" or "Revised" License | 2018-10-12 | 2026-12-04 | 2026-06-29 |
+| [boringtun](https://github.com/cloudflare/boringtun) | Userspace WireGuard® Implementation in Rust | Rust | 7293 | BSD 3-Clause "New" or "Revised" License | 2018-10-12 | 2026-12-05 | 2026-06-29 |
 | [cloudflare-rs](https://github.com/cloudflare/cloudflare-rs) | Rust library for the Cloudflare v4 API | Rust | 321 | - | 2018-10-23 | 2026-11-30 | 2026-04-23 |
 | [ct-log](https://github.com/cloudflare/ct-log) | A low-cost Certificate Transparency log for deployment in the cloud. | Go | 41 | BSD 3-Clause "New" or "Revised" License | 2018-11-15 | 2026-11-06 | 2026-04-23 |
 | [workers-react-pwa-example](https://github.com/cloudflare/workers-react-pwa-example) | None | JavaScript | 85 | BSD 3-Clause "New" or "Revised" License | 2018-11-23 | 2026-10-17 | 2026-04-23 |
-| [cf-terraforming](https://github.com/cloudflare/cf-terraforming) | A command line utility to facilitate terraforming your existing Cloudflare resources. | Go | 1429 | Mozilla Public License 2.0 | 2018-12-07 | 2026-12-04 | 2026-12-04 |
+| [cf-terraforming](https://github.com/cloudflare/cf-terraforming) | A command line utility to facilitate terraforming your existing Cloudflare resources. | Go | 1428 | Mozilla Public License 2.0 | 2018-12-07 | 2026-12-05 | 2026-12-04 |
 | [serverless-action](https://github.com/cloudflare/serverless-action) | None | Dockerfile | 124 | MIT License | 2019-01-16 | 2026-10-17 | 2026-04-23 |
 | [cfrpki](https://github.com/cloudflare/cfrpki) | Cloudflare's RPKI Toolbox | Go | 179 | BSD 3-Clause "New" or "Revised" License | 2019-02-14 | 2026-10-17 | 2024-02-29 |
 | [wirefilter](https://github.com/cloudflare/wirefilter) | An execution engine for Wireshark-like filters | Rust | 1185 | MIT License | 2019-02-18 | 2026-11-30 | 2026-12-04 |
 | [daemonize](https://github.com/cloudflare/daemonize) | Library for writing system daemons | Rust | 10 | Apache License 2.0 | 2019-03-05 | 2026-10-17 | 2026-04-23 |
-| [wrangler-legacy](https://github.com/cloudflare/wrangler-legacy) | 🤠  Home to Wrangler v1 (deprecated) | Rust | 3183 | Apache License 2.0 | 2019-03-11 | 2026-12-03 | 2023-08-03 |
+| [wrangler-legacy](https://github.com/cloudflare/wrangler-legacy) | 🤠  Home to Wrangler v1 (deprecated) | Rust | 3182 | Apache License 2.0 | 2019-03-11 | 2026-12-05 | 2023-08-03 |
 | [xdpcap](https://github.com/cloudflare/xdpcap) | tcpdump like XDP packet capture | Go | 790 | BSD 3-Clause "New" or "Revised" License | 2019-03-12 | 2026-11-19 | 2026-07-30 |
 | [cbpfc](https://github.com/cloudflare/cbpfc) | cBPF to C or eBPF compiler | Go | 217 | BSD 3-Clause "New" or "Revised" License | 2019-03-12 | 2026-10-17 | 2026-09-01 |
 | [.github](https://github.com/cloudflare/.github) | Cloudflare's template for open source community resources | None | 43 | - | 2019-03-12 | 2026-11-30 | 2024-09-25 |
@@ -249,14 +249,14 @@
 | [workers-types](https://github.com/cloudflare/workers-types) | TypeScript type definitions for authoring Cloudflare Workers. | TypeScript | 385 | BSD 3-Clause "New" or "Revised" License | 2019-08-03 | 2026-11-30 | 2026-09-09 |
 | [worker-sites-template](https://github.com/cloudflare/worker-sites-template) | None | HTML | 79 | Apache License 2.0 | 2019-08-19 | 2026-11-25 | 2026-04-23 |
 | [db-connect](https://github.com/cloudflare/db-connect) | :rocket: Connect your SQL database to Cloudflare Workers | TypeScript | 149 | MIT License | 2019-08-20 | 2026-10-17 | 2021-02-24 |
-| [lol-html](https://github.com/cloudflare/lol-html) | Low output latency streaming HTML parser/rewriter with CSS selector-based API | Rust | 2112 | BSD 3-Clause "New" or "Revised" License | 2019-09-09 | 2026-12-03 | 2026-12-03 |
+| [lol-html](https://github.com/cloudflare/lol-html) | Low output latency streaming HTML parser/rewriter with CSS selector-based API | Rust | 2114 | BSD 3-Clause "New" or "Revised" License | 2019-09-09 | 2026-12-04 | 2026-12-03 |
 | [kv-asset-handler](https://github.com/cloudflare/kv-asset-handler) | Routes requests to KV assets | TypeScript | 258 | Apache License 2.0 | 2019-09-16 | 2026-10-17 | 2024-02-09 |
 | [worker-sites-init](https://github.com/cloudflare/worker-sites-init) | tropical irradiation | JavaScript | 1 | Apache License 2.0 | 2019-09-19 | 2026-10-17 | 2026-04-23 |
 | [react-workers-template](https://github.com/cloudflare/react-workers-template) | Example project showing how to deploy your React application to Cloudflare Workers Sites | JavaScript | 46 | Apache License 2.0 | 2019-09-23 | 2026-10-17 | 2026-04-23 |
-| [wrangler-action](https://github.com/cloudflare/wrangler-action) | 🧙‍♀️ easily deploy cloudflare workers applications using wrangler and github actions | TypeScript | 2027 | Apache License 2.0 | 2019-10-07 | 2026-12-04 | 2026-11-01 |
+| [wrangler-action](https://github.com/cloudflare/wrangler-action) | 🧙‍♀️ easily deploy cloudflare workers applications using wrangler and github actions | TypeScript | 2028 | Apache License 2.0 | 2019-10-07 | 2026-12-04 | 2026-11-01 |
 | [workers.cloudflare.com](https://github.com/cloudflare/workers.cloudflare.com) | The Cloudflare Workers website. | JavaScript | 155 | - | 2019-10-14 | 2026-10-17 | 2026-01-08 |
 | [psi_exporter](https://github.com/cloudflare/psi_exporter) | Prometheus exporter for Pressure Stall Information (PSI) from Linux kernel. | Rust | 69 | MIT License | 2019-10-14 | 2026-11-30 | 2026-04-23 |
-| [flan](https://github.com/cloudflare/flan) | A pretty sweet vulnerability scanner | Python | 4152 | BSD 3-Clause "New" or "Revised" License | 2019-10-28 | 2026-12-01 | 2026-04-23 |
+| [flan](https://github.com/cloudflare/flan) | A pretty sweet vulnerability scanner | Python | 4151 | BSD 3-Clause "New" or "Revised" License | 2019-10-28 | 2026-12-05 | 2026-04-23 |
 | [lasso](https://github.com/cloudflare/lasso) | A Worker that caches wrangler's binary dependencies, so you can install wrangler if NPM or GitHub are having a bad day. | JavaScript | 15 | Apache License 2.0 | 2019-11-04 | 2026-10-17 | 2026-04-23 |
 | [template-registry](https://github.com/cloudflare/template-registry) |  A simple API via a Worker that serves all the template content | TypeScript | 62 | Apache License 2.0 | 2019-11-06 | 2026-11-29 | 2026-04-23 |
 | [binary-install](https://github.com/cloudflare/binary-install) | Install binary applications via npm | JavaScript | 47 | - | 2019-11-08 | 2026-10-17 | 2026-04-23 |
@@ -281,7 +281,7 @@
 | [stream-angular](https://github.com/cloudflare/stream-angular) | None | TypeScript | 12 | BSD 3-Clause "New" or "Revised" License | 2020-04-14 | 2026-10-17 | 2026-04-23 |
 | [exim-cve-2019-10149-data](https://github.com/cloudflare/exim-cve-2019-10149-data) | Data Collection Related to Exim CVE-2019-10149 | None | 2 | - | 2020-06-03 | 2026-10-17 | 2026-04-23 |
 | [sandbox](https://github.com/cloudflare/sandbox) | Simple Linux seccomp rules without writing any code | C | 534 | BSD 3-Clause "New" or "Revised" License | 2020-06-04 | 2026-11-19 | 2026-04-23 |
-| [utahfs](https://github.com/cloudflare/utahfs) | UtahFS is an encrypted storage system that provides a user-friendly FUSE drive backed by cloud storage. | Go | 812 | BSD 3-Clause "New" or "Revised" License | 2020-06-08 | 2026-11-19 | 2026-04-23 |
+| [utahfs](https://github.com/cloudflare/utahfs) | UtahFS is an encrypted storage system that provides a user-friendly FUSE drive backed by cloud storage. | Go | 812 | BSD 3-Clause "New" or "Revised" License | 2020-06-08 | 2026-12-05 | 2026-04-23 |
 | [ipvs](https://github.com/cloudflare/ipvs) | Package ipvs allows you to manage Linux IPVS services and destinations | Go | 185 | BSD 3-Clause "New" or "Revised" License | 2020-06-10 | 2026-11-14 | 2026-04-29 |
 | [cloudflaretv-apps](https://github.com/cloudflare/cloudflaretv-apps) | None | None | 1 | - | 2020-07-03 | 2026-10-17 | 2026-04-23 |
 | [sliceslice-rs](https://github.com/cloudflare/sliceslice-rs) | A fast implementation of single-pattern substring search using SIMD acceleration. | Rust | 105 | MIT License | 2020-07-06 | 2026-10-17 | 2026-04-23 |
@@ -296,7 +296,7 @@
 | [opaque-ea](https://github.com/cloudflare/opaque-ea) | None | Go | 65 | Other | 2020-08-19 | 2026-10-17 | 2026-04-23 |
 | [perl-worker-hello-world](https://github.com/cloudflare/perl-worker-hello-world) | None | Perl | 11 | Apache License 2.0 | 2020-08-20 | 2026-10-17 | 2026-04-23 |
 | [php-worker-hello-world](https://github.com/cloudflare/php-worker-hello-world) | None | PHP | 131 | Apache License 2.0 | 2020-09-01 | 2026-11-15 | 2026-04-23 |
-| [cloudflare-docs](https://github.com/cloudflare/cloudflare-docs) | Cloudflare’s documentation | MDX | 5558 | Creative Commons Attribution 4.0 International | 2020-09-03 | 2026-12-04 | 2026-12-04 |
+| [cloudflare-docs](https://github.com/cloudflare/cloudflare-docs) | Cloudflare’s documentation | MDX | 5558 | Creative Commons Attribution 4.0 International | 2020-09-03 | 2026-12-05 | 2026-12-05 |
 | [ClickHouse](https://github.com/cloudflare/ClickHouse) | ClickHouse is a free analytics DBMS for big data | C++ | 3 | Apache License 2.0 | 2020-09-10 | 2026-10-17 | 2026-04-23 |
 | [workers-chat-demo](https://github.com/cloudflare/workers-chat-demo) | None | JavaScript | 1128 | BSD 3-Clause "New" or "Revised" License | 2020-09-24 | 2026-12-01 | 2026-04-23 |
 | [saffron](https://github.com/cloudflare/saffron) | The cron parser powering Cron Triggers on Cloudflare Workers | Rust | 250 | BSD 3-Clause "New" or "Revised" License | 2020-09-30 | 2026-10-17 | 2026-04-23 |
@@ -310,7 +310,7 @@
 | [odoh-client-rs](https://github.com/cloudflare/odoh-client-rs) | Oblivious DoH client application written in Rust | Rust | 75 | BSD 2-Clause "Simplified" License | 2020-10-20 | 2026-11-18 | 2026-04-23 |
 | [workers-google-analytics](https://github.com/cloudflare/workers-google-analytics) | Middleware for Google Analytics tracking in Workers | JavaScript | 38 | MIT License | 2020-10-26 | 2026-09-22 | 2026-04-23 |
 | [rust-binary-install](https://github.com/cloudflare/rust-binary-install) | None | Rust | 3 | Apache License 2.0 | 2020-11-02 | 2026-10-17 | 2026-05-29 |
-| [boring](https://github.com/cloudflare/boring) | BoringSSL bindings for the Rust programming language. | Rust | 538 | - | 2020-11-09 | 2026-12-04 | 2026-12-04 |
+| [boring](https://github.com/cloudflare/boring) | BoringSSL bindings for the Rust programming language. | Rust | 539 | - | 2020-11-09 | 2026-12-05 | 2026-12-04 |
 | [opaque-core](https://github.com/cloudflare/opaque-core) | None | Go | 46 | Other | 2020-11-19 | 2026-10-17 | 2026-04-23 |
 | [unbound](https://github.com/cloudflare/unbound) | CoreDNS plugin that performs recursive queries using libunbound | Go | 3 | Apache License 2.0 | 2020-12-04 | 2026-10-17 | 2026-04-23 |
 | [advisories](https://github.com/cloudflare/advisories) | This repo functions as the hub for "open sourced" closed source vulnerabilities/advisories as well as educational writeups composed in collaboration with third parties on discovered vulnerabilities. | Python | 7 | - | 2021-01-19 | 2026-10-17 | 2026-04-23 |
@@ -332,10 +332,10 @@
 | [hyperx](https://github.com/cloudflare/hyperx) | Extraction and modernization of the hyper 0.11.x typed header module | Rust | 2 | MIT License | 2021-04-22 | 2026-10-17 | 2026-04-23 |
 | [pint](https://github.com/cloudflare/pint) | Prometheus rule linter/validator | Go | 1063 | Apache License 2.0 | 2021-04-23 | 2026-11-25 | 2026-12-02 |
 | [h2](https://github.com/cloudflare/h2) | HTTP 2.0 client & server implementation for Rust. | Rust | 8 | MIT License | 2021-04-27 | 2026-10-17 | 2026-04-23 |
-| [doom-wasm](https://github.com/cloudflare/doom-wasm) | Chocolate Doom WebAssembly port with WebSockets support | C | 423 | GNU General Public License v2.0 | 2021-05-12 | 2026-11-30 | 2026-04-23 |
+| [doom-wasm](https://github.com/cloudflare/doom-wasm) | Chocolate Doom WebAssembly port with WebSockets support | C | 424 | GNU General Public License v2.0 | 2021-05-12 | 2026-12-05 | 2026-04-23 |
 | [doom](https://github.com/cloudflare/doom) | Website and Message Router source code for the Multiplayer Doom on Cloudflare Workers tech demo | JavaScript | 202 | BSD 3-Clause "New" or "Revised" License | 2021-05-12 | 2026-10-26 | 2026-05-27 |
-| [sciuro](https://github.com/cloudflare/sciuro) | Alertmanager to Kubernetes Node conditions bridge | Go | 184 | Apache License 2.0 | 2021-05-17 | 2026-11-16 | 2026-07-07 |
-| [miniflare](https://github.com/cloudflare/miniflare) | 🔥 Fully-local simulator for Cloudflare Workers. For the latest version, see https://github.com/cloudflare/workers-sdk/tree/main/packages/miniflare. | TypeScript | 3919 | MIT License | 2021-05-20 | 2026-11-29 | 2025-03-13 |
+| [sciuro](https://github.com/cloudflare/sciuro) | Alertmanager to Kubernetes Node conditions bridge | Go | 183 | Apache License 2.0 | 2021-05-17 | 2026-12-05 | 2026-07-07 |
+| [miniflare](https://github.com/cloudflare/miniflare) | 🔥 Fully-local simulator for Cloudflare Workers. For the latest version, see https://github.com/cloudflare/workers-sdk/tree/main/packages/miniflare. | TypeScript | 3918 | MIT License | 2021-05-20 | 2026-12-05 | 2025-03-13 |
 | [workerskv.gui](https://github.com/cloudflare/workerskv.gui) | (WIP) A cross-platform Desktop application for exploring Workers KV Namespace data | Svelte | 315 | MIT License | 2021-05-21 | 2026-10-20 | 2026-04-23 |
 | [workers-airtable-form](https://github.com/cloudflare/workers-airtable-form) | Example codebase showing how to handle form data using Cloudflare Workers serverless functions - sending the data to Airtable | JavaScript | 74 | MIT License | 2021-06-04 | 2026-10-17 | 2026-04-23 |
 | [postgres-postgrest-cloudflared-example](https://github.com/cloudflare/postgres-postgrest-cloudflared-example) | Create a PostgreSQL database with a REST API, exposed to the internet securely with Cloudflare Tunnel | None | 69 | MIT License | 2021-06-14 | 2026-11-12 | 2026-04-23 |
@@ -345,7 +345,7 @@
 | [durable-objects-typescript-rollup-esm](https://github.com/cloudflare/durable-objects-typescript-rollup-esm) | None | TypeScript | 47 | Apache License 2.0 | 2021-07-20 | 2026-10-17 | 2026-04-23 |
 | [research.cloudflare.com](https://github.com/cloudflare/research.cloudflare.com) | None | JavaScript | 39 | - | 2021-07-20 | 2026-11-28 | 2026-11-02 |
 | [html-rewriter-wasm](https://github.com/cloudflare/html-rewriter-wasm) | WebAssembly version of HTMLRewriter | TypeScript | 219 | - | 2021-07-21 | 2026-10-29 | 2026-04-23 |
-| [workers-rs](https://github.com/cloudflare/workers-rs) | Write Cloudflare Workers in 100% Rust via WebAssembly | Rust | 3828 | Apache License 2.0 | 2021-08-10 | 2026-12-04 | 2026-12-02 |
+| [workers-rs](https://github.com/cloudflare/workers-rs) | Write Cloudflare Workers in 100% Rust via WebAssembly | Rust | 3830 | Apache License 2.0 | 2021-08-10 | 2026-12-05 | 2026-12-02 |
 | [stream-wordpress](https://github.com/cloudflare/stream-wordpress) | None | JavaScript | 7 | - | 2021-08-24 | 2026-10-17 | 2026-04-23 |
 | [dog](https://github.com/cloudflare/dog) | Durable Object Groups | TypeScript | 289 | MIT License | 2021-08-24 | 2026-10-17 | 2025-04-04 |
 | [cfweb3](https://github.com/cloudflare/cfweb3) | None | JavaScript | 317 | Apache License 2.0 | 2021-09-15 | 2026-10-17 | 2026-04-23 |
@@ -361,7 +361,7 @@
 | [worker-template-postgres](https://github.com/cloudflare/worker-template-postgres) | Reference demo and modified PostgreSQL driver to connect Cloudflare Workers to a relational database. | JavaScript | 93 | Apache License 2.0 | 2021-11-03 | 2026-10-17 | 2026-04-23 |
 | [worker-template-mysql](https://github.com/cloudflare/worker-template-mysql) | Reference demo and modified MySQL driver to connect Cloudflare Workers to a relational database. | JavaScript | 60 | Apache License 2.0 | 2021-11-03 | 2026-10-17 | 2026-04-23 |
 | [pages-stream-demo](https://github.com/cloudflare/pages-stream-demo) | None | HTML | 37 | MIT License | 2021-11-09 | 2026-10-17 | 2026-04-23 |
-| [workers-sdk](https://github.com/cloudflare/workers-sdk) | ⛅️ Home to Wrangler, the CLI for Cloudflare Workers® | TypeScript | 4782 | Apache License 2.0 | 2021-11-10 | 2026-12-04 | 2026-12-04 |
+| [workers-sdk](https://github.com/cloudflare/workers-sdk) | ⛅️ Home to Wrangler, the CLI for Cloudflare Workers® | TypeScript | 4783 | Apache License 2.0 | 2021-11-10 | 2026-12-05 | 2026-12-05 |
 | [sxg-rs](https://github.com/cloudflare/sxg-rs) | A set of tools for generating signed exchanges at serve time. | Rust | 3 | Apache License 2.0 | 2021-11-12 | 2026-10-17 | 2026-04-23 |
 | [production-saas](https://github.com/cloudflare/production-saas) | (WIP) Example SaaS application built in public on the Cloudflare stack! | TypeScript | 1143 | MIT License | 2021-11-12 | 2026-11-25 | 2024-09-25 |
 | [images.pages.dev](https://github.com/cloudflare/images.pages.dev) | None | TypeScript | 128 | MIT License | 2021-11-12 | 2026-11-20 | 2026-04-23 |
@@ -399,16 +399,16 @@
 | [Azure-Sentinel](https://github.com/cloudflare/Azure-Sentinel) | Cloud-native SIEM for intelligent security analytics for your entire enterprise. | Jupyter Notebook | 3 | MIT License | 2022-08-10 | 2026-11-28 | 2024-10-01 |
 | [cf-pgbouncer](https://github.com/cloudflare/cf-pgbouncer) | lightweight connection pooler for PostgreSQL | C | 267 | Other | 2022-08-12 | 2026-10-17 | 2026-04-23 |
 | [qtls-pq](https://github.com/cloudflare/qtls-pq) | None | None | 11 | BSD 3-Clause "New" or "Revised" License | 2022-08-24 | 2026-10-17 | 2026-04-23 |
-| [workerd](https://github.com/cloudflare/workerd) | The JavaScript / Wasm runtime that powers Cloudflare Workers | C++ | 9525 | Apache License 2.0 | 2022-09-15 | 2026-12-04 | 2026-12-04 |
+| [workerd](https://github.com/cloudflare/workerd) | The JavaScript / Wasm runtime that powers Cloudflare Workers | C++ | 9589 | Apache License 2.0 | 2022-09-15 | 2026-12-05 | 2026-12-05 |
 | [connection-coalescing-imc22](https://github.com/cloudflare/connection-coalescing-imc22) | None | Jupyter Notebook | 2 | Other | 2022-09-15 | 2026-10-17 | 2026-04-23 |
 | [go-originframe](https://github.com/cloudflare/go-originframe) | None | Go | 8 | BSD 3-Clause "New" or "Revised" License | 2022-09-15 | 2026-10-17 | 2026-04-23 |
 | [net-originframe](https://github.com/cloudflare/net-originframe) | None | Go | 3 | BSD 3-Clause "New" or "Revised" License | 2022-09-15 | 2026-10-17 | 2026-04-23 |
-| [workers-for-platforms-example](https://github.com/cloudflare/workers-for-platforms-example) | A great place for platforms to get started on Cloudflare Workers! | TypeScript | 470 | Other | 2022-09-19 | 2026-11-29 | 2026-04-23 |
-| [turnstile-demo-workers](https://github.com/cloudflare/turnstile-demo-workers) | A simple demo with a Turnstile-protected form, using Cloudflare Workers. | HTML | 265 | - | 2022-09-23 | 2026-11-04 | 2026-04-23 |
+| [workers-for-platforms-example](https://github.com/cloudflare/workers-for-platforms-example) | A great place for platforms to get started on Cloudflare Workers! | TypeScript | 472 | Other | 2022-09-19 | 2026-12-05 | 2026-04-23 |
+| [turnstile-demo-workers](https://github.com/cloudflare/turnstile-demo-workers) | A simple demo with a Turnstile-protected form, using Cloudflare Workers. | HTML | 266 | - | 2022-09-23 | 2026-12-05 | 2026-04-23 |
 | [prometheus-client](https://github.com/cloudflare/prometheus-client) | Prometheus / OpenMetrics client library in Rust | Rust | 1 | Apache License 2.0 | 2022-10-10 | 2026-11-28 | 2026-04-23 |
 | [workers-web-experiments](https://github.com/cloudflare/workers-web-experiments) | Public web experiments by the Cloudflare Workers team | TypeScript | 224 | Apache License 2.0 | 2022-10-11 | 2026-10-28 | 2026-04-23 |
 | [rust-prometheus](https://github.com/cloudflare/rust-prometheus) | Prometheus instrumentation library for Rust applications | Rust | 1 | Apache License 2.0 | 2022-10-18 | 2026-10-17 | 2026-04-23 |
-| [next-on-pages](https://github.com/cloudflare/next-on-pages) | CLI to build and develop Next.js apps for Cloudflare Pages | TypeScript | 1492 | MIT License | 2022-10-19 | 2026-12-04 | 2026-10-01 |
+| [next-on-pages](https://github.com/cloudflare/next-on-pages) | CLI to build and develop Next.js apps for Cloudflare Pages | TypeScript | 1491 | MIT License | 2022-10-19 | 2026-12-04 | 2026-10-01 |
 | [elements](https://github.com/cloudflare/elements) | Build beautiful, interactive API Docs with embeddable React or Web Components, powered by OpenAPI and Markdown. | TypeScript | 2 | Apache License 2.0 | 2022-11-01 | 2026-11-28 | 2026-04-23 |
 | [bbmp2kafka](https://github.com/cloudflare/bbmp2kafka) | BMP to Kafka processor | Go | 29 | Other | 2022-11-03 | 2026-10-27 | 2026-04-23 |
 | [chanfana](https://github.com/cloudflare/chanfana) | OpenAPI 3 and 3.1 schema generator and validator for Hono, itty-router and more! | TypeScript | 778 | MIT License | 2022-11-08 | 2026-11-30 | 2026-11-23 |
@@ -421,13 +421,13 @@
 | [pages-fns-with-wasm-demo](https://github.com/cloudflare/pages-fns-with-wasm-demo) | None | TypeScript | 35 | - | 2023-02-21 | 2026-07-21 | 2026-04-23 |
 | [speedtest](https://github.com/cloudflare/speedtest) | Component to perform network speed tests against Cloudflare's edge network | TypeScript | 787 | MIT License | 2023-03-02 | 2026-12-04 | 2026-11-09 |
 | [dmarc-email-worker](https://github.com/cloudflare/dmarc-email-worker) | DMARC reports processor using Cloudflare Workers and Email Workers | TypeScript | 170 | MIT License | 2023-03-07 | 2026-11-25 | 2026-04-23 |
-| [shellflip](https://github.com/cloudflare/shellflip) | Graceful process restarts in Rust | Rust | 537 | BSD 3-Clause "New" or "Revised" License | 2023-03-31 | 2026-11-25 | 2026-10-14 |
+| [shellflip](https://github.com/cloudflare/shellflip) | Graceful process restarts in Rust | Rust | 538 | BSD 3-Clause "New" or "Revised" License | 2023-03-31 | 2026-12-05 | 2026-10-14 |
 | [managed-component-to-cloudflare-worker](https://github.com/cloudflare/managed-component-to-cloudflare-worker) | Deploy Managed Components as Cloudflare Workers and use them in Cloudflare Zaraz | TypeScript | 28 | MIT License | 2023-04-04 | 2026-11-28 | 2026-04-23 |
 | [cf-reqwest](https://github.com/cloudflare/cf-reqwest) | This is a fork of the great reqwest library with some features that were not accepted to the upstream | Rust | 19 | Apache License 2.0 | 2023-04-04 | 2026-11-06 | 2026-04-23 |
 | [aloha-rs](https://github.com/cloudflare/aloha-rs) | None | Rust | 10 | Other | 2023-04-07 | 2026-11-15 | 2026-10-29 |
 | [browser-run](https://github.com/cloudflare/browser-run) | Monorepo including libraries and examples for Cloudflare's Browser Run powered by Workers | TypeScript | 383 | Apache License 2.0 | 2023-04-21 | 2026-12-03 | 2026-11-25 |
 | [chatgpt-plugin](https://github.com/cloudflare/chatgpt-plugin) | Build ChatGPT plugins with Cloudflare's Developer Platform 🤖 | JavaScript | 296 | Other | 2023-04-28 | 2026-11-28 | 2026-04-23 |
-| [pingora](https://github.com/cloudflare/pingora) | A library for building fast, reliable and evolvable network services. | Rust | 28292 | Apache License 2.0 | 2023-05-05 | 2026-12-04 | 2026-11-23 |
+| [pingora](https://github.com/cloudflare/pingora) | A library for building fast, reliable and evolvable network services. | Rust | 28318 | Apache License 2.0 | 2023-05-05 | 2026-12-05 | 2026-12-04 |
 | [prometheus-client-rust](https://github.com/cloudflare/prometheus-client-rust) | Prometheus / OpenMetrics client library in Rust | Rust | 0 | Apache License 2.0 | 2023-05-09 | 2026-07-21 | 2026-04-23 |
 | [freighter](https://github.com/cloudflare/freighter) | A fast, modular, and operationally boring Rust private registry implementation. | Rust | 160 | - | 2023-05-10 | 2026-12-02 | 2026-11-22 |
 | [queues-web-crawler](https://github.com/cloudflare/queues-web-crawler) | A web crawler built with Cloudflare Queues, Browser Rendering, and Workers KV. | TypeScript | 189 | Other | 2023-06-14 | 2026-11-20 | 2024-10-01 |
@@ -449,13 +449,13 @@
 | [serverless-registry](https://github.com/cloudflare/serverless-registry) | A container registry backed by Workers and R2. | TypeScript | 1617 | Apache License 2.0 | 2023-10-31 | 2026-12-01 | 2026-12-01 |
 | [boringssl](https://github.com/cloudflare/boringssl) | Mirror of BoringSSL | C | 3 | Other | 2023-12-18 | 2026-07-21 | 2026-04-23 |
 | [privacypass-config](https://github.com/cloudflare/privacypass-config) | Development and deployment CLI for Cloudflare Privacy Pass implementation | TypeScript | 12 | Other | 2024-01-02 | 2026-11-02 | 2026-11-02 |
-| [foundations](https://github.com/cloudflare/foundations) | Cloudflare's Rust service foundations library. | Rust | 1742 | BSD 3-Clause "New" or "Revised" License | 2024-01-18 | 2026-12-04 | 2026-11-24 |
+| [foundations](https://github.com/cloudflare/foundations) | Cloudflare's Rust service foundations library. | Rust | 1743 | BSD 3-Clause "New" or "Revised" License | 2024-01-18 | 2026-12-05 | 2026-11-24 |
 | [cloudflare-python](https://github.com/cloudflare/cloudflare-python) | The official Python library for the Cloudflare API | Python | 523 | Apache License 2.0 | 2024-02-05 | 2026-12-03 | 2026-12-01 |
-| [cloudflare-typescript](https://github.com/cloudflare/cloudflare-typescript) | The official TypeScript library for the Cloudflare API | TypeScript | 837 | Apache License 2.0 | 2024-02-05 | 2026-12-04 | 2026-12-02 |
+| [cloudflare-typescript](https://github.com/cloudflare/cloudflare-typescript) | The official TypeScript library for the Cloudflare API | TypeScript | 839 | Apache License 2.0 | 2024-02-05 | 2026-12-05 | 2026-12-02 |
 | [media-manager](https://github.com/cloudflare/media-manager) | None | None | 1 | MIT License | 2024-03-06 | 2026-07-21 | 2026-04-23 |
 | [pyodide](https://github.com/cloudflare/pyodide) | Pyodide is a Python distribution for the browser and Node.js based on WebAssembly | Python | 18 | Mozilla Public License 2.0 | 2024-03-11 | 2026-08-03 | 2026-04-23 |
 | [pyodide-build-scripts](https://github.com/cloudflare/pyodide-build-scripts) | Automated build processes for Cloudflare Workers Pyodide distribution | Python | 7 | - | 2024-03-13 | 2026-11-28 | 2026-04-23 |
-| [meet](https://github.com/cloudflare/meet) | None | TypeScript | 2325 | Other | 2024-03-25 | 2026-12-04 | 2026-11-11 |
+| [meet](https://github.com/cloudflare/meet) | None | TypeScript | 2324 | Other | 2024-03-25 | 2026-12-05 | 2026-11-11 |
 | [python-workers-examples](https://github.com/cloudflare/python-workers-examples) | None | Python | 345 | Apache License 2.0 | 2024-03-28 | 2026-12-04 | 2026-11-24 |
 | [js-rpc-and-entrypoints-demo](https://github.com/cloudflare/js-rpc-and-entrypoints-demo) | None | TypeScript | 71 | - | 2024-04-01 | 2026-10-27 | 2026-04-23 |
 | [turnstile-firebase-app-check](https://github.com/cloudflare/turnstile-firebase-app-check) | None | TypeScript | 7 | MIT License | 2024-04-05 | 2026-07-21 | 2026-04-23 |
@@ -468,7 +468,7 @@
 | [python-cloudflare-cli4](https://github.com/cloudflare/python-cloudflare-cli4) | None | Python | 7 | MIT License | 2024-05-07 | 2026-11-04 | 2026-04-23 |
 | [realtime-examples](https://github.com/cloudflare/realtime-examples) | None | TypeScript | 166 | - | 2024-05-09 | 2026-11-25 | 2026-11-18 |
 | [zt-hostname-ip-list-sync](https://github.com/cloudflare/zt-hostname-ip-list-sync) | Synchronize DNS with Zero Trust IP Lists | JavaScript | 5 | Apache License 2.0 | 2024-05-17 | 2026-07-21 | 2026-04-23 |
-| [partykit](https://github.com/cloudflare/partykit) | PartyKit, for Workers | TypeScript | 1323 | ISC License | 2024-05-27 | 2026-12-03 | 2026-08-03 |
+| [partykit](https://github.com/cloudflare/partykit) | PartyKit, for Workers | TypeScript | 1324 | ISC License | 2024-05-27 | 2026-12-05 | 2026-08-03 |
 | [matched-data-worker](https://github.com/cloudflare/matched-data-worker) | None | TypeScript | 7 | MIT License | 2024-06-04 | 2026-07-21 | 2026-04-28 |
 | [ai-utils](https://github.com/cloudflare/ai-utils) | Developer toolkit that makes it simple to build with the Workers AI platform. | TypeScript | 203 | Other | 2024-06-27 | 2026-11-30 | 2026-06-08 |
 | [wildcard](https://github.com/cloudflare/wildcard) | Wildcard matching | Rust | 220 | Apache License 2.0 | 2024-07-01 | 2026-10-13 | 2026-08-27 |
@@ -476,31 +476,31 @@
 | [plexi](https://github.com/cloudflare/plexi) | Your Key Transparency auditor companion | Rust | 41 | Apache License 2.0 | 2024-07-18 | 2026-11-14 | 2026-04-23 |
 | [workers-ai-provider](https://github.com/cloudflare/workers-ai-provider) | A Workers AI provider for the vercel AI SDK | TypeScript | 113 | - | 2024-07-30 | 2026-07-21 | 2025-03-18 |
 | [semgrep-config-test](https://github.com/cloudflare/semgrep-config-test) | None | None | 0 | - | 2024-08-01 | 2026-07-21 | 2026-04-23 |
-| [trie-hard](https://github.com/cloudflare/trie-hard) | Novel implementation of a Trie data structure optimized for small, sparse maps | Rust | 619 | Apache License 2.0 | 2024-09-06 | 2026-11-27 | 2026-04-23 |
+| [trie-hard](https://github.com/cloudflare/trie-hard) | Novel implementation of a Trie data structure optimized for small, sparse maps | Rust | 620 | Apache License 2.0 | 2024-09-06 | 2026-12-05 | 2026-04-23 |
 | [custom-device-posture-integration-example-worker](https://github.com/cloudflare/custom-device-posture-integration-example-worker) | Example implementation of a worker for custom device posture integrations | JavaScript | 10 | - | 2024-10-08 | 2026-09-04 | 2026-04-23 |
 | [hello-world-container-image](https://github.com/cloudflare/hello-world-container-image) | Example container image for running on Cloudflare's container runtime | Go | 2 | Other | 2024-10-14 | 2026-07-21 | 2026-04-23 |
 | [moq-rs](https://github.com/cloudflare/moq-rs) | Rust implementation of the IETF MoQ Transport protocol | Rust | 191 | - | 2024-10-15 | 2026-11-27 | 2026-11-10 |
 | [workflows-starter](https://github.com/cloudflare/workflows-starter) | A starter template for Cloudflare Workflows.  | TypeScript | 51 | Apache License 2.0 | 2024-10-16 | 2026-11-28 | 2026-04-23 |
 | [entropy-map](https://github.com/cloudflare/entropy-map) | Low-latency hash map using minimal perfect hash functions and compact encoding. | Rust | 47 | Other | 2024-10-17 | 2026-11-26 | 2026-09-09 |
 | [openai-workers-relay](https://github.com/cloudflare/openai-workers-relay) | A relay server for OpenAI's realtime API, for Cloudflare Workers | TypeScript | 162 | MIT License | 2024-10-19 | 2026-11-16 | 2026-04-23 |
-| [mcp-server-cloudflare](https://github.com/cloudflare/mcp-server-cloudflare) | Product specific Cloudflare MCP servers | TypeScript | 4512 | Apache License 2.0 | 2024-11-27 | 2026-12-04 | 2026-10-22 |
+| [mcp-server-cloudflare](https://github.com/cloudflare/mcp-server-cloudflare) | Product specific Cloudflare MCP servers | TypeScript | 4515 | Apache License 2.0 | 2024-11-27 | 2026-12-05 | 2026-10-22 |
 | [workerd-tools](https://github.com/cloudflare/workerd-tools) | Prebuilt tools and utilities required for ongoing development in the workerd repo. | CMake | 8 | - | 2024-12-02 | 2026-10-28 | 2026-11-29 |
 | [sshcert](https://github.com/cloudflare/sshcert) | A package for handling ssh certificates | Go | 5 | Apache License 2.0 | 2024-12-03 | 2026-07-21 | 2026-04-23 |
 | [cf-identity-dynamic](https://github.com/cloudflare/cf-identity-dynamic) | A highly customizable block page built in Cloudflare Workers that provides enriched Access Deny reasoning to end users. | JavaScript | 66 | Apache License 2.0 | 2024-12-05 | 2026-11-25 | 2026-04-27 |
 | [cf-product-infrastructure-templates](https://github.com/cloudflare/cf-product-infrastructure-templates) | Collection of infrastructure as code templates to aid in customer onboarding to Cloudflare products that require customer-side resources | HCL | 5 | - | 2024-12-12 | 2026-11-28 | 2026-10-23 |
 | [bbperf](https://github.com/cloudflare/bbperf) | bbperf | Python | 17 | Other | 2024-12-16 | 2026-12-03 | 2026-11-17 |
-| [workers-mcp](https://github.com/cloudflare/workers-mcp) | Talk to a Cloudflare Worker from Claude Desktop! | TypeScript | 650 | Apache License 2.0 | 2024-12-17 | 2026-12-03 | 2026-04-23 |
+| [workers-mcp](https://github.com/cloudflare/workers-mcp) | Talk to a Cloudflare Worker from Claude Desktop! | TypeScript | 649 | Apache License 2.0 | 2024-12-17 | 2026-12-05 | 2026-04-23 |
 | [quiche-mallard](https://github.com/cloudflare/quiche-mallard) | quiche fork with congestion & zero-copy patches | Rust | 1 | BSD 2-Clause "Simplified" License | 2025-01-09 | 2026-07-21 | 2025-06-04 |
-| [agents](https://github.com/cloudflare/agents) | Build and deploy AI Agents on Cloudflare  | TypeScript | 6229 | MIT License | 2025-01-29 | 2026-12-04 | 2026-12-04 |
+| [agents](https://github.com/cloudflare/agents) | Build and deploy AI Agents on Cloudflare  | TypeScript | 6233 | MIT License | 2025-01-29 | 2026-12-05 | 2026-12-04 |
 | [cabidela](https://github.com/cloudflare/cabidela) | Cabidela is a small, fast, eval-less, Cloudflare Workers compatible, dynamic JSON Schema validator. | TypeScript | 29 | Other | 2025-02-05 | 2026-10-04 | 2026-09-08 |
 | [workers-py](https://github.com/cloudflare/workers-py) | Write Cloudflare Workers in 100% Python via Pyodide. | Python | 124 | MIT License | 2025-02-06 | 2026-11-04 | 2026-12-03 |
 | [chaussette](https://github.com/cloudflare/chaussette) | None | Rust | 24 | Apache License 2.0 | 2025-02-19 | 2026-11-30 | 2026-07-20 |
-| [agents-starter](https://github.com/cloudflare/agents-starter) | A starter kit for building ai agents on Cloudflare | TypeScript | 1362 | MIT License | 2025-02-21 | 2026-12-04 | 2026-12-02 |
+| [agents-starter](https://github.com/cloudflare/agents-starter) | A starter kit for building ai agents on Cloudflare | TypeScript | 1363 | MIT License | 2025-02-21 | 2026-12-05 | 2026-12-02 |
 | [parquet-tsdb-poc](https://github.com/cloudflare/parquet-tsdb-poc) | A POC for a tsdb storage using parquet | Go | 43 | Apache License 2.0 | 2025-03-06 | 2026-07-21 | 2026-04-23 |
 | [playwright](https://github.com/cloudflare/playwright) | Playwright fork that works with Cloudflare Browser Rendering | TypeScript | 125 | Apache License 2.0 | 2025-03-10 | 2026-11-18 | 2026-09-22 |
 | [workers-oauth-provider](https://github.com/cloudflare/workers-oauth-provider) | OAuth provider library for Cloudflare Workers | TypeScript | 1905 | MIT License | 2025-03-11 | 2026-12-02 | 2026-12-04 |
 | [ai](https://github.com/cloudflare/ai) | None | TypeScript | 1235 | MIT License | 2025-03-14 | 2026-12-04 | 2026-10-27 |
-| [azul](https://github.com/cloudflare/azul) | Tiled transparency logs libraries and applications | Rust | 65 | Other | 2025-03-26 | 2026-12-04 | 2026-11-24 |
+| [azul](https://github.com/cloudflare/azul) | Tiled transparency logs libraries and applications | Rust | 65 | Other | 2025-03-26 | 2026-12-04 | 2026-12-04 |
 | [docs-examples](https://github.com/cloudflare/docs-examples) | Examples surfaced in the Cloudflare Docs | TypeScript | 21 | - | 2025-03-28 | 2026-09-30 | 2026-06-24 |
 | [playwright-mcp](https://github.com/cloudflare/playwright-mcp) | Playwright MCP fork that works with Cloudflare Browser Rendering | TypeScript | 261 | Apache License 2.0 | 2025-04-02 | 2026-11-30 | 2026-04-23 |
 | [r2-data-catalog-examples](https://github.com/cloudflare/r2-data-catalog-examples) | None | Python | 6 | - | 2025-04-04 | 2026-07-21 | 2026-04-23 |
@@ -508,16 +508,16 @@
 | [langchain-cloudflare](https://github.com/cloudflare/langchain-cloudflare) | LangChain integrations for Cloudflare | Python | 46 | MIT License | 2025-04-07 | 2026-11-24 | 2026-11-23 |
 | [realtimekit-ui](https://github.com/cloudflare/realtimekit-ui) | RealtimeKit UI provides pre-built, ready-to-use UI components for integrating with Cloudflare RealtimeKit | TypeScript | 77 | Apache License 2.0 | 2025-04-10 | 2026-11-30 | 2026-12-02 |
 | [containers-demos](https://github.com/cloudflare/containers-demos) | None | TypeScript | 213 | - | 2025-04-10 | 2026-10-05 | 2026-10-05 |
-| [web-bot-auth](https://github.com/cloudflare/web-bot-auth) | Sign and verify orchestrated HTTP requests | Rust | 194 | Apache License 2.0 | 2025-04-14 | 2026-12-02 | 2026-12-02 |
+| [web-bot-auth](https://github.com/cloudflare/web-bot-auth) | Sign and verify orchestrated HTTP requests | Rust | 195 | Apache License 2.0 | 2025-04-14 | 2026-12-05 | 2026-12-04 |
 | [containers](https://github.com/cloudflare/containers) | Enhance your Workers with serverless containers | TypeScript | 281 | Apache License 2.0 | 2025-04-24 | 2026-11-30 | 2026-08-24 |
 | [ecdysis](https://github.com/cloudflare/ecdysis) | A library for graceful restarts in Rust | Rust | 336 | Apache License 2.0 | 2025-04-29 | 2026-12-03 | 2026-08-11 |
 | [udpgrm](https://github.com/cloudflare/udpgrm) | UDP Graceful Restart Marshal | C | 156 | Apache License 2.0 | 2025-05-05 | 2026-10-13 | 2026-07-15 |
 | [realtimekit-ios-core](https://github.com/cloudflare/realtimekit-ios-core) | Swift package definitions for RealtimeKitCore | Swift | 7 | - | 2025-05-15 | 2026-10-25 | 2026-10-22 |
 | [realtimekit-ios-ui](https://github.com/cloudflare/realtimekit-ios-ui) | Swift package definitions for RealtimeKitUI | Swift | 10 | - | 2025-05-16 | 2026-10-25 | 2026-10-22 |
 | [actors](https://github.com/cloudflare/actors) | An easier way to build with Cloudflare Durable Objects | TypeScript | 460 | MIT License | 2025-05-21 | 2026-12-02 | 2026-04-23 |
-| [capnweb](https://github.com/cloudflare/capnweb) | JavaScript/TypeScript-native, low-boilerplate, object-capability RPC system | TypeScript | 4050 | MIT License | 2025-06-08 | 2026-12-04 | 2026-11-24 |
+| [capnweb](https://github.com/cloudflare/capnweb) | JavaScript/TypeScript-native, low-boilerplate, object-capability RPC system | TypeScript | 4051 | MIT License | 2025-06-08 | 2026-12-05 | 2026-11-24 |
 | [sandbox-sdk](https://github.com/cloudflare/sandbox-sdk) | Run sandboxed code environments on Cloudflare's edge network | TypeScript | 1176 | Other | 2025-06-22 | 2026-12-01 | 2026-12-01 |
-| [vibesdk](https://github.com/cloudflare/vibesdk) | An open-source vibe coding platform that helps you build your own vibe-coding platform, built entirely on Cloudflare stack  | TypeScript | 5496 | MIT License | 2025-08-25 | 2026-12-03 | 2026-10-22 |
+| [vibesdk](https://github.com/cloudflare/vibesdk) | An open-source vibe coding platform that helps you build your own vibe-coding platform, built entirely on Cloudflare stack  | TypeScript | 5495 | MIT License | 2025-08-25 | 2026-12-05 | 2026-10-22 |
 | [vibesdk-templates](https://github.com/cloudflare/vibesdk-templates) | Official repository for templates catalog powering VibeSDK | TypeScript | 96 | - | 2025-08-28 | 2026-10-13 | 2026-05-13 |
 | [realtimekit-web-examples](https://github.com/cloudflare/realtimekit-web-examples) | Web examples for Cloudflare RealtimeKit :rocket: | TypeScript | 79 | - | 2025-09-26 | 2026-11-23 | 2026-12-02 |
 | [openauth-template-24](https://github.com/cloudflare/openauth-template-24) | None | TypeScript | 2 | - | 2025-09-29 | 2026-10-20 | 2026-04-23 |
@@ -537,9 +537,9 @@
 | [telescope](https://github.com/cloudflare/telescope) | Cross-browser web performance testing agent | TypeScript | 309 | Other | 2025-10-21 | 2026-11-29 | 2026-11-14 |
 | [react-router-hono-fullstack-template](https://github.com/cloudflare/react-router-hono-fullstack-template) | None | TypeScript | 20 | - | 2025-10-24 | 2026-11-16 | 2026-04-23 |
 | [awesome-agents](https://github.com/cloudflare/awesome-agents) | Awesome Agents | TypeScript | 205 | - | 2025-10-27 | 2026-11-30 | 2026-04-23 |
-| [kumo](https://github.com/cloudflare/kumo) | Cloudflare's component library for building modern web applications. | TypeScript | 4290 | MIT License | 2025-10-30 | 2026-12-04 | 2026-12-03 |
+| [kumo](https://github.com/cloudflare/kumo) | Cloudflare's component library for building modern web applications. | TypeScript | 4312 | MIT License | 2025-10-30 | 2026-12-05 | 2026-12-05 |
 | [cloudflare-prometheus-exporter](https://github.com/cloudflare/cloudflare-prometheus-exporter) | Export Cloudflare metrics to Prometheus. Built on Cloudflare Workers with Durable Objects for stateful metric accumulation. | TypeScript | 186 | MIT License | 2025-12-01 | 2026-11-20 | 2026-11-24 |
-| [skills](https://github.com/cloudflare/skills) | Skills for teaching agents how to build on Cloudflare. | Shell | 3598 | Apache License 2.0 | 2025-12-10 | 2026-12-04 | 2026-12-02 |
+| [skills](https://github.com/cloudflare/skills) | Skills for teaching agents how to build on Cloudflare. | Shell | 3603 | Apache License 2.0 | 2025-12-10 | 2026-12-05 | 2026-12-02 |
 | [fyz](https://github.com/cloudflare/fyz) | None | JavaScript | 0 | - | 2025-12-11 | 2026-07-21 | 2026-04-23 |
 | [ai-search-snippet](https://github.com/cloudflare/ai-search-snippet) | AI Search embeddable snippet for Cloudflare AI Search | TypeScript | 34 | MIT License | 2025-12-16 | 2026-11-29 | 2026-11-17 |
 | [llm-chat-app-template](https://github.com/cloudflare/llm-chat-app-template) | None | JavaScript | 12 | - | 2025-12-24 | 2026-09-16 | 2026-04-23 |
@@ -552,19 +552,19 @@
 | [kubernetes-access-worker-example](https://github.com/cloudflare/kubernetes-access-worker-example) | Example implementation of an Access-protected private Kubernetes API | TypeScript | 7 | Other | 2026-01-13 | 2026-08-25 | 2026-04-23 |
 | [cf-sealion-api](https://github.com/cloudflare/cf-sealion-api) | None | TypeScript | 1 | - | 2026-01-19 | 2026-11-14 | 2026-04-23 |
 | [cf-sealion-demo](https://github.com/cloudflare/cf-sealion-demo) | None | TypeScript | 0 | - | 2026-01-19 | 2026-07-21 | 2026-04-23 |
-| [agent-skills-discovery-rfc](https://github.com/cloudflare/agent-skills-discovery-rfc) | A mechanism for discovering Agent Skills using the .well-known URI path prefix as specified in RFC 8615 for discovering Agent Skills. | None | 408 | Apache License 2.0 | 2026-01-21 | 2026-12-02 | 2026-04-23 |
+| [agent-skills-discovery-rfc](https://github.com/cloudflare/agent-skills-discovery-rfc) | A mechanism for discovering Agent Skills using the .well-known URI path prefix as specified in RFC 8615 for discovering Agent Skills. | None | 408 | Apache License 2.0 | 2026-01-21 | 2026-12-05 | 2026-04-23 |
 | [proxy-everything](https://github.com/cloudflare/proxy-everything) | None | Go | 19 | - | 2026-01-26 | 2026-11-23 | 2026-11-18 |
-| [moltworker](https://github.com/cloudflare/moltworker) | Run OpenClaw, (formerly Moltbot, formerly Clawdbot) on Cloudflare Workers | TypeScript | 9950 | Apache License 2.0 | 2026-01-27 | 2026-12-04 | 2026-05-09 |
-| [mcp](https://github.com/cloudflare/mcp) | MCP server for the Cloudflare API | TypeScript | 1233 | Apache License 2.0 | 2026-01-29 | 2026-12-04 | 2026-12-04 |
+| [moltworker](https://github.com/cloudflare/moltworker) | Run OpenClaw, (formerly Moltbot, formerly Clawdbot) on Cloudflare Workers | TypeScript | 9940 | Apache License 2.0 | 2026-01-27 | 2026-12-05 | 2026-05-09 |
+| [mcp](https://github.com/cloudflare/mcp) | MCP server for the Cloudflare API | TypeScript | 1237 | Apache License 2.0 | 2026-01-29 | 2026-12-05 | 2026-12-05 |
 | [arcnact](https://github.com/cloudflare/arcnact) | ARC & ACT Anonymous Credentials | None | 1 | - | 2026-02-14 | 2026-07-21 | 2026-04-23 |
-| [vinext](https://github.com/cloudflare/vinext) | Vite plugin that reimplements the Next.js API surface — deploy anywhere | TypeScript | 9460 | MIT License | 2026-02-24 | 2026-12-04 | 2026-12-04 |
+| [vinext](https://github.com/cloudflare/vinext) | Vite plugin that reimplements the Next.js API surface — deploy anywhere | TypeScript | 9461 | MIT License | 2026-02-24 | 2026-12-05 | 2026-12-05 |
 | [vinext-agents-example](https://github.com/cloudflare/vinext-agents-example) | vinext ⨉ agents sdk | TypeScript | 115 | - | 2026-02-24 | 2026-11-28 | 2026-05-23 |
 | [mpp-proxy](https://github.com/cloudflare/mpp-proxy) | None | TypeScript | 65 | Apache License 2.0 | 2026-03-18 | 2026-11-09 | 2026-11-09 |
 | [filterforge](https://github.com/cloudflare/filterforge) | Tool for solving BPF filters and crafting packets based on these. | Python | 64 | Other | 2026-03-26 | 2026-09-11 | 2026-04-23 |
-| [artifact-fs](https://github.com/cloudflare/artifact-fs) | ArtifactFS is a filesystem driver designed to mount large git repos as quickly as possible, hydrating file contents on-the-fly instead of blocking on the initial clone. It's ideal for agents, sandboxes, containers and other use-cases where startup time is critical. | Go | 1235 | Apache License 2.0 | 2026-03-29 | 2026-12-04 | 2026-11-13 |
-| [flagship](https://github.com/cloudflare/flagship) | OpenFeature compliant provider for Cloudflare's low-latency feature flag platform. | Rust | 80 | Other | 2026-04-06 | 2026-12-03 | 2026-12-02 |
-| [agentic-inbox](https://github.com/cloudflare/agentic-inbox) | A self-hosted email client with an AI agent, running entirely on Cloudflare Workers | TypeScript | 8938 | Apache License 2.0 | 2026-04-10 | 2026-12-04 | 2026-04-23 |
-| [cloudflare-os](https://github.com/cloudflare/cloudflare-os) | Agent workspace built on Cloudflare Workers for creating documents, building apps, and running agents with your company’s context and systems. | TypeScript | 11920 | Apache License 2.0 | 2026-04-15 | 2026-12-04 | 2026-12-04 |
+| [artifact-fs](https://github.com/cloudflare/artifact-fs) | ArtifactFS is a filesystem driver designed to mount large git repos as quickly as possible, hydrating file contents on-the-fly instead of blocking on the initial clone. It's ideal for agents, sandboxes, containers and other use-cases where startup time is critical. | Go | 1235 | Apache License 2.0 | 2026-03-29 | 2026-12-05 | 2026-11-13 |
+| [flagship](https://github.com/cloudflare/flagship) | OpenFeature compliant provider for Cloudflare's low-latency feature flag platform. | Rust | 81 | Other | 2026-04-06 | 2026-12-05 | 2026-12-02 |
+| [agentic-inbox](https://github.com/cloudflare/agentic-inbox) | A self-hosted email client with an AI agent, running entirely on Cloudflare Workers | TypeScript | 8946 | Apache License 2.0 | 2026-04-10 | 2026-12-05 | 2026-04-23 |
+| [cloudflare-os](https://github.com/cloudflare/cloudflare-os) | Agent workspace built on Cloudflare Workers for creating documents, building apps, and running agents with your company’s context and systems. | TypeScript | 11923 | Apache License 2.0 | 2026-04-15 | 2026-12-05 | 2026-12-05 |
 | [dynamic-workflows](https://github.com/cloudflare/dynamic-workflows) | None | TypeScript | 46 | MIT License | 2026-04-18 | 2026-11-28 | 2026-04-30 |
 | [astro-blog-testing](https://github.com/cloudflare/astro-blog-testing) | None | Astro | 0 | - | 2026-04-26 | 2026-07-21 | 2026-04-26 |
 | [pfp-tools](https://github.com/cloudflare/pfp-tools) | Tools for customers using Programmable Flow Protection | Rust | 8 | Apache License 2.0 | 2026-05-14 | 2026-10-24 | 2026-12-02 |
@@ -572,22 +572,22 @@
 | [polystella](https://github.com/cloudflare/polystella) | Astro integration for localization and automated AI translation of content | TypeScript | 30 | MIT License | 2026-05-18 | 2026-11-28 | 2026-11-30 |
 | [realtimekit-flutter-bridge](https://github.com/cloudflare/realtimekit-flutter-bridge) | None | Swift | 1 | - | 2026-05-19 | 2026-08-27 | 2026-06-30 |
 | [vite-react-tester](https://github.com/cloudflare/vite-react-tester) | None | TypeScript | 0 | - | 2026-06-04 | 2026-07-21 | 2026-06-04 |
-| [computer](https://github.com/cloudflare/computer) | Give your agent a computer 👾 | TypeScript | 9997 | MIT License | 2026-06-05 | 2026-12-04 | 2026-12-04 |
+| [computer](https://github.com/cloudflare/computer) | Give your agent a computer 👾 | TypeScript | 9998 | MIT License | 2026-06-05 | 2026-12-05 | 2026-12-04 |
 | [splunk-ta-cloudflare-r2](https://github.com/cloudflare/splunk-ta-cloudflare-r2) | Cloudflare R2 Log Ingestion Add-on for Splunk. Ingests Cloudflare Logpush files from R2 via S3-compatible API. No AWS STS dependency. | Python | 4 | - | 2026-06-18 | 2026-10-29 | 2026-11-20 |
-| [security-audit-skill](https://github.com/cloudflare/security-audit-skill) | A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings | JavaScript | 82269 | MIT License | 2026-06-18 | 2026-12-04 | 2026-09-14 |
-| [nimbus](https://github.com/cloudflare/nimbus) | Docs for humans and agents, built on Astro | TypeScript | 1792 | MIT License | 2026-07-09 | 2026-12-04 | 2026-12-01 |
+| [security-audit-skill](https://github.com/cloudflare/security-audit-skill) | A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings | JavaScript | 82487 | MIT License | 2026-06-18 | 2026-12-05 | 2026-09-14 |
+| [nimbus](https://github.com/cloudflare/nimbus) | Docs for humans and agents, built on Astro | TypeScript | 1793 | MIT License | 2026-07-09 | 2026-12-05 | 2026-12-04 |
 | [community](https://github.com/cloudflare/community) | None | None | 2 | MIT License | 2026-07-17 | 2026-08-27 | 2026-07-17 |
-| [ci](https://github.com/cloudflare/ci) | Cloudflare-native continuous integration powered by Workflows and Sandbox | TypeScript | 621 | Apache License 2.0 | 2026-07-30 | 2026-12-02 | 2026-11-13 |
+| [ci](https://github.com/cloudflare/ci) | Cloudflare-native continuous integration powered by Workflows and Sandbox | TypeScript | 620 | Apache License 2.0 | 2026-07-30 | 2026-12-05 | 2026-11-13 |
 | [cloudflare-os-starter](https://github.com/cloudflare/cloudflare-os-starter) | A guide for customizing your Cloudflare OS deployment | TypeScript | 360 | Apache License 2.0 | 2026-08-03 | 2026-12-04 | 2026-12-01 |
-| [developer-platform](https://github.com/cloudflare/developer-platform) | None | None | 3 | MIT License | 2026-08-06 | 2026-11-17 | 2026-08-17 |
+| [developer-platform](https://github.com/cloudflare/developer-platform) | None | None | 4 | MIT License | 2026-08-06 | 2026-12-05 | 2026-08-17 |
 | [fedramp](https://github.com/cloudflare/fedramp) | Cloudflare's authoritative FedRAMP Marketplace Certification Package Overview (Cloudflare for Government, Class C + Class D). | None | 4 | Apache License 2.0 | 2026-08-21 | 2026-11-14 | 2026-09-18 |
 | [kumo-astro](https://github.com/cloudflare/kumo-astro) | Astro integration for Kumo | TypeScript | 8 | MIT License | 2026-08-24 | 2026-12-02 | 2026-11-13 |
-| [cf](https://github.com/cloudflare/cf) | The agentic CLI for the entire Cloudflare API | TypeScript | 1145 | Apache License 2.0 | 2026-09-21 | 2026-12-04 | 2026-12-04 |
-| [forge](https://github.com/cloudflare/forge) | None | TypeScript | 1213 | Apache License 2.0 | 2026-09-21 | 2026-12-02 | 2026-12-04 |
+| [cf](https://github.com/cloudflare/cf) | The agentic CLI for the entire Cloudflare API | TypeScript | 1151 | Apache License 2.0 | 2026-09-21 | 2026-12-05 | 2026-12-05 |
+| [forge](https://github.com/cloudflare/forge) | None | TypeScript | 1213 | Apache License 2.0 | 2026-09-21 | 2026-12-02 | 2026-12-05 |
 | [crypto-discovery-prompts](https://github.com/cloudflare/crypto-discovery-prompts) | Prompts for AI-assisted discovery of cryptography in source code and post-quantum migration analysis | None | 12 | Apache License 2.0 | 2026-09-23 | 2026-11-28 | 2026-09-29 |
-| [kitesurf](https://github.com/cloudflare/kitesurf) | Kitesurf is an experimental browser engine that runs on Cloudflare Workers. | TypeScript | 2767 | Apache License 2.0 | 2026-09-30 | 2026-12-04 | 2026-12-04 |
+| [kitesurf](https://github.com/cloudflare/kitesurf) | Kitesurf is an experimental browser engine that runs on Cloudflare Workers. | TypeScript | 2784 | Apache License 2.0 | 2026-09-30 | 2026-12-05 | 2026-12-05 |
 | [streamline](https://github.com/cloudflare/streamline) | None | Go | 19 | Apache License 2.0 | 2026-10-01 | 2026-11-15 | 2026-10-26 |
 | [streamline-demo](https://github.com/cloudflare/streamline-demo) | None | TypeScript | 8 | Apache License 2.0 | 2026-10-01 | 2026-11-15 | 2026-10-02 |
 | [cloudflare-os-workshop](https://github.com/cloudflare/cloudflare-os-workshop) | None | TypeScript | 9 | Apache License 2.0 | 2026-10-07 | 2026-12-02 | 2026-12-01 |
-| [oxlint-config](https://github.com/cloudflare/oxlint-config) | Shared Oxlint rules for Cloudflare JavaScript and TypeScript projects | JavaScript | 374 | Apache License 2.0 | 2026-11-19 | 2026-12-04 | 2026-11-27 |
+| [oxlint-config](https://github.com/cloudflare/oxlint-config) | Shared Oxlint rules for Cloudflare JavaScript and TypeScript projects | JavaScript | 388 | Apache License 2.0 | 2026-11-19 | 2026-12-05 | 2026-11-27 |
 | [quic-go](https://github.com/cloudflare/quic-go) | A production-ready QUIC implementation in pure Go | None | 0 | MIT License | 2026-12-01 | 2026-12-01 | 2026-12-03 |
