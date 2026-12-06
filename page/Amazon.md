@@ -1,10 +1,10 @@
 # Amazon
 
-共 583 个项目，近半年内活跃项目 375 个，1 个团队， 272227 个 Star。
+共 583 个项目，近半年内活跃项目 375 个，1 个团队， 272278 个 Star。
 
 语言 Top 3：Python, Go, Java
 
-统计时间：2026-12-05 16:54:22
+统计时间：2026-12-06 16:53:55
 
 | 项目 | 简介 | 语言 | Star 数 | 协议 | 创建时间 | 最后更新时间 | 最后提交时间 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15,7 +15,7 @@
 | [aws-sdk-js](https://github.com/aws/aws-sdk-js) | AWS SDK for JavaScript v2 (End-of-Life as of 09/08/2025). The AWS SDK for JavaScript v3 in the browser and Node.js is available here: https://github.com/aws/aws-sdk-js-v3 | JavaScript | 7599 | Apache License 2.0 | 2012-09-05 | 2026-12-05 | 2025-12-09 |
 | [aws-sdk-php](https://github.com/aws/aws-sdk-php) | Official repository of the AWS SDK for PHP (@awsforphp) | PHP | 6207 | Apache License 2.0 | 2012-10-17 | 2026-12-05 | 2026-12-04 |
 | [aws-sdk-php-zf2](https://github.com/aws/aws-sdk-php-zf2) | ZF2 module for using the AWS SDK for PHP to interact with AWS services like S3, DynamoDB, SQS, EC2, etc. | PHP | 104 | Apache License 2.0 | 2012-11-06 | 2025-11-07 | 2025-11-07 |
-| [aws-cli](https://github.com/aws/aws-cli) | Universal Command Line Interface for Amazon Web Services | Python | 17403 | Other | 2012-11-20 | 2026-12-05 | 2026-12-05 |
+| [aws-cli](https://github.com/aws/aws-cli) | Universal Command Line Interface for Amazon Web Services | Python | 17404 | Other | 2012-11-20 | 2026-12-06 | 2026-12-06 |
 | [aws-sdk-php-silex](https://github.com/aws/aws-sdk-php-silex) | Simple Silex service provider for including the AWS SDK for PHP | PHP | 81 | Apache License 2.0 | 2013-01-22 | 2025-11-07 | 2025-11-07 |
 | [aws-sdk-php-laravel](https://github.com/aws/aws-sdk-php-laravel) | A Laravel 6+ service provider for the AWS SDK for PHP | PHP | 1712 | Apache License 2.0 | 2013-02-13 | 2026-12-02 | 2026-03-24 |
 | [opsworks-cookbooks](https://github.com/aws/opsworks-cookbooks) | Chef Cookbooks for the AWS OpsWorks Service | Ruby | 1040 | Other | 2013-02-18 | 2026-11-14 | 2023-04-10 |
@@ -56,13 +56,13 @@
 | [aws-swf-build-tools](https://github.com/aws/aws-swf-build-tools) | None | Java | 13 | Apache License 2.0 | 2016-04-21 | 2026-10-01 | 2026-11-19 |
 | [aws-iot-device-sdk-java](https://github.com/aws/aws-iot-device-sdk-java) | Java SDK for connecting to AWS IoT from a device.  | Java | 217 | Apache License 2.0 | 2016-05-07 | 2026-12-02 | 2026-11-19 |
 | [elastic-load-balancing-tools](https://github.com/aws/elastic-load-balancing-tools) | AWS Elastic Load Balancing Tools | Java | 291 | Apache License 2.0 | 2016-05-16 | 2026-09-14 | 2026-09-09 |
-| [chalice](https://github.com/aws/chalice) | Python Serverless Microframework for AWS | Python | 11063 | Apache License 2.0 | 2016-05-27 | 2026-12-05 | 2026-11-11 |
+| [chalice](https://github.com/aws/chalice) | Python Serverless Microframework for AWS | Python | 11062 | Apache License 2.0 | 2016-05-27 | 2026-12-05 | 2026-11-11 |
 | [aws-iot-device-sdk-python](https://github.com/aws/aws-iot-device-sdk-python) | SDK for connecting to AWS IoT from a device using Python.  | Python | 686 | Apache License 2.0 | 2016-06-08 | 2026-12-01 | 2026-10-01 |
 | [aws-swf-flow-library](https://github.com/aws/aws-swf-flow-library) | AWS Simple Workflow Flow framework library | Java | 64 | Apache License 2.0 | 2016-07-27 | 2026-12-03 | 2025-06-05 |
 | [amazon-ecs-logs-collector](https://github.com/aws/amazon-ecs-logs-collector) | The script will be used to collect general os logs as well as Docker and ecs-agent logs, it also support to enable debug mode for docker and ecs-agent in Amazon Linux.  | Shell | 191 | Apache License 2.0 | 2016-09-27 | 2026-07-08 | 2026-07-08 |
 | [serverless-application-model](https://github.com/aws/serverless-application-model) | The AWS Serverless Application Model (AWS SAM) transform is a AWS CloudFormation macro that transforms SAM templates into CloudFormation templates. | Python | 9592 | Apache License 2.0 | 2016-10-10 | 2026-12-05 | 2026-12-01 |
 | [aws-iot-device-sdk-cpp](https://github.com/aws/aws-iot-device-sdk-cpp) | SDK for connecting to AWS IoT from a device using C++ | C++ | 123 | Apache License 2.0 | 2016-10-18 | 2026-12-01 | 2026-07-15 |
-| [aws-fpga](https://github.com/aws/aws-fpga) | Official repository of the AWS EC2 FPGA Hardware and Software Development Kit | SystemVerilog | 1699 | Other | 2016-11-04 | 2026-12-02 | 2026-11-23 |
+| [aws-fpga](https://github.com/aws/aws-fpga) | Official repository of the AWS EC2 FPGA Hardware and Software Development Kit | SystemVerilog | 1700 | Other | 2016-11-04 | 2026-12-05 | 2026-11-23 |
 | [aws-logging-dotnet](https://github.com/aws/aws-logging-dotnet) | .NET Libraries for integrating Amazon CloudWatch Logs with popular .NET logging libraries | C# | 308 | Apache License 2.0 | 2016-11-10 | 2026-11-19 | 2026-10-21 |
 | [aws-lambda-dotnet](https://github.com/aws/aws-lambda-dotnet) | Libraries, samples and tools to help .NET Core developers develop AWS Lambda functions. | C# | 1665 | Apache License 2.0 | 2016-11-11 | 2026-12-05 | 2026-12-05 |
 | [Trusted-Advisor-Tools](https://github.com/aws/Trusted-Advisor-Tools) | The sample functions provided help to automate AWS Trusted Advisor best practices using Amazon Cloudwatch events and AWS Lambda. | Python | 278 | Apache License 2.0 | 2016-11-23 | 2026-06-16 | 2026-10-16 |
@@ -76,13 +76,13 @@
 | [aws-xray-sdk-node](https://github.com/aws/aws-xray-sdk-node) | The official AWS X-Ray SDK for Node.js. | JavaScript | 280 | Apache License 2.0 | 2017-03-10 | 2026-12-01 | 2026-12-04 |
 | [connect-rtc-js](https://github.com/aws/connect-rtc-js) | Provide softphone support to AmazonConnect customers when they choose to directly integrate with our API and not using our web app. | TypeScript | 91 | Apache License 2.0 | 2017-03-31 | 2026-09-04 | 2026-09-04 |
 | [aws-sdk-js-v3](https://github.com/aws/aws-sdk-js-v3) | Modularized AWS SDK for JavaScript. | TypeScript | 3687 | Apache License 2.0 | 2017-04-04 | 2026-12-02 | 2026-12-04 |
-| [aws-codebuild-docker-images](https://github.com/aws/aws-codebuild-docker-images) | Official AWS CodeBuild repository for managed Docker images http://docs.aws.amazon.com/codebuild/latest/userguide/build-env-ref.html | Dockerfile | 1163 | Other | 2017-04-26 | 2026-12-05 | 2026-10-30 |
+| [aws-codebuild-docker-images](https://github.com/aws/aws-codebuild-docker-images) | Official AWS CodeBuild repository for managed Docker images http://docs.aws.amazon.com/codebuild/latest/userguide/build-env-ref.html | Dockerfile | 1164 | Other | 2017-04-26 | 2026-12-06 | 2026-10-30 |
 | [aws-toolkit-azure-devops](https://github.com/aws/aws-toolkit-azure-devops) | AWS Toolkit for Azure DevOps | TypeScript | 258 | Other | 2017-05-12 | 2026-11-05 | 2026-11-23 |
 | [aws-toolkit-jetbrains](https://github.com/aws/aws-toolkit-jetbrains) | AWS Toolkit for JetBrains - a plugin for interacting with AWS from JetBrains IDEs | Kotlin | 871 | Apache License 2.0 | 2017-05-16 | 2026-11-30 | 2026-11-20 |
 | [aws-sam-cli](https://github.com/aws/aws-sam-cli) | CLI tool to build, test, debug, and deploy Serverless applications using AWS SAM | Python | 6743 | Apache License 2.0 | 2017-05-23 | 2026-12-05 | 2026-12-04 |
 | [aws-sdk-java-v2](https://github.com/aws/aws-sdk-java-v2) | The official AWS SDK for Java - Version 2 | Java | 2635 | Apache License 2.0 | 2017-06-23 | 2026-12-04 | 2026-12-05 |
 | [lumberyard](https://github.com/aws/lumberyard) | Amazon Lumberyard is a free AAA game engine deeply integrated with AWS and Twitch – with full source. | C++ | 2135 | Other | 2017-06-30 | 2026-12-01 | 2022-09-29 |
-| [aws-sdk-go-v2](https://github.com/aws/aws-sdk-go-v2) | AWS SDK for the Go programming language.  | Go | 3693 | Apache License 2.0 | 2017-07-02 | 2026-11-30 | 2026-12-04 |
+| [aws-sdk-go-v2](https://github.com/aws/aws-sdk-go-v2) | AWS SDK for the Go programming language.  | Go | 3696 | Apache License 2.0 | 2017-07-02 | 2026-12-06 | 2026-12-06 |
 | [aws-greengrass-core-sdk-python](https://github.com/aws/aws-greengrass-core-sdk-python) | SDK to use with functions running on Greengrass Core using Python | Python | 54 | Apache License 2.0 | 2017-07-12 | 2026-12-01 | 2023-04-10 |
 | [aws-xray-sdk-go](https://github.com/aws/aws-xray-sdk-go) | AWS X-Ray SDK for the Go programming language. | Go | 286 | Apache License 2.0 | 2017-07-19 | 2026-11-14 | 2026-12-04 |
 | [amazon-ecs-cluster-state-service](https://github.com/aws/amazon-ecs-cluster-state-service) | Materialized local view of your ECS cluster state built on top of the Amazon ECS event stream. | Go | 16 | Apache License 2.0 | 2017-08-15 | 2024-05-22 | 2023-04-10 |
@@ -90,8 +90,8 @@
 | [aws-xray-sdk-python](https://github.com/aws/aws-xray-sdk-python) | AWS X-Ray SDK for the Python programming language | Python | 339 | Apache License 2.0 | 2017-09-18 | 2026-11-19 | 2026-12-04 |
 | [aws-dynamodb-encryption-python](https://github.com/aws/aws-dynamodb-encryption-python) | Amazon DynamoDB Encryption Client for Python | Python | 95 | Apache License 2.0 | 2017-09-20 | 2026-04-28 | 2026-12-01 |
 | [jsii](https://github.com/aws/jsii) | jsii allows code in any language to naturally interact with JavaScript classes. It is the technology that enables the AWS Cloud Development Kit to deliver polyglot libraries from a single codebase! | TypeScript | 2870 | Apache License 2.0 | 2017-10-04 | 2026-11-28 | 2026-12-03 |
-| [aws-cdk](https://github.com/aws/aws-cdk) | The AWS Cloud Development Kit is a framework for defining cloud infrastructure in code | TypeScript | 13000 | Apache License 2.0 | 2017-10-04 | 2026-12-05 | 2026-12-05 |
-| [aws-cdk-rfcs](https://github.com/aws/aws-cdk-rfcs) | RFCs for the AWS CDK | JavaScript | 571 | Apache License 2.0 | 2017-10-04 | 2026-12-05 | 2026-12-02 |
+| [aws-cdk](https://github.com/aws/aws-cdk) | The AWS Cloud Development Kit is a framework for defining cloud infrastructure in code | TypeScript | 13001 | Apache License 2.0 | 2017-10-04 | 2026-12-06 | 2026-12-05 |
+| [aws-cdk-rfcs](https://github.com/aws/aws-cdk-rfcs) | RFCs for the AWS CDK | JavaScript | 571 | Apache License 2.0 | 2017-10-04 | 2026-12-05 | 2026-12-06 |
 | [amazon-vpc-cni-k8s](https://github.com/aws/amazon-vpc-cni-k8s) | Networking plugin repository for pod networking in Kubernetes using Elastic Network Interfaces on AWS | Go | 2462 | Apache License 2.0 | 2017-10-19 | 2026-11-29 | 2026-12-04 |
 | [aws-lambda-go](https://github.com/aws/aws-lambda-go) | Libraries, samples and tools to help Go developers develop AWS Lambda functions. | Go | 3803 | Apache License 2.0 | 2017-10-19 | 2026-12-05 | 2026-10-07 |
 | [amazon-sagemaker-examples](https://github.com/aws/amazon-sagemaker-examples) | Example 📓 Jupyter notebooks that demonstrate how to build, train, and deploy machine learning models using 🧠 Amazon SageMaker.  | Jupyter Notebook | 11032 | Apache License 2.0 | 2017-10-23 | 2026-12-05 | 2026-10-14 |
@@ -136,8 +136,8 @@
 | [sagemaker-sparkml-serving-container](https://github.com/aws/sagemaker-sparkml-serving-container) | This code is used to build & run a Docker container for performing predictions against a  Spark ML Pipeline. | Java | 52 | Apache License 2.0 | 2018-09-26 | 2025-06-16 | 2023-09-14 |
 | [aws-sdk-net-extensions-cognito](https://github.com/aws/aws-sdk-net-extensions-cognito) | An extension library to assist in the Amazon Cognito User Pools authentication process | C# | 104 | Apache License 2.0 | 2018-10-03 | 2026-10-21 | 2026-10-21 |
 | [aws-aspnet-cognito-identity-provider](https://github.com/aws/aws-aspnet-cognito-identity-provider) | ASP.NET Core Identity Provider for Amazon Cognito | C# | 227 | Apache License 2.0 | 2018-10-03 | 2026-10-21 | 2026-10-21 |
-| [aws-ofi-nccl](https://github.com/aws/aws-ofi-nccl) | This is a plugin which lets EC2 developers use libfabric as network provider while running NCCL applications. | C++ | 245 | Apache License 2.0 | 2018-10-05 | 2026-11-29 | 2026-12-02 |
-| [aws-k8s-tester](https://github.com/aws/aws-k8s-tester) | Tools for testing Kubernetes on AWS | Go | 186 | Apache License 2.0 | 2018-10-09 | 2026-11-22 | 2026-11-29 |
+| [aws-ofi-nccl](https://github.com/aws/aws-ofi-nccl) | This is a plugin which lets EC2 developers use libfabric as network provider while running NCCL applications. | C++ | 245 | Apache License 2.0 | 2018-10-05 | 2026-11-29 | 2026-12-06 |
+| [aws-k8s-tester](https://github.com/aws/aws-k8s-tester) | Tools for testing Kubernetes on AWS | Go | 186 | Apache License 2.0 | 2018-10-09 | 2026-11-22 | 2026-12-06 |
 | [aws-secretsmanager-caching-java](https://github.com/aws/aws-secretsmanager-caching-java) | The AWS Secrets Manager Java caching client enables in-process caching of secrets for Java applications. | Java | 84 | Apache License 2.0 | 2018-10-22 | 2026-11-16 | 2026-11-16 |
 | [aws-secretsmanager-caching-python](https://github.com/aws/aws-secretsmanager-caching-python) | The AWS Secrets Manager Python caching client enables in-process caching of secrets for Python applications. | Python | 149 | Apache License 2.0 | 2018-10-22 | 2026-11-16 | 2026-11-16 |
 | [aws-secretsmanager-jdbc](https://github.com/aws/aws-secretsmanager-jdbc) | The AWS Secrets Manager JDBC Library enables Java developers to easily connect to SQL databases using secrets stored in AWS Secrets Manager. | Java | 196 | Apache License 2.0 | 2018-10-22 | 2026-12-05 | 2026-12-05 |
@@ -146,7 +146,7 @@
 | [aws-kinesisanalytics-runtime](https://github.com/aws/aws-kinesisanalytics-runtime) | This library contains the Kinesis Analytics stream processing runtime configuration classes.  | Java | 11 | Apache License 2.0 | 2018-11-02 | 2025-12-04 | 2026-01-26 |
 | [aws-kinesisanalytics-flink-connectors](https://github.com/aws/aws-kinesisanalytics-flink-connectors) | This library contains various Apache Flink connectors to connect to AWS data sources and sinks.  | Java | 16 | Apache License 2.0 | 2018-11-02 | 2025-08-13 | 2023-12-05 |
 | [aws-lambda-builders](https://github.com/aws/aws-lambda-builders) | Python library to compile, build & package AWS Lambda functions for several runtimes & framework | Python | 382 | Apache License 2.0 | 2018-11-05 | 2026-11-25 | 2026-12-01 |
-| [aws-lambda-rust-runtime](https://github.com/aws/aws-lambda-rust-runtime) | A Rust runtime for AWS Lambda | Rust | 3624 | Apache License 2.0 | 2018-11-08 | 2026-12-05 | 2026-12-01 |
+| [aws-lambda-rust-runtime](https://github.com/aws/aws-lambda-rust-runtime) | A Rust runtime for AWS Lambda | Rust | 3625 | Apache License 2.0 | 2018-11-08 | 2026-12-06 | 2026-12-01 |
 | [sagemaker-tensorflow-serving-container](https://github.com/aws/sagemaker-tensorflow-serving-container) | A TensorFlow Serving solution for use in SageMaker. This repo is now deprecated. | Python | 172 | Apache License 2.0 | 2018-11-12 | 2025-08-09 | 2023-09-13 |
 | [aws-iot-device-sdk-java-v2](https://github.com/aws/aws-iot-device-sdk-java-v2) | Next generation AWS IoT Client SDK for Java using the AWS Common Runtime | Java | 136 | Apache License 2.0 | 2018-11-13 | 2026-11-09 | 2026-12-02 |
 | [aws-iot-device-sdk-cpp-v2](https://github.com/aws/aws-iot-device-sdk-cpp-v2) | Next generation AWS IoT Client SDK for C++ using the AWS Common Runtime | C++ | 211 | Apache License 2.0 | 2018-11-13 | 2026-12-03 | 2026-11-24 |
@@ -157,7 +157,7 @@
 | [aws-app-mesh-examples](https://github.com/aws/aws-app-mesh-examples) | AWS App Mesh is a service mesh that you can use with your microservices to manage service to service communication. | Shell | 867 | MIT No Attribution | 2018-11-23 | 2026-12-04 | 2026-03-25 |
 | [containers-roadmap](https://github.com/aws/containers-roadmap) | This is the public roadmap for AWS container services (ECS, ECR, Fargate, and EKS).  | Shell | 5355 | Other | 2018-11-25 | 2026-12-05 | 2025-03-25 |
 | [libfabric](https://github.com/aws/libfabric) | AWS Libfabric | None | 47 | - | 2018-12-05 | 2026-11-14 | 2026-12-01 |
-| [.github](https://github.com/aws/.github) | None | None | 7 | - | 2019-02-18 | 2026-10-05 | 2026-06-12 |
+| [.github](https://github.com/aws/.github) | None | None | 7 | - | 2019-02-18 | 2026-12-05 | 2026-06-12 |
 | [amazon-elastic-inference-tools](https://github.com/aws/amazon-elastic-inference-tools) | Amazon Elastic Inference tools and utilities. | Python | 16 | Apache License 2.0 | 2019-02-19 | 2026-07-17 | 2020-04-08 |
 | [aws-appsync-community](https://github.com/aws/aws-appsync-community) | The AWS AppSync community | HTML | 506 | Apache License 2.0 | 2019-02-22 | 2026-11-10 | 2023-10-02 |
 | [amazon-vpc-cni-plugins](https://github.com/aws/amazon-vpc-cni-plugins) | VPC CNI plugins for Amazon ECS and EKS. | Go | 68 | Apache License 2.0 | 2019-02-25 | 2026-06-18 | 2026-06-18 |
@@ -194,7 +194,7 @@
 | [sagemaker-experiments](https://github.com/aws/sagemaker-experiments) | Experiment tracking and metric logging for Amazon SageMaker notebooks and model training. | Python | 128 | Apache License 2.0 | 2019-10-14 | 2026-11-14 | 2023-11-14 |
 | [aws-node-termination-handler](https://github.com/aws/aws-node-termination-handler) | Gracefully handle EC2 instance shutdown within Kubernetes | Go | 1769 | Apache License 2.0 | 2019-10-21 | 2026-12-04 | 2026-12-01 |
 | [aws-for-fluent-bit](https://github.com/aws/aws-for-fluent-bit) | The source of the amazon/aws-for-fluent-bit container image | Shell | 523 | Apache License 2.0 | 2019-10-21 | 2026-11-30 | 2026-12-04 |
-| [amazon-chime-sdk-js](https://github.com/aws/amazon-chime-sdk-js) | A JavaScript client library for integrating multi-party communications powered by the Amazon Chime service. | TypeScript | 765 | Apache License 2.0 | 2019-10-23 | 2026-11-19 | 2026-12-03 |
+| [amazon-chime-sdk-js](https://github.com/aws/amazon-chime-sdk-js) | A JavaScript client library for integrating multi-party communications powered by the Amazon Chime service. | TypeScript | 765 | Apache License 2.0 | 2019-10-23 | 2026-11-19 | 2026-12-05 |
 | [aws-eks-best-practices](https://github.com/aws/aws-eks-best-practices) | A best practices guide for day 2 operations, including operational excellence, security, reliability, performance efficiency, and cost optimization. | Python | 2164 | Other | 2019-10-23 | 2026-11-26 | 2026-11-04 |
 | [amazon-cognito-sync-manager-net](https://github.com/aws/amazon-cognito-sync-manager-net) | The AWS SDK for .NET CognitoSync SyncManager enables customers to easily sync data with Amazon Cognito with non-constant network availability. | C# | 7 | Apache License 2.0 | 2019-10-26 | 2024-04-26 | 2024-04-12 |
 | [aws-mobile-analytics-manager-net](https://github.com/aws/aws-mobile-analytics-manager-net) | The AWS SDK for .NET Mobile Analytics Manager makes it easy to gather usage information about mobile applications in the background and sync that data with AWS. | C# | 6 | Apache License 2.0 | 2019-10-28 | 2024-04-26 | 2023-12-07 |
@@ -208,8 +208,8 @@
 | [aws-sdk-unity-net](https://github.com/aws/aws-sdk-unity-net) | This is the archive for legacy Unity support. This repository is provided for customers who are using the legacy, Unity-specific binaries.  | C# | 14 | Apache License 2.0 | 2019-12-09 | 2026-05-26 | 2023-07-14 |
 | [constructs](https://github.com/aws/constructs) | Define composable configuration models through code | TypeScript | 464 | Apache License 2.0 | 2020-01-03 | 2026-11-21 | 2026-11-30 |
 | [shim-loggers-for-containerd](https://github.com/aws/shim-loggers-for-containerd) | Shim logger repository for streaming container logs when using Containerd | Go | 55 | Apache License 2.0 | 2020-01-06 | 2026-10-29 | 2026-12-01 |
-| [aws-toolkit-common](https://github.com/aws/aws-toolkit-common) | Shared components for the AWS Toolkits | C# | 46 | Apache License 2.0 | 2020-01-09 | 2026-09-04 | 2026-12-01 |
-| [deep-learning-containers](https://github.com/aws/deep-learning-containers) |  One stop shop for running AI/ML on AWS. | Python | 1213 | Other | 2020-01-17 | 2026-12-04 | 2026-12-05 |
+| [aws-toolkit-common](https://github.com/aws/aws-toolkit-common) | Shared components for the AWS Toolkits | C# | 46 | Apache License 2.0 | 2020-01-09 | 2026-09-04 | 2026-12-05 |
+| [deep-learning-containers](https://github.com/aws/deep-learning-containers) |  One stop shop for running AI/ML on AWS. | Python | 1213 | Other | 2020-01-17 | 2026-12-04 | 2026-12-06 |
 | [aws-graviton-getting-started](https://github.com/aws/aws-graviton-getting-started) | Technical guidance and best practices for optimizing software on modern CPUs, primarily focused on AWS Graviton Arm64 processors (Amazon EC2 instances from T4g and C6g to the latest C9g, M9g, and R9g). Covers languages, containers, performance tuning, and migrating from x86. Most of the guidance is CPU independent. | Python | 1071 | Other | 2020-01-28 | 2026-12-04 | 2026-11-30 |
 | [smithy-go](https://github.com/aws/smithy-go) | Smithy code generators for Go (in development) | Java | 259 | Apache License 2.0 | 2020-02-06 | 2026-11-27 | 2026-12-04 |
 | [amazon-ec2-metadata-mock](https://github.com/aws/amazon-ec2-metadata-mock) | A tool to simulate Amazon EC2 instance metadata | Go | 293 | Apache License 2.0 | 2020-02-14 | 2026-12-05 | 2026-11-09 |
@@ -222,16 +222,16 @@
 | [amazon-cloudwatch-agent](https://github.com/aws/amazon-cloudwatch-agent) | CloudWatch Agent enables you to collect and export host-level metrics and logs on instances running Linux or Windows server. | Go | 555 | MIT License | 2020-04-08 | 2026-11-23 | 2026-12-04 |
 | [amazon-ec2-instance-selector](https://github.com/aws/amazon-ec2-instance-selector) | A CLI tool and go library which recommends instance types based on resource criteria like vcpus and memory | Go | 934 | Apache License 2.0 | 2020-04-09 | 2026-12-05 | 2025-12-22 |
 | [amazon-sagemaker-clarify](https://github.com/aws/amazon-sagemaker-clarify) | Fairness Aware Machine Learning. Bias detection and mitigation for datasets and models. | Python | 76 | Apache License 2.0 | 2020-04-21 | 2026-11-08 | 2025-04-04 |
-| [amazon-chime-sdk-component-library-react](https://github.com/aws/amazon-chime-sdk-component-library-react) | Amazon Chime React Component Library with integrations with the Amazon Chime SDK. | TypeScript | 280 | Apache License 2.0 | 2020-05-05 | 2026-11-04 | 2026-12-04 |
-| [aws-lc](https://github.com/aws/aws-lc) | AWS-LC is a general-purpose cryptographic library maintained by the AWS Cryptography team for AWS and their customers. It іs based on code from the Google BoringSSL project and the OpenSSL project. | Assembly | 884 | Other | 2020-05-14 | 2026-12-05 | 2026-12-04 |
+| [amazon-chime-sdk-component-library-react](https://github.com/aws/amazon-chime-sdk-component-library-react) | Amazon Chime React Component Library with integrations with the Amazon Chime SDK. | TypeScript | 280 | Apache License 2.0 | 2020-05-05 | 2026-11-04 | 2026-12-06 |
+| [aws-lc](https://github.com/aws/aws-lc) | AWS-LC is a general-purpose cryptographic library maintained by the AWS Cryptography team for AWS and their customers. It іs based on code from the Google BoringSSL project and the OpenSSL project. | Assembly | 888 | Other | 2020-05-14 | 2026-12-06 | 2026-12-04 |
 | [sagemaker-spark-container](https://github.com/aws/sagemaker-spark-container) | The SageMaker Spark Container is a Docker image used to run data processing workloads with the Spark framework on Amazon SageMaker. | Python | 43 | Apache License 2.0 | 2020-05-20 | 2026-11-11 | 2026-11-28 |
 | [aws-crt-kotlin](https://github.com/aws/aws-crt-kotlin) | None | Kotlin | 15 | Apache License 2.0 | 2020-05-28 | 2026-11-07 | 2026-12-03 |
 | [aws-xray-dotnet-agent](https://github.com/aws/aws-xray-dotnet-agent) | The official AWS X-Ray Auto Instrumentation Agent for .Net. | C# | 24 | Apache License 2.0 | 2020-06-04 | 2026-03-20 | 2026-03-20 |
-| [aws-rfdk](https://github.com/aws/aws-rfdk) | The Render Farm Deployment Kit on AWS is a library for use with the AWS Cloud Development Kit that helps you define your render farm cloud infrastructure as code. | TypeScript | 111 | Apache License 2.0 | 2020-06-23 | 2026-11-25 | 2026-12-04 |
+| [aws-rfdk](https://github.com/aws/aws-rfdk) | The Render Farm Deployment Kit on AWS is a library for use with the AWS Cloud Development Kit that helps you define your render farm cloud infrastructure as code. | TypeScript | 111 | Apache License 2.0 | 2020-06-23 | 2026-11-25 | 2026-12-05 |
 | [s2n-quic](https://github.com/aws/s2n-quic) | An implementation of the IETF QUIC protocol | Rust | 1382 | Apache License 2.0 | 2020-06-25 | 2026-11-28 | 2026-12-05 |
 | [porting-assistant-dotnet-datastore](https://github.com/aws/porting-assistant-dotnet-datastore) | The 'Porting Assistant for .NET' is a standalone compatibility analyzer that helps customers to port their .NET Framework (“.NET”) applications to .NET Core on Linux. | C# | 59 | Apache License 2.0 | 2020-06-27 | 2026-11-17 | 2026-04-09 |
 | [ec2-spot-instances-integrations-roadmap](https://github.com/aws/ec2-spot-instances-integrations-roadmap) | None | None | 95 | Other | 2020-07-06 | 2025-08-12 | 2021-11-18 |
-| [karpenter-provider-aws](https://github.com/aws/karpenter-provider-aws) | Karpenter is a Kubernetes Node Autoscaler built for flexibility, performance, and simplicity. | Go | 7739 | Apache License 2.0 | 2020-07-09 | 2026-12-05 | 2026-12-05 |
+| [karpenter-provider-aws](https://github.com/aws/karpenter-provider-aws) | Karpenter is a Kubernetes Node Autoscaler built for flexibility, performance, and simplicity. | Go | 7740 | Apache License 2.0 | 2020-07-09 | 2026-12-06 | 2026-12-05 |
 | [homebrew-aws](https://github.com/aws/homebrew-aws) | Homebrew is a package manager for macOS which provides easy installation and update management of additional software. This Tap (repository) contains the Formulae that are used in the macOS AMI that AWS offers. | Ruby | 74 | Apache License 2.0 | 2020-07-16 | 2026-11-07 | 2026-11-07 |
 | [amazon-redshift-jdbc-driver](https://github.com/aws/amazon-redshift-jdbc-driver) | Redshift JDBC Driver. It supports JDBC 4.2 specification. | Java | 71 | BSD 2-Clause "Simplified" License | 2020-07-25 | 2026-10-15 | 2026-10-15 |
 | [http-desync-guardian](https://github.com/aws/http-desync-guardian) | Analyze HTTP requests to minimize risks of HTTP Desync attacks (precursor for HTTP request smuggling/splitting).  | Rust | 272 | Apache License 2.0 | 2020-07-27 | 2026-11-13 | 2026-06-18 |
@@ -276,7 +276,7 @@
 | [aws-lambda-base-images](https://github.com/aws/aws-lambda-base-images) | None | None | 775 | Apache License 2.0 | 2020-11-21 | 2026-11-05 | 2026-11-19 |
 | [aws-lambda-runtime-interface-emulator](https://github.com/aws/aws-lambda-runtime-interface-emulator) | None | Go | 1151 | Apache License 2.0 | 2020-11-24 | 2026-12-02 | 2026-11-02 |
 | [jsii-runtime-go](https://github.com/aws/jsii-runtime-go) | The jsii runtime for go | Go | 24 | Apache License 2.0 | 2020-11-30 | 2026-10-20 | 2026-11-16 |
-| [amazon-genomics-cli](https://github.com/aws/amazon-genomics-cli) | None | Go | 144 | Apache License 2.0 | 2020-12-01 | 2026-11-25 | 2024-05-06 |
+| [amazon-genomics-cli](https://github.com/aws/amazon-genomics-cli) | None | Go | 143 | Apache License 2.0 | 2020-12-01 | 2026-12-05 | 2024-05-06 |
 | [amazon-codeguru-profiler-python-agent](https://github.com/aws/amazon-codeguru-profiler-python-agent) | None | Python | 16 | Apache License 2.0 | 2020-12-09 | 2026-04-08 | 2025-12-12 |
 | [cta](https://github.com/aws/cta) | Code translation assistance, a feature of Porting Assistant for .NET, helps users automate some aspects of their porting experience using a set of predefined rules and actions. | C# | 37 | Apache License 2.0 | 2020-12-11 | 2026-07-08 | 2024-02-26 |
 | [aws-emr-containers-best-practices](https://github.com/aws/aws-emr-containers-best-practices) | Best practices and recommendations for getting started with Amazon EMR on EKS. | Python | 71 | Other | 2020-12-23 | 2026-11-20 | 2026-11-13 |
@@ -315,7 +315,7 @@
 | [aws-gamekit](https://github.com/aws/aws-gamekit) | A C++ Library for AWS GameKit | C++ | 25 | Apache License 2.0 | 2021-09-10 | 2025-07-10 | 2024-01-30 |
 | [aws-cloud-map-mcs-controller-for-k8s](https://github.com/aws/aws-cloud-map-mcs-controller-for-k8s) | K8s controller implementing Multi-Cluster Services API based on AWS Cloud Map. | Go | 99 | Apache License 2.0 | 2021-09-20 | 2026-12-05 | 2026-12-04 |
 | [amazon-ecs-ami](https://github.com/aws/amazon-ecs-ami) | Packer recipes for building the official ECS-optimized Amazon Linux AMIs | Shell | 240 | Apache License 2.0 | 2021-10-11 | 2026-11-19 | 2026-12-04 |
-| [clock-bound](https://github.com/aws/clock-bound) | Used to generate and compare bounded timestamps. | Rust | 359 | - | 2021-10-26 | 2026-12-05 | 2026-11-17 |
+| [clock-bound](https://github.com/aws/clock-bound) | Used to generate and compare bounded timestamps. | Rust | 360 | - | 2021-10-26 | 2026-12-05 | 2026-11-17 |
 | [amazon-ecs-service-connect-agent](https://github.com/aws/amazon-ecs-service-connect-agent) | Amazon ECS Service Connect Agent | Go | 43 | Apache License 2.0 | 2021-10-28 | 2026-11-01 | 2026-12-02 |
 | [amazon-neptune-jdbc-driver](https://github.com/aws/amazon-neptune-jdbc-driver) | Amazon Neptune JDBC Driver by Amazon Web Services | Java | 28 | Apache License 2.0 | 2021-10-28 | 2026-10-10 | 2024-04-29 |
 | [chrony-candm](https://github.com/aws/chrony-candm) | Rust API for Chrony's control & monitoring interface | Rust | 14 | GNU General Public License v2.0 | 2021-10-29 | 2026-07-27 | 2025-04-18 |
@@ -353,7 +353,7 @@
 | [amazon-s3-encryption-client-java](https://github.com/aws/amazon-s3-encryption-client-java) | The Amazon S3 Encryption Client is a client-side encryption library that enables you to encrypt an object locally to ensure its security before passing it to Amazon Simple Storage Service (Amazon S3). | Java | 33 | Apache License 2.0 | 2022-05-23 | 2026-11-09 | 2026-12-05 |
 | [aws-database-encryption-sdk-dynamodb](https://github.com/aws/aws-database-encryption-sdk-dynamodb) | AWS Database Encryption SDK for DynamoDB | Rust | 42 | Apache License 2.0 | 2022-06-14 | 2026-11-04 | 2026-12-05 |
 | [dcv-gnome-shell-extension](https://github.com/aws/dcv-gnome-shell-extension) | A GNOME Shell extension to provide functionalities required by Amazon DCV | JavaScript | 6 | GNU General Public License v2.0 | 2022-06-17 | 2026-03-09 | 2026-11-24 |
-| [event-ruler](https://github.com/aws/event-ruler) | Event Ruler is a Java library that allows matching many thousands of Events per second to any number of expressive and sophisticated rules. | Java | 619 | Apache License 2.0 | 2022-06-17 | 2026-11-28 | 2026-12-04 |
+| [event-ruler](https://github.com/aws/event-ruler) | Event Ruler is a Java library that allows matching many thousands of Events per second to any number of expressive and sophisticated rules. | Java | 619 | Apache License 2.0 | 2022-06-17 | 2026-11-28 | 2026-12-06 |
 | [universal-test-runner](https://github.com/aws/universal-test-runner) | :runner: A universal test runner for any language and test framework. | TypeScript | 32 | Apache License 2.0 | 2022-06-23 | 2026-11-26 | 2024-09-30 |
 | [aws-advanced-jdbc-wrapper](https://github.com/aws/aws-advanced-jdbc-wrapper) | The Amazon Web Services JDBC Driver has been redesigned as an advanced JDBC wrapper. This wrapper is complementary to and extends the functionality of an existing JDBC driver to help an application take advantage of the features of clustered databases such as Amazon Aurora. | Java | 365 | Apache License 2.0 | 2022-06-24 | 2026-11-26 | 2026-12-05 |
 | [aws-dotnet-distributed-cache-provider](https://github.com/aws/aws-dotnet-distributed-cache-provider) | An IDistributedCache implementation backed by Amazon DynamoDB. | C# | 47 | Apache License 2.0 | 2022-06-24 | 2026-10-27 | 2026-10-27 |
@@ -376,7 +376,7 @@
 | [graph-explorer](https://github.com/aws/graph-explorer) | React-based web application that enables users to visualize both property graph and RDF data and explore connections between data without having to write graph queries.  | TypeScript | 495 | Apache License 2.0 | 2022-10-26 | 2026-12-02 | 2026-12-05 |
 | [selective-search-with-mutual-information-cotraining](https://github.com/aws/selective-search-with-mutual-information-cotraining) | None | Python | 5 | Apache License 2.0 | 2022-10-27 | 2026-09-02 | 2026-09-02 |
 | [aws-nitro-enclaves-k8s-device-plugin](https://github.com/aws/aws-nitro-enclaves-k8s-device-plugin) | Nitro Enclaves Kubernetes Device Plugin | Go | 31 | Apache License 2.0 | 2022-10-31 | 2026-10-07 | 2026-10-07 |
-| [aws-lc-rs](https://github.com/aws/aws-lc-rs) | aws-lc-rs is a cryptographic library using AWS-LC for its cryptographic operations. The library strives to be API-compatible with the popular Rust library named ring. | Rust | 686 | Other | 2022-11-01 | 2026-12-05 | 2026-12-04 |
+| [aws-lc-rs](https://github.com/aws/aws-lc-rs) | aws-lc-rs is a cryptographic library using AWS-LC for its cryptographic operations. The library strives to be API-compatible with the popular Rust library named ring. | Rust | 691 | Other | 2022-11-01 | 2026-12-06 | 2026-12-04 |
 | [aws-application-networking-k8s](https://github.com/aws/aws-application-networking-k8s) | A Kubernetes controller for Amazon VPC Lattice | Go | 281 | Apache License 2.0 | 2022-11-03 | 2026-11-16 | 2026-12-03 |
 | [aws-lambda-snapstart-java-rules](https://github.com/aws/aws-lambda-snapstart-java-rules) | None | Java | 53 | Apache License 2.0 | 2022-11-04 | 2026-03-04 | 2025-12-09 |
 | [thinkbox-cm-library](https://github.com/aws/thinkbox-cm-library) | None | CMake | 10 | Apache License 2.0 | 2022-11-14 | 2024-07-09 | 2022-11-15 |
@@ -402,8 +402,8 @@
 | [aws-ec2-imdsv2-get](https://github.com/aws/aws-ec2-imdsv2-get) | EC2 imds get tool to help with interfacing with IMDS on EC2 instances | Rust | 9 | Apache License 2.0 | 2023-01-19 | 2026-09-23 | 2025-01-10 |
 | [aws-parallelcluster-ui](https://github.com/aws/aws-parallelcluster-ui) | None | TypeScript | 34 | Apache License 2.0 | 2023-01-20 | 2026-10-13 | 2026-12-05 |
 | [neptune-export](https://github.com/aws/neptune-export) | None | Java | 19 | Apache License 2.0 | 2023-02-03 | 2026-11-11 | 2026-10-04 |
-| [jsii-compiler](https://github.com/aws/jsii-compiler) | The jsii compiler for TypeScript | TypeScript | 49 | Apache License 2.0 | 2023-02-07 | 2026-12-05 | 2026-12-05 |
-| [jsii-rosetta](https://github.com/aws/jsii-rosetta) | The jsii sample code transliterator | TypeScript | 30 | Apache License 2.0 | 2023-02-07 | 2026-11-27 | 2026-12-05 |
+| [jsii-compiler](https://github.com/aws/jsii-compiler) | The jsii compiler for TypeScript | TypeScript | 49 | Apache License 2.0 | 2023-02-07 | 2026-12-06 | 2026-12-06 |
+| [jsii-rosetta](https://github.com/aws/jsii-rosetta) | The jsii sample code transliterator | TypeScript | 30 | Apache License 2.0 | 2023-02-07 | 2026-11-27 | 2026-12-06 |
 | [dotnet-foss](https://github.com/aws/dotnet-foss) | None | None | 87 | MIT No Attribution | 2023-02-14 | 2026-09-25 | 2024-11-20 |
 | [aws-kotlin-repo-tools](https://github.com/aws/aws-kotlin-repo-tools) | None | Kotlin | 5 | Apache License 2.0 | 2023-02-23 | 2026-11-09 | 2026-12-04 |
 | [redshift-test-drive](https://github.com/aws/redshift-test-drive) | None | Python | 17 | Apache License 2.0 | 2023-02-23 | 2026-10-27 | 2026-11-17 |
@@ -424,7 +424,7 @@
 | [aws-ebpf-sdk-go](https://github.com/aws/aws-ebpf-sdk-go) | Golang based SDK for kernel eBPF operations i.e, load/attach/detach eBPF programs and create/delete/update maps. SDK relies on Unix bpf() system calls. | Go | 86 | Apache License 2.0 | 2023-05-19 | 2026-12-01 | 2026-12-01 |
 | [aws-network-policy-agent](https://github.com/aws/aws-network-policy-agent) | Network Policy Agent is a daemonset that is responsible for enforcing configured network policies on the cluster. | Go | 81 | Apache License 2.0 | 2023-05-19 | 2026-12-01 | 2026-12-04 |
 | [amazon-network-policy-controller-k8s](https://github.com/aws/amazon-network-policy-controller-k8s) | None | Go | 55 | Apache License 2.0 | 2023-05-19 | 2026-11-30 | 2026-12-04 |
-| [aws-advanced-python-wrapper](https://github.com/aws/aws-advanced-python-wrapper) | The AWS Advanced Python Driver is complementary to and extends the functionality of an existing Python database driver to help an application take advantage of the features of clustered databases such as Amazon Aurora. | Python | 101 | Apache License 2.0 | 2023-05-24 | 2026-11-27 | 2026-12-04 |
+| [aws-advanced-python-wrapper](https://github.com/aws/aws-advanced-python-wrapper) | The AWS Advanced Python Driver is complementary to and extends the functionality of an existing Python database driver to help an application take advantage of the features of clustered databases such as Amazon Aurora. | Python | 101 | Apache License 2.0 | 2023-05-24 | 2026-11-27 | 2026-12-05 |
 | [aws-elb-best-practices](https://github.com/aws/aws-elb-best-practices) | ELB Best Practices Guides | HTML | 35 | MIT No Attribution | 2023-06-08 | 2026-11-19 | 2025-12-18 |
 | [aws-msk-iam-sasl-signer-python](https://github.com/aws/aws-msk-iam-sasl-signer-python) | None | Python | 45 | Apache License 2.0 | 2023-06-09 | 2026-09-24 | 2026-02-03 |
 | [aws-msk-iam-sasl-signer-go](https://github.com/aws/aws-msk-iam-sasl-signer-go) | None | Go | 27 | Apache License 2.0 | 2023-06-09 | 2025-12-08 | 2025-05-19 |
@@ -444,7 +444,7 @@
 | [amazon-sagemaker-feedback](https://github.com/aws/amazon-sagemaker-feedback) | Amazon SageMaker Public Feedback Dashboard | None | 10 | Creative Commons Attribution Share Alike 4.0 International | 2023-10-16 | 2026-09-01 | 2024-06-07 |
 | [aws-s3-accessgrants-plugin-java-v1](https://github.com/aws/aws-s3-accessgrants-plugin-java-v1) | None | Java | 1 | Apache License 2.0 | 2023-10-19 | 2024-10-01 | 2024-10-01 |
 | [res](https://github.com/aws/res) | Research and Engineering Studio (RES) is an AWS supported open source product that enables IT administrators to provide an easy-to-use web portal for scientists and engineers to run technical computing workloads on AWS. | Python | 119 | Apache License 2.0 | 2023-10-20 | 2026-11-16 | 2026-09-29 |
-| [iot-expresslink-plant-reference](https://github.com/aws/iot-expresslink-plant-reference) | None | JavaScript | 5 | MIT No Attribution | 2023-10-30 | 2026-09-25 | 2026-11-12 |
+| [iot-expresslink-plant-reference](https://github.com/aws/iot-expresslink-plant-reference) | None | JavaScript | 5 | MIT No Attribution | 2023-10-30 | 2026-09-25 | 2026-12-06 |
 | [amazon-inspector-container-image-scanner-jenkins-plugin](https://github.com/aws/amazon-inspector-container-image-scanner-jenkins-plugin) | None | Java | 6 | Apache License 2.0 | 2023-11-01 | 2026-10-08 | 2026-12-01 |
 | [amazon-inspector-container-image-scanner-teamcity-plugin](https://github.com/aws/amazon-inspector-container-image-scanner-teamcity-plugin) | None | Java | 2 | Apache License 2.0 | 2023-11-01 | 2026-05-14 | 2026-04-01 |
 | [q-command-line-discussions](https://github.com/aws/q-command-line-discussions) | None | None | 67 | - | 2023-11-18 | 2026-08-11 | 2024-11-22 |
@@ -469,11 +469,11 @@
 | [sagemaker-hyperpod-training-adapter-for-nemo](https://github.com/aws/sagemaker-hyperpod-training-adapter-for-nemo) | None | Python | 9 | Apache License 2.0 | 2024-07-10 | 2026-02-02 | 2026-01-13 |
 | [aws-advanced-drivers](https://github.com/aws/aws-advanced-drivers) | None | SCSS | 0 | Apache License 2.0 | 2024-07-11 | 2026-11-06 | 2026-12-03 |
 | [aws-lambda-console-code-editor](https://github.com/aws/aws-lambda-console-code-editor) | None | HTML | 8 | MIT License | 2024-07-30 | 2025-10-14 | 2024-09-24 |
-| [aws-networking-best-practices](https://github.com/aws/aws-networking-best-practices) | AWS Networking Best Practices Guide | Shell | 47 | MIT No Attribution | 2024-08-01 | 2026-11-16 | 2026-12-04 |
+| [aws-networking-best-practices](https://github.com/aws/aws-networking-best-practices) | AWS Networking Best Practices Guide | Shell | 48 | MIT No Attribution | 2024-08-01 | 2026-12-05 | 2026-12-06 |
 | [sagemaker-image-builder](https://github.com/aws/sagemaker-image-builder) | None | Python | 3 | Apache License 2.0 | 2024-08-07 | 2026-05-23 | 2025-08-06 |
 | [sagemaker-hyperpod-cli](https://github.com/aws/sagemaker-hyperpod-cli) |  A CLI tool that helps manage training jobs on the SageMaker HyperPod clusters orchestrated by Amazon EKS | Python | 43 | Apache License 2.0 | 2024-08-13 | 2026-12-02 | 2026-11-27 |
 | [device-storelibrary-cpp](https://github.com/aws/device-storelibrary-cpp) | The device-storelibrary-cpp Stream Store and KV Store encapsulate best practices for reliable data persistence including handling all types of data corruption that happens to edge devices. The database also provides simple primitives enabling reliable data upload by offering persistent iterators to track what is successfully uploaded or not. | C++ | 5 | Apache License 2.0 | 2024-08-13 | 2025-08-07 | 2024-09-24 |
-| [amazon-q-developer-cli](https://github.com/aws/amazon-q-developer-cli) | ✨ Agentic chat experience in your terminal. Build applications using natural language. | Rust | 1986 | Apache License 2.0 | 2024-09-23 | 2026-12-02 | 2026-08-24 |
+| [amazon-q-developer-cli](https://github.com/aws/amazon-q-developer-cli) | ✨ Agentic chat experience in your terminal. Build applications using natural language. | Rust | 1986 | Apache License 2.0 | 2024-09-23 | 2026-12-06 | 2026-08-24 |
 | [aws-cdk-cli](https://github.com/aws/aws-cdk-cli) | AWS CDK Toolkit | TypeScript | 111 | Apache License 2.0 | 2024-09-27 | 2026-11-23 | 2026-12-04 |
 | [aws-cdk-cli-testing](https://github.com/aws/aws-cdk-cli-testing) | Tests for the AWS CDK CLI | TypeScript | 8 | Apache License 2.0 | 2024-10-01 | 2026-05-27 | 2025-04-22 |
 | [limitless-compatibility-assessment-tool](https://github.com/aws/limitless-compatibility-assessment-tool) | Limitless Compatibility Assessment Tool is a compatibility assessment tool for AWS Aurora PostgreSQL Limitless Database | Java | 3 | - | 2024-10-01 | 2025-08-28 | 2025-02-10 |
@@ -504,7 +504,7 @@
 | [nova-act](https://github.com/aws/nova-act) | Amazon Nova Act is an AWS service for building and deploying highly reliable AI agents that automate UI-based workflows at scale. | Python | 920 | Apache License 2.0 | 2025-03-10 | 2026-12-02 | 2026-11-19 |
 | [aws-fpga-resources](https://github.com/aws/aws-fpga-resources) | None | SystemVerilog | 0 | Apache License 2.0 | 2025-03-14 | 2026-04-07 | 2026-04-07 |
 | [aws-lambda-roadmap](https://github.com/aws/aws-lambda-roadmap) | None | None | 201 | Other | 2025-03-20 | 2026-12-03 | 2025-11-26 |
-| [aws-sdk-python](https://github.com/aws/aws-sdk-python) | AWS SDK for Python v4 | Python | 188 | Apache License 2.0 | 2025-03-24 | 2026-12-04 | 2026-12-05 |
+| [aws-sdk-python](https://github.com/aws/aws-sdk-python) | AWS SDK for Python v4 | Python | 188 | Apache License 2.0 | 2025-03-24 | 2026-12-04 | 2026-12-06 |
 | [containerized-test-runner-for-aws-lambda](https://github.com/aws/containerized-test-runner-for-aws-lambda) | None | Python | 1 | Apache License 2.0 | 2025-04-04 | 2026-10-05 | 2026-10-14 |
 | [modern-data-architecture-accelerator](https://github.com/aws/modern-data-architecture-accelerator) | None | TypeScript | 92 | Apache License 2.0 | 2025-04-09 | 2026-12-01 | 2026-11-19 |
 | [aws-advanced-dotnet-data-provider-wrapper](https://github.com/aws/aws-advanced-dotnet-data-provider-wrapper) | None | C# | 14 | Apache License 2.0 | 2025-04-17 | 2026-11-26 | 2026-12-05 |
@@ -544,7 +544,7 @@
 | [aws-durable-execution-sdk-java](https://github.com/aws/aws-durable-execution-sdk-java) | Java SDK for AWS Lambda Durable Functions | Java | 28 | Apache License 2.0 | 2025-12-29 | 2026-11-09 | 2026-12-04 |
 | [aws-lakeformation-accessgrants-plugin-java-v2](https://github.com/aws/aws-lakeformation-accessgrants-plugin-java-v2) | None | Java | 2 | Apache License 2.0 | 2026-01-05 | 2026-07-14 | 2026-07-14 |
 | [CICD-for-SageMakerUnifiedStudio](https://github.com/aws/CICD-for-SageMakerUnifiedStudio) | None | Python | 18 | Apache License 2.0 | 2026-01-06 | 2026-11-06 | 2026-12-03 |
-| [agentcore-cli](https://github.com/aws/agentcore-cli) | The terminal experience for AgentCore! | TypeScript | 344 | Apache License 2.0 | 2026-01-26 | 2026-12-05 | 2026-12-03 |
+| [agentcore-cli](https://github.com/aws/agentcore-cli) | The terminal experience for AgentCore! | TypeScript | 345 | Apache License 2.0 | 2026-01-26 | 2026-12-06 | 2026-12-03 |
 | [aws-durable-execution-docs](https://github.com/aws/aws-durable-execution-docs) | AWS Lambda durable functions technical documentation | Python | 17 | Apache License 2.0 | 2026-02-12 | 2026-11-10 | 2026-12-01 |
 | [token-generator-for-aws-external-anthropic-java](https://github.com/aws/token-generator-for-aws-external-anthropic-java) | None | Java | 0 | Apache License 2.0 | 2026-03-16 | 2026-05-07 | 2026-05-07 |
 | [token-generator-for-aws-external-anthropic-python](https://github.com/aws/token-generator-for-aws-external-anthropic-python) | None | Python | 2 | Apache License 2.0 | 2026-03-16 | 2026-06-14 | 2026-05-07 |
@@ -554,7 +554,7 @@
 | [aws-dotnet-ai](https://github.com/aws/aws-dotnet-ai) | .NET libraries for building AI agents and integrating generative AI on AWS, including Amazon Bedrock and Amazon Bedrock AgentCore | C# | 12 | Apache License 2.0 | 2026-04-09 | 2026-11-05 | 2026-12-04 |
 | [ivs-broadcast-ios-spm](https://github.com/aws/ivs-broadcast-ios-spm) | None | Swift | 0 | Apache License 2.0 | 2026-04-15 | 2026-11-16 | 2026-11-30 |
 | [ivs-player-ios-spm](https://github.com/aws/ivs-player-ios-spm) | None | Swift | 0 | Apache License 2.0 | 2026-04-15 | 2026-11-16 | 2026-11-30 |
-| [agent-toolkit-for-aws](https://github.com/aws/agent-toolkit-for-aws) | Official, AWS-supported MCP servers, skills, and plugins to help AI agents build on AWS | Python | 3772 | Apache License 2.0 | 2026-04-23 | 2026-12-05 | 2026-12-05 |
+| [agent-toolkit-for-aws](https://github.com/aws/agent-toolkit-for-aws) | Official, AWS-supported MCP servers, skills, and plugins to help AI agents build on AWS | Python | 3777 | Apache License 2.0 | 2026-04-23 | 2026-12-06 | 2026-12-06 |
 | [n8n-nodes-agentcore](https://github.com/aws/n8n-nodes-agentcore) | None | TypeScript | 17 | MIT License | 2026-05-07 | 2026-11-30 | 2026-11-30 |
 | [aws-advanced-ruby-driver-wrapper](https://github.com/aws/aws-advanced-ruby-driver-wrapper) | The AWS Advanced Ruby Driver Wrapper is complementary to existing Ruby drivers and adapters and allows an application to take advantage of the features of clustered databases such as Amazon Aurora. | Ruby | 28 | Apache License 2.0 | 2026-05-08 | 2026-11-30 | 2026-12-04 |
 | [fiat-extension-for-x402](https://github.com/aws/fiat-extension-for-x402) | AWS Marketplace Agentic Commerce payment schemes for the x402 protocol (TypeScript) | TypeScript | 0 | Apache License 2.0 | 2026-05-12 | 2026-11-12 | 2026-11-19 |
@@ -562,32 +562,32 @@
 | [aws-crypto-tools-java](https://github.com/aws/aws-crypto-tools-java) | None | Java | 2 | Apache License 2.0 | 2026-05-18 | 2026-12-03 | 2026-12-05 |
 | [aws-crypto-tools-rust](https://github.com/aws/aws-crypto-tools-rust) | None | Rust | 0 | Apache License 2.0 | 2026-05-18 | 2026-11-19 | 2026-12-04 |
 | [solutions-for-amazon-evs](https://github.com/aws/solutions-for-amazon-evs) | None | Python | 8 | Apache License 2.0 | 2026-05-21 | 2026-11-18 | 2026-11-19 |
-| [tools-for-devops-agent](https://github.com/aws/tools-for-devops-agent) | Open-source tools for AWS Ops Agent (formerly AWS DevOps Agent) - extend Ops Agent with ready-to-use skills, custom agents, and other tools, for incident response, root cause analysis, and operational troubleshooting | Python | 159 | Apache License 2.0 | 2026-05-26 | 2026-12-05 | 2026-12-05 |
-| [cdk-blocks](https://github.com/aws/cdk-blocks) | None | TypeScript | 418 | Apache License 2.0 | 2026-06-09 | 2026-12-04 | 2026-12-04 |
+| [tools-for-devops-agent](https://github.com/aws/tools-for-devops-agent) | Open-source tools for AWS Ops Agent (formerly AWS DevOps Agent) - extend Ops Agent with ready-to-use skills, custom agents, and other tools, for incident response, root cause analysis, and operational troubleshooting | Python | 160 | Apache License 2.0 | 2026-05-26 | 2026-12-05 | 2026-12-05 |
+| [cdk-blocks](https://github.com/aws/cdk-blocks) | None | TypeScript | 417 | Apache License 2.0 | 2026-06-09 | 2026-12-06 | 2026-12-04 |
 | [cdk-blocks-swift](https://github.com/aws/cdk-blocks-swift) | Swift native SDK for aws-blocks — generates type-safe clients from your Blocks spec via SwiftPM build and command plugins. | Swift | 3 | Apache License 2.0 | 2026-06-09 | 2026-11-18 | 2026-11-20 |
 | [agentcore-devx-devtools](https://github.com/aws/agentcore-devx-devtools) | None | None | 6 | Apache License 2.0 | 2026-07-01 | 2026-11-30 | 2026-12-03 |
 | [fiat-extension-for-x402-py](https://github.com/aws/fiat-extension-for-x402-py) | AWS Marketplace Agentic Commerce payment schemes for the x402 protocol (Python) | Python | 0 | Apache License 2.0 | 2026-07-15 | 2026-11-12 | 2026-11-19 |
 | [threat-models-for-aws-services](https://github.com/aws/threat-models-for-aws-services) | Threat models for AWS services covering common security and governance objectives to achieve security in the cloud. | None | 19 | Creative Commons Attribution 4.0 International | 2026-07-16 | 2026-12-03 | 2026-12-03 |
 | [aws-durable-execution-conformance-tests](https://github.com/aws/aws-durable-execution-conformance-tests) | Conformance test suite for the AWS Durable Execution SDK | Python | 6 | Apache License 2.0 | 2026-07-16 | 2026-11-10 | 2026-12-03 |
-| [aws-durable-execution-sdk-go](https://github.com/aws/aws-durable-execution-sdk-go) | AWS Durable Execution SDK for Go | Go | 11 | Apache License 2.0 | 2026-07-22 | 2026-11-10 | 2026-12-04 |
+| [aws-durable-execution-sdk-go](https://github.com/aws/aws-durable-execution-sdk-go) | AWS Durable Execution SDK for Go | Go | 11 | Apache License 2.0 | 2026-07-22 | 2026-11-10 | 2026-12-05 |
 | [aws-durable-execution-sdk-rust](https://github.com/aws/aws-durable-execution-sdk-rust) | AWS Durable Execution SDK for Rust | Rust | 19 | Apache License 2.0 | 2026-07-24 | 2026-12-02 | 2026-12-04 |
-| [context-ontology-accelerator](https://github.com/aws/context-ontology-accelerator) | An open-source, ontology-based semantic context accelerator that enables AI agents to make more accurate, consistent, and explainable decisions. | Python | 1439 | Apache License 2.0 | 2026-07-28 | 2026-12-05 | 2026-11-19 |
+| [context-ontology-accelerator](https://github.com/aws/context-ontology-accelerator) | An open-source, ontology-based semantic context accelerator that enables AI agents to make more accurate, consistent, and explainable decisions. | Python | 1442 | Apache License 2.0 | 2026-07-28 | 2026-12-06 | 2026-11-19 |
 | [developer-toolkit-elasticache](https://github.com/aws/developer-toolkit-elasticache) | This repository contains tools to work with Amazon ElastiCache. | Python | 3 | Apache License 2.0 | 2026-07-29 | 2026-11-06 | 2026-12-05 |
 | [aws-durable-execution-ci](https://github.com/aws/aws-durable-execution-ci) | None | Python | 1 | Apache License 2.0 | 2026-07-29 | 2026-10-29 | 2026-12-03 |
 | [strands-dynamodb-storage](https://github.com/aws/strands-dynamodb-storage) | Amazon DynamoDB storage backend for the Strands Agents SDK (TypeScript and Python): sessions, agent memory, semantic search over DynamoDB vector indexes, and S3 offload behind one Storage interface. | TypeScript | 19 | Apache License 2.0 | 2026-08-13 | 2026-12-04 | 2026-12-03 |
 | [sagemaker-training-sessions-cookbook](https://github.com/aws/sagemaker-training-sessions-cookbook) | None | Python | 10 | Apache License 2.0 | 2026-08-14 | 2026-11-27 | 2026-10-14 |
 | [opensearch-java-aws](https://github.com/aws/opensearch-java-aws) | None | Java | 1 | Apache License 2.0 | 2026-09-04 | 2026-11-12 | 2026-12-01 |
-| [aws-emulator](https://github.com/aws/aws-emulator) | AWS Emulator is a local emulator of the AWS APIs. | Rust | 10474 | Creative Commons Zero v1.0 Universal | 2026-09-11 | 2026-12-05 | 2026-12-04 |
-| [aws-advanced-wrapper-docs](https://github.com/aws/aws-advanced-wrapper-docs) | A single documentation site for the AWS Advanced Wrapper family. | Jinja | 1 | Apache License 2.0 | 2026-09-11 | 2026-11-26 | 2026-12-02 |
-| [aws-lambda-nodejs-runtime](https://github.com/aws/aws-lambda-nodejs-runtime) | Source and build definition of the AWS Lambda Node.js runtime image | Shell | 11 | Apache License 2.0 | 2026-09-29 | 2026-12-05 | 2026-12-04 |
-| [credential-daemon](https://github.com/aws/credential-daemon) | Local daemon that keeps AWS credentials and other secrets encrypted on your machine and serves short-lived credentials to the CLI, SDKs and agents over a local socket. | Rust | 138 | Apache License 2.0 | 2026-10-23 | 2026-12-05 | 2026-12-01 |
+| [aws-emulator](https://github.com/aws/aws-emulator) | AWS Emulator is a local emulator of the AWS APIs. | Rust | 10494 | Creative Commons Zero v1.0 Universal | 2026-09-11 | 2026-12-06 | 2026-12-04 |
+| [aws-advanced-wrapper-docs](https://github.com/aws/aws-advanced-wrapper-docs) | A single documentation site for the AWS Advanced Wrapper family. | Jinja | 1 | Apache License 2.0 | 2026-09-11 | 2026-11-26 | 2026-12-06 |
+| [aws-lambda-nodejs-runtime](https://github.com/aws/aws-lambda-nodejs-runtime) | Source and build definition of the AWS Lambda Node.js runtime image | Shell | 11 | Apache License 2.0 | 2026-09-29 | 2026-12-05 | 2026-12-06 |
+| [credential-daemon](https://github.com/aws/credential-daemon) | Local daemon that keeps AWS credentials and other secrets encrypted on your machine and serves short-lived credentials to the CLI, SDKs and agents over a local socket. | Rust | 141 | Apache License 2.0 | 2026-10-23 | 2026-12-06 | 2026-12-01 |
 | [aws-emulator-evaluation-suite](https://github.com/aws/aws-emulator-evaluation-suite) | Evaluation Suite for AWS Emulator. | Python | 72 | Creative Commons Zero v1.0 Universal | 2026-10-26 | 2026-12-04 | 2026-11-30 |
-| [neptune-memory](https://github.com/aws/neptune-memory) | None | Python | 7 | Apache License 2.0 | 2026-10-28 | 2026-12-04 | 2026-12-05 |
+| [neptune-memory](https://github.com/aws/neptune-memory) | None | Python | 8 | Apache License 2.0 | 2026-10-28 | 2026-12-05 | 2026-12-05 |
 | [duckdb-redshift](https://github.com/aws/duckdb-redshift) | None | C++ | 7 | Apache License 2.0 | 2026-11-06 | 2026-12-03 | 2026-12-01 |
 | [duckdb-athena](https://github.com/aws/duckdb-athena) | None | C++ | 2 | Apache License 2.0 | 2026-11-06 | 2026-12-03 | 2026-12-04 |
 | [elb-envoy-remote-infra-provider](https://github.com/aws/elb-envoy-remote-infra-provider) | None | Go | 18 | Apache License 2.0 | 2026-11-13 | 2026-12-05 | 2026-12-03 |
 | [amazon-ivs-client-go](https://github.com/aws/amazon-ivs-client-go) | Go bindings for the Amazon Interactive Video Service (IVS) client SDKs | Go | 0 | Apache License 2.0 | 2026-11-16 | 2026-11-19 | 2026-11-30 |
 | [bedrock-agentcore-sdk-rust](https://github.com/aws/bedrock-agentcore-sdk-rust) | None | Rust | 2 | Apache License 2.0 | 2026-11-17 | 2026-12-01 | 2026-12-01 |
 | [device-connect-devicefarm](https://github.com/aws/device-connect-devicefarm) | Device Connect makes AWS Device Farm devices available locally as though they were plugged in over USB. | Go | 9 | Apache License 2.0 | 2026-11-17 | 2026-11-20 | 2026-11-19 |
-| [policy-visualizer](https://github.com/aws/policy-visualizer) | Visualize, check and compare AWS IAM policies in your browser. Everything runs locally. | TypeScript | 4 | Apache License 2.0 | 2026-11-20 | 2026-12-01 | 2026-11-25 |
+| [policy-visualizer](https://github.com/aws/policy-visualizer) | Visualize, check and compare AWS IAM policies in your browser. Everything runs locally. | TypeScript | 4 | Apache License 2.0 | 2026-11-20 | 2026-12-01 | 2026-12-06 |
 | [buyer-approval-sdk-agentcore-payments](https://github.com/aws/buyer-approval-sdk-agentcore-payments) | None | TypeScript | 0 | Apache License 2.0 | 2026-11-23 | 2026-11-30 | 2026-12-02 |

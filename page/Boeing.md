@@ -1,10 +1,10 @@
 # Boeing
 
-共 38 个项目，近半年内活跃项目 9 个，1 个团队， 662 个 Star。
+共 38 个项目，近半年内活跃项目 9 个，1 个团队， 663 个 Star。
 
 语言 Top 3：C++, Python, Go
 
-统计时间：2026-12-05 16:54:22
+统计时间：2026-12-06 16:53:55
 
 | 项目 | 简介 | 语言 | Star 数 | 协议 | 创建时间 | 最后更新时间 | 最后提交时间 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -39,7 +39,7 @@
 | [aircraft-data-hierarchy](https://github.com/Boeing/aircraft-data-hierarchy) | The Aircraft Data Hierarchy (ADH) is a modern data definition standard for the aerospace vehicle design studies including MBSE | Python | 27 | Apache License 2.0 | 2024-09-18 | 2026-10-22 | 2025-10-17 |
 | [standard-evaluator](https://github.com/Boeing/standard-evaluator) | Python library to wrap simulation codes for integration with MDAO systems, and replace simulations with surrogate models. | HTML | 16 | Other | 2024-09-18 | 2026-11-15 | 2026-09-29 |
 | [libc-test](https://github.com/Boeing/libc-test) | None | C | 3 | Other | 2024-11-06 | 2025-10-25 | 2024-12-04 |
-| [aviation_ner_sdr](https://github.com/Boeing/aviation_ner_sdr) | Collaboration work between FAA and Boeing on identifying safety hazards in Service Difficulty Reports (SDR) | Python | 3 | MIT License | 2024-12-10 | 2026-11-19 | 2026-09-23 |
+| [aviation_ner_sdr](https://github.com/Boeing/aviation_ner_sdr) | Collaboration work between FAA and Boeing on identifying safety hazards in Service Difficulty Reports (SDR) | Python | 4 | MIT License | 2024-12-10 | 2026-12-06 | 2026-09-23 |
 | [backstage](https://github.com/Boeing/backstage) | Backstage is an open framework for building developer portals | TypeScript | 0 | Apache License 2.0 | 2025-01-10 | 2025-05-01 | 2025-05-01 |
 | [scorecard](https://github.com/Boeing/scorecard) | OpenSSF Scorecard - Security health metrics for Open Source | None | 0 | Apache License 2.0 | 2025-10-17 | 2025-10-17 | 2025-10-13 |
 | [validate-configs-action](https://github.com/Boeing/validate-configs-action) | :octocat: Github Action to validate your config files using the config-file-validator | Go | 2 | Apache License 2.0 | 2025-10-24 | 2026-10-01 | 2026-11-30 |

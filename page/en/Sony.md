@@ -1,15 +1,15 @@
 # Sony
 
-A total of 153 projects, 38 active projects in the last six months, 1 teams, and 18608 stars.
+A total of 153 projects, 36 active projects in the last six months, 1 teams, and 18611 stars.
 
 Top 3 Languages: Python, C++, JavaScript
 
-Statistics Date: 2026-12-05 16:54:22
+Statistics Date: 2026-12-06 16:53:55
 
 | Project | Description | Language | Number of Stars | License | Creation Date | Last Updated Date | Last Pushed Date |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [gobreaker](https://github.com/sony/gobreaker) | Circuit Breaker implemented in Go | Go | 3727 | MIT License | 2015-05-29 | 2026-12-04 | 2026-02-07 |
-| [sonyflake](https://github.com/sony/sonyflake) | A distributed unique ID generator inspired by Twitter's Snowflake | Go | 4423 | MIT License | 2015-05-29 | 2026-11-30 | 2026-02-12 |
+| [sonyflake](https://github.com/sony/sonyflake) | A distributed unique ID generator inspired by Twitter's Snowflake | Go | 4425 | MIT License | 2015-05-29 | 2026-12-06 | 2026-02-12 |
 | [generator-cordova-plugin-devbed](https://github.com/sony/generator-cordova-plugin-devbed) | None | JavaScript | 14 | Apache License 2.0 | 2015-06-08 | 2017-02-19 | 2016-05-26 |
 | [cordova-plugin-cdp-nativebridge](https://github.com/sony/cordova-plugin-cdp-nativebridge) | None | JavaScript | 16 | Apache License 2.0 | 2015-09-01 | 2022-09-17 | 2016-11-24 |
 | [v8eval](https://github.com/sony/v8eval) | Multi-language bindings to JavaScript engine V8 | C++ | 423 | MIT License | 2015-09-18 | 2026-11-27 | 2026-12-04 |
@@ -136,7 +136,7 @@ Statistics Date: 2026-12-05 16:54:22
 | [oms](https://github.com/sony/oms) | Official Repo for The Paper "OMS: On-the-fly, Multi-Objective, Self-Reflective Ad Keyword Generation via LLM Agent” (EMNLP’25-main) | Python | 0 | MIT License | 2025-09-11 | 2025-09-26 | 2025-09-26 |
 | [mimo](https://github.com/sony/mimo) | Official Repo for The Paper "Mirror in the Model: Ad Banner Image Generation via Reflective Multi-LLM and Multi-modal Agents” (EMNLP’25-Industry) | Python | 0 | MIT License | 2025-09-11 | 2025-12-17 | 2025-09-26 |
 | [multi-plane-segmentation-gpu](https://github.com/sony/multi-plane-segmentation-gpu) | None | JavaScript | 0 | - | 2025-09-26 | 2025-10-03 | 2025-10-03 |
-| [dynamic-rag](https://github.com/sony/dynamic-rag) | None | C# | 6 | BSD 3-Clause "New" or "Revised" License | 2025-09-28 | 2026-08-15 | 2026-12-02 |
+| [dynamic-rag](https://github.com/sony/dynamic-rag) | None | C# | 7 | BSD 3-Clause "New" or "Revised" License | 2025-09-28 | 2026-12-06 | 2026-12-02 |
 | [cmt](https://github.com/sony/cmt) | None | Python | 22 | MIT License | 2025-09-30 | 2026-07-27 | 2026-03-03 |
 | [mmaudiosep](https://github.com/sony/mmaudiosep) | None | Python | 17 | MIT License | 2025-10-06 | 2026-08-22 | 2026-04-30 |
 | [sampleid](https://github.com/sony/sampleid) | Code for the paper “Automatic Music Sample Identification with Multi-Track Contrastive Learning”. | Python | 34 | MIT License | 2025-10-15 | 2026-12-02 | 2026-05-22 |
@@ -159,5 +159,5 @@ Statistics Date: 2026-12-05 16:54:22
 | [niwashi-recipe](https://github.com/sony/niwashi-recipe) | None | Shell | 0 | Apache License 2.0 | 2026-09-18 | 2026-10-01 | 2026-09-29 |
 | [far](https://github.com/sony/far) | None | Python | 2 | Other | 2026-09-29 | 2026-11-06 | 2026-11-06 |
 | [syn-omni](https://github.com/sony/syn-omni) | None | Python | 6 | Apache License 2.0 | 2026-10-07 | 2026-11-14 | 2026-12-03 |
-| [ALVR_webclient](https://github.com/sony/ALVR_webclient) | None | Rust | 0 | MIT License | 2026-11-24 | 2026-11-27 | 2026-12-01 |
+| [ALVR_webclient](https://github.com/sony/ALVR_webclient) | None | Rust | 0 | MIT License | 2026-11-24 | 2026-11-27 | 2026-12-06 |
 | [utadoli](https://github.com/sony/utadoli) | utadoli helps you meet the license obligations of the open source software in what you provide. For one package at one version, it works out the license and obligations of each file that goes into what it builds, keeps the evidence, and has a person approve every conclusion. | Python | 3 | Other | 2026-11-25 | 2026-12-04 | 2026-12-04 |
