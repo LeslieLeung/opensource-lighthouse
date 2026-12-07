@@ -1,10 +1,10 @@
 # X
 
-A total of 102 projects, 4 active projects in the last six months, 1 teams, and 217933 stars.
+A total of 102 projects, 3 active projects in the last six months, 1 teams, and 217929 stars.
 
 Top 3 Languages: Scala, Java, Python
 
-Statistics Date: 2026-12-06 16:53:55
+Statistics Date: 2026-12-07 21:33:17
 
 | Project | Description | Language | Number of Stars | License | Creation Date | Last Updated Date | Last Pushed Date |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -35,7 +35,7 @@ Statistics Date: 2026-12-06 16:53:55
 | [summingbird](https://github.com/twitter/summingbird) | Streaming MapReduce with Scalding and Storm | Scala | 2121 | Apache License 2.0 | 2012-09-25 | 2026-09-22 | 2022-01-19 |
 | [chill](https://github.com/twitter/chill) | Scala extensions for the Kryo serialization library | Scala | 616 | Apache License 2.0 | 2012-10-15 | 2026-10-17 | 2024-08-19 |
 | [bijection](https://github.com/twitter/bijection) | Reversible conversions between types | Scala | 655 | Apache License 2.0 | 2012-12-30 | 2026-11-27 | 2024-11-22 |
-| [fatcache](https://github.com/twitter/fatcache) | Memcache on SSD | C | 1297 | Apache License 2.0 | 2013-01-02 | 2026-12-03 | 2021-11-01 |
+| [fatcache](https://github.com/twitter/fatcache) | Memcache on SSD | C | 1296 | Apache License 2.0 | 2013-01-02 | 2026-12-06 | 2021-11-01 |
 | [storehaus](https://github.com/twitter/storehaus) | Storehaus is a library that makes it easy to work with asynchronous key value stores | Scala | 466 | Apache License 2.0 | 2013-01-22 | 2026-10-13 | 2020-07-17 |
 | [hbc](https://github.com/twitter/hbc) | A Java HTTP client for consuming Twitter's realtime Streaming API | Java | 953 | Apache License 2.0 | 2013-02-07 | 2026-11-28 | 2022-04-06 |
 | [typeahead.js](https://github.com/twitter/typeahead.js) | typeahead.js is a fast and fully-featured autocomplete library | JavaScript | 16406 | MIT License | 2013-02-19 | 2026-12-04 | 2023-04-14 |
@@ -52,7 +52,7 @@ Statistics Date: 2026-12-06 16:53:55
 | [wordpress](https://github.com/twitter/wordpress) | The official Twitter plugin for WordPress. Embed Twitter content and grow your audience on Twitter. | PHP | 333 | MIT License | 2014-10-20 | 2026-11-19 | 2022-04-06 |
 | [BreakoutDetection](https://github.com/twitter/BreakoutDetection) | Breakout Detection via Robust E-Statistics | C++ | 762 | GNU General Public License v2.0 | 2014-10-24 | 2026-05-17 | 2017-08-15 |
 | [twitter-korean-text](https://github.com/twitter/twitter-korean-text) | Korean tokenizer | Scala | 889 | Apache License 2.0 | 2014-10-29 | 2026-11-29 | 2023-04-10 |
-| [twemoji](https://github.com/twitter/twemoji) | Emoji for everyone. https://twemoji.twitter.com/ | HTML | 17834 | MIT License | 2014-11-06 | 2026-12-05 | 2026-07-07 |
+| [twemoji](https://github.com/twitter/twemoji) | Emoji for everyone. https://twemoji.twitter.com/ | HTML | 17833 | MIT License | 2014-11-06 | 2026-12-07 | 2026-07-07 |
 | [twitter-text](https://github.com/twitter/twitter-text) | Twitter Text Libraries. This code is used at Twitter to tokenize and parse text to meet the expectations for what can be used on the platform. | HTML | 3142 | Apache License 2.0 | 2014-12-03 | 2026-12-04 | 2024-04-26 |
 | [AnomalyDetection](https://github.com/twitter/AnomalyDetection) | Anomaly Detection with R | R | 3604 | GNU General Public License v3.0 | 2014-12-09 | 2026-11-19 | 2019-08-30 |
 | [d3kit](https://github.com/twitter/d3kit) | D3Kit is a set tools to speed D3 related project development | JavaScript | 424 | MIT License | 2015-01-10 | 2026-11-09 | 2021-11-01 |
@@ -67,7 +67,7 @@ Statistics Date: 2026-12-06 16:53:55
 | [second-control-probability-distributions](https://github.com/twitter/second-control-probability-distributions) | None | None | 6 | Apache License 2.0 | 2016-01-05 | 2025-12-22 | 2021-05-06 |
 | [GraphJet](https://github.com/twitter/GraphJet) | GraphJet is a real-time graph processing library. | Java | 740 | Apache License 2.0 | 2016-03-07 | 2026-09-07 | 2023-04-10 |
 | [vireo](https://github.com/twitter/vireo) | Vireo is a lightweight and versatile video processing library written in C++11 | C++ | 957 | MIT License | 2016-04-15 | 2026-11-05 | 2021-10-21 |
-| [ios-twitter-logging-service](https://github.com/twitter/ios-twitter-logging-service) | Twitter Logging Service is a robust and performant logging framework for iOS clients | Objective-C | 309 | Apache License 2.0 | 2016-04-22 | 2026-11-21 | 2023-05-20 |
+| [ios-twitter-logging-service](https://github.com/twitter/ios-twitter-logging-service) | Twitter Logging Service is a robust and performant logging framework for iOS clients | Objective-C | 310 | Apache License 2.0 | 2016-04-22 | 2026-12-07 | 2023-05-20 |
 | [dodo](https://github.com/twitter/dodo) | The Twitter OSS Project Builder | Shell | 40 | Apache License 2.0 | 2016-07-17 | 2026-02-23 | 2024-05-07 |
 | [analytics-infra-governance](https://github.com/twitter/analytics-infra-governance) | Description of the process for how to commit, review, and release code to the Scalding OSS family (Scalding, Summingbird, Algebird, Bijection, Storehaus, etc) | None | 13 | Apache License 2.0 | 2016-07-24 | 2025-12-22 | 2017-10-06 |
 | [nodes](https://github.com/twitter/nodes) |  A library to implement asynchronous dependency graphs for services in Java | Java | 261 | Apache License 2.0 | 2016-08-08 | 2026-11-05 | 2023-04-10 |
@@ -97,7 +97,7 @@ Statistics Date: 2026-12-06 16:53:55
 | [TwitterTextEditor](https://github.com/twitter/TwitterTextEditor) | A standalone, flexible API that provides a full-featured rich text editor for iOS applications. | Swift | 2991 | Apache License 2.0 | 2020-10-22 | 2026-11-20 | 2023-04-10 |
 | [ios-twitter-apache-thrift](https://github.com/twitter/ios-twitter-apache-thrift) | A thrift encoding and decoding library for Swift | Swift | 48 | Apache License 2.0 | 2020-12-03 | 2026-11-24 | 2022-02-04 |
 | [check-my-repo](https://github.com/twitter/check-my-repo) | Automatically check repositories health and quality and build reports that help us understand the current state of Sauce Labs repositories | Vue | 13 | MIT License | 2021-01-21 | 2026-03-03 | 2023-04-10 |
-| [communitynotes](https://github.com/twitter/communitynotes) | Documentation and source code powering Twitter's Community Notes | Python | 1903 | Apache License 2.0 | 2021-01-25 | 2026-12-04 | 2026-12-05 |
+| [communitynotes](https://github.com/twitter/communitynotes) | Documentation and source code powering Twitter's Community Notes | Python | 1904 | Apache License 2.0 | 2021-01-25 | 2026-12-07 | 2026-12-05 |
 | [dodo-build](https://github.com/twitter/dodo-build) | A Github Action for running Dodo: The Twitter OSS Project Builder | TypeScript | 5 | Apache License 2.0 | 2021-02-09 | 2025-12-22 | 2023-05-12 |
 | [twitter.github.io](https://github.com/twitter/twitter.github.io) | None | HTML | 76 | Apache License 2.0 | 2021-05-25 | 2026-04-03 | 2021-10-11 |
 | [compose-rules](https://github.com/twitter/compose-rules) | Static checks to aid with a healthy adoption of Compose | Kotlin | 1374 | Other | 2022-05-25 | 2026-11-28 | 2023-12-30 |
@@ -106,7 +106,7 @@ Statistics Date: 2026-12-06 16:53:55
 | [diffusion-rl](https://github.com/twitter/diffusion-rl) | None | Python | 80 | Apache License 2.0 | 2022-08-09 | 2026-01-19 | 2022-12-09 |
 | [focus](https://github.com/twitter/focus) | Focus aligns Git worktree content based on outlines of a repository's Bazel build graph. Focused repos are sparse, shallow, and thin and unlock markedly better performance in large repos. | Rust | 116 | Apache License 2.0 | 2022-08-30 | 2026-10-08 | 2023-05-12 |
 | [birdwatch](https://github.com/twitter/birdwatch) | None | None | 65 | - | 2022-11-06 | 2025-12-22 | 2023-04-03 |
-| [the-algorithm](https://github.com/twitter/the-algorithm) | Source code for the X Recommendation Algorithm | Scala | 74136 | GNU Affero General Public License v3.0 | 2023-03-27 | 2026-12-06 | 2025-09-08 |
-| [the-algorithm-ml](https://github.com/twitter/the-algorithm-ml) | Source code for Twitter's Recommendation Algorithm | Python | 10602 | GNU Affero General Public License v3.0 | 2023-03-27 | 2026-12-06 | 2024-07-10 |
+| [the-algorithm](https://github.com/twitter/the-algorithm) | Source code for the X Recommendation Algorithm | Scala | 74131 | GNU Affero General Public License v3.0 | 2023-03-27 | 2026-12-07 | 2025-09-08 |
+| [the-algorithm-ml](https://github.com/twitter/the-algorithm-ml) | Source code for Twitter's Recommendation Algorithm | Python | 10603 | GNU Affero General Public License v3.0 | 2023-03-27 | 2026-12-07 | 2024-07-10 |
 | [stitch](https://github.com/twitter/stitch) | None | Scala | 117 | Apache License 2.0 | 2024-11-05 | 2026-08-16 | 2024-11-07 |
 | [x-ads-conversion-api-gtm-template](https://github.com/twitter/x-ads-conversion-api-gtm-template) | None | Smarty | 1 | Apache License 2.0 | 2026-06-08 | 2026-08-25 | 2026-06-10 |

@@ -1,10 +1,10 @@
 # Sony
 
-共 153 个项目，近半年内活跃项目 36 个，1 个团队， 18611 个 Star。
+共 154 个项目，近半年内活跃项目 36 个，1 个团队， 18613 个 Star。
 
 语言 Top 3：Python, C++, JavaScript
 
-统计时间：2026-12-06 16:53:55
+统计时间：2026-12-07 21:33:17
 
 | 项目 | 简介 | 语言 | Star 数 | 协议 | 创建时间 | 最后更新时间 | 最后提交时间 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -85,11 +85,11 @@
 | [diffusion-timbre-transfer](https://github.com/sony/diffusion-timbre-transfer) | None | Jupyter Notebook | 57 | MIT License | 2024-09-05 | 2026-09-14 | 2024-11-05 |
 | [esstra](https://github.com/sony/esstra) | A software suite for enhancing software supply chain transparency | Python | 36 | Other | 2024-10-03 | 2026-11-30 | 2026-11-13 |
 | [pagoda](https://github.com/sony/pagoda) | None | Python | 23 | MIT License | 2024-10-23 | 2026-08-13 | 2024-11-21 |
-| [okg](https://github.com/sony/okg) | Official Repo for The Paper "OKG: On-the-fly Keyword Generation in Search Sponsered Advertising" (Coling'25) | Jupyter Notebook | 8 | Other | 2024-11-15 | 2026-10-09 | 2025-02-14 |
+| [okg](https://github.com/sony/okg) | Official Repo for The Paper "OKG: On-the-fly Keyword Generation in Search Sponsered Advertising" (Coling'25) | Jupyter Notebook | 9 | Other | 2024-11-15 | 2026-12-07 | 2025-02-14 |
 | [dual-pixel-disparity](https://github.com/sony/dual-pixel-disparity) | None | Python | 15 | MIT License | 2024-11-19 | 2026-08-03 | 2025-03-27 |
 | [openmu](https://github.com/sony/openmu) | None | Python | 8 | MIT License | 2024-11-27 | 2025-06-27 | 2024-12-26 |
 | [Hi-ResLDM](https://github.com/sony/Hi-ResLDM) | None | None | 8 | - | 2025-01-11 | 2026-10-09 | 2025-02-12 |
-| [stamp](https://github.com/sony/stamp) | None | TypeScript | 9 | MIT License | 2025-01-20 | 2026-11-17 | 2026-11-11 |
+| [stamp](https://github.com/sony/stamp) | None | TypeScript | 9 | MIT License | 2025-01-20 | 2026-11-17 | 2026-12-07 |
 | [ABA](https://github.com/sony/ABA) | Official Repo for The Paper "Adaptive Budget Optimization for Multichannel Advertising Using Combinatorial Bandits" (AAMAS'25) | Python | 2 | Other | 2025-01-21 | 2025-07-28 | 2025-02-18 |
 | [MambaPEFT](https://github.com/sony/MambaPEFT) | None | Python | 25 | Apache License 2.0 | 2025-01-24 | 2026-12-03 | 2025-03-27 |
 | [bl-flowsom_eval](https://github.com/sony/bl-flowsom_eval) | None | Jupyter Notebook | 0 | MIT License | 2025-01-28 | 2025-02-04 | 2025-02-04 |
@@ -154,10 +154,11 @@
 | [guda](https://github.com/sony/guda) | None | Python | 1 | MIT License | 2026-05-27 | 2026-05-29 | 2026-05-29 |
 | [MusTBench](https://github.com/sony/MusTBench) | None | Python | 14 | MIT License | 2026-06-08 | 2026-12-04 | 2026-11-11 |
 | [mocopi-receiver-plugin-3dsmax](https://github.com/sony/mocopi-receiver-plugin-3dsmax) | None | C++ | 3 | Apache License 2.0 | 2026-06-23 | 2026-09-13 | 2026-07-17 |
+| [MoP](https://github.com/sony/MoP) | None | Python | 0 | - | 2026-07-06 | 2026-12-06 | 2026-12-06 |
 | [as-dt1-ros2-driver](https://github.com/sony/as-dt1-ros2-driver) | None | C++ | 11 | Apache License 2.0 | 2026-09-04 | 2026-11-30 | 2026-11-11 |
 | [niwashi](https://github.com/sony/niwashi) | None | Go | 0 | Apache License 2.0 | 2026-09-18 | 2026-11-02 | 2026-11-24 |
 | [niwashi-recipe](https://github.com/sony/niwashi-recipe) | None | Shell | 0 | Apache License 2.0 | 2026-09-18 | 2026-10-01 | 2026-09-29 |
 | [far](https://github.com/sony/far) | None | Python | 2 | Other | 2026-09-29 | 2026-11-06 | 2026-11-06 |
 | [syn-omni](https://github.com/sony/syn-omni) | None | Python | 6 | Apache License 2.0 | 2026-10-07 | 2026-11-14 | 2026-12-03 |
 | [ALVR_webclient](https://github.com/sony/ALVR_webclient) | None | Rust | 0 | MIT License | 2026-11-24 | 2026-11-27 | 2026-12-06 |
-| [utadoli](https://github.com/sony/utadoli) | utadoli helps you meet the license obligations of the open source software in what you provide. For one package at one version, it works out the license and obligations of each file that goes into what it builds, keeps the evidence, and has a person approve every conclusion. | Python | 3 | Other | 2026-11-25 | 2026-12-04 | 2026-12-04 |
+| [utadoli](https://github.com/sony/utadoli) | utadoli helps you meet the license obligations of the open source software in what you provide. For one package at one version, it works out the license and obligations of each file that goes into what it builds, keeps the evidence, and has a person approve every conclusion. | Python | 4 | Other | 2026-11-25 | 2026-12-07 | 2026-12-07 |
