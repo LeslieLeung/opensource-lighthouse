@@ -1,31 +1,31 @@
 # Kubernetes
 
-共 162 个项目，近半年内活跃项目 146 个，1 个团队， 609054 个 Star。
+共 162 个项目，近半年内活跃项目 146 个，1 个团队， 609052 个 Star。
 
 语言 Top 3：Go, Shell, HTML
 
-统计时间：2026-12-12 01:17:27
+统计时间：2026-12-12 23:51:02
 
 | 项目 | 简介 | 语言 | Star 数 | 协议 | 创建时间 | 最后更新时间 | 最后提交时间 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [kubernetes](https://github.com/kubernetes/kubernetes) | Production-Grade Container Scheduling and Management | Go | 128884 | Apache License 2.0 | 2014-06-06 | 2026-12-11 | 2026-12-10 |
-| [website](https://github.com/kubernetes/website) | Kubernetes website and documentation repo:  | HTML | 5457 | Creative Commons Attribution 4.0 International | 2016-02-10 | 2026-12-10 | 2026-12-12 |
+| [kubernetes](https://github.com/kubernetes/kubernetes) | Production-Grade Container Scheduling and Management | Go | 128882 | Apache License 2.0 | 2014-06-06 | 2026-12-12 | 2026-12-10 |
+| [website](https://github.com/kubernetes/website) | Kubernetes website and documentation repo:  | HTML | 5458 | Creative Commons Attribution 4.0 International | 2016-02-10 | 2026-12-12 | 2026-12-12 |
 | [release](https://github.com/kubernetes/release) | Release infrastructure for Kubernetes and related components | Go | 505 | Apache License 2.0 | 2016-03-23 | 2026-11-29 | 2026-12-09 |
-| [minikube](https://github.com/kubernetes/minikube) | Run Kubernetes locally | Go | 32301 | Apache License 2.0 | 2016-04-15 | 2026-12-12 | 2026-12-10 |
-| [test-infra](https://github.com/kubernetes/test-infra) | Test infrastructure for the Kubernetes project. | Go | 4028 | Apache License 2.0 | 2016-04-28 | 2026-12-12 | 2026-12-11 |
-| [enhancements](https://github.com/kubernetes/enhancements) | Enhancements tracking repo for Kubernetes | Go | 3996 | Apache License 2.0 | 2016-05-02 | 2026-12-11 | 2026-12-11 |
+| [minikube](https://github.com/kubernetes/minikube) | Run Kubernetes locally | Go | 32301 | Apache License 2.0 | 2016-04-15 | 2026-12-12 | 2026-12-12 |
+| [test-infra](https://github.com/kubernetes/test-infra) | Test infrastructure for the Kubernetes project. | Go | 4028 | Apache License 2.0 | 2016-04-28 | 2026-12-12 | 2026-12-12 |
+| [enhancements](https://github.com/kubernetes/enhancements) | Enhancements tracking repo for Kubernetes | Go | 3996 | Apache License 2.0 | 2016-05-02 | 2026-12-12 | 2026-12-11 |
 | [community](https://github.com/kubernetes/community) | Kubernetes Community Documentation | Jupyter Notebook | 13087 | Apache License 2.0 | 2016-05-03 | 2026-12-11 | 2026-12-11 |
-| [kube-state-metrics](https://github.com/kubernetes/kube-state-metrics) | Add-on agent to generate and expose cluster-level metrics. | Go | 6254 | Apache License 2.0 | 2016-05-06 | 2026-12-10 | 2026-12-09 |
-| [node-problem-detector](https://github.com/kubernetes/node-problem-detector) | This is a place for various problem detectors running on the Kubernetes nodes. | Go | 3486 | Apache License 2.0 | 2016-05-17 | 2026-12-11 | 2026-12-09 |
+| [kube-state-metrics](https://github.com/kubernetes/kube-state-metrics) | Add-on agent to generate and expose cluster-level metrics. | Go | 6253 | Apache License 2.0 | 2016-05-06 | 2026-12-12 | 2026-12-09 |
+| [node-problem-detector](https://github.com/kubernetes/node-problem-detector) | This is a place for various problem detectors running on the Kubernetes nodes. | Go | 3487 | Apache License 2.0 | 2016-05-17 | 2026-12-12 | 2026-12-09 |
 | [kompose](https://github.com/kubernetes/kompose) | Convert Compose to Kubernetes | Go | 10652 | Apache License 2.0 | 2016-06-27 | 2026-12-11 | 2026-11-24 |
-| [kops](https://github.com/kubernetes/kops) | Kubernetes Operations (kOps) - Production Grade k8s Installation, Upgrades and Management | Go | 16726 | Apache License 2.0 | 2016-06-27 | 2026-12-11 | 2026-12-12 |
+| [kops](https://github.com/kubernetes/kops) | Kubernetes Operations (kOps) - Production Grade k8s Installation, Upgrades and Management | Go | 16725 | Apache License 2.0 | 2016-06-27 | 2026-12-12 | 2026-12-12 |
 | [kubernetes-template-project](https://github.com/kubernetes/kubernetes-template-project) | A template for starting new projects on the github.com/kubernetes organization | None | 231 | Apache License 2.0 | 2016-08-11 | 2026-11-26 | 2023-05-30 |
 | [git-sync](https://github.com/kubernetes/git-sync) | A sidecar app which clones a git repo and keeps it in sync with the upstream. | Shell | 2753 | Apache License 2.0 | 2016-08-20 | 2026-12-08 | 2026-11-27 |
-| [k8s.io](https://github.com/kubernetes/k8s.io) | Code and configuration to manage Kubernetes project infrastructure, including various *.k8s.io sites | HCL | 992 | Apache License 2.0 | 2016-08-22 | 2026-12-11 | 2026-12-12 |
+| [k8s.io](https://github.com/kubernetes/k8s.io) | Code and configuration to manage Kubernetes project infrastructure, including various *.k8s.io sites | HCL | 993 | Apache License 2.0 | 2016-08-22 | 2026-12-12 | 2026-12-12 |
 | [client-go](https://github.com/kubernetes/client-go) | Go client for Kubernetes. | Go | 9924 | Apache License 2.0 | 2016-08-25 | 2026-12-08 | 2026-12-10 |
 | [gengo](https://github.com/kubernetes/gengo) | gengo library for code generation. | Go | 577 | Apache License 2.0 | 2016-08-30 | 2026-11-19 | 2026-12-01 |
 | [perf-tests](https://github.com/kubernetes/perf-tests) | Performance tests and benchmarks | Go | 994 | Apache License 2.0 | 2016-09-21 | 2026-12-10 | 2026-12-11 |
-| [ingress-nginx](https://github.com/kubernetes/ingress-nginx) | Ingress NGINX Controller for Kubernetes | Go | 19418 | Apache License 2.0 | 2016-11-04 | 2026-12-11 | 2026-03-23 |
+| [ingress-nginx](https://github.com/kubernetes/ingress-nginx) | Ingress NGINX Controller for Kubernetes | Go | 19418 | Apache License 2.0 | 2016-11-04 | 2026-12-12 | 2026-03-23 |
 | [kubeadm](https://github.com/kubernetes/kubeadm) | Aggregator for issues filed against kubeadm | Go | 4006 | Apache License 2.0 | 2016-11-22 | 2026-12-10 | 2026-12-07 |
 | [repo-infra](https://github.com/kubernetes/repo-infra) | Kubernetes repository infrastucture tools | Starlark | 100 | Apache License 2.0 | 2016-12-15 | 2026-10-03 | 2026-10-01 |
 | [dns](https://github.com/kubernetes/dns) | Kubernetes DNS service | Go | 1061 | Apache License 2.0 | 2016-12-15 | 2026-12-09 | 2026-08-17 |
@@ -89,24 +89,24 @@
 | [cri-streaming](https://github.com/kubernetes/cri-streaming) | Dedicated staging module for the Kubernetes CRI streaming server (exec, attach, portforward), extracted from kubernetes/kubernetes/staging/cri-streaming  so container runtime implementors can depend on it without pulling in the full kubelet module surface. | Go | 3 | Apache License 2.0 | 2026-03-12 | 2026-12-04 | 2026-12-10 |
 | [ktesting](https://github.com/kubernetes/ktesting) | API that enables writing code which can be used in tests based on go test (unit tests and integration tests in Kubernetes) and Ginkgo suites (E2E in Kubernetes) | Go | 0 | Apache License 2.0 | 2026-09-28 | 2026-11-02 | 2026-12-10 |
 | [apiextensions-api](https://github.com/kubernetes/apiextensions-api) | Kubernetes CustomResourceDefinition (apiextensions.k8s.io) API types and clients | Go | 0 | Apache License 2.0 | 2026-10-21 | 2026-12-04 | 2026-12-10 |
-| [kubernetes](https://github.com/kubernetes/kubernetes) | Production-Grade Container Scheduling and Management | Go | 128884 | Apache License 2.0 | 2014-06-06 | 2026-12-11 | 2026-12-10 |
-| [website](https://github.com/kubernetes/website) | Kubernetes website and documentation repo:  | HTML | 5457 | Creative Commons Attribution 4.0 International | 2016-02-10 | 2026-12-10 | 2026-12-12 |
+| [kubernetes](https://github.com/kubernetes/kubernetes) | Production-Grade Container Scheduling and Management | Go | 128882 | Apache License 2.0 | 2014-06-06 | 2026-12-12 | 2026-12-10 |
+| [website](https://github.com/kubernetes/website) | Kubernetes website and documentation repo:  | HTML | 5458 | Creative Commons Attribution 4.0 International | 2016-02-10 | 2026-12-12 | 2026-12-12 |
 | [release](https://github.com/kubernetes/release) | Release infrastructure for Kubernetes and related components | Go | 505 | Apache License 2.0 | 2016-03-23 | 2026-11-29 | 2026-12-09 |
-| [minikube](https://github.com/kubernetes/minikube) | Run Kubernetes locally | Go | 32301 | Apache License 2.0 | 2016-04-15 | 2026-12-12 | 2026-12-10 |
-| [test-infra](https://github.com/kubernetes/test-infra) | Test infrastructure for the Kubernetes project. | Go | 4028 | Apache License 2.0 | 2016-04-28 | 2026-12-12 | 2026-12-11 |
-| [enhancements](https://github.com/kubernetes/enhancements) | Enhancements tracking repo for Kubernetes | Go | 3996 | Apache License 2.0 | 2016-05-02 | 2026-12-11 | 2026-12-11 |
+| [minikube](https://github.com/kubernetes/minikube) | Run Kubernetes locally | Go | 32301 | Apache License 2.0 | 2016-04-15 | 2026-12-12 | 2026-12-12 |
+| [test-infra](https://github.com/kubernetes/test-infra) | Test infrastructure for the Kubernetes project. | Go | 4028 | Apache License 2.0 | 2016-04-28 | 2026-12-12 | 2026-12-12 |
+| [enhancements](https://github.com/kubernetes/enhancements) | Enhancements tracking repo for Kubernetes | Go | 3996 | Apache License 2.0 | 2016-05-02 | 2026-12-12 | 2026-12-11 |
 | [community](https://github.com/kubernetes/community) | Kubernetes Community Documentation | Jupyter Notebook | 13087 | Apache License 2.0 | 2016-05-03 | 2026-12-11 | 2026-12-11 |
-| [kube-state-metrics](https://github.com/kubernetes/kube-state-metrics) | Add-on agent to generate and expose cluster-level metrics. | Go | 6254 | Apache License 2.0 | 2016-05-06 | 2026-12-10 | 2026-12-09 |
-| [node-problem-detector](https://github.com/kubernetes/node-problem-detector) | This is a place for various problem detectors running on the Kubernetes nodes. | Go | 3486 | Apache License 2.0 | 2016-05-17 | 2026-12-11 | 2026-12-09 |
+| [kube-state-metrics](https://github.com/kubernetes/kube-state-metrics) | Add-on agent to generate and expose cluster-level metrics. | Go | 6253 | Apache License 2.0 | 2016-05-06 | 2026-12-12 | 2026-12-09 |
+| [node-problem-detector](https://github.com/kubernetes/node-problem-detector) | This is a place for various problem detectors running on the Kubernetes nodes. | Go | 3487 | Apache License 2.0 | 2016-05-17 | 2026-12-12 | 2026-12-09 |
 | [kompose](https://github.com/kubernetes/kompose) | Convert Compose to Kubernetes | Go | 10652 | Apache License 2.0 | 2016-06-27 | 2026-12-11 | 2026-11-24 |
-| [kops](https://github.com/kubernetes/kops) | Kubernetes Operations (kOps) - Production Grade k8s Installation, Upgrades and Management | Go | 16726 | Apache License 2.0 | 2016-06-27 | 2026-12-11 | 2026-12-12 |
+| [kops](https://github.com/kubernetes/kops) | Kubernetes Operations (kOps) - Production Grade k8s Installation, Upgrades and Management | Go | 16725 | Apache License 2.0 | 2016-06-27 | 2026-12-12 | 2026-12-12 |
 | [kubernetes-template-project](https://github.com/kubernetes/kubernetes-template-project) | A template for starting new projects on the github.com/kubernetes organization | None | 231 | Apache License 2.0 | 2016-08-11 | 2026-11-26 | 2023-05-30 |
 | [git-sync](https://github.com/kubernetes/git-sync) | A sidecar app which clones a git repo and keeps it in sync with the upstream. | Shell | 2753 | Apache License 2.0 | 2016-08-20 | 2026-12-08 | 2026-11-27 |
-| [k8s.io](https://github.com/kubernetes/k8s.io) | Code and configuration to manage Kubernetes project infrastructure, including various *.k8s.io sites | HCL | 992 | Apache License 2.0 | 2016-08-22 | 2026-12-11 | 2026-12-12 |
+| [k8s.io](https://github.com/kubernetes/k8s.io) | Code and configuration to manage Kubernetes project infrastructure, including various *.k8s.io sites | HCL | 993 | Apache License 2.0 | 2016-08-22 | 2026-12-12 | 2026-12-12 |
 | [client-go](https://github.com/kubernetes/client-go) | Go client for Kubernetes. | Go | 9924 | Apache License 2.0 | 2016-08-25 | 2026-12-08 | 2026-12-10 |
 | [gengo](https://github.com/kubernetes/gengo) | gengo library for code generation. | Go | 577 | Apache License 2.0 | 2016-08-30 | 2026-11-19 | 2026-12-01 |
 | [perf-tests](https://github.com/kubernetes/perf-tests) | Performance tests and benchmarks | Go | 994 | Apache License 2.0 | 2016-09-21 | 2026-12-10 | 2026-12-11 |
-| [ingress-nginx](https://github.com/kubernetes/ingress-nginx) | Ingress NGINX Controller for Kubernetes | Go | 19418 | Apache License 2.0 | 2016-11-04 | 2026-12-11 | 2026-03-23 |
+| [ingress-nginx](https://github.com/kubernetes/ingress-nginx) | Ingress NGINX Controller for Kubernetes | Go | 19418 | Apache License 2.0 | 2016-11-04 | 2026-12-12 | 2026-03-23 |
 | [kubeadm](https://github.com/kubernetes/kubeadm) | Aggregator for issues filed against kubeadm | Go | 4006 | Apache License 2.0 | 2016-11-22 | 2026-12-10 | 2026-12-07 |
 | [repo-infra](https://github.com/kubernetes/repo-infra) | Kubernetes repository infrastucture tools | Starlark | 100 | Apache License 2.0 | 2016-12-15 | 2026-10-03 | 2026-10-01 |
 | [dns](https://github.com/kubernetes/dns) | Kubernetes DNS service | Go | 1061 | Apache License 2.0 | 2016-12-15 | 2026-12-09 | 2026-08-17 |

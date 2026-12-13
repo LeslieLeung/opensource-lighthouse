@@ -1,10 +1,10 @@
 # Netflix
 
-A total of 239 projects, 50 active projects in the last six months, 1 teams, and 242374 stars.
+A total of 239 projects, 50 active projects in the last six months, 1 teams, and 242386 stars.
 
 Top 3 Languages: Java, JavaScript, Python
 
-Statistics Date: 2026-12-12 01:17:27
+Statistics Date: 2026-12-12 23:51:02
 
 | Project | Description | Language | Number of Stars | License | Creation Date | Last Updated Date | Last Pushed Date |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -25,7 +25,7 @@ Statistics Date: 2026-12-12 01:17:27
 | [edda](https://github.com/Netflix/edda) | AWS API Read Cache | Scala | 566 | Apache License 2.0 | 2012-08-18 | 2026-11-28 | 2024-01-19 |
 | [frigga](https://github.com/Netflix/frigga) | Utilities for working with Asgard named objects | Java | 47 | Apache License 2.0 | 2012-10-12 | 2026-11-18 | 2025-12-17 |
 | [blitz4j](https://github.com/Netflix/blitz4j) | Logging framework for fast asynchronous logging | Java | 563 | Apache License 2.0 | 2012-11-13 | 2026-11-28 | 2024-12-10 |
-| [Hystrix](https://github.com/Netflix/Hystrix) | Hystrix is a latency and fault tolerance library designed to isolate points of access to remote systems, services and 3rd party libraries, stop cascading failure and enable resilience in complex distributed systems where failure is inevitable. | Java | 24473 | - | 2012-11-19 | 2026-12-11 | 2025-12-17 |
+| [Hystrix](https://github.com/Netflix/Hystrix) | Hystrix is a latency and fault tolerance library designed to isolate points of access to remote systems, services and 3rd party libraries, stop cascading failure and enable resilience in complex distributed systems where failure is inevitable. | Java | 24475 | - | 2012-11-19 | 2026-12-13 | 2025-12-17 |
 | [Turbine](https://github.com/Netflix/Turbine) | SSE Stream Aggregator | Java | 832 | Apache License 2.0 | 2012-12-06 | 2026-11-28 | 2023-04-10 |
 | [ribbon](https://github.com/Netflix/ribbon) | Ribbon is a Inter Process Communication (remote procedure calls) library with built in software load balancers. The primary usage model involves REST calls with various serialization scheme support. | Java | 4611 | Apache License 2.0 | 2013-01-15 | 2026-12-10 | 2025-12-17 |
 | [denominator](https://github.com/Netflix/denominator) | Portably control DNS clouds using java or bash | Java | 579 | Apache License 2.0 | 2013-01-24 | 2026-11-19 | 2023-04-10 |
@@ -35,7 +35,7 @@ Statistics Date: 2026-12-12 01:17:27
 | [recipes-rss](https://github.com/Netflix/recipes-rss) | RSS Reader Recipes that uses several of the Netflix OSS components | Java | 341 | Apache License 2.0 | 2013-02-16 | 2026-05-10 | 2023-04-10 |
 | [Cloud-Prize](https://github.com/Netflix/Cloud-Prize) | Description and terms for the Netflix Cloud Prize, which runs from March-September 2013. Read the rules, fork to your GitHub account to create a Submission, then send us your email address. | None | 164 | - | 2013-02-25 | 2026-11-18 | 2015-12-12 |
 | [netflix-graph](https://github.com/Netflix/netflix-graph) | Compact in-memory representation of directed graph data | Java | 562 | Apache License 2.0 | 2013-03-07 | 2026-11-15 | 2023-04-10 |
-| [zuul](https://github.com/Netflix/zuul) | Zuul is a gateway service that provides dynamic routing, monitoring, resiliency, security, and more. | Java | 14110 | Apache License 2.0 | 2013-03-13 | 2026-12-12 | 2026-11-25 |
+| [zuul](https://github.com/Netflix/zuul) | Zuul is a gateway service that provides dynamic routing, monitoring, resiliency, security, and more. | Java | 14111 | Apache License 2.0 | 2013-03-13 | 2026-12-12 | 2026-11-25 |
 | [suro](https://github.com/Netflix/suro) | Netflix's distributed Data Pipeline | Java | 798 | Apache License 2.0 | 2013-03-20 | 2026-11-19 | 2023-04-10 |
 | [brutal](https://github.com/Netflix/brutal) | A multi-network asynchronous chat bot framework using twisted | Python | 198 | Other | 2013-04-18 | 2026-11-18 | 2023-03-24 |
 | [pytheas](https://github.com/Netflix/pytheas) | Web Resources and UI Framework | JavaScript | 187 | Apache License 2.0 | 2013-05-07 | 2026-11-18 | 2025-02-10 |
@@ -58,7 +58,7 @@ Statistics Date: 2026-12-12 01:17:27
 | [security_monkey](https://github.com/Netflix/security_monkey) | Security Monkey monitors AWS, GCP, OpenStack, and GitHub orgs for assets and their changes over time. | Python | 4362 | Apache License 2.0 | 2014-06-27 | 2026-12-08 | 2021-02-11 |
 | [spectator](https://github.com/Netflix/spectator) | Client library for collecting metrics. | Java | 769 | Apache License 2.0 | 2014-07-18 | 2026-11-24 | 2026-12-04 |
 | [inviso](https://github.com/Netflix/inviso) | None | JavaScript | 205 | Other | 2014-07-29 | 2026-11-18 | 2023-05-23 |
-| [atlas](https://github.com/Netflix/atlas) | In-memory dimensional time series database. | Scala | 3588 | Apache License 2.0 | 2014-08-05 | 2026-12-05 | 2026-12-12 |
+| [atlas](https://github.com/Netflix/atlas) | In-memory dimensional time series database. | Scala | 3588 | Apache License 2.0 | 2014-08-05 | 2026-12-05 | 2026-12-13 |
 | [awsobjectmapper](https://github.com/Netflix/awsobjectmapper) | Serializing / deserializing library for AWS objects | Groovy | 47 | Apache License 2.0 | 2014-08-14 | 2026-11-18 | 2026-07-23 |
 | [edda-client](https://github.com/Netflix/edda-client) | None | Java | 5 | - | 2014-08-15 | 2026-11-18 | 2023-04-10 |
 | [Workflowable](https://github.com/Netflix/Workflowable) | None | Ruby | 365 | Apache License 2.0 | 2014-08-18 | 2026-11-23 | 2016-05-11 |
@@ -68,7 +68,7 @@ Statistics Date: 2026-12-12 01:17:27
 | [iep](https://github.com/Netflix/iep) | Insight Engineering Platform Components | Java | 100 | - | 2014-12-05 | 2026-11-18 | 2026-12-03 |
 | [iep-shadow](https://github.com/Netflix/iep-shadow) | DEPRECATED: Shadowed versions of rx/platform libraries for Insight Engineering Platform use | None | 5 | Apache License 2.0 | 2014-12-09 | 2026-11-18 | 2023-03-24 |
 | [Surus](https://github.com/Netflix/Surus) | None | Java | 461 | Apache License 2.0 | 2015-01-12 | 2026-08-11 | 2023-03-24 |
-| [falcor](https://github.com/Netflix/falcor) | A JavaScript library for efficient data fetching | JavaScript | 10572 | Apache License 2.0 | 2015-02-13 | 2026-12-10 | 2025-08-28 |
+| [falcor](https://github.com/Netflix/falcor) | A JavaScript library for efficient data fetching | JavaScript | 10573 | Apache License 2.0 | 2015-02-13 | 2026-12-12 | 2025-08-28 |
 | [falcor-router](https://github.com/Netflix/falcor-router) | A Falcor JavaScript DataSource which creates a Virtual JSON Graph document on your app server. | JavaScript | 106 | Apache License 2.0 | 2015-02-13 | 2026-11-18 | 2023-03-24 |
 | [falcor-express](https://github.com/Netflix/falcor-express) | Express Middleware for Hosting Falcor Data Sources. | JavaScript | 62 | Apache License 2.0 | 2015-02-13 | 2026-11-18 | 2023-04-10 |
 | [falcor-http-datasource](https://github.com/Netflix/falcor-http-datasource) | A DataSource for Falcor that can be use to retrieve JSON Graph data from an HTTP server. | JavaScript | 56 | Apache License 2.0 | 2015-02-13 | 2026-11-18 | 2023-03-24 |
@@ -117,9 +117,9 @@ Statistics Date: 2026-12-12 01:17:27
 | [rend-http](https://github.com/Netflix/rend-http) | Rend server to proxy simple requests to an HTTP proxy | Go | 20 | Apache License 2.0 | 2016-07-21 | 2026-02-26 | 2017-06-09 |
 | [dyno-queues](https://github.com/Netflix/dyno-queues) | Dyno Queues is a recipe that provides task queues utilizing Dynomite. | Java | 272 | Apache License 2.0 | 2016-08-11 | 2026-10-09 | 2025-12-17 |
 | [ndbench](https://github.com/Netflix/ndbench) | Netflix Data Store Benchmark | HTML | 362 | Apache License 2.0 | 2016-09-01 | 2026-10-27 | 2023-11-16 |
-| [chaosmonkey](https://github.com/Netflix/chaosmonkey) | Chaos Monkey is a resiliency tool that helps applications tolerate random instance failures. | Go | 17313 | Apache License 2.0 | 2016-10-18 | 2026-12-12 | 2025-01-06 |
-| [hollow](https://github.com/Netflix/hollow) | Hollow is a java library and toolset for disseminating in-memory datasets from a single producer to many consumers for high performance read-only access. | Java | 1380 | Apache License 2.0 | 2016-12-02 | 2026-12-09 | 2026-12-03 |
-| [conductor](https://github.com/Netflix/conductor) | Conductor is a microservices orchestration engine. | Java | 12748 | Apache License 2.0 | 2016-12-07 | 2026-12-12 | 2023-12-22 |
+| [chaosmonkey](https://github.com/Netflix/chaosmonkey) | Chaos Monkey is a resiliency tool that helps applications tolerate random instance failures. | Go | 17315 | Apache License 2.0 | 2016-10-18 | 2026-12-12 | 2025-01-06 |
+| [hollow](https://github.com/Netflix/hollow) | Hollow is a java library and toolset for disseminating in-memory datasets from a single producer to many consumers for high performance read-only access. | Java | 1380 | Apache License 2.0 | 2016-12-02 | 2026-12-09 | 2026-12-12 |
+| [conductor](https://github.com/Netflix/conductor) | Conductor is a microservices orchestration engine. | Java | 12749 | Apache License 2.0 | 2016-12-07 | 2026-12-12 | 2023-12-22 |
 | [bettertls](https://github.com/Netflix/bettertls) | BetterTLS:  A Name Constraints test suite for HTTPS clients. | Go | 183 | Apache License 2.0 | 2017-01-03 | 2026-11-06 | 2026-01-17 |
 | [hollow-reference-implementation](https://github.com/Netflix/hollow-reference-implementation) | A reference implementation of Hollow -- designed to get you up and running in minutes. | Java | 45 | Apache License 2.0 | 2017-02-01 | 2026-10-23 | 2023-06-13 |
 | [hubcommander](https://github.com/Netflix/hubcommander) | A Slack bot for GitHub organization management -- and other things too | Python | 1317 | Apache License 2.0 | 2017-02-06 | 2026-12-06 | 2026-04-13 |
@@ -174,7 +174,7 @@ Statistics Date: 2026-12-12 01:17:27
 | [x-test](https://github.com/Netflix/x-test) | None | JavaScript | 16 | Apache License 2.0 | 2019-06-27 | 2026-08-06 | 2026-05-04 |
 | [p2plab](https://github.com/Netflix/p2plab) | performance benchmark infrastructure for IPLD DAGs | Go | 169 | Apache License 2.0 | 2019-07-27 | 2026-08-31 | 2021-12-04 |
 | [nflxprofile](https://github.com/Netflix/nflxprofile) | None | Python | 19 | Apache License 2.0 | 2019-08-28 | 2022-07-29 | 2023-04-10 |
-| [metaflow](https://github.com/Netflix/metaflow) | Build, Manage and Deploy AI/ML Systems | Python | 10389 | Apache License 2.0 | 2019-09-17 | 2026-12-12 | 2026-12-10 |
+| [metaflow](https://github.com/Netflix/metaflow) | Build, Manage and Deploy AI/ML Systems | Python | 10394 | Apache License 2.0 | 2019-09-17 | 2026-12-12 | 2026-12-10 |
 | [polynote](https://github.com/Netflix/polynote) | None | HTML | 38 | - | 2019-10-23 | 2025-10-31 | 2019-10-23 |
 | [consoleme](https://github.com/Netflix/consoleme) | A Central Control Plane for AWS Permissions and Access | Python | 3193 | Apache License 2.0 | 2019-11-13 | 2026-12-05 | 2026-03-03 |
 | [metaflow-service](https://github.com/Netflix/metaflow-service) | :rocket: Metadata tracking and UI service for Metaflow! | Python | 229 | Apache License 2.0 | 2019-11-29 | 2026-12-11 | 2026-11-20 |

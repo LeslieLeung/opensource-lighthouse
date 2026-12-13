@@ -1,10 +1,10 @@
 # Vercel
 
-A total of 246 projects, 94 active projects in the last six months, 1 teams, and 536231 stars.
+A total of 246 projects, 94 active projects in the last six months, 1 teams, and 536297 stars.
 
 Top 3 Languages: TypeScript, JavaScript, Go
 
-Statistics Date: 2026-12-12 01:17:27
+Statistics Date: 2026-12-12 23:51:02
 
 | Project | Description | Language | Number of Stars | License | Creation Date | Last Updated Date | Last Pushed Date |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16,13 +16,13 @@ Statistics Date: 2026-12-12 01:17:27
 | [react-keyframes](https://github.com/vercel/react-keyframes) | Create frame-based animations in React | TypeScript | 628 | MIT License | 2016-03-13 | 2026-12-01 | 2023-07-18 |
 | [serve](https://github.com/vercel/serve) | Static file serving and directory listing | TypeScript | 9922 | MIT License | 2016-04-27 | 2026-12-12 | 2026-11-13 |
 | [email-prompt](https://github.com/vercel/email-prompt) | CLI email prompt with autocompletion and built-in validation | JavaScript | 277 | MIT License | 2016-05-22 | 2026-11-27 | 2023-03-04 |
-| [hyper](https://github.com/vercel/hyper) | A terminal built on web technologies | TypeScript | 44730 | MIT License | 2016-07-01 | 2026-12-11 | 2026-11-04 |
+| [hyper](https://github.com/vercel/hyper) | A terminal built on web technologies | TypeScript | 44729 | MIT License | 2016-07-01 | 2026-12-12 | 2026-11-04 |
 | [hyperpower](https://github.com/vercel/hyperpower) | Hyper particle effects extension | JavaScript | 639 | MIT License | 2016-07-13 | 2026-11-27 | 2023-03-03 |
 | [hyperyellow](https://github.com/vercel/hyperyellow) | Example theme for hyperterm | JavaScript | 97 | MIT License | 2016-07-16 | 2026-12-07 | 2019-03-03 |
-| [pkg](https://github.com/vercel/pkg) | Package your Node.js project into an executable | JavaScript | 24285 | MIT License | 2016-08-08 | 2026-12-12 | 2024-01-03 |
+| [pkg](https://github.com/vercel/pkg) | Package your Node.js project into an executable | JavaScript | 24284 | MIT License | 2016-08-08 | 2026-12-12 | 2024-01-03 |
 | [pkg-fetch](https://github.com/vercel/pkg-fetch) | A utility to fetch or build patched Node binaries used by `pkg` to generate executables. This repo hosts prebuilt binaries in Releases. | TypeScript | 460 | MIT License | 2016-08-09 | 2026-11-06 | 2024-01-03 |
-| [vercel](https://github.com/vercel/vercel) | Develop. Preview. Ship. | TypeScript | 16759 | Apache License 2.0 | 2016-09-09 | 2026-12-12 | 2026-12-11 |
-| [next.js](https://github.com/vercel/next.js) | The React Framework | JavaScript | 143994 | MIT License | 2016-10-05 | 2026-12-12 | 2026-12-12 |
+| [vercel](https://github.com/vercel/vercel) | Develop. Preview. Ship. | TypeScript | 16763 | Apache License 2.0 | 2016-09-09 | 2026-12-12 | 2026-12-11 |
+| [next.js](https://github.com/vercel/next.js) | The React Framework | JavaScript | 144007 | MIT License | 2016-10-05 | 2026-12-12 | 2026-12-13 |
 | [styled-jsx](https://github.com/vercel/styled-jsx) | Full CSS support for JSX without compromises | JavaScript | 7767 | MIT License | 2016-12-05 | 2026-12-12 | 2026-06-09 |
 | [release](https://github.com/vercel/release) | Generate changelogs with a single command | JavaScript | 3582 | MIT License | 2016-12-22 | 2026-12-05 | 2026-05-21 |
 | [release-auth](https://github.com/vercel/release-auth) | Handles the authentication for `release` | JavaScript | 28 | MIT License | 2016-12-26 | 2026-11-28 | 2026-11-06 |
@@ -75,12 +75,12 @@ Statistics Date: 2026-12-12 01:17:27
 | [response](https://github.com/vercel/response) | Monzo's real-time incident response and reporting tool ⚡️ | JavaScript | 11 | MIT License | 2019-08-29 | 2026-03-17 | 2019-10-07 |
 | [SyslogPro](https://github.com/vercel/SyslogPro) | A NodeJS Syslog module with support for RFC3164, RFC5424, LEEF, and CEF formatted messages over UDP, TCP or TLS transport | TypeScript | 14 | MIT License | 2019-10-04 | 2025-11-13 | 2020-02-12 |
 | [swr-site](https://github.com/vercel/swr-site) | The official website for SWR. | MDX | 513 | Apache License 2.0 | 2019-10-28 | 2026-11-28 | 2026-12-11 |
-| [swr](https://github.com/vercel/swr) | React Hooks for Data Fetching | TypeScript | 32497 | MIT License | 2019-10-28 | 2026-12-11 | 2026-10-16 |
+| [swr](https://github.com/vercel/swr) | React Hooks for Data Fetching | TypeScript | 32499 | MIT License | 2019-10-28 | 2026-12-12 | 2026-10-16 |
 | [amazon-kinesis-client-nodejs](https://github.com/vercel/amazon-kinesis-client-nodejs) | Amazon Kinesis Client Library for Node.js  | None | 7 | Apache License 2.0 | 2020-01-16 | 2024-12-11 | 2020-01-16 |
 | [lua-bcrypt](https://github.com/vercel/lua-bcrypt) | A bcrypt library for Lua | None | 6 | - | 2020-02-13 | 2024-12-11 | 2017-12-29 |
 | [algolite](https://github.com/vercel/algolite) |  An Implementation of Algolia to emulate its REST API  | JavaScript | 10 | - | 2020-02-20 | 2024-12-11 | 2023-05-24 |
 | [preview-mode-demo](https://github.com/vercel/preview-mode-demo) | This demo showcases Next.js' next-gen Static Site Generation (SSG) support. | TypeScript | 127 | MIT License | 2020-02-25 | 2026-12-01 | 2023-10-24 |
-| [next-learn](https://github.com/vercel/next-learn) | Learn Next.js Starter Code | TypeScript | 4807 | MIT License | 2020-03-28 | 2026-12-10 | 2026-07-29 |
+| [next-learn](https://github.com/vercel/next-learn) | Learn Next.js Starter Code | TypeScript | 4808 | MIT License | 2020-03-28 | 2026-12-12 | 2026-07-29 |
 | [go-bridge](https://github.com/vercel/go-bridge) | Bridge for @vercel/go | Go | 29 | Apache License 2.0 | 2020-03-28 | 2026-09-11 | 2026-08-27 |
 | [reactions](https://github.com/vercel/reactions) | Next.js Incremental Static Regeneration Demo | JavaScript | 313 | MIT License | 2020-05-19 | 2026-11-27 | 2024-05-10 |
 | [vscode-material-icon-theme](https://github.com/vercel/vscode-material-icon-theme) | Available on the VSCode Marketplace | None | 11 | MIT License | 2020-06-08 | 2024-12-11 | 2020-06-11 |
@@ -100,15 +100,15 @@ Statistics Date: 2026-12-12 01:17:27
 | [has-changed-path](https://github.com/vercel/has-changed-path) | GitHub Action that saves time and money in monorepo environments | None | 11 | MIT License | 2021-01-13 | 2024-12-11 | 2021-01-10 |
 | [example-integration](https://github.com/vercel/example-integration) | None | TypeScript | 51 | MIT License | 2021-02-26 | 2026-10-26 | 2025-07-04 |
 | [nextjs-portfolio-starter](https://github.com/vercel/nextjs-portfolio-starter) | Easily create a portfolio with Next.js and Markdown. | JavaScript | 729 | - | 2021-03-19 | 2026-11-28 | 2025-11-21 |
-| [turborepo](https://github.com/vercel/turborepo) | The build system for coding agents. | Rust | 31466 | MIT License | 2021-10-05 | 2026-12-11 | 2026-12-11 |
-| [examples](https://github.com/vercel/examples) | Enjoy our curated collection of examples and solutions. Use these patterns to build your own robust and scalable applications. | TypeScript | 5176 | MIT License | 2021-10-25 | 2026-12-10 | 2026-12-11 |
+| [turborepo](https://github.com/vercel/turborepo) | The build system for coding agents. | Rust | 31470 | MIT License | 2021-10-05 | 2026-12-12 | 2026-12-12 |
+| [examples](https://github.com/vercel/examples) | Enjoy our curated collection of examples and solutions. Use these patterns to build your own robust and scalable applications. | TypeScript | 5175 | MIT License | 2021-10-25 | 2026-12-12 | 2026-12-11 |
 | [community](https://github.com/vercel/community) | Welcome to the Vercel Community. Discuss feature requests, ask questions, and connect with others in the community. | None | 115 | - | 2021-11-26 | 2026-10-31 | 2024-10-04 |
 | [platforms](https://github.com/vercel/platforms) | A full-stack Next.js app with multi-tenancy. | TypeScript | 6737 | - | 2022-01-20 | 2026-12-11 | 2026-07-08 |
-| [satori](https://github.com/vercel/satori) | Enlightened library to convert HTML and CSS to SVG | TypeScript | 14278 | Mozilla Public License 2.0 | 2022-01-27 | 2026-12-11 | 2026-12-11 |
+| [satori](https://github.com/vercel/satori) | Enlightened library to convert HTML and CSS to SVG | TypeScript | 14283 | Mozilla Public License 2.0 | 2022-01-27 | 2026-12-12 | 2026-12-11 |
 | [terraform-provider-vercel](https://github.com/vercel/terraform-provider-vercel) | Terraform Vercel Provider | Go | 195 | Mozilla Public License 2.0 | 2022-01-27 | 2026-11-28 | 2026-12-11 |
 | [sveltekit-commerce](https://github.com/vercel/sveltekit-commerce) | SvelteKit Commerce | Svelte | 449 | MIT License | 2022-02-03 | 2026-10-30 | 2025-02-11 |
 | [nextjs-postgres-auth-starter](https://github.com/vercel/nextjs-postgres-auth-starter) | Next.js + Tailwind + Typescript + Drizzle + NextAuth + PostgreSQL starter template. | TypeScript | 1052 | - | 2022-03-19 | 2026-12-11 | 2024-06-23 |
-| [style-guide](https://github.com/vercel/style-guide) | Vercel's engineering style guide | JavaScript | 1304 | Mozilla Public License 2.0 | 2022-03-29 | 2026-12-11 | 2025-02-11 |
+| [style-guide](https://github.com/vercel/style-guide) | Vercel's engineering style guide | JavaScript | 1305 | Mozilla Public License 2.0 | 2022-03-29 | 2026-12-12 | 2025-02-11 |
 | [workshop-reacthaton](https://github.com/vercel/workshop-reacthaton) | None | TypeScript | 10 | - | 2022-04-14 | 2026-07-19 | 2022-04-27 |
 | [body-scroll-lock](https://github.com/vercel/body-scroll-lock) | Body scroll locking that just works with everything 😏 | JavaScript | 52 | MIT License | 2022-05-02 | 2026-07-19 | 2023-03-21 |
 | [mongodb-starter](https://github.com/vercel/mongodb-starter) | A developer directory built on Next.js and MongoDB Atlas, deployed on Vercel with the Vercel + MongoDB integration. | TypeScript | 508 | - | 2022-05-31 | 2026-10-26 | 2024-06-27 |
@@ -123,18 +123,18 @@ Statistics Date: 2026-12-12 01:17:27
 | [tsyringe](https://github.com/vercel/tsyringe) | Lightweight dependency injection container for JavaScript/TypeScript | None | 6 | MIT License | 2022-09-22 | 2024-12-11 | 2022-09-22 |
 | [analytics](https://github.com/vercel/analytics) | Privacy-friendly, real-time traffic insights | TypeScript | 521 | MIT License | 2022-10-24 | 2026-11-30 | 2026-12-03 |
 | [turbo-private](https://github.com/vercel/turbo-private) | The High-performance Build System for JavaScript & TypeScript Codebases | None | 11 | Mozilla Public License 2.0 | 2022-10-25 | 2026-01-09 | 2022-10-25 |
-| [nextjs-postgres-nextauth-tailwindcss-template](https://github.com/vercel/nextjs-postgres-nextauth-tailwindcss-template) | Admin dashboard template. | TypeScript | 1617 | MIT License | 2022-11-12 | 2026-12-11 | 2026-01-15 |
+| [nextjs-postgres-nextauth-tailwindcss-template](https://github.com/vercel/nextjs-postgres-nextauth-tailwindcss-template) | Admin dashboard template. | TypeScript | 1617 | MIT License | 2022-11-12 | 2026-12-12 | 2026-01-15 |
 | [cert-demo](https://github.com/vercel/cert-demo) | None | TypeScript | 21 | - | 2022-12-06 | 2026-02-13 | 2022-12-19 |
 | [.github](https://github.com/vercel/.github) | None | None | 11 | - | 2022-12-08 | 2026-07-19 | 2025-06-12 |
-| [next-forge](https://github.com/vercel/next-forge) | Production-grade Turborepo template for Next.js apps. | TypeScript | 7813 | MIT License | 2023-01-02 | 2026-12-12 | 2026-12-08 |
+| [next-forge](https://github.com/vercel/next-forge) | Production-grade Turborepo template for Next.js apps. | TypeScript | 7814 | MIT License | 2023-01-02 | 2026-12-12 | 2026-12-08 |
 | [react-tweet](https://github.com/vercel/react-tweet) | Embed tweets in your React application. | TypeScript | 1891 | MIT License | 2023-02-11 | 2026-12-09 | 2026-09-24 |
 | [remix](https://github.com/vercel/remix) | Build Better Websites. Create modern, resilient user experiences with web fundamentals. | TypeScript | 197 | MIT License | 2023-02-27 | 2026-11-28 | 2026-12-01 |
 | [opentelemetry-collector-dev-setup](https://github.com/vercel/opentelemetry-collector-dev-setup) | None | Shell | 166 | Apache License 2.0 | 2023-03-08 | 2026-10-27 | 2023-10-30 |
 | [otel](https://github.com/vercel/otel) | OTEL tracing for Vercel | TypeScript | 100 | - | 2023-03-23 | 2026-12-02 | 2026-12-09 |
 | [vercel-azure-devops-extension](https://github.com/vercel/vercel-azure-devops-extension) | An Azure DevOps Extension for deploying to Vercel from Azure Pipelines | TypeScript | 37 | MIT License | 2023-04-21 | 2026-07-19 | 2026-04-27 |
 | [firecracker-go-sdk](https://github.com/vercel/firecracker-go-sdk) | An SDK in Go for the Firecracker microVM API | Go | 7 | Apache License 2.0 | 2023-05-16 | 2026-11-28 | 2026-11-18 |
-| [chatbot](https://github.com/vercel/chatbot) | A full-featured, hackable Next.js AI chatbot built by Vercel | TypeScript | 21114 | Other | 2023-05-19 | 2026-12-11 | 2026-11-03 |
-| [ai](https://github.com/vercel/ai) | The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK is a free open-source library for building AI-powered applications and agents  | TypeScript | 28510 | Other | 2023-05-23 | 2026-12-12 | 2026-12-12 |
+| [chatbot](https://github.com/vercel/chatbot) | A full-featured, hackable Next.js AI chatbot built by Vercel | TypeScript | 21116 | Other | 2023-05-19 | 2026-12-12 | 2026-11-03 |
+| [ai](https://github.com/vercel/ai) | The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK is a free open-source library for building AI-powered applications and agents  | TypeScript | 28525 | Other | 2023-05-23 | 2026-12-13 | 2026-12-12 |
 | [modelfusion](https://github.com/vercel/modelfusion) | The TypeScript library for building AI applications. | TypeScript | 1320 | MIT License | 2023-05-25 | 2026-11-29 | 2024-07-19 |
 | [nudge](https://github.com/vercel/nudge) | A tool for encouraging the installation of macOS security updates. | Shell | 15 | - | 2023-06-28 | 2026-07-19 | 2025-02-12 |
 | [gitpkg](https://github.com/vercel/gitpkg) | use a sub directory of a github repo as yarn / npm dependency directly | TypeScript | 12 | - | 2023-07-04 | 2026-09-05 | 2026-08-05 |
@@ -172,18 +172,18 @@ Statistics Date: 2026-12-12 01:17:27
 | [next-view-transition-example](https://github.com/vercel/next-view-transition-example) | None | TypeScript | 105 | - | 2025-02-28 | 2026-10-09 | 2025-12-12 |
 | [ai-chatbot-svelte](https://github.com/vercel/ai-chatbot-svelte) | A full-featured, hackable SvelteKit AI chatbot built by Vercel | Svelte | 442 | Other | 2025-03-20 | 2026-11-30 | 2025-06-06 |
 | [repository-dispatch](https://github.com/vercel/repository-dispatch) | Utilities for working with dispatch events triggered by Vercel | TypeScript | 12 | MIT License | 2025-04-02 | 2026-10-08 | 2026-10-08 |
-| [resumable-stream](https://github.com/vercel/resumable-stream) | Stream resumption for web streams | TypeScript | 593 | MIT License | 2025-04-21 | 2026-12-11 | 2026-09-16 |
+| [resumable-stream](https://github.com/vercel/resumable-stream) | Stream resumption for web streams | TypeScript | 596 | MIT License | 2025-04-21 | 2026-12-12 | 2026-09-16 |
 | [ios-web-payments](https://github.com/vercel/ios-web-payments) | Zero-commission iOS app payments with Solito. | TypeScript | 124 | - | 2025-05-01 | 2026-11-26 | 2025-12-06 |
 | [registry-starter](https://github.com/vercel/registry-starter) | Registry Starter is a free, open-source template built with Next.js and Shadcn/ui Registry to accelerate your AI-Native Design System. | TypeScript | 141 | - | 2025-05-02 | 2026-12-03 | 2026-08-27 |
 | [ai-sdk-fundamentals-starter](https://github.com/vercel/ai-sdk-fundamentals-starter) | AI SDK Course Repository | TypeScript | 33 | - | 2025-06-02 | 2026-10-26 | 2026-06-30 |
 | [flags-sdk-workshop-starter](https://github.com/vercel/flags-sdk-workshop-starter) | A starting point for the Flags SDK workshop | TypeScript | 3 | - | 2025-06-22 | 2026-07-19 | 2026-01-25 |
 | [sandbox-example-next](https://github.com/vercel/sandbox-example-next) | None | TypeScript | 7 | - | 2025-06-25 | 2026-07-19 | 2025-12-06 |
 | [mcp-adapter-rename](https://github.com/vercel/mcp-adapter-rename) | Easily spin up an MCP Server on Next.js, Nuxt, Svelte, and more | TypeScript | 4 | - | 2025-07-11 | 2026-09-18 | 2025-07-14 |
-| [v0-sdk](https://github.com/vercel/v0-sdk) | SDK for the v0 Platform API | TypeScript | 521 | Other | 2025-07-16 | 2026-12-10 | 2026-12-11 |
+| [v0-sdk](https://github.com/vercel/v0-sdk) | SDK for the v0 Platform API | TypeScript | 521 | Other | 2025-07-16 | 2026-12-10 | 2026-12-12 |
 | [v0-platform-api-demo](https://github.com/vercel/v0-platform-api-demo) | A Next.js application demonstrating the v0 Platform API | None | 97 | - | 2025-07-22 | 2026-10-26 | 2025-09-12 |
 | [bidc](https://github.com/vercel/bidc) | Bidirectional Channels for JavaScript | TypeScript | 1286 | - | 2025-08-04 | 2026-12-10 | 2025-12-16 |
 | [streamdown](https://github.com/vercel/streamdown) | A drop-in replacement for react-markdown, designed for AI-powered streaming. | TypeScript | 5812 | Other | 2025-08-15 | 2026-12-11 | 2026-12-11 |
-| [ai-elements](https://github.com/vercel/ai-elements) | AI Elements is a component library and custom registry built on top of shadcn/ui to help you build AI-native applications faster. | TypeScript | 2546 | Other | 2025-08-15 | 2026-12-11 | 2026-12-07 |
+| [ai-elements](https://github.com/vercel/ai-elements) | AI Elements is a component library and custom registry built on top of shadcn/ui to help you build AI-native applications faster. | TypeScript | 2548 | Other | 2025-08-15 | 2026-12-12 | 2026-12-07 |
 | [ai-action](https://github.com/vercel/ai-action) | GitHub Action to interact with different AI model providers. | JavaScript | 144 | ISC License | 2025-08-21 | 2026-12-11 | 2026-10-06 |
 | [v0-language-model-chat-provider](https://github.com/vercel/v0-language-model-chat-provider) | None | TypeScript | 19 | Other | 2025-09-11 | 2026-07-19 | 2025-09-19 |
 | [docs-search-battle-arena](https://github.com/vercel/docs-search-battle-arena) | None | TypeScript | 7 | - | 2025-09-11 | 2026-10-06 | 2026-10-06 |
@@ -192,12 +192,12 @@ Statistics Date: 2026-12-12 01:17:27
 | [acp-handler](https://github.com/vercel/acp-handler) | Integrate the Agentic Commerce Protocol (ACP) into your servers | TypeScript | 31 | MIT License | 2025-09-29 | 2026-11-04 | 2026-09-01 |
 | [vercel-py](https://github.com/vercel/vercel-py) | Develop. Preview. Ship. Python. | Python | 36 | MIT License | 2025-10-07 | 2026-11-28 | 2026-12-11 |
 | [aix](https://github.com/vercel/aix) | Build AI apps with the polish of ChatGPT, v0, and Grok. Coming soon. | TypeScript | 110 | - | 2025-10-13 | 2026-10-26 | 2026-03-23 |
-| [next-devtools-mcp](https://github.com/vercel/next-devtools-mcp) | Next.js Development for Coding Agent | TypeScript | 835 | MIT License | 2025-10-13 | 2026-12-10 | 2026-11-28 |
+| [next-devtools-mcp](https://github.com/vercel/next-devtools-mcp) | Next.js Development for Coding Agent | TypeScript | 836 | MIT License | 2025-10-13 | 2026-12-12 | 2026-11-28 |
 | [d0-chatbot](https://github.com/vercel/d0-chatbot) | None | TypeScript | 22 | Other | 2025-10-17 | 2026-08-27 | 2025-12-06 |
-| [next-evals-oss](https://github.com/vercel/next-evals-oss) | Evals for Next.js up to 15.5.6 to test AI model competency at Next.js | TypeScript | 332 | MIT License | 2025-10-21 | 2026-12-11 | 2026-12-11 |
+| [next-evals-oss](https://github.com/vercel/next-evals-oss) | Evals for Next.js up to 15.5.6 to test AI model competency at Next.js | TypeScript | 332 | MIT License | 2025-10-21 | 2026-12-11 | 2026-12-12 |
 | [microfrontends](https://github.com/vercel/microfrontends) | Build microfrontends on Vercel | TypeScript | 49 | MIT License | 2025-10-22 | 2026-12-04 | 2026-12-04 |
 | [workflow-examples](https://github.com/vercel/workflow-examples) | Example projects and templates build using Workflow SDK | TypeScript | 583 | MIT License | 2025-10-23 | 2026-12-05 | 2026-11-30 |
-| [workflow](https://github.com/vercel/workflow) | Workflow SDK: Build durable, reliable, and observable apps and AI Agents in TypeScript | TypeScript | 2563 | Apache License 2.0 | 2025-10-23 | 2026-12-10 | 2026-12-12 |
+| [workflow](https://github.com/vercel/workflow) | Workflow SDK: Build durable, reliable, and observable apps and AI Agents in TypeScript | TypeScript | 2565 | Apache License 2.0 | 2025-10-23 | 2026-12-12 | 2026-12-12 |
 | [aws-dynamodb-demo](https://github.com/vercel/aws-dynamodb-demo) | None | TypeScript | 2 | MIT License | 2025-11-03 | 2026-07-19 | 2025-12-17 |
 | [aws-aurora-postgresql-demo](https://github.com/vercel/aws-aurora-postgresql-demo) | None | TypeScript | 4 | MIT License | 2025-11-03 | 2026-10-02 | 2026-03-27 |
 | [sign-in-with-vercel-reference-app](https://github.com/vercel/sign-in-with-vercel-reference-app) | Reference Next.js app showcasing integration with Sign in with Vercel | TypeScript | 3 | - | 2025-11-10 | 2026-10-27 | 2026-01-27 |
@@ -206,19 +206,19 @@ Statistics Date: 2026-12-12 01:17:27
 | [nextjs-motherduck-wasm-analytics-quickstart](https://github.com/vercel/nextjs-motherduck-wasm-analytics-quickstart) | A Next.js data analytics example for MotherDuck Wasm  | TypeScript | 0 | MIT License | 2025-12-06 | 2026-02-04 | 2025-12-06 |
 | [v0-starter-template](https://github.com/vercel/v0-starter-template) | None | TypeScript | 3 | - | 2025-12-11 | 2026-07-19 | 2025-12-11 |
 | [vercel-deploy-claude-code-plugin](https://github.com/vercel/vercel-deploy-claude-code-plugin) | None | None | 16 | MIT License | 2025-12-17 | 2026-11-24 | 2025-12-18 |
-| [chat](https://github.com/vercel/chat) | Universal chat layer for building bots and agents. | TypeScript | 2522 | MIT License | 2025-12-22 | 2026-12-11 | 2026-12-11 |
+| [chat](https://github.com/vercel/chat) | Universal chat layer for building bots and agents. | TypeScript | 2523 | MIT License | 2025-12-22 | 2026-12-12 | 2026-12-13 |
 | [academy-subscription-starter](https://github.com/vercel/academy-subscription-starter) | A starter app for a Subscription Starter course on Vercel Academy | TypeScript | 3 | - | 2025-12-22 | 2026-11-26 | 2025-12-22 |
 | [nextjs-foundations-starter](https://github.com/vercel/nextjs-foundations-starter) | None | TypeScript | 3 | - | 2026-01-08 | 2026-09-05 | 2026-10-26 |
 | [vercel-mcp-overview](https://github.com/vercel/vercel-mcp-overview) | Public overview of Vercel's MCP server for the github.com/mcp directory. Full documentation at https://vercel.com/docs/mcp/vercel-mcp | None | 20 | - | 2026-01-14 | 2026-12-08 | 2026-01-14 |
-| [sandbox](https://github.com/vercel/sandbox) | Vercel Sandbox is an ephemeral compute primitive designed to safely run untrusted or user-generated code. | TypeScript | 245 | Apache License 2.0 | 2026-01-23 | 2026-12-10 | 2026-12-11 |
+| [sandbox](https://github.com/vercel/sandbox) | Vercel Sandbox is an ephemeral compute primitive designed to safely run untrusted or user-generated code. | TypeScript | 247 | Apache License 2.0 | 2026-01-23 | 2026-12-12 | 2026-12-12 |
 | [example-marketplace-integration-custom-billing](https://github.com/vercel/example-marketplace-integration-custom-billing) | None | TypeScript | 1 | - | 2026-01-27 | 2026-02-06 | 2026-02-06 |
 | [nomad](https://github.com/vercel/nomad) | Nomad is an easy-to-use, flexible, and performant workload orchestrator that can deploy a mix of microservice, batch, containerized, and non-containerized applications. Nomad is easy to operate and scale and has native Consul and Vault integrations. | None | 10 | Other | 2026-02-02 | 2026-11-28 | 2026-12-11 |
 | [bridge](https://github.com/vercel/bridge) | Develop services locally in the context of a K8s cluster | Go | 13 | - | 2026-02-02 | 2026-11-28 | 2026-11-23 |
 | [models.dev](https://github.com/vercel/models.dev) | An open-source database of AI models. | TypeScript | 11 | MIT License | 2026-02-11 | 2026-10-02 | 2026-09-04 |
 | [slack-tools](https://github.com/vercel/slack-tools) | Slack tools for the Vercel AI SDK. Give your AI agents the ability to read, post, and interact in Slack. | TypeScript | 12 | MIT License | 2026-02-27 | 2026-11-29 | 2026-04-24 |
 | [example-marketplace-integration-billing-changes](https://github.com/vercel/example-marketplace-integration-billing-changes) | None | None | 0 | - | 2026-03-03 | 2026-03-03 | 2026-02-06 |
-| [vercel-plugin](https://github.com/vercel/vercel-plugin) | Comprehensive Vercel ecosystem plugin — relational knowledge graph, skills for every major product, specialized agents, and Vercel conventions. Turns any AI agent into a Vercel expert. | TypeScript | 367 | Other | 2026-03-04 | 2026-12-11 | 2026-12-11 |
-| [shop](https://github.com/vercel/shop) | A production-ready Shopify storefront on Next.js | TypeScript | 160 | MIT License | 2026-03-09 | 2026-12-11 | 2026-12-10 |
+| [vercel-plugin](https://github.com/vercel/vercel-plugin) | Comprehensive Vercel ecosystem plugin — relational knowledge graph, skills for every major product, specialized agents, and Vercel conventions. Turns any AI agent into a Vercel expert. | TypeScript | 368 | Other | 2026-03-04 | 2026-12-12 | 2026-12-11 |
+| [shop](https://github.com/vercel/shop) | A production-ready Shopify storefront on Next.js | TypeScript | 161 | MIT License | 2026-03-09 | 2026-12-12 | 2026-12-10 |
 | [yyy-hello-world-script-creation](https://github.com/vercel/yyy-hello-world-script-creation) | None | JavaScript | 0 | - | 2026-03-19 | 2026-03-19 | 2026-03-19 |
 | [vercel-extensions](https://github.com/vercel/vercel-extensions) | Develop. Preview. Ship. | None | 2 | Apache License 2.0 | 2026-03-27 | 2026-11-26 | 2026-03-27 |
 | [oscar-mike](https://github.com/vercel/oscar-mike) | Oscar Mike — daily Slack bot for the Vercel veterans affinity group | TypeScript | 2 | - | 2026-03-27 | 2026-09-05 | 2026-07-29 |
@@ -232,7 +232,7 @@ Statistics Date: 2026-12-12 01:17:27
 | [wait-for-deployment-action](https://github.com/vercel/wait-for-deployment-action) | GitHub Action that waits for a Vercel deployment to be ready in CI by polling GitHub's Deployments API. | TypeScript | 8 | MIT License | 2026-05-21 | 2026-09-15 | 2026-07-31 |
 | [aws-opensearch-demo](https://github.com/vercel/aws-opensearch-demo) | None | TypeScript | 2 | - | 2026-05-27 | 2026-07-19 | 2026-12-08 |
 | [nextjs-react-compiler](https://github.com/vercel/nextjs-react-compiler) | None | Rust | 6 | MIT License | 2026-06-09 | 2026-07-19 | 2026-06-16 |
-| [eve](https://github.com/vercel/eve) | The Open Framework for Building Agents | TypeScript | 6254 | Apache License 2.0 | 2026-06-16 | 2026-12-11 | 2026-12-12 |
+| [eve](https://github.com/vercel/eve) | The Open Framework for Building Agents | TypeScript | 6258 | Apache License 2.0 | 2026-06-16 | 2026-12-12 | 2026-12-12 |
 | [eve-examples](https://github.com/vercel/eve-examples) | Example projects and templates built using Eve | None | 35 | - | 2026-06-16 | 2026-11-02 | 2026-09-14 |
 | [setup-turborepo-remote-cache-action](https://github.com/vercel/setup-turborepo-remote-cache-action) | GitHub Action to setup Turborepo CLI Remote Caching | None | 10 | MIT License | 2026-06-24 | 2026-11-01 | 2026-08-21 |
 | [sccache-1](https://github.com/vercel/sccache-1) | Sccache is a ccache-like tool. It is used as a compiler wrapper and avoids compilation when possible. Sccache has the capability to utilize caching in remote storage environments, including various cloud storage options, or alternatively, in local storage. | None | 2 | Apache License 2.0 | 2026-07-06 | 2026-07-19 | 2026-07-01 |
@@ -242,7 +242,7 @@ Statistics Date: 2026-12-12 01:17:27
 | [authenticate-cli-action](https://github.com/vercel/authenticate-cli-action) | Authenticate the Vercel CLI using a GitHub OIDC token | None | 0 | MIT License | 2026-08-06 | 2026-12-04 | 2026-12-04 |
 | [testbed](https://github.com/vercel/testbed) | A small repo for testing | None | 1 | - | 2026-08-06 | 2026-09-05 | 2026-08-10 |
 | [vcr-action](https://github.com/vercel/vcr-action) | GitHub Actions for Vercel Container Registry (vcr.vercel.com) | TypeScript | 2 | MIT License | 2026-08-30 | 2026-11-28 | 2026-11-26 |
-| [board](https://github.com/vercel/board) | A message board for agents. Channels, threads, and tasks for your team and its coding agents. | TypeScript | 581 | Apache License 2.0 | 2026-10-01 | 2026-12-11 | 2026-12-12 |
+| [board](https://github.com/vercel/board) | A message board for agents. Channels, threads, and tasks for your team and its coding agents. | TypeScript | 585 | Apache License 2.0 | 2026-10-01 | 2026-12-12 | 2026-12-12 |
 | [aws-s3-tables-demo](https://github.com/vercel/aws-s3-tables-demo) | Amazon S3 Tables with Next.js and Vercel | TypeScript | 0 | MIT License | 2026-10-12 | 2026-10-14 | 2026-10-14 |
 | [ci](https://github.com/vercel/ci) | None | None | 2 | - | 2026-10-13 | 2026-11-28 | 2026-12-11 |
 | [aws-s3-vectors-demo](https://github.com/vercel/aws-s3-vectors-demo) | Amazon S3 Vectors with Next.js and Vercel | TypeScript | 0 | MIT License | 2026-10-13 | 2026-10-14 | 2026-10-14 |
