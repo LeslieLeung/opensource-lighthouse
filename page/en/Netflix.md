@@ -1,10 +1,10 @@
 # Netflix
 
-A total of 239 projects, 50 active projects in the last six months, 1 teams, and 242436 stars.
+A total of 239 projects, 50 active projects in the last six months, 1 teams, and 242442 stars.
 
 Top 3 Languages: Java, JavaScript, Python
 
-Statistics Date: 2026-12-16 03:33:52
+Statistics Date: 2026-12-16 18:44:55
 
 | Project | Description | Language | Number of Stars | License | Creation Date | Last Updated Date | Last Pushed Date |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14,11 +14,11 @@ Statistics Date: 2026-12-16 03:33:52
 | [CassJMeter](https://github.com/Netflix/CassJMeter) | JMeter plugin to run cassandra tests. | Java | 168 | Apache License 2.0 | 2011-10-20 | 2026-03-25 | 2023-04-10 |
 | [servo](https://github.com/Netflix/servo) | Netflix Application Monitoring Library | Java | 1435 | Apache License 2.0 | 2011-12-16 | 2026-12-05 | 2025-12-17 |
 | [aws-autoscaling](https://github.com/Netflix/aws-autoscaling) | Tools and Documentation about using Auto Scaling | Shell | 418 | - | 2012-01-11 | 2026-11-18 | 2015-12-12 |
-| [netflix.github.com](https://github.com/Netflix/netflix.github.com) | None | HTML | 1849 | - | 2012-01-31 | 2026-12-14 | 2024-08-14 |
+| [netflix.github.com](https://github.com/Netflix/netflix.github.com) | None | HTML | 1850 | - | 2012-01-31 | 2026-12-16 | 2024-08-14 |
 | [gradle-template](https://github.com/Netflix/gradle-template) | None | Java | 249 | Apache License 2.0 | 2012-03-12 | 2026-10-17 | 2023-04-10 |
 | [archaius](https://github.com/Netflix/archaius) | Library for configuration management API | Java | 2498 | Apache License 2.0 | 2012-05-11 | 2026-12-09 | 2026-11-19 |
 | [asgard](https://github.com/Netflix/asgard) | [Asgard is deprecated at Netflix. We use Spinnaker ( www.spinnaker.io ).] Web interface for application deployments and cloud management in Amazon Web Services (AWS). Binary download: http://github.com/Netflix/asgard/releases | Groovy | 2220 | Apache License 2.0 | 2012-05-21 | 2026-12-09 | 2023-04-10 |
-| [SimianArmy](https://github.com/Netflix/SimianArmy) | Tools for keeping your cloud operating in top form. Chaos Monkey is a resiliency tool that helps applications tolerate random instance failures. | Java | 7969 | Apache License 2.0 | 2012-07-06 | 2026-12-15 | 2018-12-18 |
+| [SimianArmy](https://github.com/Netflix/SimianArmy) | Tools for keeping your cloud operating in top form. Chaos Monkey is a resiliency tool that helps applications tolerate random instance failures. | Java | 7968 | Apache License 2.0 | 2012-07-06 | 2026-12-16 | 2018-12-18 |
 | [governator](https://github.com/Netflix/governator) | Governator is a library of extensions and utilities that enhance Google Guice to provide: classpath scanning and automatic binding, lifecycle management, configuration to field mapping, field validation and parallelized object warmup. | Java | 827 | Apache License 2.0 | 2012-07-07 | 2026-12-14 | 2026-11-03 |
 | [netflix-commons](https://github.com/Netflix/netflix-commons) | Common utilities for Netflix OSS projects | Java | 169 | Apache License 2.0 | 2012-07-12 | 2026-12-08 | 2025-12-17 |
 | [eureka](https://github.com/Netflix/eureka) | AWS Service registry for resilient mid-tier load balancing and failover. | Java | 12762 | Apache License 2.0 | 2012-07-26 | 2026-12-15 | 2026-08-24 |
@@ -28,14 +28,14 @@ Statistics Date: 2026-12-16 03:33:52
 | [Hystrix](https://github.com/Netflix/Hystrix) | Hystrix is a latency and fault tolerance library designed to isolate points of access to remote systems, services and 3rd party libraries, stop cascading failure and enable resilience in complex distributed systems where failure is inevitable. | Java | 24476 | - | 2012-11-19 | 2026-12-15 | 2025-12-17 |
 | [Turbine](https://github.com/Netflix/Turbine) | SSE Stream Aggregator | Java | 832 | Apache License 2.0 | 2012-12-06 | 2026-11-28 | 2023-04-10 |
 | [ribbon](https://github.com/Netflix/ribbon) | Ribbon is a Inter Process Communication (remote procedure calls) library with built in software load balancers. The primary usage model involves REST calls with various serialization scheme support. | Java | 4610 | Apache License 2.0 | 2013-01-15 | 2026-12-13 | 2025-12-17 |
-| [denominator](https://github.com/Netflix/denominator) | Portably control DNS clouds using java or bash | Java | 579 | Apache License 2.0 | 2013-01-24 | 2026-11-19 | 2023-04-10 |
+| [denominator](https://github.com/Netflix/denominator) | Portably control DNS clouds using java or bash | Java | 578 | Apache License 2.0 | 2013-01-24 | 2026-12-16 | 2023-04-10 |
 | [karyon](https://github.com/Netflix/karyon) | The nucleus or the base container for Applications and Services built using the NetflixOSS ecosystem | Java | 495 | Apache License 2.0 | 2013-02-06 | 2026-11-21 | 2024-03-04 |
 | [EVCache](https://github.com/Netflix/EVCache) | A distributed in-memory data store for the cloud | Java | 2227 | Apache License 2.0 | 2013-02-08 | 2026-12-16 | 2026-12-15 |
 | [aminator](https://github.com/Netflix/aminator) | A tool for creating EBS AMIs. This tool currently works for CentOS/RedHat Linux images and is intended to run on an EC2 instance. | Python | 956 | Apache License 2.0 | 2013-02-11 | 2026-11-18 | 2023-04-10 |
 | [recipes-rss](https://github.com/Netflix/recipes-rss) | RSS Reader Recipes that uses several of the Netflix OSS components | Java | 341 | Apache License 2.0 | 2013-02-16 | 2026-05-10 | 2023-04-10 |
 | [Cloud-Prize](https://github.com/Netflix/Cloud-Prize) | Description and terms for the Netflix Cloud Prize, which runs from March-September 2013. Read the rules, fork to your GitHub account to create a Submission, then send us your email address. | None | 164 | - | 2013-02-25 | 2026-11-18 | 2015-12-12 |
 | [netflix-graph](https://github.com/Netflix/netflix-graph) | Compact in-memory representation of directed graph data | Java | 562 | Apache License 2.0 | 2013-03-07 | 2026-11-15 | 2023-04-10 |
-| [zuul](https://github.com/Netflix/zuul) | Zuul is a gateway service that provides dynamic routing, monitoring, resiliency, security, and more. | Java | 14112 | Apache License 2.0 | 2013-03-13 | 2026-12-15 | 2026-12-15 |
+| [zuul](https://github.com/Netflix/zuul) | Zuul is a gateway service that provides dynamic routing, monitoring, resiliency, security, and more. | Java | 14113 | Apache License 2.0 | 2013-03-13 | 2026-12-16 | 2026-12-15 |
 | [suro](https://github.com/Netflix/suro) | Netflix's distributed Data Pipeline | Java | 798 | Apache License 2.0 | 2013-03-20 | 2026-11-19 | 2023-04-10 |
 | [brutal](https://github.com/Netflix/brutal) | A multi-network asynchronous chat bot framework using twisted | Python | 198 | Other | 2013-04-18 | 2026-11-18 | 2023-03-24 |
 | [pytheas](https://github.com/Netflix/pytheas) | Web Resources and UI Framework | JavaScript | 187 | Apache License 2.0 | 2013-05-07 | 2026-11-18 | 2025-02-10 |
@@ -135,7 +135,7 @@ Statistics Date: 2026-12-16 03:33:52
 | [titus-control-plane](https://github.com/Netflix/titus-control-plane) | Titus is the Netflix Container Management Platform that manages containers and provides integrations to the infrastructure ecosystem. | Java | 319 | Apache License 2.0 | 2017-10-17 | 2026-12-15 | 2022-05-13 |
 | [metrics-client-go](https://github.com/Netflix/metrics-client-go) | None | Go | 3 | - | 2017-10-19 | 2023-07-25 | 2017-10-19 |
 | [titus-executor](https://github.com/Netflix/titus-executor) | Titus Executor is the container runtime/executor implementation for Titus | Go | 230 | Apache License 2.0 | 2017-10-26 | 2026-12-15 | 2023-01-10 |
-| [concurrency-limits](https://github.com/Netflix/concurrency-limits) | None | Java | 3632 | Apache License 2.0 | 2017-12-11 | 2026-12-11 | 2026-10-21 |
+| [concurrency-limits](https://github.com/Netflix/concurrency-limits) | None | Java | 3631 | Apache License 2.0 | 2017-12-11 | 2026-12-16 | 2026-10-21 |
 | [iceberg](https://github.com/Netflix/iceberg) | Iceberg is a table format for large, slow-moving tabular data | Java | 493 | Apache License 2.0 | 2017-12-13 | 2026-12-08 | 2023-04-10 |
 | [sureal](https://github.com/Netflix/sureal) | Subjective quality scores recovery from noisy measurements. | Python | 137 | Apache License 2.0 | 2018-01-18 | 2026-12-01 | 2026-12-07 |
 | [fast_jsonapi](https://github.com/Netflix/fast_jsonapi) | No Longer Maintained - A lightning fast JSON:API serializer for Ruby Objects. | Ruby | 5016 | Apache License 2.0 | 2018-02-01 | 2026-12-13 | 2023-03-06 |
@@ -174,7 +174,7 @@ Statistics Date: 2026-12-16 03:33:52
 | [x-test](https://github.com/Netflix/x-test) | None | JavaScript | 16 | Apache License 2.0 | 2019-06-27 | 2026-08-06 | 2026-05-04 |
 | [p2plab](https://github.com/Netflix/p2plab) | performance benchmark infrastructure for IPLD DAGs | Go | 169 | Apache License 2.0 | 2019-07-27 | 2026-08-31 | 2021-12-04 |
 | [nflxprofile](https://github.com/Netflix/nflxprofile) | None | Python | 19 | Apache License 2.0 | 2019-08-28 | 2022-07-29 | 2023-04-10 |
-| [metaflow](https://github.com/Netflix/metaflow) | Build, Manage and Deploy AI/ML Systems | Python | 10409 | Apache License 2.0 | 2019-09-17 | 2026-12-16 | 2026-12-14 |
+| [metaflow](https://github.com/Netflix/metaflow) | Build, Manage and Deploy AI/ML Systems | Python | 10410 | Apache License 2.0 | 2019-09-17 | 2026-12-16 | 2026-12-14 |
 | [polynote](https://github.com/Netflix/polynote) | None | HTML | 38 | - | 2019-10-23 | 2025-10-31 | 2019-10-23 |
 | [consoleme](https://github.com/Netflix/consoleme) | A Central Control Plane for AWS Permissions and Access | Python | 3193 | Apache License 2.0 | 2019-11-13 | 2026-12-05 | 2026-03-03 |
 | [metaflow-service](https://github.com/Netflix/metaflow-service) | :rocket: Metadata tracking and UI service for Metaflow! | Python | 231 | Apache License 2.0 | 2019-11-29 | 2026-12-14 | 2026-11-20 |
@@ -190,7 +190,7 @@ Statistics Date: 2026-12-16 03:33:52
 | [user2020-metaflow-tutorial](https://github.com/Netflix/user2020-metaflow-tutorial) | Tutorial contents for useR! 2020 Metaflow workshop | R | 27 | Apache License 2.0 | 2020-07-31 | 2024-08-22 | 2020-08-07 |
 | [weep](https://github.com/Netflix/weep) | The ConsoleMe CLI utility | Go | 336 | Apache License 2.0 | 2020-08-28 | 2026-12-05 | 2026-02-11 |
 | [titus-kube-common](https://github.com/Netflix/titus-kube-common) | None | Go | 6 | Apache License 2.0 | 2020-10-26 | 2023-03-24 | 2023-03-24 |
-| [dgs-framework](https://github.com/Netflix/dgs-framework) | GraphQL for Java with Spring Boot made easy. | Kotlin | 3402 | Apache License 2.0 | 2020-11-30 | 2026-12-14 | 2026-12-14 |
+| [dgs-framework](https://github.com/Netflix/dgs-framework) | GraphQL for Java with Spring Boot made easy. | Kotlin | 3402 | Apache License 2.0 | 2020-11-30 | 2026-12-14 | 2026-12-16 |
 | [dgs-codegen](https://github.com/Netflix/dgs-codegen) | None | Kotlin | 221 | Apache License 2.0 | 2020-12-01 | 2026-12-01 | 2026-12-14 |
 | [dgs](https://github.com/Netflix/dgs) | None | HTML | 25 | - | 2020-12-08 | 2026-08-24 | 2026-12-11 |
 | [dgs-federation-example](https://github.com/Netflix/dgs-federation-example) | None | Kotlin | 114 | Apache License 2.0 | 2020-12-18 | 2026-05-07 | 2023-09-05 |
@@ -199,7 +199,7 @@ Statistics Date: 2026-12-16 03:33:52
 | [.github](https://github.com/Netflix/.github) | None | None | 5 | - | 2021-03-01 | 2025-06-16 | 2024-12-10 |
 | [derand](https://github.com/Netflix/derand) | None | Java | 32 | Apache License 2.0 | 2021-03-28 | 2026-05-10 | 2023-04-10 |
 | [eclipse-mat](https://github.com/Netflix/eclipse-mat) | None | None | 1 | - | 2021-05-06 | 2022-01-19 | 2021-05-06 |
-| [eclipse-jifa](https://github.com/Netflix/eclipse-jifa) | None | Java | 8 | Eclipse Public License 2.0 | 2021-05-06 | 2026-03-26 | 2026-12-15 |
+| [eclipse-jifa](https://github.com/Netflix/eclipse-jifa) | None | Java | 8 | Eclipse Public License 2.0 | 2021-05-06 | 2026-03-26 | 2026-12-16 |
 | [dgs-examples-webflux](https://github.com/Netflix/dgs-examples-webflux) | None | Java | 15 | Apache License 2.0 | 2021-05-19 | 2023-09-05 | 2023-09-05 |
 | [nf-data-explorer](https://github.com/Netflix/nf-data-explorer) | The Data Explorer gives you fast, safe access to data stored in Cassandra, Dynomite, and Redis. | TypeScript | 433 | - | 2021-06-18 | 2026-12-13 | 2023-04-10 |
 | [metaflow-extensions-template](https://github.com/Netflix/metaflow-extensions-template) | None | Python | 17 | Apache License 2.0 | 2021-08-23 | 2026-06-29 | 2026-06-29 |
@@ -241,9 +241,9 @@ Statistics Date: 2026-12-16 03:33:52
 | [x-test-cli](https://github.com/Netflix/x-test-cli) | None | JavaScript | 0 | Apache License 2.0 | 2025-10-24 | 2026-05-04 | 2026-05-04 |
 | [ostris-ai-toolkit-fork](https://github.com/Netflix/ostris-ai-toolkit-fork) | The ultimate training toolkit for finetuning diffusion models | None | 0 | MIT License | 2026-02-03 | 2026-02-03 | 2026-02-03 |
 | [void-model](https://github.com/Netflix/void-model) | None | Python | 2006 | Apache License 2.0 | 2026-03-26 | 2026-12-13 | 2026-06-20 |
-| [ja](https://github.com/Netflix/ja) | Terminal development environment for Java | Java | 95 | Apache License 2.0 | 2026-09-04 | 2026-12-16 | 2026-12-11 |
-| [jig](https://github.com/Netflix/jig) | Java Module System version resolution, proxy and deployment tool | Java | 12 | Apache License 2.0 | 2026-09-04 | 2026-12-11 | 2026-12-08 |
-| [jfmt](https://github.com/Netflix/jfmt) | Formatter for the Java programming language | Java | 89 | Apache License 2.0 | 2026-09-04 | 2026-12-11 | 2026-11-10 |
-| [jist](https://github.com/Netflix/jist) | Source aware symbol search for Java classes | Java | 13 | Apache License 2.0 | 2026-09-04 | 2026-11-11 | 2026-12-09 |
-| [jdocserver](https://github.com/Netflix/jdocserver) | Standalone server for Javadoc | Java | 3 | Apache License 2.0 | 2026-09-04 | 2026-11-05 | 2026-11-06 |
+| [ja](https://github.com/Netflix/ja) | Terminal development environment for Java | Java | 97 | Apache License 2.0 | 2026-09-04 | 2026-12-16 | 2026-12-11 |
+| [jig](https://github.com/Netflix/jig) | Java Module System version resolution, proxy and deployment tool | Java | 13 | Apache License 2.0 | 2026-09-04 | 2026-12-16 | 2026-12-08 |
+| [jfmt](https://github.com/Netflix/jfmt) | Formatter for the Java programming language | Java | 90 | Apache License 2.0 | 2026-09-04 | 2026-12-16 | 2026-11-10 |
+| [jist](https://github.com/Netflix/jist) | Source aware symbol search for Java classes | Java | 14 | Apache License 2.0 | 2026-09-04 | 2026-12-16 | 2026-12-09 |
+| [jdocserver](https://github.com/Netflix/jdocserver) | Standalone server for Javadoc | Java | 4 | Apache License 2.0 | 2026-09-04 | 2026-12-16 | 2026-11-06 |
 | [upki-java](https://github.com/Netflix/upki-java) | Browser grade certificate revocation for Java | Java | 0 | Apache License 2.0 | 2026-11-02 | 2026-11-05 | 2026-12-14 |

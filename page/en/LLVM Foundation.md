@@ -1,18 +1,18 @@
 # LLVM Foundation
 
-A total of 45 projects, 27 active projects in the last six months, 1 teams, and 48430 stars.
+A total of 45 projects, 27 active projects in the last six months, 1 teams, and 48442 stars.
 
 Top 3 Languages: Python, HTML, C++
 
-Statistics Date: 2026-12-16 03:33:52
+Statistics Date: 2026-12-16 18:44:55
 
 | Project | Description | Language | Number of Stars | License | Creation Date | Last Updated Date | Last Pushed Date |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [llvm-project](https://github.com/llvm/llvm-project) | The LLVM Project is a collection of modular and reusable compiler and toolchain technologies. | LLVM | 41832 | Other | 2016-12-07 | 2026-12-16 | 2026-12-16 |
+| [llvm-project](https://github.com/llvm/llvm-project) | The LLVM Project is a collection of modular and reusable compiler and toolchain technologies. | LLVM | 41841 | Other | 2016-12-07 | 2026-12-16 | 2026-12-16 |
 | [llvm-project-legacy-branches](https://github.com/llvm/llvm-project-legacy-branches) | Miscellaneous unofficial branches and tags converted from svn. | C++ | 3 | - | 2019-01-09 | 2026-01-28 | 2019-05-14 |
 | [llvm-archive](https://github.com/llvm/llvm-archive) | Archive of old/discontinued llvm projects, converted from SVN. | None | 8 | - | 2019-01-09 | 2026-01-28 | 2021-02-09 |
 | [llvm-lnt](https://github.com/llvm/llvm-lnt) | None | Python | 36 | Other | 2019-01-09 | 2026-12-15 | 2026-12-15 |
-| [llvm-test-suite](https://github.com/llvm/llvm-test-suite) | None | RPC | 270 | Other | 2019-01-09 | 2026-12-15 | 2026-12-15 |
+| [llvm-test-suite](https://github.com/llvm/llvm-test-suite) | None | RPC | 270 | Other | 2019-01-09 | 2026-12-15 | 2026-12-16 |
 | [llvm-www](https://github.com/llvm/llvm-www) | None | HTML | 42 | Other | 2019-01-09 | 2026-11-04 | 2026-12-15 |
 | [llvm-www-pubs](https://github.com/llvm/llvm-www-pubs) | None | HTML | 12 | - | 2019-01-09 | 2025-05-18 | 2021-01-28 |
 | [llvm-zorg](https://github.com/llvm/llvm-zorg) | None | Python | 111 | Other | 2019-01-09 | 2026-12-15 | 2026-12-10 |
@@ -22,13 +22,13 @@ Statistics Date: 2026-12-16 03:33:52
 | [temp-issue-tester](https://github.com/llvm/temp-issue-tester) | Repository for testing GitHub issue features | Python | 2 | - | 2020-02-01 | 2026-08-12 | 2026-08-12 |
 | [llvm-admin](https://github.com/llvm/llvm-admin) | Internal repository for LLVM admin scripts | Python | 4 | - | 2020-02-06 | 2026-10-30 | 2026-10-30 |
 | [clangd-www](https://github.com/llvm/clangd-www) | None | Markdown | 32 | Apache License 2.0 | 2020-02-12 | 2026-09-18 | 2026-09-18 |
-| [circt](https://github.com/llvm/circt) | Circuit IR Compilers and Tools | C++ | 2291 | Other | 2020-03-05 | 2026-12-16 | 2026-12-16 |
+| [circt](https://github.com/llvm/circt) | Circuit IR Compilers and Tools | C++ | 2293 | Other | 2020-03-05 | 2026-12-16 | 2026-12-16 |
 | [llvm-foundation-www](https://github.com/llvm/llvm-foundation-www) | LLVM Foundation Website | SCSS | 7 | - | 2020-04-03 | 2026-07-28 | 2024-08-18 |
 | [llvm-blog-www](https://github.com/llvm/llvm-blog-www) | The LLVM Project Blog | HTML | 26 | - | 2020-06-19 | 2026-11-09 | 2026-12-07 |
 | [Polygeist](https://github.com/llvm/Polygeist) | C/C++ frontend for MLIR. Also features polyhedral optimizations, parallel optimizations, and more! | C++ | 635 | Other | 2020-07-08 | 2026-12-12 | 2025-06-19 |
 | [llvm-project-staging](https://github.com/llvm/llvm-project-staging) | Staging repository for https://github.com/llvm/llvm-project. Used for official contributions to the LLVM project that LLVM contributors will collaboratively split up for regular patch review. | None | 10 | Other | 2020-07-09 | 2026-01-28 | 2021-08-24 |
 | [phabricator](https://github.com/llvm/phabricator) | Open software engineering platform and fun adventure game | PHP | 2 | Apache License 2.0 | 2020-07-28 | 2026-07-28 | 2021-10-07 |
-| [torch-mlir](https://github.com/llvm/torch-mlir) | The Torch-MLIR project aims to provide first class support from the PyTorch ecosystem to the MLIR ecosystem. | C++ | 1962 | Other | 2020-07-30 | 2026-12-15 | 2026-12-15 |
+| [torch-mlir](https://github.com/llvm/torch-mlir) | The Torch-MLIR project aims to provide first class support from the PyTorch ecosystem to the MLIR ecosystem. | C++ | 1963 | Other | 2020-07-30 | 2026-12-16 | 2026-12-16 |
 | [circt-www](https://github.com/llvm/circt-www) | CIRCT website | SCSS | 13 | - | 2021-01-08 | 2026-07-28 | 2026-12-16 |
 | [Community.o](https://github.com/llvm/Community.o) | Community.o website and other resources | None | 1 | - | 2021-02-06 | 2026-07-28 | 2023-03-16 |
 | [llvm-iwg](https://github.com/llvm/llvm-iwg) | The LLVM Infrastructure Working Group | None | 18 | Other | 2021-03-02 | 2026-03-18 | 2022-08-31 |
@@ -50,6 +50,6 @@ Statistics Date: 2026-12-16 03:33:52
 | [elekto-config](https://github.com/llvm/elekto-config) | None | Python | 1 | - | 2025-01-21 | 2026-07-28 | 2026-02-10 |
 | [mlir-tcp](https://github.com/llvm/mlir-tcp) | Tensor Compute Primitives: Mid-level Intermediate Representation for Machine Learning Programs | MLIR | 15 | Other | 2025-01-29 | 2026-11-29 | 2025-06-10 |
 | [lighthouse](https://github.com/llvm/lighthouse) | Meta project around MLIR | Python | 64 | Other | 2025-08-01 | 2026-12-09 | 2026-12-15 |
-| [llvm-wgs](https://github.com/llvm/llvm-wgs) | LLVM working groups documentation and task tracking. | HTML | 7 | Other | 2026-04-01 | 2026-11-11 | 2026-12-03 |
+| [llvm-wgs](https://github.com/llvm/llvm-wgs) | LLVM working groups documentation and task tracking. | HTML | 7 | Other | 2026-04-01 | 2026-11-11 | 2026-12-16 |
 | [bolt-test-suite](https://github.com/llvm/bolt-test-suite) | None | None | 0 | Other | 2026-08-13 | 2026-08-13 | 2026-08-13 |
 | [formal-verification-tools](https://github.com/llvm/formal-verification-tools) | https://discourse.llvm.org/t/rfc-host-llvm-formal-verification-tools-as-part-of-llvm-project/92824/12 | None | 1 | - | 2026-11-30 | 2026-12-13 | 2026-12-10 |
