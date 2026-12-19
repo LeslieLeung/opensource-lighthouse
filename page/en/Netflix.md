@@ -1,10 +1,10 @@
 # Netflix
 
-A total of 239 projects, 49 active projects in the last six months, 1 teams, and 242447 stars.
+A total of 239 projects, 49 active projects in the last six months, 1 teams, and 242450 stars.
 
 Top 3 Languages: Java, JavaScript, Python
 
-Statistics Date: 2026-12-18 14:47:52
+Statistics Date: 2026-12-19 13:56:04
 
 | Project | Description | Language | Number of Stars | License | Creation Date | Last Updated Date | Last Pushed Date |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -68,7 +68,7 @@ Statistics Date: 2026-12-18 14:47:52
 | [iep](https://github.com/Netflix/iep) | Insight Engineering Platform Components | Java | 101 | - | 2014-12-05 | 2026-12-17 | 2026-12-03 |
 | [iep-shadow](https://github.com/Netflix/iep-shadow) | DEPRECATED: Shadowed versions of rx/platform libraries for Insight Engineering Platform use | None | 5 | Apache License 2.0 | 2014-12-09 | 2026-11-18 | 2023-03-24 |
 | [Surus](https://github.com/Netflix/Surus) | None | Java | 461 | Apache License 2.0 | 2015-01-12 | 2026-08-11 | 2023-03-24 |
-| [falcor](https://github.com/Netflix/falcor) | A JavaScript library for efficient data fetching | JavaScript | 10573 | Apache License 2.0 | 2015-02-13 | 2026-12-18 | 2025-08-28 |
+| [falcor](https://github.com/Netflix/falcor) | A JavaScript library for efficient data fetching | JavaScript | 10574 | Apache License 2.0 | 2015-02-13 | 2026-12-18 | 2025-08-28 |
 | [falcor-router](https://github.com/Netflix/falcor-router) | A Falcor JavaScript DataSource which creates a Virtual JSON Graph document on your app server. | JavaScript | 106 | Apache License 2.0 | 2015-02-13 | 2026-11-18 | 2023-03-24 |
 | [falcor-express](https://github.com/Netflix/falcor-express) | Express Middleware for Hosting Falcor Data Sources. | JavaScript | 62 | Apache License 2.0 | 2015-02-13 | 2026-11-18 | 2023-04-10 |
 | [falcor-http-datasource](https://github.com/Netflix/falcor-http-datasource) | A DataSource for Falcor that can be use to retrieve JSON Graph data from an HTTP server. | JavaScript | 56 | Apache License 2.0 | 2015-02-13 | 2026-11-18 | 2023-03-24 |
@@ -99,11 +99,11 @@ Statistics Date: 2026-12-18 14:47:52
 | [vp9-dash](https://github.com/Netflix/vp9-dash) | VP9 ISO-BMFF Packaging Specification and sample files | None | 38 | Creative Commons Attribution 4.0 International | 2015-12-04 | 2026-10-17 | 2018-02-06 |
 | [photon](https://github.com/Netflix/photon) | Photon is a Java implementation of the Interoperable Master Format (IMF) standard. IMF is a SMPTE standard whose core constraints are defined in the specification st2067-2:2013 | Java | 259 | Apache License 2.0 | 2015-12-09 | 2026-11-23 | 2026-12-15 |
 | [runtime-health](https://github.com/Netflix/runtime-health) | None | Java | 45 | Apache License 2.0 | 2016-02-03 | 2026-06-08 | 2024-12-10 |
-| [vmaf](https://github.com/Netflix/vmaf) | Perceptual video quality assessment based on multi-method fusion. | C | 5692 | Other | 2016-02-08 | 2026-12-18 | 2026-12-17 |
+| [vmaf](https://github.com/Netflix/vmaf) | Perceptual video quality assessment based on multi-method fusion. | C | 5692 | Other | 2016-02-08 | 2026-12-18 | 2026-12-18 |
 | [osstracker](https://github.com/Netflix/osstracker) | Github organization OSS metrics collector and metrics dashboard | Scala | 379 | Apache License 2.0 | 2016-02-08 | 2026-11-19 | 2024-03-10 |
 | [hal-9001](https://github.com/Netflix/hal-9001) | Hal-9001 is a Go library that offers a number of facilities for creating a bot and its plugins. | Go | 179 | Apache License 2.0 | 2016-03-07 | 2026-10-22 | 2017-06-19 |
 | [metacat](https://github.com/Netflix/metacat) | None | Java | 1693 | Apache License 2.0 | 2016-03-19 | 2026-12-16 | 2026-12-02 |
-| [unleash](https://github.com/Netflix/unleash) | Professionally publish your JavaScript modules in one keystroke | JavaScript | 595 | Apache License 2.0 | 2016-03-23 | 2026-11-19 | 2023-04-15 |
+| [unleash](https://github.com/Netflix/unleash) | Professionally publish your JavaScript modules in one keystroke | JavaScript | 594 | Apache License 2.0 | 2016-03-23 | 2026-12-18 | 2023-04-15 |
 | [techreports](https://github.com/Netflix/techreports) | Technical reports and preprints | None | 14 | - | 2016-05-04 | 2023-06-30 | 2016-07-30 |
 | [rend-lmdb](https://github.com/Netflix/rend-lmdb) | Example LMDB backend for rend | Go | 67 | Apache License 2.0 | 2016-05-15 | 2025-08-26 | 2019-08-28 |
 | [bless](https://github.com/Netflix/bless) | Repository for BLESS, an SSH Certificate Authority that runs as a AWS Lambda function | Python | 2754 | Apache License 2.0 | 2016-05-18 | 2026-12-17 | 2024-08-16 |
@@ -117,9 +117,9 @@ Statistics Date: 2026-12-18 14:47:52
 | [rend-http](https://github.com/Netflix/rend-http) | Rend server to proxy simple requests to an HTTP proxy | Go | 20 | Apache License 2.0 | 2016-07-21 | 2026-02-26 | 2017-06-09 |
 | [dyno-queues](https://github.com/Netflix/dyno-queues) | Dyno Queues is a recipe that provides task queues utilizing Dynomite. | Java | 272 | Apache License 2.0 | 2016-08-11 | 2026-10-09 | 2025-12-17 |
 | [ndbench](https://github.com/Netflix/ndbench) | Netflix Data Store Benchmark | HTML | 362 | Apache License 2.0 | 2016-09-01 | 2026-10-27 | 2023-11-16 |
-| [chaosmonkey](https://github.com/Netflix/chaosmonkey) | Chaos Monkey is a resiliency tool that helps applications tolerate random instance failures. | Go | 17325 | Apache License 2.0 | 2016-10-18 | 2026-12-18 | 2025-01-06 |
-| [hollow](https://github.com/Netflix/hollow) | Hollow is a java library and toolset for disseminating in-memory datasets from a single producer to many consumers for high performance read-only access. | Java | 1383 | Apache License 2.0 | 2016-12-02 | 2026-12-17 | 2026-12-17 |
-| [conductor](https://github.com/Netflix/conductor) | Conductor is a microservices orchestration engine. | Java | 12748 | Apache License 2.0 | 2016-12-07 | 2026-12-18 | 2023-12-22 |
+| [chaosmonkey](https://github.com/Netflix/chaosmonkey) | Chaos Monkey is a resiliency tool that helps applications tolerate random instance failures. | Go | 17324 | Apache License 2.0 | 2016-10-18 | 2026-12-19 | 2025-01-06 |
+| [hollow](https://github.com/Netflix/hollow) | Hollow is a java library and toolset for disseminating in-memory datasets from a single producer to many consumers for high performance read-only access. | Java | 1383 | Apache License 2.0 | 2016-12-02 | 2026-12-17 | 2026-12-18 |
+| [conductor](https://github.com/Netflix/conductor) | Conductor is a microservices orchestration engine. | Java | 12747 | Apache License 2.0 | 2016-12-07 | 2026-12-19 | 2023-12-22 |
 | [bettertls](https://github.com/Netflix/bettertls) | BetterTLS:  A Name Constraints test suite for HTTPS clients. | Go | 183 | Apache License 2.0 | 2017-01-03 | 2026-11-06 | 2026-01-17 |
 | [hollow-reference-implementation](https://github.com/Netflix/hollow-reference-implementation) | A reference implementation of Hollow -- designed to get you up and running in minutes. | Java | 45 | Apache License 2.0 | 2017-02-01 | 2026-10-23 | 2023-06-13 |
 | [hubcommander](https://github.com/Netflix/hubcommander) | A Slack bot for GitHub organization management -- and other things too | Python | 1317 | Apache License 2.0 | 2017-02-06 | 2026-12-06 | 2026-04-13 |
@@ -152,7 +152,7 @@ Statistics Date: 2026-12-18 14:47:52
 | [go-expect](https://github.com/Netflix/go-expect) | an expect-like golang library to automate control of terminal or console based programs. | Go | 475 | Apache License 2.0 | 2018-05-14 | 2026-11-26 | 2024-06-15 |
 | [go-env](https://github.com/Netflix/go-env) | a golang library to manage environment variables | Go | 674 | Apache License 2.0 | 2018-05-22 | 2026-12-03 | 2024-10-28 |
 | [signal-wrapper](https://github.com/Netflix/signal-wrapper) | None | Go | 32 | Apache License 2.0 | 2018-05-24 | 2025-12-31 | 2018-06-04 |
-| [pollyjs](https://github.com/Netflix/pollyjs) | Record, Replay, and Stub HTTP Interactions. | JavaScript | 10249 | Apache License 2.0 | 2018-05-31 | 2026-12-17 | 2025-05-31 |
+| [pollyjs](https://github.com/Netflix/pollyjs) | Record, Replay, and Stub HTTP Interactions. | JavaScript | 10250 | Apache License 2.0 | 2018-05-31 | 2026-12-19 | 2025-05-31 |
 | [tslint-config-netflix](https://github.com/Netflix/tslint-config-netflix) | None | JavaScript | 23 | Other | 2018-08-28 | 2024-09-16 | 2023-03-24 |
 | [spectator-cpp](https://github.com/Netflix/spectator-cpp) | Thin-client metrics library for use with Atlas and SpectatorD | C++ | 30 | Apache License 2.0 | 2018-11-20 | 2026-11-05 | 2026-12-14 |
 | [spectator-js](https://github.com/Netflix/spectator-js) | Thin-client metrics library for use with Atlas and SpectatorD | TypeScript | 51 | Other | 2018-11-30 | 2026-10-16 | 2026-10-16 |
@@ -174,7 +174,7 @@ Statistics Date: 2026-12-18 14:47:52
 | [x-test](https://github.com/Netflix/x-test) | None | JavaScript | 16 | Apache License 2.0 | 2019-06-27 | 2026-08-06 | 2026-05-04 |
 | [p2plab](https://github.com/Netflix/p2plab) | performance benchmark infrastructure for IPLD DAGs | Go | 169 | Apache License 2.0 | 2019-07-27 | 2026-08-31 | 2021-12-04 |
 | [nflxprofile](https://github.com/Netflix/nflxprofile) | None | Python | 19 | Apache License 2.0 | 2019-08-28 | 2022-07-29 | 2023-04-10 |
-| [metaflow](https://github.com/Netflix/metaflow) | Build, Manage and Deploy AI/ML Systems | Python | 10412 | Apache License 2.0 | 2019-09-17 | 2026-12-17 | 2026-12-17 |
+| [metaflow](https://github.com/Netflix/metaflow) | Build, Manage and Deploy AI/ML Systems | Python | 10414 | Apache License 2.0 | 2019-09-17 | 2026-12-18 | 2026-12-17 |
 | [polynote](https://github.com/Netflix/polynote) | None | HTML | 38 | - | 2019-10-23 | 2025-10-31 | 2019-10-23 |
 | [consoleme](https://github.com/Netflix/consoleme) | A Central Control Plane for AWS Permissions and Access | Python | 3193 | Apache License 2.0 | 2019-11-13 | 2026-12-05 | 2026-03-03 |
 | [metaflow-service](https://github.com/Netflix/metaflow-service) | :rocket: Metadata tracking and UI service for Metaflow! | Python | 231 | Apache License 2.0 | 2019-11-29 | 2026-12-14 | 2026-11-20 |
@@ -191,7 +191,7 @@ Statistics Date: 2026-12-18 14:47:52
 | [weep](https://github.com/Netflix/weep) | The ConsoleMe CLI utility | Go | 336 | Apache License 2.0 | 2020-08-28 | 2026-12-05 | 2026-02-11 |
 | [titus-kube-common](https://github.com/Netflix/titus-kube-common) | None | Go | 6 | Apache License 2.0 | 2020-10-26 | 2023-03-24 | 2023-03-24 |
 | [dgs-framework](https://github.com/Netflix/dgs-framework) | GraphQL for Java with Spring Boot made easy. | Kotlin | 3403 | Apache License 2.0 | 2020-11-30 | 2026-12-17 | 2026-12-16 |
-| [dgs-codegen](https://github.com/Netflix/dgs-codegen) | None | Kotlin | 221 | Apache License 2.0 | 2020-12-01 | 2026-12-01 | 2026-12-14 |
+| [dgs-codegen](https://github.com/Netflix/dgs-codegen) | None | Kotlin | 221 | Apache License 2.0 | 2020-12-01 | 2026-12-01 | 2026-12-18 |
 | [dgs](https://github.com/Netflix/dgs) | None | HTML | 25 | - | 2020-12-08 | 2026-08-24 | 2026-12-11 |
 | [dgs-federation-example](https://github.com/Netflix/dgs-federation-example) | None | Kotlin | 114 | Apache License 2.0 | 2020-12-18 | 2026-05-07 | 2023-09-05 |
 | [dgs-examples-kotlin](https://github.com/Netflix/dgs-examples-kotlin) | None | Kotlin | 100 | Apache License 2.0 | 2021-01-06 | 2026-08-16 | 2026-10-13 |
@@ -206,7 +206,7 @@ Statistics Date: 2026-12-18 14:47:52
 | [dgs-intellij-plugin](https://github.com/Netflix/dgs-intellij-plugin) | None | Kotlin | 27 | Apache License 2.0 | 2021-10-18 | 2026-06-04 | 2026-06-04 |
 | [taskintrospection](https://github.com/Netflix/taskintrospection) | None | C | 2 | Other | 2021-10-24 | 2023-04-10 | 2023-04-10 |
 | [metaflow-ui](https://github.com/Netflix/metaflow-ui) | :art: UI for monitoring your Metaflow executions! | TypeScript | 363 | Apache License 2.0 | 2021-10-26 | 2026-12-01 | 2026-06-25 |
-| [sherlock](https://github.com/Netflix/sherlock) | R package for causal machine learning for segment discovery and analysis | R | 31 | Other | 2021-11-04 | 2025-11-05 | 2023-03-24 |
+| [sherlock](https://github.com/Netflix/sherlock) | R package for causal machine learning for segment discovery and analysis | R | 32 | Other | 2021-11-04 | 2026-12-18 | 2023-03-24 |
 | [af_tsa](https://github.com/Netflix/af_tsa) | None | C | 8 | Other | 2021-11-15 | 2026-04-17 | 2023-04-10 |
 | [cachemover](https://github.com/Netflix/cachemover) | None | C++ | 31 | Apache License 2.0 | 2021-11-15 | 2025-11-01 | 2025-09-23 |
 | [conductor-community](https://github.com/Netflix/conductor-community) | None | Java | 60 | Apache License 2.0 | 2022-02-03 | 2025-05-09 | 2023-12-13 |
@@ -231,7 +231,7 @@ Statistics Date: 2026-12-18 14:47:52
 | [libamicontained](https://github.com/Netflix/libamicontained) | None | Rust | 12 | Apache License 2.0 | 2024-01-18 | 2025-11-27 | 2024-05-13 |
 | [videoannotator](https://github.com/Netflix/videoannotator) | None | Jupyter Notebook | 59 | Apache License 2.0 | 2024-02-06 | 2026-09-23 | 2024-04-24 |
 | [clove](https://github.com/Netflix/clove) | None | Python | 14 | Other | 2024-02-08 | 2025-08-09 | 2024-08-28 |
-| [maestro](https://github.com/Netflix/maestro) | Maestro: Netflix’s Workflow Orchestrator | Java | 3870 | Apache License 2.0 | 2024-04-17 | 2026-12-17 | 2026-12-17 |
+| [maestro](https://github.com/Netflix/maestro) | Maestro: Netflix’s Workflow Orchestrator | Java | 3871 | Apache License 2.0 | 2024-04-17 | 2026-12-19 | 2026-12-18 |
 | [spectator-go-runtime-metrics](https://github.com/Netflix/spectator-go-runtime-metrics) | None | Go | 3 | Apache License 2.0 | 2024-04-17 | 2025-04-04 | 2024-07-11 |
 | [spectator-py-runtime-metrics](https://github.com/Netflix/spectator-py-runtime-metrics) | None | Python | 3 | Apache License 2.0 | 2024-07-12 | 2025-05-01 | 2025-05-01 |
 | [eslint-plugin-x-element](https://github.com/Netflix/eslint-plugin-x-element) | None | JavaScript | 1 | Apache License 2.0 | 2025-02-11 | 2025-04-04 | 2025-07-25 |
