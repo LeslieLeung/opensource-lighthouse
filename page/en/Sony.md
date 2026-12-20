@@ -1,10 +1,10 @@
 # Sony
 
-A total of 154 projects, 37 active projects in the last six months, 1 teams, and 18626 stars.
+A total of 154 projects, 37 active projects in the last six months, 1 teams, and 18627 stars.
 
 Top 3 Languages: Python, C++, JavaScript
 
-Statistics Date: 2026-12-19 13:56:04
+Statistics Date: 2026-12-20 14:10:37
 
 | Project | Description | Language | Number of Stars | License | Creation Date | Last Updated Date | Last Pushed Date |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -67,7 +67,7 @@ Statistics Date: 2026-12-19 13:56:04
 | [gibbsddrm](https://github.com/sony/gibbsddrm) | None | Python | 37 | MIT License | 2023-04-26 | 2026-12-01 | 2023-05-29 |
 | [fp-diffusion](https://github.com/sony/fp-diffusion) | None | Jupyter Notebook | 33 | Apache License 2.0 | 2023-04-26 | 2026-03-11 | 2024-02-14 |
 | [diffiner](https://github.com/sony/diffiner) | None | Python | 70 | MIT License | 2023-05-30 | 2026-10-14 | 2023-08-16 |
-| [hFT-Transformer](https://github.com/sony/hFT-Transformer) | Pytorch implementation of automatic music transcription method that uses a two-level hierarchical frequency-time Transformer architecture (hFT-Transformer). | Python | 121 | Other | 2023-06-26 | 2026-10-28 | 2026-10-28 |
+| [hFT-Transformer](https://github.com/sony/hFT-Transformer) | Pytorch implementation of automatic music transcription method that uses a two-level hierarchical frequency-time Transformer architecture (hFT-Transformer). | Python | 122 | Other | 2023-06-26 | 2026-12-20 | 2026-10-28 |
 | [san](https://github.com/sony/san) | PyTorch implementation of slicing adversarial network (SAN) | Python | 98 | - | 2023-06-28 | 2026-02-24 | 2025-12-01 |
 | [bigvsan](https://github.com/sony/bigvsan) | Pytorch implementation of BigVSAN | Python | 204 | MIT License | 2023-09-01 | 2026-11-02 | 2025-12-09 |
 | [bigvsan_eval](https://github.com/sony/bigvsan_eval) | Evaluation tool used in the BigVSAN paper | Python | 14 | MIT License | 2023-09-01 | 2025-07-28 | 2024-03-22 |

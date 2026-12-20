@@ -1,27 +1,27 @@
 # Cloud Native Computing Foundation (CNCF)
 
-A total of 430 projects, 260 active projects in the last six months, 4 teams, and 247056 stars.
+A total of 430 projects, 259 active projects in the last six months, 4 teams, and 247081 stars.
 
 Top 3 Languages: Go, Shell, HTML
 
-Statistics Date: 2026-12-19 13:56:04
+Statistics Date: 2026-12-20 14:10:37
 
 | Project | Description | Language | Number of Stars | License | Creation Date | Last Updated Date | Last Pushed Date |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [toc](https://github.com/cncf/toc) | ⚖️ The CNCF Technical Oversight Committee (TOC) is the technical governing body of the CNCF Foundation. | HTML | 1908 | - | 2015-12-07 | 2026-12-14 | 2026-12-17 |
 | [artwork](https://github.com/cncf/artwork) | 🎨 CNCF-related logos and artwork | None | 685 | Other | 2015-12-07 | 2026-12-18 | 2026-12-18 |
 | [cluster](https://github.com/cncf/cluster) | 🖥🖥🖥🖥 CNCF Community Cluster | None | 159 | - | 2016-04-04 | 2026-10-23 | 2025-12-19 |
-| [presentations](https://github.com/cncf/presentations) | 📊 Presentations from the CNCF community to share and reuse | Go | 982 | - | 2016-04-05 | 2026-12-17 | 2026-12-14 |
+| [presentations](https://github.com/cncf/presentations) | 📊 Presentations from the CNCF community to share and reuse | Go | 982 | - | 2016-04-05 | 2026-12-20 | 2026-12-14 |
 | [demo](https://github.com/cncf/demo) | Demo of CNCF technologies | JavaScript | 78 | Apache License 2.0 | 2016-06-09 | 2025-01-20 | 2017-11-04 |
 | [cla](https://github.com/cncf/cla) | ✍CLAs for CNCF | None | 31 | Apache License 2.0 | 2016-06-30 | 2026-11-03 | 2026-03-09 |
 | [ambassadors](https://github.com/cncf/ambassadors) | 🌏🌎🌍 CNCF Ambassadors | None | 177 | - | 2016-07-11 | 2026-09-28 | 2026-09-18 |
-| [foundation](https://github.com/cncf/foundation) | ☁️♮🏛 This repo contains several documents related to the operation of the CNCF. File non-technical issues related to CNCF here. | Rich Text Format | 704 | Other | 2016-08-17 | 2026-12-17 | 2026-12-19 |
-| [landscape](https://github.com/cncf/landscape) | 🌄 The Cloud Native Interactive Landscape filters and sorts hundreds of projects and products, and shows details including GitHub stars, funding, first and last commits, contributor counts and headquarters location. | None | 10050 | Apache License 2.0 | 2016-11-04 | 2026-12-17 | 2026-12-18 |
-| [mentoring](https://github.com/cncf/mentoring) | 👩🏿‍🎓👨🏽‍🎓👩🏻‍🎓CNCF Mentoring + LFX + Summer of Code | JavaScript | 3188 | Apache License 2.0 | 2017-02-08 | 2026-12-18 | 2026-12-18 |
+| [foundation](https://github.com/cncf/foundation) | ☁️♮🏛 This repo contains several documents related to the operation of the CNCF. File non-technical issues related to CNCF here. | Rich Text Format | 703 | Other | 2016-08-17 | 2026-12-19 | 2026-12-20 |
+| [landscape](https://github.com/cncf/landscape) | 🌄 The Cloud Native Interactive Landscape filters and sorts hundreds of projects and products, and shows details including GitHub stars, funding, first and last commits, contributor counts and headquarters location. | None | 10051 | Apache License 2.0 | 2016-11-04 | 2026-12-19 | 2026-12-18 |
+| [mentoring](https://github.com/cncf/mentoring) | 👩🏿‍🎓👨🏽‍🎓👩🏻‍🎓CNCF Mentoring + LFX + Summer of Code | JavaScript | 3189 | Apache License 2.0 | 2017-02-08 | 2026-12-20 | 2026-12-18 |
 | [wg-ci](https://github.com/cncf/wg-ci) | 🔄CNCF CI Working Group | None | 37 | Apache License 2.0 | 2017-02-23 | 2025-02-23 | 2026-03-09 |
 | [tag-storage](https://github.com/cncf/tag-storage) | 🗄CNCF Storage TAG | None | 173 | Apache License 2.0 | 2017-02-28 | 2026-05-13 | 2025-02-17 |
 | [wg-networking](https://github.com/cncf/wg-networking) | 📡📶CNCF Networking WG | None | 27 | Apache License 2.0 | 2017-03-02 | 2026-10-10 | 2026-03-09 |
-| [curriculum](https://github.com/cncf/curriculum) | 📚 Exam curricula for CNCF certifications: the domains, weightings and competencies each exam covers | None | 6912 | - | 2017-03-28 | 2026-12-19 | 2026-12-11 |
+| [curriculum](https://github.com/cncf/curriculum) | 📚 Exam curricula for CNCF certifications: the domains, weightings and competencies each exam covers | None | 6913 | - | 2017-03-28 | 2026-12-20 | 2026-12-11 |
 | [gitdm.archive](https://github.com/cncf/gitdm.archive) | 📜Fork for tracking CNCF projects | Ruby | 164 | - | 2017-04-17 | 2026-12-14 | 2026-09-22 |
 | [velocity](https://github.com/cncf/velocity) | 🚅Track development velocity | Shell | 226 | Apache License 2.0 | 2017-04-26 | 2026-10-30 | 2026-12-11 |
 | [wg-serverless](https://github.com/cncf/wg-serverless) | CNCF Serverless WG | None | 1527 | Apache License 2.0 | 2017-04-28 | 2026-12-16 | 2026-03-09 |
@@ -91,14 +91,14 @@ Statistics Date: 2026-12-19 13:56:04
 | [wp-svg-autocrop](https://github.com/cncf/wp-svg-autocrop) | 📰🔌🔳🚗🌽Wordpress Plugin that enables SVG autocropping | PHP | 1 | GNU General Public License v2.0 | 2020-01-29 | 2024-08-12 | 2026-03-09 |
 | [tag-contributor-strategy](https://github.com/cncf/tag-contributor-strategy) | CNCF Technical Advisory Group on Contributor Strategy -- maintainer relations, building up contributors, governance, graduation, and more. | HTML | 209 | Apache License 2.0 | 2020-02-28 | 2026-12-09 | 2025-09-25 |
 | [tag-observability](https://github.com/cncf/tag-observability) | Technical Advisory Group for Observability 🔭⚙️ | HTML | 737 | Apache License 2.0 | 2020-02-28 | 2026-11-11 | 2025-03-17 |
-| [prow-github-actions](https://github.com/cncf/prow-github-actions) | Slash commands, jobs, and chat-ops for Github actions inspired by Kubernetes Prow ⚓️ | TypeScript | 144 | MIT License | 2020-04-11 | 2026-12-15 | 2026-12-18 |
+| [prow-github-actions](https://github.com/cncf/prow-github-actions) | Slash commands, jobs, and chat-ops for Github actions inspired by Kubernetes Prow ⚓️ | TypeScript | 144 | MIT License | 2020-04-11 | 2026-12-15 | 2026-12-19 |
 | [parallel-netlify-builds](https://github.com/cncf/parallel-netlify-builds) | None | None | 2 | Apache License 2.0 | 2020-05-26 | 2021-10-15 | 2026-03-09 |
 | [count_kw](https://github.com/cncf/count_kw) | 🧮Count given keyword across a given project | Shell | 4 | Apache License 2.0 | 2020-06-18 | 2023-07-25 | 2026-03-09 |
 | [wp-mu-plugins](https://github.com/cncf/wp-mu-plugins) | 🔌🔌 Must Use (MU) plugins used to power WordPress sites cncf.io, lfph.io, and possibly others. | PHP | 4 | MIT License | 2020-06-20 | 2023-01-28 | 2021-10-13 |
 | [.github](https://github.com/cncf/.github) | Github Wide Project Files | None | 5 | Apache License 2.0 | 2020-06-23 | 2025-10-26 | 2026-03-09 |
 | [radar](https://github.com/cncf/radar) | CNCF Tech Radar | JavaScript | 37 | Apache License 2.0 | 2020-07-06 | 2026-01-03 | 2026-03-09 |
 | [project-template](https://github.com/cncf/project-template) | CNCF Project Template | None | 85 | Apache License 2.0 | 2020-07-07 | 2026-12-03 | 2026-08-11 |
-| [techdocs](https://github.com/cncf/techdocs) | CNCF TechDocs Team | TypeScript | 58 | Creative Commons Attribution 4.0 International | 2020-09-21 | 2026-12-17 | 2026-12-18 |
+| [techdocs](https://github.com/cncf/techdocs) | CNCF TechDocs Team | TypeScript | 58 | Creative Commons Attribution 4.0 International | 2020-09-21 | 2026-12-17 | 2026-12-19 |
 | [business-value](https://github.com/cncf/business-value) | CNCF Business Value Subcommittee | None | 8 | - | 2020-11-05 | 2025-02-23 | 2026-03-09 |
 | [xds](https://github.com/cncf/xds) | xDS API Working Group | Starlark | 274 | Apache License 2.0 | 2020-11-19 | 2026-12-18 | 2026-12-18 |
 | [glossary](https://github.com/cncf/glossary) | The CNCF Cloud Native Glossary Project aims to define cloud native concepts in clear and simple language, making them accessible to anyone —  whether they have a technical background or not (https://glossary.cncf.io). | Go Template | 733 | Apache License 2.0 | 2021-01-15 | 2026-12-15 | 2026-12-15 |
@@ -136,9 +136,9 @@ Statistics Date: 2026-12-19 13:56:04
 | [clowarden](https://github.com/cncf/clowarden) | CLOWarden is a tool that manages access to resources across multiple services | Rust | 62 | Apache License 2.0 | 2023-03-17 | 2026-12-17 | 2026-12-17 |
 | [landscape-2](https://github.com/cncf/landscape-2) | 🌄 The Cloud Native Interactive Landscape filters and sorts hundreds of projects and products, and shows details including GitHub stars, funding or market cap, first and last commits, contributor counts, headquarters location, and recent tweets. | None | 3 | Apache License 2.0 | 2023-03-20 | 2026-10-19 | 2026-03-09 |
 | [landscape-3](https://github.com/cncf/landscape-3) | 🌄 The Cloud Native Interactive Landscape filters and sorts hundreds of projects and products, and shows details including GitHub stars, funding or market cap, first and last commits, contributor counts, headquarters location, and recent tweets. | CSS | 3 | Apache License 2.0 | 2023-03-20 | 2025-11-14 | 2026-03-09 |
-| [devstats](https://github.com/cncf/devstats) | 📈CNCF-created tool for analyzing and graphing developer contributions | Shell | 129 | Apache License 2.0 | 2023-03-30 | 2026-12-03 | 2026-12-18 |
+| [devstats](https://github.com/cncf/devstats) | 📈CNCF-created tool for analyzing and graphing developer contributions | Shell | 129 | Apache License 2.0 | 2023-03-30 | 2026-12-03 | 2026-12-19 |
 | [gitdm](https://github.com/cncf/gitdm) | 📜Fork for tracking CNCF projects | Ruby | 88 | - | 2023-03-30 | 2026-12-02 | 2026-12-18 |
-| [automation](https://github.com/cncf/automation) | Tools to manage CNCF maintenance tasks | Go | 34 | Apache License 2.0 | 2023-04-14 | 2026-12-02 | 2026-12-19 |
+| [automation](https://github.com/cncf/automation) | Tools to manage CNCF maintenance tasks | Go | 34 | Apache License 2.0 | 2023-04-14 | 2026-12-02 | 2026-12-20 |
 | [devstats-landscape-sync](https://github.com/cncf/devstats-landscape-sync) | 📈🌄 Check if cncf/landscape projects data is in sync with cncf/devstats and report if it isn't via email | Go | 5 | Apache License 2.0 | 2023-04-24 | 2026-10-30 | 2026-12-11 |
 | [kuma-website](https://github.com/cncf/kuma-website) | 🐻 The official website for Kuma, the control plane for modern service connectivity. | None | 2 | Apache License 2.0 | 2023-06-06 | 2025-11-14 | 2026-03-09 |
 | [landscape2](https://github.com/cncf/landscape2) | Landscape2 is a tool that generates interactive landscapes websites | TypeScript | 366 | Apache License 2.0 | 2023-06-13 | 2026-12-11 | 2026-12-17 |
@@ -172,23 +172,23 @@ Statistics Date: 2026-12-19 13:56:04
 | [k8s-ai-conformance](https://github.com/cncf/k8s-ai-conformance) | Kubernetes AI Conformance | Go | 332 | Apache License 2.0 | 2025-05-08 | 2026-12-18 | 2026-12-07 |
 | [maintainer-d](https://github.com/cncf/maintainer-d) | CNCF Internal (Staff Only) interim prototype managing CNCF Project Maintainers access to services centralises project data for the CNCF | Go | 9 | MIT License | 2025-06-10 | 2026-10-29 | 2026-12-17 |
 | [contribute-site](https://github.com/cncf/contribute-site) | CNCF Contributor Website - Legends Born, Heroes Sought | JavaScript | 17 | Creative Commons Attribution 4.0 International | 2025-07-09 | 2026-12-07 | 2026-12-18 |
-| [cncf-calendar](https://github.com/cncf/cncf-calendar) | CNCF Calendar | HTML | 3 | - | 2025-09-02 | 2026-11-04 | 2026-12-19 |
+| [cncf-calendar](https://github.com/cncf/cncf-calendar) | CNCF Calendar | HTML | 3 | - | 2025-09-02 | 2026-11-04 | 2026-12-20 |
 | [contribcard-sticker](https://github.com/cncf/contribcard-sticker) | Web service that generates stickers images from contributors cards. | CSS | 8 | Apache License 2.0 | 2025-09-15 | 2026-07-25 | 2026-12-16 |
 | [.project](https://github.com/cncf/.project) | Experimenting with declarative and automated project and maintainer management | None | 0 | Apache License 2.0 | 2025-09-30 | 2026-10-23 | 2026-12-02 |
 | [governing-board](https://github.com/cncf/governing-board) | Welcome to the official repository for the Cloud Native Computing Foundation (CNCF) Governing Board. | None | 7 | - | 2026-02-05 | 2026-12-04 | 2026-12-17 |
-| [sbom](https://github.com/cncf/sbom) | House of SBOMs (and tooling) | Python | 15 | Apache License 2.0 | 2026-02-17 | 2026-12-17 | 2026-12-19 |
+| [sbom](https://github.com/cncf/sbom) | House of SBOMs (and tooling) | Python | 15 | Apache License 2.0 | 2026-02-17 | 2026-12-17 | 2026-12-20 |
 | [skills](https://github.com/cncf/skills) | Tracker for CNCF-related-or-adjacent skills | None | 1 | Apache License 2.0 | 2026-06-23 | 2026-08-17 | 2026-06-23 |
 | [endusers](https://github.com/cncf/endusers) | CNCF End Users community site | JavaScript | 0 | Creative Commons Attribution 4.0 International | 2026-07-21 | 2026-12-16 | 2026-12-17 |
-| [slack-inviter](https://github.com/cncf/slack-inviter) | Simple Slack inviter that requires folks to accept the CNCF CoC and review our Slack guidelines. | JavaScript | 0 | - | 2026-07-21 | 2026-07-21 | 2026-07-21 |
+| [slack-inviter](https://github.com/cncf/slack-inviter) | Simple Slack inviter that requires folks to accept the CNCF CoC and review our Slack guidelines. | JavaScript | 0 | - | 2026-07-21 | 2026-07-21 | 2026-12-19 |
 | [feedback-app](https://github.com/cncf/feedback-app) | Reviving the CNCF end-user feedback loop proposal | JavaScript | 0 | Apache License 2.0 | 2026-09-16 | 2026-09-17 | 2026-09-17 |
 | [cncf-feedback](https://github.com/cncf/cncf-feedback) | CNCF end-user feedback hub. Discussions only. | None | 0 | - | 2026-09-16 | 2026-09-16 | 2026-09-16 |
 | [incubation](https://github.com/cncf/incubation) | None | None | 2 | Apache License 2.0 | 2026-10-06 | 2026-12-18 | 2026-12-17 |
-| [serving](https://github.com/knative/serving) | Kubernetes-based, scale-to-zero, request-driven compute | Go | 6138 | Apache License 2.0 | 2018-01-24 | 2026-12-16 | 2026-12-19 |
+| [serving](https://github.com/knative/serving) | Kubernetes-based, scale-to-zero, request-driven compute | Go | 6136 | Apache License 2.0 | 2018-01-24 | 2026-12-20 | 2026-12-19 |
 | [build](https://github.com/knative/build) | A Kubernetes-native Build resource. | Go | 567 | Apache License 2.0 | 2018-02-04 | 2026-10-16 | 2019-09-04 |
 | [eventing](https://github.com/knative/eventing) | Event-driven application platform for Kubernetes | Go | 1564 | Apache License 2.0 | 2018-03-12 | 2026-12-05 | 2026-12-14 |
 | [build-templates](https://github.com/knative/build-templates) | A library of build templates. | Shell | 181 | Apache License 2.0 | 2018-04-20 | 2026-12-08 | 2019-09-05 |
 | [test-infra](https://github.com/knative/test-infra) | Test infrastructure for the Knative project | Go | 83 | Apache License 2.0 | 2018-06-04 | 2026-11-05 | 2023-11-20 |
-| [docs](https://github.com/knative/docs) | User documentation for Knative components. | Shell | 5123 | Other | 2018-06-21 | 2026-12-16 | 2026-12-18 |
+| [docs](https://github.com/knative/docs) | User documentation for Knative components. | Shell | 5123 | Other | 2018-06-21 | 2026-12-20 | 2026-12-18 |
 | [website](https://github.com/knative/website) | Hugo templates for the Knative website. | HTML | 23 | Other | 2018-07-16 | 2024-01-21 | 2021-12-10 |
 | [pkg](https://github.com/knative/pkg) | Knative common packages | Go | 274 | Apache License 2.0 | 2018-07-25 | 2026-11-10 | 2026-12-14 |
 | [caching](https://github.com/knative/caching) | Knative API definition for caching abstractions. | Go | 40 | Apache License 2.0 | 2018-08-30 | 2026-11-11 | 2026-11-30 |
@@ -213,12 +213,12 @@ Statistics Date: 2026-12-19 13:56:04
 | [actions](https://github.com/knative/actions) | None | None | 11 | Apache License 2.0 | 2022-03-10 | 2026-11-10 | 2026-12-15 |
 | [.artifacthub](https://github.com/knative/.artifacthub) | Repository for sharing Knative resources to ArtifactHub | Shell | 0 | Apache License 2.0 | 2023-02-13 | 2026-11-05 | 2023-08-03 |
 | [toolbox](https://github.com/knative/toolbox) | Toolbox: tools used in Knative project | Go | 4 | Apache License 2.0 | 2023-03-10 | 2026-11-06 | 2026-11-06 |
-| [python](https://github.com/kubernetes-client/python) | Official Python client library for kubernetes | Python | 7725 | Apache License 2.0 | 2016-10-31 | 2026-12-18 | 2026-12-18 |
+| [python](https://github.com/kubernetes-client/python) | Official Python client library for kubernetes | Python | 7726 | Apache License 2.0 | 2016-10-31 | 2026-12-19 | 2026-12-20 |
 | [gen](https://github.com/kubernetes-client/gen) | Common generator scripts for all client libraries | Python | 155 | Apache License 2.0 | 2017-03-23 | 2026-12-09 | 2026-12-06 |
 | [go-base](https://github.com/kubernetes-client/go-base) | None | Go | 9 | Apache License 2.0 | 2017-03-29 | 2026-04-01 | 2019-02-05 |
 | [go](https://github.com/kubernetes-client/go) | OpenAPI based generated Go Client for Kubernetes | Go | 248 | Apache License 2.0 | 2017-03-29 | 2026-12-18 | 2022-03-08 |
 | [python-base](https://github.com/kubernetes-client/python-base) | None | Python | 69 | Apache License 2.0 | 2017-04-19 | 2026-04-01 | 2022-02-25 |
-| [javascript](https://github.com/kubernetes-client/javascript) | JavaScript client | TypeScript | 2270 | Apache License 2.0 | 2017-04-28 | 2026-12-13 | 2026-12-18 |
+| [javascript](https://github.com/kubernetes-client/javascript) | JavaScript client | TypeScript | 2269 | Apache License 2.0 | 2017-04-28 | 2026-12-20 | 2026-12-18 |
 | [ruby](https://github.com/kubernetes-client/ruby) | Work in progress | Ruby | 82 | Apache License 2.0 | 2017-05-07 | 2025-12-01 | 2023-08-30 |
 | [java](https://github.com/kubernetes-client/java) | Official Java client library for kubernetes | Java | 4022 | Apache License 2.0 | 2017-05-08 | 2026-12-18 | 2026-12-18 |
 | [csharp](https://github.com/kubernetes-client/csharp) | Officially supported dotnet Kubernetes Client library  | C# | 1221 | Apache License 2.0 | 2017-05-12 | 2026-12-17 | 2026-12-18 |
@@ -227,49 +227,49 @@ Statistics Date: 2026-12-19 13:56:04
 | [c](https://github.com/kubernetes-client/c) | Official C client library for Kubernetes | C | 191 | Apache License 2.0 | 2020-03-17 | 2026-11-17 | 2026-10-19 |
 | [.github](https://github.com/kubernetes-client/.github) | Default files for all repos in the Kubernetes Client GitHub org | None | 2 | Apache License 2.0 | 2020-08-07 | 2025-03-17 | 2020-08-07 |
 | [randfill](https://github.com/kubernetes-sigs/randfill) | Fuzz testing for go. | Go | 9 | Apache License 2.0 | 2015-03-01 | 2026-08-11 | 2026-08-11 |
-| [kubespray](https://github.com/kubernetes-sigs/kubespray) | Deploy a Production Ready Kubernetes Cluster | Jinja | 18900 | Apache License 2.0 | 2015-10-03 | 2026-12-19 | 2026-12-19 |
-| [node-feature-discovery](https://github.com/kubernetes-sigs/node-feature-discovery) | Node feature discovery for Kubernetes | Go | 1097 | Apache License 2.0 | 2016-07-23 | 2026-12-13 | 2026-12-17 |
+| [kubespray](https://github.com/kubernetes-sigs/kubespray) | Deploy a Production Ready Kubernetes Cluster | Jinja | 18902 | Apache License 2.0 | 2015-10-03 | 2026-12-20 | 2026-12-20 |
+| [node-feature-discovery](https://github.com/kubernetes-sigs/node-feature-discovery) | Node feature discovery for Kubernetes | Go | 1097 | Apache License 2.0 | 2016-07-23 | 2026-12-13 | 2026-12-20 |
 | [cluster-proportional-autoscaler](https://github.com/kubernetes-sigs/cluster-proportional-autoscaler) | Kubernetes Cluster Proportional Autoscaler Container | Go | 763 | Apache License 2.0 | 2016-08-02 | 2026-12-17 | 2026-12-14 |
 | [cluster-capacity](https://github.com/kubernetes-sigs/cluster-capacity) | Cluster capacity analysis | Go | 471 | Apache License 2.0 | 2016-09-26 | 2026-12-05 | 2026-10-29 |
 | [reference-docs](https://github.com/kubernetes-sigs/reference-docs) | Tools to build reference documentation for Kubernetes APIs and CLIs. | HTML | 129 | Apache License 2.0 | 2016-12-19 | 2026-11-29 | 2026-12-18 |
 | [cri-tools](https://github.com/kubernetes-sigs/cri-tools) | CLI and validation tools for Kubelet Container Runtime Interface (CRI) . | Go | 2039 | Apache License 2.0 | 2017-01-27 | 2026-12-16 | 2026-12-16 |
-| [external-dns](https://github.com/kubernetes-sigs/external-dns) | Configure external DNS servers dynamically from Kubernetes resources | Go | 9187 | Apache License 2.0 | 2017-02-09 | 2026-12-18 | 2026-12-18 |
+| [external-dns](https://github.com/kubernetes-sigs/external-dns) | Configure external DNS servers dynamically from Kubernetes resources | Go | 9187 | Apache License 2.0 | 2017-02-09 | 2026-12-20 | 2026-12-18 |
 | [custom-metrics-apiserver](https://github.com/kubernetes-sigs/custom-metrics-apiserver) | Framework for implementing custom metrics support for Kubernetes | Go | 534 | Apache License 2.0 | 2017-03-09 | 2026-11-24 | 2026-12-15 |
-| [aws-load-balancer-controller](https://github.com/kubernetes-sigs/aws-load-balancer-controller) | A Kubernetes controller for Elastic Load Balancers | Go | 4350 | Apache License 2.0 | 2017-03-10 | 2026-12-16 | 2026-12-18 |
+| [aws-load-balancer-controller](https://github.com/kubernetes-sigs/aws-load-balancer-controller) | A Kubernetes controller for Elastic Load Balancers | Go | 4350 | Apache License 2.0 | 2017-03-10 | 2026-12-20 | 2026-12-18 |
 | [apiserver-builder-alpha](https://github.com/kubernetes-sigs/apiserver-builder-alpha) | apiserver-builder-alpha implements libraries and tools to quickly and easily build Kubernetes apiservers/controllers to support custom resource types based on APIServer Aggregation | Go | 822 | Apache License 2.0 | 2017-04-27 | 2026-11-13 | 2024-01-11 |
 | [prometheus-adapter](https://github.com/kubernetes-sigs/prometheus-adapter) | An implementation of the custom.metrics.k8s.io API using Prometheus | Go | 2096 | Apache License 2.0 | 2017-05-10 | 2026-12-15 | 2026-12-18 |
 | [ip-masq-agent](https://github.com/kubernetes-sigs/ip-masq-agent) | Manage IP masquerade on nodes | Go | 252 | Apache License 2.0 | 2017-05-12 | 2026-11-24 | 2026-12-02 |
-| [metrics-server](https://github.com/kubernetes-sigs/metrics-server) | Scalable and efficient source of container resource metrics for Kubernetes built-in autoscaling pipelines. | Go | 6811 | Apache License 2.0 | 2017-05-23 | 2026-12-19 | 2026-12-18 |
-| [descheduler](https://github.com/kubernetes-sigs/descheduler) | Descheduler for Kubernetes | Go | 5603 | Apache License 2.0 | 2017-07-28 | 2026-12-19 | 2026-12-11 |
+| [metrics-server](https://github.com/kubernetes-sigs/metrics-server) | Scalable and efficient source of container resource metrics for Kubernetes built-in autoscaling pipelines. | Go | 6812 | Apache License 2.0 | 2017-05-23 | 2026-12-19 | 2026-12-18 |
+| [descheduler](https://github.com/kubernetes-sigs/descheduler) | Descheduler for Kubernetes | Go | 5604 | Apache License 2.0 | 2017-07-28 | 2026-12-20 | 2026-12-11 |
 | [aws-iam-authenticator](https://github.com/kubernetes-sigs/aws-iam-authenticator) | A tool to use AWS IAM credentials to authenticate to a Kubernetes cluster | Go | 2336 | Apache License 2.0 | 2017-08-01 | 2026-12-17 | 2026-12-04 |
 | [cluster-proportional-vertical-autoscaler](https://github.com/kubernetes-sigs/cluster-proportional-vertical-autoscaler) | None | Go | 72 | Apache License 2.0 | 2017-08-24 | 2026-09-02 | 2026-12-18 |
 | [lwkd](https://github.com/kubernetes-sigs/lwkd) | Last Week in Kubernetes Development | HTML | 185 | Creative Commons Attribution 4.0 International | 2018-01-24 | 2026-12-08 | 2026-12-16 |
 | [application](https://github.com/kubernetes-sigs/application) | Application metadata descriptor CRD | Go | 520 | Apache License 2.0 | 2018-03-01 | 2026-12-16 | 2024-07-03 |
-| [cluster-api](https://github.com/kubernetes-sigs/cluster-api) | Home for Cluster API, a subproject of sig-cluster-lifecycle | Go | 4496 | Apache License 2.0 | 2018-03-07 | 2026-12-17 | 2026-12-19 |
+| [cluster-api](https://github.com/kubernetes-sigs/cluster-api) | Home for Cluster API, a subproject of sig-cluster-lifecycle | Go | 4497 | Apache License 2.0 | 2018-03-07 | 2026-12-20 | 2026-12-19 |
 | [aws-encryption-provider](https://github.com/kubernetes-sigs/aws-encryption-provider) | APIServer encryption provider, backed by AWS KMS | Go | 231 | Apache License 2.0 | 2018-03-10 | 2026-10-23 | 2026-12-16 |
-| [kubebuilder](https://github.com/kubernetes-sigs/kubebuilder) | Kubebuilder - SDK for building Kubernetes APIs using CRDs | Go | 9393 | Apache License 2.0 | 2018-03-14 | 2026-12-19 | 2026-12-18 |
+| [kubebuilder](https://github.com/kubernetes-sigs/kubebuilder) | Kubebuilder - SDK for building Kubernetes APIs using CRDs | Go | 9394 | Apache License 2.0 | 2018-03-14 | 2026-12-19 | 2026-12-20 |
 | [cloud-provider-azure](https://github.com/kubernetes-sigs/cloud-provider-azure) | Cloud provider for Azure | Go | 293 | Apache License 2.0 | 2018-03-21 | 2026-11-24 | 2026-12-18 |
 | [apisnoop](https://github.com/kubernetes-sigs/apisnoop) | ⭕️Snooping on the Kubernetes OpenAPI communications | Svelte | 95 | Apache License 2.0 | 2018-04-10 | 2026-11-10 | 2026-12-19 |
 | [kubernetes-mixin](https://github.com/kubernetes-sigs/kubernetes-mixin) |  A set of Grafana dashboards and Prometheus alerts for Kubernetes. | Jsonnet | 2503 | Apache License 2.0 | 2018-04-24 | 2026-12-16 | 2026-12-17 |
-| [kustomize](https://github.com/kubernetes-sigs/kustomize) | Customization of kubernetes YAML configurations | Go | 12237 | Apache License 2.0 | 2018-05-11 | 2026-12-19 | 2026-12-15 |
+| [kustomize](https://github.com/kubernetes-sigs/kustomize) | Customization of kubernetes YAML configurations | Go | 12238 | Apache License 2.0 | 2018-05-11 | 2026-12-20 | 2026-12-20 |
 | [controller-runtime](https://github.com/kubernetes-sigs/controller-runtime) | Repo for the controller-runtime subproject of kubebuilder (sig-apimachinery) | Go | 3006 | Apache License 2.0 | 2018-06-07 | 2026-12-19 | 2026-12-18 |
 | [gcp-compute-persistent-disk-csi-driver](https://github.com/kubernetes-sigs/gcp-compute-persistent-disk-csi-driver) | The Google Compute Engine Persistent Disk (GCE PD) Container Storage Interface (CSI) Storage Plugin. | Go | 185 | Apache License 2.0 | 2018-06-11 | 2026-11-18 | 2026-12-18 |
 | [cluster-api-provider-azure](https://github.com/kubernetes-sigs/cluster-api-provider-azure) | Cluster API implementation for Microsoft Azure | Go | 342 | Apache License 2.0 | 2018-06-12 | 2026-12-18 | 2026-12-19 |
 | [cluster-api-provider-openstack](https://github.com/kubernetes-sigs/cluster-api-provider-openstack) | Cluster API implementation for OpenStack | Go | 380 | Apache License 2.0 | 2018-06-13 | 2026-12-15 | 2026-12-15 |
-| [controller-tools](https://github.com/kubernetes-sigs/controller-tools) | Tools to use with the controller-runtime libraries | Go | 872 | Apache License 2.0 | 2018-06-15 | 2026-12-14 | 2026-12-14 |
+| [controller-tools](https://github.com/kubernetes-sigs/controller-tools) | Tools to use with the controller-runtime libraries | Go | 872 | Apache License 2.0 | 2018-06-15 | 2026-12-14 | 2026-12-19 |
 | [gcp-filestore-csi-driver](https://github.com/kubernetes-sigs/gcp-filestore-csi-driver) | The Google Cloud Filestore Container Storage Interface (CSI) Plugin. | Go | 102 | Apache License 2.0 | 2018-06-29 | 2026-11-09 | 2026-12-19 |
 | [aws-ebs-csi-driver](https://github.com/kubernetes-sigs/aws-ebs-csi-driver) | CSI driver for Amazon EBS https://aws.amazon.com/ebs/ | Go | 1137 | Apache License 2.0 | 2018-07-04 | 2026-12-17 | 2026-12-17 |
 | [krew](https://github.com/kubernetes-sigs/krew) | 📦 Find and install kubectl plugins | Go | 7058 | Apache License 2.0 | 2018-07-12 | 2026-12-18 | 2026-11-21 |
-| [krew-index](https://github.com/kubernetes-sigs/krew-index) | Plugin index for https://github.com/kubernetes-sigs/krew. This repo is for plugin maintainers. | None | 706 | Apache License 2.0 | 2018-07-12 | 2026-12-05 | 2026-12-19 |
+| [krew-index](https://github.com/kubernetes-sigs/krew-index) | Plugin index for https://github.com/kubernetes-sigs/krew. This repo is for plugin maintainers. | None | 706 | Apache License 2.0 | 2018-07-12 | 2026-12-05 | 2026-12-20 |
 | [cluster-api-provider-gcp](https://github.com/kubernetes-sigs/cluster-api-provider-gcp) | The GCP provider implementation for Cluster API | Go | 233 | Apache License 2.0 | 2018-07-18 | 2026-12-03 | 2026-12-17 |
-| [cluster-api-provider-aws](https://github.com/kubernetes-sigs/cluster-api-provider-aws) | Kubernetes Cluster API Provider AWS provides consistent deployment and day 2 operations of "self-managed" and EKS Kubernetes clusters on AWS. | Go | 733 | Apache License 2.0 | 2018-07-19 | 2026-12-15 | 2026-12-19 |
+| [cluster-api-provider-aws](https://github.com/kubernetes-sigs/cluster-api-provider-aws) | Kubernetes Cluster API Provider AWS provides consistent deployment and day 2 operations of "self-managed" and EKS Kubernetes clusters on AWS. | Go | 734 | Apache License 2.0 | 2018-07-19 | 2026-12-19 | 2026-12-20 |
 | [cluster-api-provider-vsphere](https://github.com/kubernetes-sigs/cluster-api-provider-vsphere) | None | Go | 421 | Apache License 2.0 | 2018-08-03 | 2026-12-10 | 2026-12-18 |
 | [alibaba-cloud-csi-driver](https://github.com/kubernetes-sigs/alibaba-cloud-csi-driver) | CSI Plugin for Kubernetes, Support Alibaba Cloud EBS/NAS/OSS/CPFS | Go | 585 | Apache License 2.0 | 2018-08-07 | 2026-12-10 | 2026-12-16 |
 | [cluster-api-provider-digitalocean](https://github.com/kubernetes-sigs/cluster-api-provider-digitalocean) | The DigitalOcean provider implementation of the Cluster Management API | Go | 122 | Apache License 2.0 | 2018-08-17 | 2026-12-08 | 2026-12-18 |
-| [contributor-playground](https://github.com/kubernetes-sigs/contributor-playground) | None | Dockerfile | 299 | Apache License 2.0 | 2018-08-23 | 2026-12-05 | 2026-11-30 |
+| [contributor-playground](https://github.com/kubernetes-sigs/contributor-playground) | None | Dockerfile | 300 | Apache License 2.0 | 2018-08-23 | 2026-12-20 | 2026-11-30 |
 | [kube-storage-version-migrator](https://github.com/kubernetes-sigs/kube-storage-version-migrator) | None | Go | 145 | Apache License 2.0 | 2018-08-23 | 2026-10-08 | 2023-10-20 |
 | [structured-merge-diff](https://github.com/kubernetes-sigs/structured-merge-diff) | Test cases and implementation for "server-side apply" | Go | 138 | Apache License 2.0 | 2018-09-06 | 2026-11-25 | 2026-10-22 |
-| [kind](https://github.com/kubernetes-sigs/kind) | Kubernetes IN Docker - local clusters for testing Kubernetes | Go | 15700 | Apache License 2.0 | 2018-09-12 | 2026-12-19 | 2026-12-18 |
+| [kind](https://github.com/kubernetes-sigs/kind) | Kubernetes IN Docker - local clusters for testing Kubernetes | Go | 15705 | Apache License 2.0 | 2018-09-12 | 2026-12-20 | 2026-12-18 |
 | [sig-storage-lib-external-provisioner](https://github.com/kubernetes-sigs/sig-storage-lib-external-provisioner) | None | Go | 589 | Apache License 2.0 | 2018-09-18 | 2026-12-15 | 2026-12-10 |
 | [yaml](https://github.com/kubernetes-sigs/yaml) | A better way to marshal and unmarshal YAML in Golang | Go | 358 | Other | 2018-11-01 | 2026-12-09 | 2025-12-14 |
 | [azurefile-csi-driver](https://github.com/kubernetes-sigs/azurefile-csi-driver) | Azure File CSI Driver | Go | 179 | Apache License 2.0 | 2018-11-30 | 2026-12-10 | 2026-12-18 |
@@ -294,7 +294,7 @@ Statistics Date: 2026-12-19 13:56:04
 | [vsphere-csi-driver](https://github.com/kubernetes-sigs/vsphere-csi-driver) | vSphere storage Container Storage Interface (CSI) plugin | Go | 363 | Apache License 2.0 | 2019-04-17 | 2026-11-11 | 2026-12-18 |
 | [cli-utils](https://github.com/kubernetes-sigs/cli-utils) | This repo contains binaries that built from libraries in cli-runtime. | Go | 180 | Apache License 2.0 | 2019-05-08 | 2026-11-24 | 2026-12-11 |
 | [sig-windows-tools](https://github.com/kubernetes-sigs/sig-windows-tools) | Repository for tools and artifacts related to the sig-windows charter in Kubernetes. Scripts to assist kubeadm and wincat and flannel will be hosted here. | PowerShell | 134 | Apache License 2.0 | 2019-06-02 | 2026-11-03 | 2026-12-09 |
-| [downloadkubernetes](https://github.com/kubernetes-sigs/downloadkubernetes) | Download kubernetes binaries more easily | Go | 128 | Apache License 2.0 | 2019-06-16 | 2026-11-25 | 2026-12-19 |
+| [downloadkubernetes](https://github.com/kubernetes-sigs/downloadkubernetes) | Download kubernetes binaries more easily | Go | 128 | Apache License 2.0 | 2019-06-16 | 2026-11-25 | 2026-12-20 |
 | [execution-hook](https://github.com/kubernetes-sigs/execution-hook) | This repo contains ExecutionHook CRDs for dynamically executing user’s commands in pods/containers and an ExecutionHookController to manage the hook's lifecycle. | None | 13 | Apache License 2.0 | 2019-06-22 | 2026-10-19 | 2022-10-07 |
 | [node-feature-discovery-operator](https://github.com/kubernetes-sigs/node-feature-discovery-operator) | Operator for managing Node Feature Discovery deployment | Go | 79 | Apache License 2.0 | 2019-06-26 | 2026-11-10 | 2026-09-29 |
 | [mdtoc](https://github.com/kubernetes-sigs/mdtoc) | Markdown table-of-contents generator | Go | 50 | Apache License 2.0 | 2019-06-26 | 2026-11-15 | 2026-12-08 |
@@ -302,8 +302,8 @@ Statistics Date: 2026-12-19 13:56:04
 | [zeitgeist](https://github.com/kubernetes-sigs/zeitgeist) | Zeitgeist: the language-agnostic dependency checker | Go | 207 | Apache License 2.0 | 2019-08-19 | 2026-11-26 | 2026-12-18 |
 | [discuss-theme](https://github.com/kubernetes-sigs/discuss-theme) | Theme and CSS files for discuss.kubernetes.io | SCSS | 1 | Apache License 2.0 | 2019-10-02 | 2022-12-16 | 2022-10-03 |
 | [ingress-controller-conformance](https://github.com/kubernetes-sigs/ingress-controller-conformance) | Repository for a compliance specification of ingress-controllers. | Go | 45 | Apache License 2.0 | 2019-10-07 | 2026-10-08 | 2024-01-25 |
-| [gateway-api](https://github.com/kubernetes-sigs/gateway-api) | Repository for the next iteration of composite service (e.g. Ingress) and load balancing APIs. | Go | 3092 | Apache License 2.0 | 2019-11-01 | 2026-12-17 | 2026-12-18 |
-| [headlamp](https://github.com/kubernetes-sigs/headlamp) | A Kubernetes web UI that is fully-featured, user-friendly and extensible | TypeScript | 7793 | Apache License 2.0 | 2019-11-08 | 2026-12-19 | 2026-12-18 |
+| [gateway-api](https://github.com/kubernetes-sigs/gateway-api) | Repository for the next iteration of composite service (e.g. Ingress) and load balancing APIs. | Go | 3093 | Apache License 2.0 | 2019-11-01 | 2026-12-19 | 2026-12-18 |
+| [headlamp](https://github.com/kubernetes-sigs/headlamp) | A Kubernetes web UI that is fully-featured, user-friendly and extensible | TypeScript | 7791 | Apache License 2.0 | 2019-11-08 | 2026-12-20 | 2026-12-18 |
 | [cloud-provider-huaweicloud](https://github.com/kubernetes-sigs/cloud-provider-huaweicloud) | HUAWEI CLOUD Controller Manager is an external cloud controller manager for running kubernetes in a HUAWEI CLOUD cluster. | Go | 49 | Apache License 2.0 | 2019-12-04 | 2026-11-30 | 2026-12-10 |
 | [iptables-wrappers](https://github.com/kubernetes-sigs/iptables-wrappers) | Wrapper scripts for using iptables in containers | Go | 60 | Apache License 2.0 | 2020-01-12 | 2026-10-28 | 2026-10-28 |
 | [scheduler-plugins](https://github.com/kubernetes-sigs/scheduler-plugins) | Repository for out-of-tree scheduler plugins based on scheduler framework. | Go | 1333 | Apache License 2.0 | 2020-01-16 | 2026-12-10 | 2026-12-19 |
@@ -338,27 +338,27 @@ Statistics Date: 2026-12-19 13:56:04
 | [cosi-driver-sample](https://github.com/kubernetes-sigs/cosi-driver-sample) | Sample Driver that provides reference implementation for Container Object Storage Interface (COSI) API | Go | 10 | Apache License 2.0 | 2021-05-13 | 2026-10-15 | 2026-11-24 |
 | [ibm-vpc-block-csi-driver](https://github.com/kubernetes-sigs/ibm-vpc-block-csi-driver) | ibm-vpc-block-csi-driver is a CSI plugin for creating and mounting VPC block storage on IBM VPC infrastructure based openshift or kubernetes cluster | Go | 9 | Apache License 2.0 | 2021-06-17 | 2026-11-10 | 2026-11-10 |
 | [kube-scheduler-simulator](https://github.com/kubernetes-sigs/kube-scheduler-simulator) | The simulator for the Kubernetes scheduler | Go | 1107 | Apache License 2.0 | 2021-08-17 | 2026-12-14 | 2025-09-21 |
-| [cluster-api-provider-kubevirt](https://github.com/kubernetes-sigs/cluster-api-provider-kubevirt) | Cluster API Provider for KubeVirt | Go | 190 | Apache License 2.0 | 2021-09-24 | 2026-12-14 | 2026-12-18 |
+| [cluster-api-provider-kubevirt](https://github.com/kubernetes-sigs/cluster-api-provider-kubevirt) | Cluster API Provider for KubeVirt | Go | 191 | Apache License 2.0 | 2021-09-24 | 2026-12-19 | 2026-12-18 |
 | [json](https://github.com/kubernetes-sigs/json) | Golang JSON decoder supporting case-sensitive, number-preserving, and strict decoding use cases | Go | 30 | Other | 2021-10-06 | 2026-09-14 | 2026-09-09 |
 | [cluster-api-provider-cloudstack](https://github.com/kubernetes-sigs/cluster-api-provider-cloudstack) | A Kubernetes Cluster API Provider implementation for Apache CloudStack. | Go | 46 | Apache License 2.0 | 2021-10-26 | 2026-11-24 | 2026-12-18 |
 | [maintainers](https://github.com/kubernetes-sigs/maintainers) | Tools and utilities to parse OWNERS, OWNER_ALIASES in kubernetes related github orgs | Go | 10 | Apache License 2.0 | 2021-11-15 | 2026-01-25 | 2026-01-25 |
 | [azurelustre-csi-driver](https://github.com/kubernetes-sigs/azurelustre-csi-driver) | None | Go | 16 | Apache License 2.0 | 2021-11-19 | 2026-11-10 | 2026-12-14 |
 | [bom](https://github.com/kubernetes-sigs/bom) | A utility to generate SPDX-compliant Bill of Materials manifests | Go | 479 | Apache License 2.0 | 2021-11-19 | 2026-12-14 | 2026-12-17 |
-| [cluster-api-operator](https://github.com/kubernetes-sigs/cluster-api-operator) | Home for Cluster API Operator, a subproject of sig-cluster-lifecycle | Go | 292 | Apache License 2.0 | 2021-12-16 | 2026-12-13 | 2026-12-18 |
+| [cluster-api-operator](https://github.com/kubernetes-sigs/cluster-api-operator) | Home for Cluster API Operator, a subproject of sig-cluster-lifecycle | Go | 293 | Apache License 2.0 | 2021-12-16 | 2026-12-20 | 2026-12-18 |
 | [release-team-shadow-stats](https://github.com/kubernetes-sigs/release-team-shadow-stats) | Kubernetes release team shadow program application analysis | Go | 14 | Apache License 2.0 | 2022-01-03 | 2026-03-05 | 2026-03-05 |
 | [kernel-module-management](https://github.com/kubernetes-sigs/kernel-module-management) | The kernel module management operator builds, signs and loads kernel modules in Kubernetes clusters. | Go | 133 | Apache License 2.0 | 2022-01-27 | 2026-12-13 | 2026-12-18 |
 | [windows-operational-readiness](https://github.com/kubernetes-sigs/windows-operational-readiness) | Windows Operational Readiness Tool | Go | 9 | Apache License 2.0 | 2022-01-27 | 2026-11-16 | 2024-02-15 |
 | [prow](https://github.com/kubernetes-sigs/prow) | Prow is a Kubernetes based CI/CD system developed to serve the Kubernetes community. This repository contains Prow source code and Hugo sources for Prow documentation site.  | Go | 341 | Apache License 2.0 | 2022-02-07 | 2026-12-17 | 2026-12-18 |
-| [kueue](https://github.com/kubernetes-sigs/kueue) | :vertical_traffic_light: Kubernetes-native Job Queueing and Scheduling | Go | 3283 | Apache License 2.0 | 2022-02-16 | 2026-12-19 | 2026-12-19 |
+| [kueue](https://github.com/kubernetes-sigs/kueue) | :vertical_traffic_light: Kubernetes-native Job Queueing and Scheduling | Go | 3286 | Apache License 2.0 | 2022-02-16 | 2026-12-20 | 2026-12-19 |
 | [testgrid-json-exporter](https://github.com/kubernetes-sigs/testgrid-json-exporter) | None | Python | 5 | Apache License 2.0 | 2022-03-03 | 2026-03-05 | 2026-03-05 |
-| [cluster-api-ipam-provider-in-cluster](https://github.com/kubernetes-sigs/cluster-api-ipam-provider-in-cluster) | An IPAM provider for Cluster API that manages pools of IP addresses using Kubernetes resources. | Go | 138 | Apache License 2.0 | 2022-03-14 | 2026-12-02 | 2026-12-18 |
+| [cluster-api-ipam-provider-in-cluster](https://github.com/kubernetes-sigs/cluster-api-ipam-provider-in-cluster) | An IPAM provider for Cluster API that manages pools of IP addresses using Kubernetes resources. | Go | 139 | Apache License 2.0 | 2022-03-14 | 2026-12-19 | 2026-12-18 |
 | [verify-conformance](https://github.com/kubernetes-sigs/verify-conformance) | CNCF CI bot for verifying Kubernetes conformance product submissions | Go | 10 | Apache License 2.0 | 2022-04-12 | 2026-11-02 | 2026-12-16 |
 | [logtools](https://github.com/kubernetes-sigs/logtools) | Tools related to log calls for Kubernetes. | Go | 18 | Apache License 2.0 | 2022-06-11 | 2026-12-04 | 2026-11-25 |
 | [tejolote](https://github.com/kubernetes-sigs/tejolote) | A highly configurable build executor and observer designed to generate signed SLSA provenance attestations about build runs. | Go | 75 | Apache License 2.0 | 2022-07-09 | 2026-11-16 | 2026-12-18 |
 | [kwok](https://github.com/kubernetes-sigs/kwok) | Kubernetes WithOut Kubelet -  Simulates thousands of Nodes and Clusters. | Go | 3249 | Apache License 2.0 | 2022-07-28 | 2026-12-18 | 2026-12-18 |
 | [hydrophone](https://github.com/kubernetes-sigs/hydrophone) | Hydrophone is a lightweight Kubernetes conformance tests runner | Go | 129 | Apache License 2.0 | 2022-09-12 | 2026-12-17 | 2026-12-10 |
 | [ingress2gateway](https://github.com/kubernetes-sigs/ingress2gateway) | Convert Ingress resources to Gateway API resources | Go | 1075 | Apache License 2.0 | 2022-10-10 | 2026-12-19 | 2026-11-25 |
-| [karpenter](https://github.com/kubernetes-sigs/karpenter) | Karpenter is a Kubernetes Node Autoscaler built for flexibility, performance, and simplicity. | Go | 2328 | Apache License 2.0 | 2022-10-11 | 2026-12-19 | 2026-12-18 |
+| [karpenter](https://github.com/kubernetes-sigs/karpenter) | Karpenter is a Kubernetes Node Autoscaler built for flexibility, performance, and simplicity. | Go | 2327 | Apache License 2.0 | 2022-10-11 | 2026-12-20 | 2026-12-18 |
 | [sig-auth-tools](https://github.com/kubernetes-sigs/sig-auth-tools) | None | Go | 3 | Apache License 2.0 | 2022-10-13 | 2026-10-04 | 2026-10-04 |
 | [porche](https://github.com/kubernetes-sigs/porche) | This project exists to explore the creation of a redirector for specific artifacts, similar to the redirector for registry.k8s.io. | Go | 3 | Apache License 2.0 | 2022-11-07 | 2026-12-04 | 2026-02-07 |
 | [usage-metrics-collector](https://github.com/kubernetes-sigs/usage-metrics-collector) | High fidelity and scalable capacity and usage metrics for Kubernetes clusters | Go | 137 | Apache License 2.0 | 2022-11-19 | 2026-07-29 | 2025-03-04 |
@@ -383,7 +383,7 @@ Statistics Date: 2026-12-19 13:56:04
 | [cluster-inventory-api](https://github.com/kubernetes-sigs/cluster-inventory-api) | Kubernetes ClusterInventory API  | Go | 98 | Apache License 2.0 | 2023-10-06 | 2026-11-27 | 2026-11-17 |
 | [obscli](https://github.com/kubernetes-sigs/obscli) | Command-line interface for managing OpenBuildService (OBS) assets | Go | 5 | Apache License 2.0 | 2024-01-03 | 2026-03-05 | 2026-03-05 |
 | [node-ipam-controller](https://github.com/kubernetes-sigs/node-ipam-controller) | Manage Pod CIDR allocation for Nodes using the ClusterCIDR custom resource. | Go | 17 | Apache License 2.0 | 2024-01-12 | 2026-11-11 | 2026-12-16 |
-| [lws](https://github.com/kubernetes-sigs/lws) | LeaderWorkerSet & DisaggregatedSet: Kubernetes APIs for Distributed and Disaggregated AI Serving | Go | 921 | Apache License 2.0 | 2024-02-22 | 2026-12-18 | 2026-12-17 |
+| [lws](https://github.com/kubernetes-sigs/lws) | LeaderWorkerSet & DisaggregatedSet: Kubernetes APIs for Distributed and Disaggregated AI Serving | Go | 921 | Apache License 2.0 | 2024-02-22 | 2026-12-18 | 2026-12-19 |
 | [testgrid](https://github.com/kubernetes-sigs/testgrid) | Kubernetes-related TestGrid projects. Currently hosts the new frontend code for TestGrid. | TypeScript | 8 | Apache License 2.0 | 2024-02-26 | 2026-10-09 | 2026-05-09 |
 | [referencegrant-poc](https://github.com/kubernetes-sigs/referencegrant-poc) | None | Go | 0 | Apache License 2.0 | 2024-02-26 | 2025-03-22 | 2024-03-19 |
 | [karpenter-provider-cluster-api](https://github.com/kubernetes-sigs/karpenter-provider-cluster-api) | An implementation of Karpenter that uses Cluster API as the infrastructure provider. | Go | 124 | Apache License 2.0 | 2024-03-04 | 2026-12-04 | 2026-12-16 |
@@ -396,8 +396,8 @@ Statistics Date: 2026-12-19 13:56:04
 | [wg-serving](https://github.com/kubernetes-sigs/wg-serving) | WG Serving | Shell | 37 | Apache License 2.0 | 2024-07-24 | 2026-11-09 | 2026-03-24 |
 | [multi-network](https://github.com/kubernetes-sigs/multi-network) | Controller implementation and conformance test suite for Kubernetes Multi-Network (SIG Network). | Go | 7 | Apache License 2.0 | 2024-07-24 | 2026-11-24 | 2026-12-17 |
 | [multi-network-api](https://github.com/kubernetes-sigs/multi-network-api) | API definitions, specifications, and Custom Resource Definitions (CRDs) for Kubernetes Multi-Network (SIG Network). | Go | 6 | Apache License 2.0 | 2024-07-24 | 2026-11-10 | 2026-11-05 |
-| [gateway-api-inference-extension](https://github.com/kubernetes-sigs/gateway-api-inference-extension) | Gateway API Inference Extension | Go | 818 | Apache License 2.0 | 2024-08-28 | 2026-12-18 | 2026-12-17 |
-| [gwctl](https://github.com/kubernetes-sigs/gwctl) | gwctl is a command-line tool for managing and understanding Gateway API resources in your Kubernetes cluster. | Go | 136 | Apache License 2.0 | 2024-09-12 | 2026-12-04 | 2026-12-14 |
+| [gateway-api-inference-extension](https://github.com/kubernetes-sigs/gateway-api-inference-extension) | Gateway API Inference Extension | Go | 818 | Apache License 2.0 | 2024-08-28 | 2026-12-19 | 2026-12-17 |
+| [gwctl](https://github.com/kubernetes-sigs/gwctl) | gwctl is a command-line tool for managing and understanding Gateway API resources in your Kubernetes cluster. | Go | 136 | Apache License 2.0 | 2024-09-12 | 2026-12-04 | 2026-12-19 |
 | [kro](https://github.com/kubernetes-sigs/kro) | kro | Kube Resource Orchestrator | Go | 3109 | Apache License 2.0 | 2024-09-12 | 2026-12-18 | 2026-12-18 |
 | [crdify](https://github.com/kubernetes-sigs/crdify) | a CLI tool to compare CustomResourceDefinitions and identify breaking changes | Go | 48 | Apache License 2.0 | 2024-10-30 | 2026-11-26 | 2026-06-02 |
 | [cni-dra-driver](https://github.com/kubernetes-sigs/cni-dra-driver) | Experimental DRA driver bringing CNI closer to Kubernetes | Go | 45 | Apache License 2.0 | 2024-11-07 | 2026-09-09 | 2025-10-01 |
@@ -412,13 +412,13 @@ Statistics Date: 2026-12-19 13:56:04
 | [maintainer-tools](https://github.com/kubernetes-sigs/maintainer-tools) | None | Python | 3 | Apache License 2.0 | 2025-04-09 | 2026-12-04 | 2026-10-31 |
 | [dra-driver-cpu](https://github.com/kubernetes-sigs/dra-driver-cpu) | Kubernetes DRA driver for exclusive, topology-aware CPU allocation for high-performance workloads | Go | 76 | Apache License 2.0 | 2025-06-21 | 2026-12-11 | 2026-12-18 |
 | [resource-state-metrics](https://github.com/kubernetes-sigs/resource-state-metrics) | Resource State Metrics’ source. | Go | 48 | Apache License 2.0 | 2025-08-12 | 2026-12-12 | 2026-12-16 |
-| [agent-sandbox](https://github.com/kubernetes-sigs/agent-sandbox) | agent-sandbox enables easy management of isolated, stateful, singleton workloads, ideal for use cases like AI agent runtimes  and reinforcement learning (RL). | Go | 4951 | Apache License 2.0 | 2025-08-12 | 2026-12-19 | 2026-12-19 |
+| [agent-sandbox](https://github.com/kubernetes-sigs/agent-sandbox) | agent-sandbox enables easy management of isolated, stateful, singleton workloads, ideal for use cases like AI agent runtimes  and reinforcement learning (RL). | Go | 4957 | Apache License 2.0 | 2025-08-12 | 2026-12-20 | 2026-12-19 |
 | [admission-policies](https://github.com/kubernetes-sigs/admission-policies) | admission-policies | None | 0 | Apache License 2.0 | 2025-08-20 | 2025-08-20 | 2025-08-20 |
 | [ai-conformance](https://github.com/kubernetes-sigs/ai-conformance) | Definition, proposals, and conformance tests for AI Conformance | Go | 56 | Apache License 2.0 | 2025-09-08 | 2026-12-10 | 2026-12-11 |
 | [minikube-preloads](https://github.com/kubernetes-sigs/minikube-preloads) | Preloaded images for Kubernetes version for each container runtime and cpu architecture and filesystem. | Go | 3 | Apache License 2.0 | 2025-09-18 | 2026-11-30 | 2026-05-04 |
 | [minikube-os](https://github.com/kubernetes-sigs/minikube-os) | Just enough linux for local Kubernetes, linux OS used for minikube VMs | None | 1 | Apache License 2.0 | 2025-09-18 | 2026-02-23 | 2025-09-18 |
 | [ai-gateway](https://github.com/kubernetes-sigs/ai-gateway) | Proposals and discussions for the AI Gateway Working Group. | Go | 111 | Apache License 2.0 | 2025-09-26 | 2026-12-13 | 2026-09-07 |
-| [kindnet](https://github.com/kubernetes-sigs/kindnet) | minimalistic Kubernetes network plugin that just works | Go | 34 | Apache License 2.0 | 2025-10-14 | 2026-11-15 | 2026-12-15 |
+| [kindnet](https://github.com/kubernetes-sigs/kindnet) | minimalistic Kubernetes network plugin that just works | Go | 35 | Apache License 2.0 | 2025-10-14 | 2026-12-19 | 2026-12-15 |
 | [dra-driver-topology](https://github.com/kubernetes-sigs/dra-driver-topology) | This repository contains a reference resource driver implemented as a Kubernetes controller to expose topological node information against Dynamic Resource Allocation (DRA) APIs. | Go | 8 | Apache License 2.0 | 2025-10-16 | 2026-12-04 | 2026-01-30 |
 | [kube-agentic-networking](https://github.com/kubernetes-sigs/kube-agentic-networking) | Agentic networking policies and governance for agents and tools in Kubernetes | Go | 127 | Apache License 2.0 | 2025-10-24 | 2026-12-07 | 2026-12-18 |
 | [node-readiness-controller](https://github.com/kubernetes-sigs/node-readiness-controller) | Declarative node readiness for Kubernetes - gate scheduling with taints until node infrastructure (CNI, GPU, storage, custom checks) is actually ready. | Go | 173 | Apache License 2.0 | 2025-10-29 | 2026-12-15 | 2026-12-18 |

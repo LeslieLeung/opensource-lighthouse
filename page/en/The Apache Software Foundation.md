@@ -1,10 +1,10 @@
 # The Apache Software Foundation
 
-A total of 3205 projects, 1406 active projects in the last six months, 1 teams, and 1428715 stars.
+A total of 3205 projects, 1406 active projects in the last six months, 1 teams, and 1428899 stars.
 
 Top 3 Languages: Java, Python, HTML
 
-Statistics Date: 2026-12-19 13:56:04
+Statistics Date: 2026-12-20 14:10:37
 
 | Project | Description | Language | Number of Stars | License | Creation Date | Last Updated Date | Last Pushed Date |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14,13 +14,13 @@ Statistics Date: 2026-12-19 13:56:04
 | [sling-old-svn-mirror](https://github.com/apache/sling-old-svn-mirror) | Mirror of Apache Sling | None | 215 | - | 2009-03-27 | 2026-07-22 | 2026-05-15 |
 | [xalan-j](https://github.com/apache/xalan-j) | Mirror of Apache Xalan Java | Java | 26 | Other | 2009-03-27 | 2026-08-29 | 2026-05-15 |
 | [etch](https://github.com/apache/etch) | Mirror of Apache Etch | Java | 19 | Apache License 2.0 | 2009-03-27 | 2026-09-28 | 2026-05-15 |
-| [apr](https://github.com/apache/apr) | Mirror of Apache Portable Runtime | C | 541 | Apache License 2.0 | 2009-03-27 | 2026-12-16 | 2026-12-19 |
+| [apr](https://github.com/apache/apr) | Mirror of Apache Portable Runtime | C | 541 | Apache License 2.0 | 2009-03-27 | 2026-12-16 | 2026-12-20 |
 | [stdcxx](https://github.com/apache/stdcxx) | Mirror of Apache C++ Standard Library | C++ | 63 | Apache License 2.0 | 2009-03-27 | 2026-12-11 | 2026-05-15 |
 | [zookeeper](https://github.com/apache/zookeeper) | Apache ZooKeeper | Java | 12855 | Apache License 2.0 | 2009-03-27 | 2026-12-19 | 2026-12-18 |
-| [lucenenet](https://github.com/apache/lucenenet) | Apache Lucene.NET is an open-source full-text search library written in C#, ported from the Apache Lucene project. | C# | 2419 | Apache License 2.0 | 2009-03-27 | 2026-12-16 | 2026-12-11 |
-| [apr-util](https://github.com/apache/apr-util) | Mirror of Apache Portable Runtime util | C | 87 | Apache License 2.0 | 2009-03-27 | 2026-11-22 | 2026-12-17 |
-| [jspwiki](https://github.com/apache/jspwiki) | Apache JSPWiki is a leading open source WikiWiki engine, feature-rich and built around standard JEE components (Java, servlets, JSP) | Java | 122 | Apache License 2.0 | 2009-03-27 | 2026-12-15 | 2026-12-18 |
-| [spamassassin](https://github.com/apache/spamassassin) | Read-only mirror of Apache SpamAssassin. | Perl | 346 | Apache License 2.0 | 2009-05-20 | 2026-12-09 | 2026-12-19 |
+| [lucenenet](https://github.com/apache/lucenenet) | Apache Lucene.NET is an open-source full-text search library written in C#, ported from the Apache Lucene project. | C# | 2420 | Apache License 2.0 | 2009-03-27 | 2026-12-20 | 2026-12-11 |
+| [apr-util](https://github.com/apache/apr-util) | Mirror of Apache Portable Runtime util | C | 87 | Apache License 2.0 | 2009-03-27 | 2026-11-22 | 2026-12-20 |
+| [jspwiki](https://github.com/apache/jspwiki) | Apache JSPWiki is a leading open source WikiWiki engine, feature-rich and built around standard JEE components (Java, servlets, JSP) | Java | 122 | Apache License 2.0 | 2009-03-27 | 2026-12-15 | 2026-12-19 |
+| [spamassassin](https://github.com/apache/spamassassin) | Read-only mirror of Apache SpamAssassin. | Perl | 346 | Apache License 2.0 | 2009-05-20 | 2026-12-09 | 2026-12-20 |
 | [ofbiz](https://github.com/apache/ofbiz) | Apache OFBiz - Main development has moved to the ofbiz-frameworks repository. | Java | 804 | Apache License 2.0 | 2009-05-20 | 2026-11-19 | 2020-04-27 |
 | [directory-studio](https://github.com/apache/directory-studio) | Apache Directory Studio | Java | 164 | Apache License 2.0 | 2009-05-20 | 2026-12-11 | 2026-12-07 |
 | [felix](https://github.com/apache/felix) | Mirror of Apache Felix | None | 284 | - | 2009-05-20 | 2026-07-22 | 2026-05-15 |
@@ -29,54 +29,54 @@ Statistics Date: 2026-12-19 13:56:04
 | [maven-resources](https://github.com/apache/maven-resources) | [deprecated] Mirror of Apache Maven resources | Java | 2 | - | 2009-05-20 | 2023-07-25 | 2019-02-19 |
 | [harmony-drlvm](https://github.com/apache/harmony-drlvm) | Mirror of Apache Harmony DRLVM | C++ | 14 | Apache License 2.0 | 2009-05-20 | 2026-07-22 | 2026-05-15 |
 | [struts-maven](https://github.com/apache/struts-maven) | Mirror of Apache Struts Maven | Shell | 2 | - | 2009-05-20 | 2026-07-22 | 2026-05-26 |
-| [httpd](https://github.com/apache/httpd) | Apache HTTP Server | C | 4056 | Apache License 2.0 | 2009-05-20 | 2026-12-19 | 2026-12-19 |
-| [camel](https://github.com/apache/camel) | Apache Camel is an open source integration framework with 350+ connectors. Write routes in Java, YAML, or XML. Run on Spring Boot, Quarkus, or standalone. Apache License 2.0. | Java | 6449 | Apache License 2.0 | 2009-05-21 | 2026-12-17 | 2026-12-19 |
+| [httpd](https://github.com/apache/httpd) | Apache HTTP Server | C | 4057 | Apache License 2.0 | 2009-05-20 | 2026-12-20 | 2026-12-20 |
+| [camel](https://github.com/apache/camel) | Apache Camel is an open source integration framework with 350+ connectors. Write routes in Java, YAML, or XML. Run on Spring Boot, Quarkus, or standalone. Apache License 2.0. | Java | 6452 | Apache License 2.0 | 2009-05-21 | 2026-12-20 | 2026-12-20 |
 | [xmlgraphics-fop](https://github.com/apache/xmlgraphics-fop) | Apache XML Graphics FOP | Java | 231 | Apache License 2.0 | 2009-05-21 | 2026-11-12 | 2026-12-17 |
-| [maven-scm](https://github.com/apache/maven-scm) | Apache Maven SCM (Plugin) | Java | 103 | Apache License 2.0 | 2009-05-21 | 2026-11-16 | 2026-12-19 |
+| [maven-scm](https://github.com/apache/maven-scm) | Apache Maven SCM (Plugin) | Java | 103 | Apache License 2.0 | 2009-05-21 | 2026-11-16 | 2026-12-20 |
 | [maven-plugins](https://github.com/apache/maven-plugins) | [deprecated] Mirror of Apache Maven plugins | Java | 240 | Apache License 2.0 | 2009-05-21 | 2026-10-02 | 2019-11-13 |
 | [directory-samples](https://github.com/apache/directory-samples) | Apache Directory Samples | Java | 5 | - | 2009-05-21 | 2026-11-26 | 2026-05-16 |
 | [maven-release](https://github.com/apache/maven-release) | Apache Maven Release (Plugin) | Java | 129 | Apache License 2.0 | 2009-05-21 | 2026-12-08 | 2026-12-19 |
 | [maven-enforcer](https://github.com/apache/maven-enforcer) | Apache Maven Enforcer (Plugin) | Java | 163 | Apache License 2.0 | 2009-05-21 | 2026-11-19 | 2026-12-19 |
 | [synapse](https://github.com/apache/synapse) | Apache Synapse is a lightweight and high-performance Enterprise Service Bus (ESB) | Java | 85 | - | 2009-05-21 | 2026-11-17 | 2026-11-12 |
 | [maven-mercury](https://github.com/apache/maven-mercury) | [deprecated] Mirror of Apache Maven mercury | Java | 2 | - | 2009-05-21 | 2023-07-25 | 2017-04-28 |
-| [cayenne](https://github.com/apache/cayenne) | Mirror of Apache Cayenne | Java | 347 | - | 2009-05-21 | 2026-11-19 | 2026-12-15 |
+| [cayenne](https://github.com/apache/cayenne) | Mirror of Apache Cayenne | Java | 347 | - | 2009-05-21 | 2026-11-19 | 2026-12-20 |
 | [pluto](https://github.com/apache/pluto) | Mirror of Apache Pluto | None | 4 | Apache License 2.0 | 2009-05-21 | 2026-07-22 | 2026-05-15 |
 | [pig](https://github.com/apache/pig) | Mirror of Apache Pig | Java | 685 | Apache License 2.0 | 2009-05-21 | 2026-11-19 | 2026-05-15 |
-| [commons-collections](https://github.com/apache/commons-collections) | Apache Commons Collections | Java | 728 | Apache License 2.0 | 2009-05-21 | 2026-11-28 | 2026-12-19 |
+| [commons-collections](https://github.com/apache/commons-collections) | Apache Commons Collections | Java | 729 | Apache License 2.0 | 2009-05-21 | 2026-12-19 | 2026-12-19 |
 | [maven-doxia-tools](https://github.com/apache/maven-doxia-tools) | [deprecated] Mirror of Apache Maven Doxia tools | Java | 4 | - | 2009-05-21 | 2023-01-28 | 2019-12-23 |
-| [openjpa](https://github.com/apache/openjpa) | Apache OpenJPA - Java persistence project | Java | 151 | Apache License 2.0 | 2009-05-21 | 2026-12-11 | 2026-12-19 |
+| [openjpa](https://github.com/apache/openjpa) | Apache OpenJPA - Java persistence project | Java | 151 | Apache License 2.0 | 2009-05-21 | 2026-12-20 | 2026-12-20 |
 | [mina](https://github.com/apache/mina) | Mirror of Apache MINA | Java | 921 | Apache License 2.0 | 2009-05-21 | 2026-12-19 | 2026-12-18 |
 | [poi](https://github.com/apache/poi) | Mirror of Apache POI gitbox. The Java API for Microsoft Documents. | Java | 2296 | - | 2009-05-21 | 2026-12-19 | 2026-12-18 |
-| [nutch](https://github.com/apache/nutch) | Apache Nutch is an extensible and scalable web crawler | Java | 3316 | Apache License 2.0 | 2009-05-21 | 2026-12-15 | 2026-12-01 |
+| [nutch](https://github.com/apache/nutch) | Apache Nutch is an extensible and scalable web crawler | Java | 3317 | Apache License 2.0 | 2009-05-21 | 2026-12-20 | 2026-12-01 |
 | [commons-codec](https://github.com/apache/commons-codec) | Apache Commons Codec | Java | 491 | Apache License 2.0 | 2009-05-21 | 2026-12-10 | 2026-12-18 |
 | [harmony-jdktools](https://github.com/apache/harmony-jdktools) | Mirror of Apache Harmony JDKTools | Java | 4 | Apache License 2.0 | 2009-05-21 | 2026-07-22 | 2026-05-15 |
 | [maven-shared](https://github.com/apache/maven-shared) | [deprecated] Mirror of Apache Maven shared | Java | 29 | - | 2009-05-21 | 2026-08-07 | 2019-06-17 |
-| [commons-lang](https://github.com/apache/commons-lang) | Apache Commons Lang | Java | 3019 | Apache License 2.0 | 2009-05-21 | 2026-12-18 | 2026-12-18 |
+| [commons-lang](https://github.com/apache/commons-lang) | Apache Commons Lang | Java | 3019 | Apache License 2.0 | 2009-05-21 | 2026-12-20 | 2026-12-19 |
 | [logging-log4j1](https://github.com/apache/logging-log4j1) | Apache log4j1 | Java | 867 | Apache License 2.0 | 2009-05-21 | 2026-12-12 | 2023-01-03 |
 | [jsecurity](https://github.com/apache/jsecurity) | Mirror of Apache JSecurity (incubating) | Java | 5 | Apache License 2.0 | 2009-05-21 | 2026-07-22 | 2026-05-15 |
-| [activemq](https://github.com/apache/activemq) | Apache ActiveMQ | Java | 2462 | Apache License 2.0 | 2009-05-21 | 2026-12-13 | 2026-12-19 |
+| [activemq](https://github.com/apache/activemq) | Apache ActiveMQ | Java | 2462 | Apache License 2.0 | 2009-05-21 | 2026-12-13 | 2026-12-20 |
 | [maven-skins](https://github.com/apache/maven-skins) | Mirror of Apache Maven skins | CSS | 25 | - | 2009-05-21 | 2026-11-04 | 2026-05-15 |
 | [maven-repository-tools](https://github.com/apache/maven-repository-tools) | [deprecated] Mirror of Apache Maven repository tools | Perl | 4 | - | 2009-05-21 | 2025-08-25 | 2017-04-28 |
 | [xmlgraphics-commons](https://github.com/apache/xmlgraphics-commons) | Apache XML Graphics Commons | Java | 22 | Apache License 2.0 | 2009-05-21 | 2026-10-20 | 2026-10-20 |
 | [harmony-classlib](https://github.com/apache/harmony-classlib) | Mirror of Apache Harmony classlib | Java | 6 | Apache License 2.0 | 2009-05-21 | 2026-07-22 | 2026-05-15 |
 | [struts1](https://github.com/apache/struts1) | Mirror of Apache Struts 1 | Java | 34 | - | 2009-05-21 | 2026-12-09 | 2023-12-17 |
-| [commons-io](https://github.com/apache/commons-io) | Apache Commons IO | Java | 1086 | Apache License 2.0 | 2009-05-21 | 2026-12-14 | 2026-12-19 |
-| [httpcomponents-core](https://github.com/apache/httpcomponents-core) | Mirror of Apache HttpCore | Java | 368 | Apache License 2.0 | 2009-05-21 | 2026-12-15 | 2026-12-18 |
+| [commons-io](https://github.com/apache/commons-io) | Apache Commons IO | Java | 1086 | Apache License 2.0 | 2009-05-21 | 2026-12-14 | 2026-12-20 |
+| [httpcomponents-core](https://github.com/apache/httpcomponents-core) | Mirror of Apache HttpCore | Java | 368 | Apache License 2.0 | 2009-05-21 | 2026-12-15 | 2026-12-20 |
 | [maven-doxia-sitetools](https://github.com/apache/maven-doxia-sitetools) | Apache Maven Doxia Sitetools | Java | 10 | Apache License 2.0 | 2009-05-21 | 2026-11-18 | 2026-12-19 |
 | [struts-sandbox](https://github.com/apache/struts-sandbox) | Mirror of Apache Struts Sandbox | Java | 5 | - | 2009-05-21 | 2025-01-14 | 2022-04-23 |
-| [httpcomponents-client](https://github.com/apache/httpcomponents-client) | Mirror of Apache HttpClient | Java | 1539 | Apache License 2.0 | 2009-05-21 | 2026-12-15 | 2026-12-19 |
-| [jackrabbit](https://github.com/apache/jackrabbit) | Apache Jackrabbit | Java | 368 | Apache License 2.0 | 2009-05-21 | 2026-11-20 | 2026-12-01 |
+| [httpcomponents-client](https://github.com/apache/httpcomponents-client) | Mirror of Apache HttpClient | Java | 1539 | Apache License 2.0 | 2009-05-21 | 2026-12-15 | 2026-12-20 |
+| [jackrabbit](https://github.com/apache/jackrabbit) | Apache Jackrabbit | Java | 368 | Apache License 2.0 | 2009-05-21 | 2026-11-20 | 2026-12-20 |
 | [sanselan](https://github.com/apache/sanselan) | Mirror of Apache Sanselan (incubating) | Java | 38 | Apache License 2.0 | 2009-05-21 | 2026-07-22 | 2026-05-15 |
-| [wicket](https://github.com/apache/wicket) | Apache Wicket - Component-based Java web framework | Java | 803 | Apache License 2.0 | 2009-05-21 | 2026-12-18 | 2026-12-19 |
+| [wicket](https://github.com/apache/wicket) | Apache Wicket - Component-based Java web framework | Java | 803 | Apache License 2.0 | 2009-05-21 | 2026-12-18 | 2026-12-20 |
 | [couchdb](https://github.com/apache/couchdb) | Seamless multi-primary syncing database with an intuitive HTTP/JSON API, designed for reliability | Erlang | 7027 | Apache License 2.0 | 2009-05-21 | 2026-12-19 | 2026-12-19 |
 | [continuum](https://github.com/apache/continuum) | Mirror of Apache Continuum | Java | 8 | Apache License 2.0 | 2009-05-21 | 2026-07-22 | 2026-05-15 |
 | [maven-ant-tasks](https://github.com/apache/maven-ant-tasks) | Mirror of Apache Maven ant tasks | Java | 6 | - | 2009-05-21 | 2026-09-21 | 2026-05-15 |
-| [maven-plugin-testing](https://github.com/apache/maven-plugin-testing) | Apache Maven Plugin Testing | Java | 18 | - | 2009-05-21 | 2026-11-19 | 2026-12-19 |
+| [maven-plugin-testing](https://github.com/apache/maven-plugin-testing) | Apache Maven Plugin Testing | Java | 18 | - | 2009-05-21 | 2026-11-19 | 2026-12-20 |
 | [maven-site](https://github.com/apache/maven-site) | Apache Maven site | Java | 120 | - | 2009-05-21 | 2026-12-11 | 2026-12-19 |
 | [maven-sandbox](https://github.com/apache/maven-sandbox) | [deprecated] Mirror of Apache Maven sandbox | Java | 4 | - | 2009-05-21 | 2023-07-25 | 2019-10-18 |
-| [cassandra](https://github.com/apache/cassandra) | Open source transactional distributed database. Linear scalability and proven fault-tolerance on commodity hardware or cloud infrastructure without compromising performance. | Java | 10180 | Apache License 2.0 | 2009-05-21 | 2026-12-19 | 2026-12-18 |
+| [cassandra](https://github.com/apache/cassandra) | Open source transactional distributed database. Linear scalability and proven fault-tolerance on commodity hardware or cloud infrastructure without compromising performance. | Java | 10182 | Apache License 2.0 | 2009-05-21 | 2026-12-20 | 2026-12-19 |
 | [maven-pom-retired](https://github.com/apache/maven-pom-retired) | Mirror of Apache Maven pom. Repo retired, see  https://github.com/apache/maven-parent and  https://github.com/apache/maven-apache-parent | Shell | 16 | - | 2009-05-21 | 2024-01-20 | 2019-01-19 |
-| [tika](https://github.com/apache/tika) | The Apache Tika toolkit detects and extracts metadata and text from over a thousand different file types (such as PPT, XLS, and PDF). | Java | 4196 | Apache License 2.0 | 2009-05-21 | 2026-12-18 | 2026-12-15 |
+| [tika](https://github.com/apache/tika) | The Apache Tika toolkit detects and extracts metadata and text from over a thousand different file types (such as PPT, XLS, and PDF). | Java | 4196 | Apache License 2.0 | 2009-05-21 | 2026-12-20 | 2026-12-15 |
 | [cocoon](https://github.com/apache/cocoon) | Mirror of Apache Cocoon | Java | 30 | Apache License 2.0 | 2009-05-21 | 2026-07-22 | 2026-05-15 |
 | [struts-site](https://github.com/apache/struts-site) | Mirror of Apache Struts site | HTML | 65 | - | 2009-05-21 | 2026-11-11 | 2026-12-19 |
 | [directory-server](https://github.com/apache/directory-server) | Apache Directory Server | Java | 190 | Apache License 2.0 | 2009-05-21 | 2026-12-02 | 2026-12-01 |
@@ -85,17 +85,17 @@ Statistics Date: 2026-12-19 13:56:04
 | [hive](https://github.com/apache/hive) | Apache Hive | Java | 6043 | Apache License 2.0 | 2009-05-21 | 2026-12-14 | 2026-12-19 |
 | [xmlgraphics-batik](https://github.com/apache/xmlgraphics-batik) | Apache XML Graphics Batik | Java | 250 | - | 2009-05-21 | 2026-12-18 | 2026-11-16 |
 | [ode](https://github.com/apache/ode) | Mirror of Apache ODE | Java | 47 | Apache License 2.0 | 2009-05-21 | 2026-05-12 | 2020-01-14 |
-| [roller](https://github.com/apache/roller) | Mirror of Apache Roller | Java | 134 | Apache License 2.0 | 2009-05-21 | 2026-11-26 | 2026-12-18 |
+| [roller](https://github.com/apache/roller) | Mirror of Apache Roller | Java | 134 | Apache License 2.0 | 2009-05-21 | 2026-11-26 | 2026-12-20 |
 | [avro](https://github.com/apache/avro) | Apache Avro is a data serialization system. | Java | 3318 | Apache License 2.0 | 2009-05-21 | 2026-12-16 | 2026-12-19 |
 | [maven-artifact](https://github.com/apache/maven-artifact) | [deprecated] Mirror of Apache Maven artifact | Java | 9 | - | 2009-05-21 | 2026-08-07 | 2018-12-10 |
 | [buildr](https://github.com/apache/buildr) | Mirror of Apache Buildr | Ruby | 140 | Apache License 2.0 | 2009-05-21 | 2026-05-22 | 2022-07-07 |
 | [maven-doxia](https://github.com/apache/maven-doxia) | Apache Maven Doxia base | Java | 33 | - | 2009-05-21 | 2026-11-14 | 2026-12-19 |
 | [qpid](https://github.com/apache/qpid) | Mirror of Apache Qpid | Java | 136 | - | 2009-05-21 | 2026-06-23 | 2026-05-15 |
 | [abdera](https://github.com/apache/abdera) | Mirror of Apache Abdera | Java | 20 | Apache License 2.0 | 2009-05-21 | 2026-05-12 | 2020-11-26 |
-| [maven](https://github.com/apache/maven) | Apache Maven core | Java | 5398 | Apache License 2.0 | 2009-05-21 | 2026-12-19 | 2026-12-19 |
+| [maven](https://github.com/apache/maven) | Apache Maven core | Java | 5401 | Apache License 2.0 | 2009-05-21 | 2026-12-20 | 2026-12-20 |
 | [maven-archetype](https://github.com/apache/maven-archetype) | Apache Maven Archetype (Plugin) | Java | 147 | Apache License 2.0 | 2009-05-21 | 2026-11-19 | 2026-12-19 |
 | [shindig](https://github.com/apache/shindig) | Mirror of Apache Shindig (incubating) | Java | 66 | Apache License 2.0 | 2009-05-21 | 2026-05-13 | 2023-04-14 |
-| [maven-plugin-tools](https://github.com/apache/maven-plugin-tools) | Apache Maven Plugin Tools | Java | 63 | Apache License 2.0 | 2009-05-21 | 2026-12-04 | 2026-12-19 |
+| [maven-plugin-tools](https://github.com/apache/maven-plugin-tools) | Apache Maven Plugin Tools | Java | 63 | Apache License 2.0 | 2009-05-21 | 2026-12-04 | 2026-12-20 |
 | [commons-logging](https://github.com/apache/commons-logging) | Apache Commons Logging | Java | 170 | Apache License 2.0 | 2009-05-21 | 2026-11-19 | 2026-12-18 |
 | [commons-cli](https://github.com/apache/commons-cli) | Apache Commons CLI | Java | 394 | Apache License 2.0 | 2009-05-28 | 2026-11-23 | 2026-12-18 |
 | [servicemix-pom](https://github.com/apache/servicemix-pom) | Mirror of Apache Servicemix POM | None | 3 | - | 2009-06-12 | 2026-07-22 | 2026-05-15 |
@@ -123,22 +123,22 @@ Statistics Date: 2026-12-19 13:56:04
 | [activemq-cpp](https://github.com/apache/activemq-cpp) | Apache ActiveMQ CPP | C++ | 114 | Apache License 2.0 | 2009-09-07 | 2026-12-19 | 2026-05-15 |
 | [activemq-activeio](https://github.com/apache/activemq-activeio) | Mirror of Apache ActiveMQ ActiveIO | Java | 14 | Apache License 2.0 | 2009-09-07 | 2026-11-24 | 2017-04-28 |
 | [activemq-protobuf](https://github.com/apache/activemq-protobuf) | Mirror of Apache ActiveMQ Protobuf | Java | 21 | Apache License 2.0 | 2009-09-07 | 2026-07-22 | 2026-05-15 |
-| [thrift](https://github.com/apache/thrift) | Apache Thrift | C++ | 10972 | Apache License 2.0 | 2009-09-18 | 2026-12-19 | 2026-12-19 |
-| [pdfbox](https://github.com/apache/pdfbox) | Mirror of Apache PDFBox | Java | 3150 | Apache License 2.0 | 2009-09-26 | 2026-12-17 | 2026-12-18 |
+| [thrift](https://github.com/apache/thrift) | Apache Thrift | C++ | 10973 | Apache License 2.0 | 2009-09-18 | 2026-12-19 | 2026-12-20 |
+| [pdfbox](https://github.com/apache/pdfbox) | Mirror of Apache PDFBox | Java | 3150 | Apache License 2.0 | 2009-09-26 | 2026-12-17 | 2026-12-20 |
 | [aries](https://github.com/apache/aries) | Apache Aries | Java | 124 | Apache License 2.0 | 2009-09-30 | 2026-11-13 | 2026-12-18 |
-| [trafficserver](https://github.com/apache/trafficserver) | Apache Traffic Server™ is a fast, scalable and extensible HTTP/1.1 and HTTP/2 compliant caching proxy server. | C++ | 2006 | Apache License 2.0 | 2009-10-31 | 2026-12-18 | 2026-12-18 |
+| [trafficserver](https://github.com/apache/trafficserver) | Apache Traffic Server™ is a fast, scalable and extensible HTTP/1.1 and HTTP/2 compliant caching proxy server. | C++ | 2006 | Apache License 2.0 | 2009-10-31 | 2026-12-20 | 2026-12-18 |
 | [tuscany-sca-1.x](https://github.com/apache/tuscany-sca-1.x) | Mirror of Apache Tuscany SCA 1.x | Java | 3 | - | 2009-11-30 | 2026-07-22 | 2026-05-15 |
 | [tuscany-das](https://github.com/apache/tuscany-das) | Mirror of Apache Tuscany DAS | Java | 2 | - | 2009-11-30 | 2026-07-22 | 2026-05-15 |
 | [tuscany-sdo](https://github.com/apache/tuscany-sdo) | Mirror of Apache Tuscany SDO | Java | 8 | Apache License 2.0 | 2009-11-30 | 2026-07-23 | 2026-05-15 |
 | [tuscany-sca-2.x](https://github.com/apache/tuscany-sca-2.x) | Mirror of Apache Tuscany SCA 2.x | Java | 26 | Apache License 2.0 | 2009-11-30 | 2026-10-05 | 2026-05-15 |
 | [libcloud](https://github.com/apache/libcloud) | Apache Libcloud is a Python library that hides differences between different cloud provider APIs and allows you to manage different cloud resources through a unified and easy-to-use API. | Python | 2127 | Apache License 2.0 | 2009-12-11 | 2026-12-15 | 2026-12-19 |
 | [httpd-docs-build](https://github.com/apache/httpd-docs-build) | Mirror of Apache HTTPD Docs Build | Perl | 6 | - | 2009-12-11 | 2026-07-22 | 2019-02-16 |
-| [subversion](https://github.com/apache/subversion) | Mirror of Apache Subversion | C | 656 | Apache License 2.0 | 2009-12-31 | 2026-12-19 | 2026-12-19 |
-| [grails-core](https://github.com/apache/grails-core) | Grails - the Web Application Framework | Groovy | 2939 | Apache License 2.0 | 2010-02-10 | 2026-12-19 | 2026-12-19 |
+| [subversion](https://github.com/apache/subversion) | Mirror of Apache Subversion | C | 656 | Apache License 2.0 | 2009-12-31 | 2026-12-19 | 2026-12-20 |
+| [grails-core](https://github.com/apache/grails-core) | Grails - the Web Application Framework | Groovy | 2939 | Apache License 2.0 | 2010-02-10 | 2026-12-19 | 2026-12-20 |
 | [grails-doc](https://github.com/apache/grails-doc) | Documentation Project For The Grails Web Application Framework | None | 200 | - | 2010-02-10 | 2026-12-08 | 2026-05-15 |
 | [grails-spring-security](https://github.com/apache/grails-spring-security) | Grails Spring Security Plugins | None | 274 | - | 2010-03-22 | 2026-10-29 | 2026-07-07 |
 | [tuscany-sca-cpp](https://github.com/apache/tuscany-sca-cpp) | Mirror of Tuscany SCA C++ | C++ | 9 | Apache License 2.0 | 2010-04-22 | 2026-07-23 | 2026-05-15 |
-| [jmeter](https://github.com/apache/jmeter) | Apache JMeter open-source load testing tool for analyzing and measuring the performance of a variety of services | Java | 9631 | Apache License 2.0 | 2010-05-26 | 2026-12-18 | 2026-12-18 |
+| [jmeter](https://github.com/apache/jmeter) | Apache JMeter open-source load testing tool for analyzing and measuring the performance of a variety of services | Java | 9634 | Apache License 2.0 | 2010-05-26 | 2026-12-20 | 2026-12-18 |
 | [log4j-component](https://github.com/apache/log4j-component) | Mirror of Apache log4j component | CSS | 5 | Apache License 2.0 | 2010-05-26 | 2023-09-13 | 2017-04-28 |
 | [httpd-flood](https://github.com/apache/httpd-flood) | Mirror of Apache Flood | C | 11 | Apache License 2.0 | 2010-05-26 | 2026-08-02 | 2017-04-28 |
 | [maven-2](https://github.com/apache/maven-2) | Mirror of Apache Maven 2 | Java | 15 | - | 2010-05-26 | 2026-07-22 | 2026-05-15 |
@@ -150,17 +150,17 @@ Statistics Date: 2026-12-19 13:56:04
 | [harmony](https://github.com/apache/harmony) | Mirror of Apache Harmony | Java | 95 | Apache License 2.0 | 2010-05-26 | 2026-10-13 | 2026-05-15 |
 | [log4j-extras](https://github.com/apache/log4j-extras) | Mirror of Apache log4j extras | Java | 15 | Apache License 2.0 | 2010-05-26 | 2023-09-13 | 2017-04-28 |
 | [log4j-receivers](https://github.com/apache/log4j-receivers) | Mirror of Apache log4j receivers | CSS | 4 | Apache License 2.0 | 2010-05-26 | 2023-09-13 | 2017-04-28 |
-| [pouchdb](https://github.com/apache/pouchdb) | :kangaroo: - PouchDB is a pocket-sized database. | JavaScript | 17633 | Apache License 2.0 | 2010-06-10 | 2026-12-18 | 2026-12-12 |
+| [pouchdb](https://github.com/apache/pouchdb) | :kangaroo: - PouchDB is a pocket-sized database. | JavaScript | 17634 | Apache License 2.0 | 2010-06-10 | 2026-12-19 | 2026-12-12 |
 | [deltacloud](https://github.com/apache/deltacloud) | Apache DeltaCloud (retired) | Ruby | 72 | Apache License 2.0 | 2010-07-29 | 2023-11-20 | 2017-04-28 |
 | [groovy-geb](https://github.com/apache/groovy-geb) | Apache Geb: Very Groovy Browser Automation | Groovy | 1174 | Apache License 2.0 | 2010-08-03 | 2026-12-08 | 2026-11-25 |
 | [tomcat55](https://github.com/apache/tomcat55) | Mirror of Apache Tomcat 5.5.x | Java | 12 | Apache License 2.0 | 2010-08-12 | 2026-03-10 | 2012-10-07 |
 | [photark](https://github.com/apache/photark) | Mirror of Apache Photark (incubating) | HTML | 12 | Apache License 2.0 | 2010-08-12 | 2026-07-24 | 2026-05-15 |
 | [tomcat-native](https://github.com/apache/tomcat-native) | Mirror of Apache Tomcat Native | C | 94 | Apache License 2.0 | 2010-08-12 | 2026-11-08 | 2026-12-15 |
-| [karaf](https://github.com/apache/karaf) | Apache Karaf, the enterprise modulith runtime | Java | 724 | Apache License 2.0 | 2010-08-12 | 2026-12-14 | 2026-12-19 |
+| [karaf](https://github.com/apache/karaf) | Apache Karaf, the enterprise modulith runtime | Java | 724 | Apache License 2.0 | 2010-08-12 | 2026-12-14 | 2026-12-20 |
 | [tomcat-connectors](https://github.com/apache/tomcat-connectors) | Apache Tomcat Connectors | C | 23 | - | 2010-08-12 | 2026-12-04 | 2026-12-18 |
 | [nuvem](https://github.com/apache/nuvem) | Mirror of Apache Nuvem | Java | 3 | Apache License 2.0 | 2010-08-12 | 2026-07-22 | 2026-05-15 |
 | [whirr](https://github.com/apache/whirr) | Mirror of Apache Whirr | Java | 96 | Apache License 2.0 | 2010-08-12 | 2026-05-12 | 2017-04-28 |
-| [maven-surefire](https://github.com/apache/maven-surefire) | Apache Maven Surefire | Java | 469 | Apache License 2.0 | 2010-08-12 | 2026-12-19 | 2026-12-19 |
+| [maven-surefire](https://github.com/apache/maven-surefire) | Apache Maven Surefire | Java | 471 | Apache License 2.0 | 2010-08-12 | 2026-12-20 | 2026-12-19 |
 | [hama](https://github.com/apache/hama) | Mirror of Apache Hama | Java | 133 | Apache License 2.0 | 2010-08-25 | 2026-03-24 | 2020-02-11 |
 | [mod_perl](https://github.com/apache/mod_perl) | Mirror of Apache mod_perl | Perl | 38 | Apache License 2.0 | 2010-09-04 | 2026-12-17 | 2026-12-19 |
 | [apreq](https://github.com/apache/apreq) | Mirror of Apache HTTP Request Library | C | 12 | Apache License 2.0 | 2010-09-04 | 2026-05-08 | 2024-02-19 |
@@ -191,7 +191,7 @@ Statistics Date: 2026-12-19 13:56:04
 | [cassandra-ccm](https://github.com/apache/cassandra-ccm) | Apache Cassandra® Cluster Manager (CCM) – easily create and destroy clusters on localhost | Python | 1235 | Apache License 2.0 | 2011-03-01 | 2026-12-04 | 2026-12-18 |
 | [zetacomponents](https://github.com/apache/zetacomponents) | Mirror of Apache Zeta Components | PHP | 48 | - | 2011-03-06 | 2026-07-22 | 2026-05-15 |
 | [mrunit](https://github.com/apache/mrunit) | Mirror of Apache MRUnit | Java | 39 | Apache License 2.0 | 2011-03-26 | 2026-04-17 | 2018-12-10 |
-| [bookkeeper](https://github.com/apache/bookkeeper) | Apache BookKeeper - a scalable, fault tolerant and low latency storage service optimized for append-only workloads | Java | 2021 | Apache License 2.0 | 2011-04-06 | 2026-12-15 | 2026-12-15 |
+| [bookkeeper](https://github.com/apache/bookkeeper) | Apache BookKeeper - a scalable, fault tolerant and low latency storage service optimized for append-only workloads | Java | 2021 | Apache License 2.0 | 2011-04-06 | 2026-12-15 | 2026-12-20 |
 | [hcatalog](https://github.com/apache/hcatalog) | Mirror of Apache HCatalog | Java | 59 | Apache License 2.0 | 2011-04-14 | 2025-04-05 | 2023-04-14 |
 | [ftpserver](https://github.com/apache/ftpserver) | Mirror of Apache FtpServer | Java | 83 | Apache License 2.0 | 2011-04-21 | 2026-07-22 | 2026-05-15 |
 | [karaf-cellar](https://github.com/apache/karaf-cellar) | Apache Karaf Cellar, clustering and reeplication platform for Apache Karaf | Java | 53 | Apache License 2.0 | 2011-05-22 | 2026-07-23 | 2026-03-09 |
@@ -210,14 +210,14 @@ Statistics Date: 2026-12-19 13:56:04
 | [sandesha](https://github.com/apache/sandesha) | Mirror of Apache Sandesha | Java | 2 | Apache License 2.0 | 2011-08-13 | 2026-07-22 | 2026-05-15 |
 | [rampart](https://github.com/apache/rampart) | Mirror of Apache Rampart | Java | 2 | Apache License 2.0 | 2011-08-14 | 2026-07-22 | 2026-05-15 |
 | [npanday-its](https://github.com/apache/npanday-its) | Mirror of Apache NPanday ITs | C# | 4 | - | 2011-08-15 | 2026-07-23 | 2026-05-15 |
-| [kafka](https://github.com/apache/kafka) | Apache Kafka - A distributed event streaming platform | Java | 34511 | Apache License 2.0 | 2011-08-15 | 2026-12-19 | 2026-12-19 |
+| [kafka](https://github.com/apache/kafka) | Apache Kafka - A distributed event streaming platform | Java | 34518 | Apache License 2.0 | 2011-08-15 | 2026-12-20 | 2026-12-20 |
 | [savan](https://github.com/apache/savan) | Mirror of Apache Savan | Java | 7 | - | 2011-08-15 | 2026-07-23 | 2026-05-15 |
 | [pivot](https://github.com/apache/pivot) | Mirror of Apache Pivot | Java | 48 | Apache License 2.0 | 2011-08-18 | 2026-08-31 | 2026-05-15 |
 | [giraph](https://github.com/apache/giraph) | Mirror of Apache Giraph | Java | 619 | Apache License 2.0 | 2011-08-28 | 2026-11-19 | 2023-04-14 |
 | [tomcat-maven-plugin](https://github.com/apache/tomcat-maven-plugin) | Apache Tomcat Maven plugin | Java | 179 | Apache License 2.0 | 2011-09-01 | 2026-11-25 | 2026-12-18 |
 | [oozie](https://github.com/apache/oozie) | Mirror of Apache Oozie | Java | 726 | Apache License 2.0 | 2011-09-14 | 2026-11-19 | 2025-01-27 |
-| [ambari](https://github.com/apache/ambari) | Apache Ambari simplifies provisioning, managing, and monitoring of Apache Hadoop clusters. | Java | 2314 | Apache License 2.0 | 2011-09-23 | 2026-12-04 | 2026-12-18 |
-| [tomcat](https://github.com/apache/tomcat) | Apache Tomcat | Java | 8297 | Apache License 2.0 | 2011-10-01 | 2026-12-18 | 2026-12-18 |
+| [ambari](https://github.com/apache/ambari) | Apache Ambari simplifies provisioning, managing, and monitoring of Apache Hadoop clusters. | Java | 2313 | Apache License 2.0 | 2011-09-23 | 2026-12-19 | 2026-12-18 |
+| [tomcat](https://github.com/apache/tomcat) | Apache Tomcat | Java | 8298 | Apache License 2.0 | 2011-10-01 | 2026-12-20 | 2026-12-20 |
 | [accumulo](https://github.com/apache/accumulo) | Apache Accumulo | Java | 1191 | Apache License 2.0 | 2011-10-06 | 2026-12-19 | 2026-12-18 |
 | [commons-fileupload](https://github.com/apache/commons-fileupload) | Apache Commons FileUpload is a robust, high-performance, file upload capability to your servlets and web applications | Java | 262 | Apache License 2.0 | 2011-10-15 | 2026-12-04 | 2026-12-18 |
 | [httpasyncclient](https://github.com/apache/httpasyncclient) | Mirror of Apache HttpComponents HttpAsyncClient | Java | 88 | - | 2011-10-15 | 2026-11-23 | 2026-05-15 |
@@ -228,7 +228,7 @@ Statistics Date: 2026-12-19 13:56:04
 | [archiva-sandbox](https://github.com/apache/archiva-sandbox) | Apache Archiva sandbox | Java | 3 | - | 2011-10-25 | 2026-11-19 | 2023-07-07 |
 | [kalumet](https://github.com/apache/kalumet) | Mirror of Apache Kalument (Incubating) | Java | 9 | Apache License 2.0 | 2011-11-06 | 2026-07-23 | 2026-05-15 |
 | [maven-app-engine](https://github.com/apache/maven-app-engine) | [deprecated] Mirror of Apache Maven App Engine | Java | 3 | - | 2011-11-06 | 2023-07-25 | 2017-04-28 |
-| [opennlp](https://github.com/apache/opennlp) | Apache OpenNLP | Java | 1608 | Apache License 2.0 | 2011-11-09 | 2026-12-19 | 2026-12-18 |
+| [opennlp](https://github.com/apache/opennlp) | Apache OpenNLP | Java | 1608 | Apache License 2.0 | 2011-11-09 | 2026-12-20 | 2026-12-20 |
 | [lucy](https://github.com/apache/lucy) | Mirror of Apache Lucy | C | 101 | Apache License 2.0 | 2011-11-19 | 2026-11-04 | 2018-04-03 |
 | [james-jspf](https://github.com/apache/james-jspf) | Mirror of Apache James jSPF | Java | 26 | Apache License 2.0 | 2011-11-25 | 2026-12-12 | 2026-12-14 |
 | [james-mime4j](https://github.com/apache/james-mime4j) | Mirror of Apache James Mime4j | Java | 67 | Apache License 2.0 | 2011-12-09 | 2026-11-17 | 2026-12-17 |
@@ -242,7 +242,7 @@ Statistics Date: 2026-12-19 13:56:04
 | [flex-site](https://github.com/apache/flex-site) | Mirror of Apache Flex - Site (Incubating) | HTML | 5 | Apache License 2.0 | 2012-02-11 | 2026-07-22 | 2026-05-15 |
 | [flex-whiteboard](https://github.com/apache/flex-whiteboard) | Mirror of Apache Flex - Whiteboard (Incubating) | None | 14 | - | 2012-02-11 | 2026-08-01 | 2026-05-15 |
 | [cordova-apache-board-reports](https://github.com/apache/cordova-apache-board-reports) | Apache Cordova - Board Reports | None | 9 | - | 2012-02-19 | 2026-09-08 | 2026-12-08 |
-| [jackrabbit-oak](https://github.com/apache/jackrabbit-oak) | Apache Jackrabbit Oak | Java | 416 | Apache License 2.0 | 2012-03-08 | 2026-12-10 | 2026-12-17 |
+| [jackrabbit-oak](https://github.com/apache/jackrabbit-oak) | Apache Jackrabbit Oak | Java | 416 | Apache License 2.0 | 2012-03-08 | 2026-12-10 | 2026-12-20 |
 | [photark-mobile](https://github.com/apache/photark-mobile) | Mirror of Apache Photark - Mobile (Incubating) | JavaScript | 5 | Apache License 2.0 | 2012-03-22 | 2026-07-22 | 2026-05-15 |
 | [chukwa](https://github.com/apache/chukwa) | Mirror of Apache Chukwa | Java | 84 | Apache License 2.0 | 2012-04-07 | 2026-10-26 | 2019-03-31 |
 | [archiva-redback-components](https://github.com/apache/archiva-redback-components) | Mirror of Apache Redback components | Java | 2 | - | 2012-04-28 | 2026-07-22 | 2026-05-15 |
@@ -252,7 +252,7 @@ Statistics Date: 2026-12-19 13:56:04
 | [grails-quartz](https://github.com/apache/grails-quartz) | This project provides integration of the Quartz scheduling framework into the Grails Framework | None | 84 | - | 2012-05-24 | 2026-08-23 | 2026-08-23 |
 | [karaf-cave](https://github.com/apache/karaf-cave) | Mirror of Apache Karaf Cave | Java | 22 | Apache License 2.0 | 2012-06-04 | 2026-07-23 | 2026-05-15 |
 | [any23](https://github.com/apache/any23) | Apache Anything To Triples (Any23) is a library, a web service and a command line tool that extracts structured data in RDF format from a variety of Web documents. | HTML | 98 | Apache License 2.0 | 2012-06-04 | 2025-08-13 | 2023-06-20 |
-| [dubbo](https://github.com/apache/dubbo) | The java implementation of Apache Dubbo. An RPC and microservice framework. | Java | 41569 | Apache License 2.0 | 2012-06-19 | 2026-12-19 | 2026-12-18 |
+| [dubbo](https://github.com/apache/dubbo) | The java implementation of Apache Dubbo. An RPC and microservice framework. | Java | 41568 | Apache License 2.0 | 2012-06-19 | 2026-12-20 | 2026-12-20 |
 | [manifoldcf](https://github.com/apache/manifoldcf) | Mirror of Apache ManifoldCF | Java | 88 | Apache License 2.0 | 2012-06-22 | 2026-11-30 | 2026-12-15 |
 | [incubator-pagespeed-ngx](https://github.com/apache/incubator-pagespeed-ngx) | Automatic PageSpeed optimization module for Nginx | C++ | 4319 | Apache License 2.0 | 2012-06-23 | 2026-12-18 | 2023-04-21 |
 | [tashi](https://github.com/apache/tashi) | Mirror of Apache Tashi | Python | 11 | Apache License 2.0 | 2012-07-11 | 2026-07-22 | 2026-05-15 |
@@ -262,16 +262,16 @@ Statistics Date: 2026-12-19 13:56:04
 | [james-jsieve](https://github.com/apache/james-jsieve) | Mirror of Apache James jSieve | Java | 14 | Apache License 2.0 | 2012-07-15 | 2026-11-12 | 2026-12-09 |
 | [odftoolkit](https://github.com/apache/odftoolkit) | Apache ODF Toolkit (Incubating) - Project Retired. | Java | 38 | Apache License 2.0 | 2012-07-28 | 2026-06-23 | 2018-10-02 |
 | [karaf-webconsole](https://github.com/apache/karaf-webconsole) | Mirror of Apache Karaf WebConsole | Java | 8 | Apache License 2.0 | 2012-08-02 | 2026-07-22 | 2026-05-15 |
-| [cassandra-gocql-driver](https://github.com/apache/cassandra-gocql-driver) | GoCQL Driver for Apache Cassandra® | Go | 2700 | Apache License 2.0 | 2012-08-26 | 2026-12-17 | 2026-11-24 |
+| [cassandra-gocql-driver](https://github.com/apache/cassandra-gocql-driver) | GoCQL Driver for Apache Cassandra® | Go | 2699 | Apache License 2.0 | 2012-08-26 | 2026-12-20 | 2026-11-24 |
 | [royale-compiler](https://github.com/apache/royale-compiler) | Apache Royale Compiler | Java | 114 | Apache License 2.0 | 2012-08-30 | 2026-12-07 | 2026-12-06 |
 | [flex-tlf](https://github.com/apache/flex-tlf) | Mirror of Apache Flex TLF | ActionScript | 30 | Apache License 2.0 | 2012-08-30 | 2026-08-19 | 2026-05-15 |
 | [flex-utilities](https://github.com/apache/flex-utilities) | Mirror of Apache Flex utilities | HTML | 80 | - | 2012-08-30 | 2026-11-15 | 2026-05-15 |
 | [flex-sdk](https://github.com/apache/flex-sdk) | Mirror of Apache Flex SDK | ActionScript | 376 | Apache License 2.0 | 2012-08-30 | 2026-11-15 | 2026-11-04 |
 | [drill](https://github.com/apache/drill) | Apache Drill is a distributed MPP query layer for self describing data | Java | 2024 | Apache License 2.0 | 2012-09-05 | 2026-12-06 | 2026-12-18 |
-| [creadur-rat](https://github.com/apache/creadur-rat) | Apache Creadur RAT - Release Audit Tool | Java | 40 | Apache License 2.0 | 2012-10-11 | 2026-12-14 | 2026-12-19 |
+| [creadur-rat](https://github.com/apache/creadur-rat) | Apache Creadur RAT - Release Audit Tool | Java | 40 | Apache License 2.0 | 2012-10-11 | 2026-12-14 | 2026-12-20 |
 | [directmemory-lightning](https://github.com/apache/directmemory-lightning) | Mirror of Apache Directmemory - Lightning | Java | 2 | - | 2012-10-16 | 2026-07-22 | 2026-05-15 |
 | [crunch](https://github.com/apache/crunch) | Mirror of Apache Crunch (Incubating) | Java | 110 | Apache License 2.0 | 2012-10-19 | 2026-03-21 | 2021-02-02 |
-| [druid](https://github.com/apache/druid) | Apache Druid: a high performance real-time analytics database. | Java | 14105 | Apache License 2.0 | 2012-10-23 | 2026-12-18 | 2026-12-19 |
+| [druid](https://github.com/apache/druid) | Apache Druid: a high performance real-time analytics database. | Java | 14106 | Apache License 2.0 | 2012-10-23 | 2026-12-20 | 2026-12-20 |
 | [cassandra-java-driver](https://github.com/apache/cassandra-java-driver) | Java Driver for Apache Cassandra® | Java | 1381 | Apache License 2.0 | 2012-11-19 | 2026-12-09 | 2026-11-25 |
 | [cordova-coho](https://github.com/apache/cordova-coho) | Apache Cordova coho | JavaScript | 33 | Apache License 2.0 | 2012-11-28 | 2026-11-12 | 2026-12-17 |
 | [cordova-weinre](https://github.com/apache/cordova-weinre) | Mirror of Apache Weinre | JavaScript | 532 | Apache License 2.0 | 2012-11-28 | 2026-11-19 | 2018-07-07 |
@@ -279,37 +279,37 @@ Statistics Date: 2026-12-19 13:56:04
 | [cordova-bada-wac](https://github.com/apache/cordova-bada-wac) | [DEPRECATED] Apache Cordova bada wac | JavaScript | 2 | Apache License 2.0 | 2012-11-28 | 2026-06-11 | 2019-04-16 |
 | [cordova-qt](https://github.com/apache/cordova-qt) | [DEPRECATED] Apache Cordova Qt | C++ | 56 | Apache License 2.0 | 2012-11-28 | 2026-12-11 | 2019-04-16 |
 | [cordova-wp8](https://github.com/apache/cordova-wp8) | [DEPRECATED] Apache Cordova WP8 | C# | 82 | Other | 2012-11-28 | 2026-06-11 | 2019-04-16 |
-| [cordova-android](https://github.com/apache/cordova-android) | Apache Cordova Android | JavaScript | 3790 | Apache License 2.0 | 2012-11-28 | 2026-12-15 | 2026-12-19 |
+| [cordova-android](https://github.com/apache/cordova-android) | Apache Cordova Android | JavaScript | 3789 | Apache License 2.0 | 2012-11-28 | 2026-12-19 | 2026-12-19 |
 | [cordova-js](https://github.com/apache/cordova-js) | Apache Cordova JavaScript Bridge | JavaScript | 640 | Apache License 2.0 | 2012-11-28 | 2026-12-11 | 2026-12-15 |
 | [cordova-tizen](https://github.com/apache/cordova-tizen) | [DEPRECATED] Apache Cordova Tizen | JavaScript | 29 | Other | 2012-11-28 | 2026-06-11 | 2019-04-16 |
 | [cordova-webos](https://github.com/apache/cordova-webos) | [DEPRECATED] Apache Cordova webos | JavaScript | 20 | Apache License 2.0 | 2012-11-28 | 2026-06-11 | 2019-04-16 |
 | [cordova-bada](https://github.com/apache/cordova-bada) | [DEPRECATED] Apache Cordova bada | C++ | 3 | Apache License 2.0 | 2012-11-28 | 2026-06-11 | 2019-04-16 |
-| [cordova-ios](https://github.com/apache/cordova-ios) | Apache Cordova iOS | JavaScript | 2226 | Apache License 2.0 | 2012-11-28 | 2026-12-13 | 2026-12-19 |
+| [cordova-ios](https://github.com/apache/cordova-ios) | Apache Cordova iOS | JavaScript | 2225 | Apache License 2.0 | 2012-11-28 | 2026-12-19 | 2026-12-19 |
 | [cordova-docs](https://github.com/apache/cordova-docs) | Apache Cordova Documentation | JavaScript | 353 | Apache License 2.0 | 2012-11-28 | 2026-11-19 | 2026-12-18 |
 | [cordova-wp7](https://github.com/apache/cordova-wp7) | [DEPRECATED] Apache Cordova wp7 | None | 9 | - | 2012-11-28 | 2026-06-11 | 2019-04-16 |
 | [cordova-windows](https://github.com/apache/cordova-windows) | [DEPRECATED] Apache Cordova Windows | JavaScript | 202 | Apache License 2.0 | 2012-11-28 | 2026-06-11 | 2023-01-09 |
 | [cordova-labs](https://github.com/apache/cordova-labs) | Apache Cordova labs | None | 50 | - | 2012-11-28 | 2026-07-22 | 2026-05-15 |
 | [cordova-app-hello-world](https://github.com/apache/cordova-app-hello-world) | Apache Cordova Template App | CSS | 202 | Apache License 2.0 | 2012-11-28 | 2026-09-12 | 2026-08-26 |
-| [causeway](https://github.com/apache/causeway) | Use Apache Causeway™ to rapidly develop domain-driven apps or modular monoliths in Java, on top of the Spring Boot platform. Write your business logic in entities, domain services or view models, and the framework dynamically generates a representation of that domain model as a webapp, GraphQL or RESTful API. For prototyping or production. | Java | 910 | Apache License 2.0 | 2012-11-30 | 2026-11-29 | 2026-12-18 |
+| [causeway](https://github.com/apache/causeway) | Use Apache Causeway™ to rapidly develop domain-driven apps or modular monoliths in Java, on top of the Spring Boot platform. Write your business logic in entities, domain services or view models, and the framework dynamically generates a representation of that domain model as a webapp, GraphQL or RESTful API. For prototyping or production. | Java | 910 | Apache License 2.0 | 2012-11-30 | 2026-11-29 | 2026-12-20 |
 | [logging-log4php](https://github.com/apache/logging-log4php) | Mirror of Apache log4php | PHP | 102 | Apache License 2.0 | 2012-12-08 | 2025-12-30 | 2020-12-19 |
 | [commons-net](https://github.com/apache/commons-net) | Apache Commons Net | Java | 298 | Apache License 2.0 | 2012-12-11 | 2026-11-30 | 2026-12-18 |
 | [cordova-blackberry](https://github.com/apache/cordova-blackberry) | [DEPRECATED] Apache Cordova blackberry | JavaScript | 29 | Apache License 2.0 | 2012-12-12 | 2026-04-10 | 2019-04-16 |
 | [cordova-osx](https://github.com/apache/cordova-osx) | [DEPRECATED] Apache Cordova OSX | Objective-C | 229 | Apache License 2.0 | 2012-12-12 | 2026-10-10 | 2022-03-21 |
 | [cordova-cli](https://github.com/apache/cordova-cli) | Apache Cordova CLI | JavaScript | 966 | Apache License 2.0 | 2012-12-12 | 2026-12-04 | 2026-12-17 |
-| [jena](https://github.com/apache/jena) | Apache Jena, A free and open source Java framework for building Semantic Web and Linked Data applications. | Java | 1533 | Apache License 2.0 | 2013-01-04 | 2026-12-19 | 2026-12-18 |
+| [jena](https://github.com/apache/jena) | Apache Jena, A free and open source Java framework for building Semantic Web and Linked Data applications. | Java | 1534 | Apache License 2.0 | 2013-01-04 | 2026-12-20 | 2026-12-20 |
 | [incubator-retired-hdt](https://github.com/apache/incubator-retired-hdt) | Mirror of Apache HDT (Incubating) | Java | 7 | - | 2013-01-05 | 2023-06-23 | 2018-12-10 |
 | [oodt](https://github.com/apache/oodt) | Mirror of Apache OODT | Java | 65 | Apache License 2.0 | 2013-01-21 | 2026-05-12 | 2023-04-17 |
 | [tomee](https://github.com/apache/tomee) | Apache TomEE | Java | 481 | Apache License 2.0 | 2013-01-22 | 2026-11-22 | 2026-12-19 |
 | [openejb](https://github.com/apache/openejb) | Mirror of Apache OpenEJB | Java | 13 | - | 2013-01-23 | 2026-07-22 | 2026-05-15 |
 | [tomee-site](https://github.com/apache/tomee-site) | Mirror of Apache TomEE - Site | HTML | 3 | - | 2013-01-23 | 2026-07-22 | 2026-05-15 |
-| [predictionio](https://github.com/apache/predictionio) | PredictionIO, a machine learning server for developers and ML engineers. | Scala | 12522 | Apache License 2.0 | 2013-01-25 | 2026-12-19 | 2021-01-09 |
+| [predictionio](https://github.com/apache/predictionio) | PredictionIO, a machine learning server for developers and ML engineers. | Scala | 12521 | Apache License 2.0 | 2013-01-25 | 2026-12-20 | 2021-01-09 |
 | [predictionio-sdk-ruby](https://github.com/apache/predictionio-sdk-ruby) | PredictionIO Ruby SDK | Ruby | 189 | Apache License 2.0 | 2013-02-01 | 2026-12-17 | 2018-09-20 |
 | [predictionio-sdk-java](https://github.com/apache/predictionio-sdk-java) | PredictionIO Java SDK | Java | 109 | Apache License 2.0 | 2013-02-06 | 2026-03-19 | 2018-09-13 |
 | [predictionio-sdk-python](https://github.com/apache/predictionio-sdk-python) | PredictionIO Python SDK | Python | 195 | Apache License 2.0 | 2013-02-06 | 2026-10-14 | 2018-05-06 |
-| [commons-configuration](https://github.com/apache/commons-configuration) | Apache Commons Configuration | Java | 214 | Apache License 2.0 | 2013-02-26 | 2026-11-12 | 2026-12-18 |
+| [commons-configuration](https://github.com/apache/commons-configuration) | Apache Commons Configuration | Java | 214 | Apache License 2.0 | 2013-02-26 | 2026-11-12 | 2026-12-20 |
 | [predictionio-sdk-php](https://github.com/apache/predictionio-sdk-php) | PredictionIO PHP SDK | PHP | 263 | Apache License 2.0 | 2013-03-12 | 2026-11-01 | 2021-01-27 |
 | [incubator-pagespeed-cpanel](https://github.com/apache/incubator-pagespeed-cpanel) | mod_pagespeed module for CPanel WHM | Perl | 147 | Other | 2013-03-13 | 2025-12-29 | 2023-04-21 |
-| [echarts](https://github.com/apache/echarts) | Apache ECharts is a powerful, interactive charting and data visualization library for browser | TypeScript | 67987 | Apache License 2.0 | 2013-04-03 | 2026-12-19 | 2026-12-15 |
+| [echarts](https://github.com/apache/echarts) | Apache ECharts is a powerful, interactive charting and data visualization library for browser | TypeScript | 67994 | Apache License 2.0 | 2013-04-03 | 2026-12-20 | 2026-12-15 |
 | [bloodhound](https://github.com/apache/bloodhound) | Mirror of Apache Bloodhound | Python | 148 | Apache License 2.0 | 2013-04-08 | 2026-11-30 | 2026-05-15 |
 | [cordova-app-harness](https://github.com/apache/cordova-app-harness) | [DEPRECATED] Apache Cordova app harness | JavaScript | 53 | Apache License 2.0 | 2013-04-08 | 2024-10-07 | 2019-04-16 |
 | [cordova-firefoxos](https://github.com/apache/cordova-firefoxos) | [DEPRECATED] Apache Cordova firefoxos | JavaScript | 45 | Apache License 2.0 | 2013-04-08 | 2023-10-19 | 2019-04-16 |
@@ -317,7 +317,7 @@ Statistics Date: 2026-12-19 13:56:04
 | [incubator-retired-ripple](https://github.com/apache/incubator-retired-ripple) | Mirror of Apache Ripple | JavaScript | 170 | Apache License 2.0 | 2013-04-08 | 2026-10-08 | 2017-04-28 |
 | [tez](https://github.com/apache/tez) | Apache Tez | Java | 523 | Apache License 2.0 | 2013-04-08 | 2026-12-16 | 2026-12-16 |
 | [stormcrawler](https://github.com/apache/stormcrawler) | A scalable, mature and versatile web crawler based on Apache Storm | Java | 1018 | Apache License 2.0 | 2013-04-12 | 2026-12-17 | 2026-12-18 |
-| [cloudstack](https://github.com/apache/cloudstack) | Apache CloudStack is an opensource Infrastructure as a Service (IaaS) cloud computing platform | Java | 3154 | Apache License 2.0 | 2013-04-29 | 2026-12-17 | 2026-12-18 |
+| [cloudstack](https://github.com/apache/cloudstack) | Apache CloudStack is an opensource Infrastructure as a Service (IaaS) cloud computing platform | Java | 3155 | Apache License 2.0 | 2013-04-29 | 2026-12-19 | 2026-12-20 |
 | [creadur-tentacles](https://github.com/apache/creadur-tentacles) | Apache Creadur Tentacles | Java | 5 | Apache License 2.0 | 2013-04-29 | 2026-11-11 | 2026-12-18 |
 | [creadur-whisker](https://github.com/apache/creadur-whisker) | Apache Creadur Whisker | Java | 9 | Apache License 2.0 | 2013-04-29 | 2026-11-12 | 2026-12-18 |
 | [ode-jacob](https://github.com/apache/ode-jacob) | Mirror of Apache Ode Jacob | Java | 11 | - | 2013-04-29 | 2026-11-24 | 2018-03-08 |
@@ -373,7 +373,7 @@ Statistics Date: 2026-12-19 13:56:04
 | [commons-digester](https://github.com/apache/commons-digester) | Apache Commons Digester | Java | 62 | Apache License 2.0 | 2013-07-12 | 2026-11-09 | 2026-12-18 |
 | [commons-bcel](https://github.com/apache/commons-bcel) | Apache Commons BCEL | Java | 274 | Apache License 2.0 | 2013-07-13 | 2026-11-25 | 2026-12-18 |
 | [commons-vfs](https://github.com/apache/commons-vfs) | Apache Commons VFS | Java | 251 | Apache License 2.0 | 2013-07-13 | 2026-11-12 | 2026-12-18 |
-| [mesos](https://github.com/apache/mesos) | Apache Mesos | C++ | 5369 | Apache License 2.0 | 2013-07-17 | 2026-12-19 | 2026-05-15 |
+| [mesos](https://github.com/apache/mesos) | Apache Mesos | C++ | 5368 | Apache License 2.0 | 2013-07-17 | 2026-12-20 | 2026-05-15 |
 | [falcon](https://github.com/apache/falcon) | Mirror of Apache Falcon | Java | 104 | Apache License 2.0 | 2013-07-20 | 2026-05-13 | 2019-03-07 |
 | [metamodel](https://github.com/apache/metamodel) | Mirror of Apache Metamodel | Java | 159 | Apache License 2.0 | 2013-08-07 | 2026-08-13 | 2021-06-23 |
 | [manifoldcf-integration-sharepoint-2007](https://github.com/apache/manifoldcf-integration-sharepoint-2007) | Mirror of Apache ManifoldCF Sharepoint 2007 Integration | C# | 1 | Apache License 2.0 | 2013-08-07 | 2026-07-22 | 2026-05-15 |
@@ -400,7 +400,7 @@ Statistics Date: 2026-12-19 13:56:04
 | [storm](https://github.com/apache/storm) | Apache Storm | Java | 6705 | Apache License 2.0 | 2013-11-05 | 2026-12-17 | 2026-12-19 |
 | [usergrid](https://github.com/apache/usergrid) | Mirror of Apache Usergrid | Java | 986 | Other | 2013-11-05 | 2026-12-05 | 2025-06-27 |
 | [click](https://github.com/apache/click) | Mirror of Apache Click | Java | 17 | Apache License 2.0 | 2013-11-08 | 2026-08-19 | 2026-05-15 |
-| [openoffice](https://github.com/apache/openoffice) | Apache OpenOffice | C++ | 1283 | Apache License 2.0 | 2013-11-13 | 2026-12-19 | 2026-12-18 |
+| [openoffice](https://github.com/apache/openoffice) | Apache OpenOffice | C++ | 1284 | Apache License 2.0 | 2013-11-13 | 2026-12-20 | 2026-12-19 |
 | [velocity-engine](https://github.com/apache/velocity-engine) | Mirror of Apache Velocity Engine | Java | 415 | Apache License 2.0 | 2013-11-22 | 2026-12-16 | 2026-12-04 |
 | [velocity-tools](https://github.com/apache/velocity-tools) | Mirror of Apache Velocity Tools | Java | 59 | Apache License 2.0 | 2013-11-22 | 2026-12-03 | 2026-12-09 |
 | [cordova-ubuntu](https://github.com/apache/cordova-ubuntu) | [DEPRECATED] Apache Cordova | C++ | 24 | Apache License 2.0 | 2013-11-27 | 2026-10-08 | 2019-04-16 |
@@ -467,10 +467,10 @@ Statistics Date: 2026-12-19 13:56:04
 | [couchdb-meck](https://github.com/apache/couchdb-meck) | Mirror of Apache CouchDB | Erlang | 5 | Apache License 2.0 | 2014-02-13 | 2026-07-30 | 2026-07-30 |
 | [couchdb-query-server-node](https://github.com/apache/couchdb-query-server-node) | Mirror of Apache CouchDB | JavaScript | 6 | - | 2014-02-13 | 2026-03-10 | 2017-04-28 |
 | [couchdb-query-server-spidermonkey](https://github.com/apache/couchdb-query-server-spidermonkey) | Mirror of Apache CouchDB | None | 3 | - | 2014-02-13 | 2026-06-05 | 2014-02-13 |
-| [cxf](https://github.com/apache/cxf) | Apache CXF | Java | 932 | Apache License 2.0 | 2014-02-19 | 2026-11-26 | 2026-12-19 |
+| [cxf](https://github.com/apache/cxf) | Apache CXF | Java | 932 | Apache License 2.0 | 2014-02-19 | 2026-12-20 | 2026-12-19 |
 | [juddi-styles](https://github.com/apache/juddi-styles) | Mirror of Apache jUDDI | XSLT | 1 | Apache License 2.0 | 2014-02-21 | 2023-07-25 | 2022-07-01 |
 | [juddi](https://github.com/apache/juddi) | Mirror of Apache jUDDI | Java | 19 | Apache License 2.0 | 2014-02-21 | 2026-05-12 | 2023-02-27 |
-| [spark](https://github.com/apache/spark) | Apache Spark - A unified analytics engine for large-scale data processing | Scala | 44814 | Apache License 2.0 | 2014-02-25 | 2026-12-19 | 2026-12-19 |
+| [spark](https://github.com/apache/spark) | Apache Spark - A unified analytics engine for large-scale data processing | Scala | 44817 | Apache License 2.0 | 2014-02-25 | 2026-12-20 | 2026-12-20 |
 | [knox](https://github.com/apache/knox) | Mirror of Apache Knox | Java | 221 | Apache License 2.0 | 2014-03-01 | 2026-12-09 | 2026-12-17 |
 | [curator](https://github.com/apache/curator) | Apache Curator | Java | 3172 | Apache License 2.0 | 2014-03-03 | 2026-12-16 | 2026-10-26 |
 | [climate](https://github.com/apache/climate) | Mirror of Apache Open Climate Workbench | Jupyter Notebook | 140 | Apache License 2.0 | 2014-03-08 | 2026-08-10 | 2020-10-05 |
@@ -492,16 +492,16 @@ Statistics Date: 2026-12-19 13:56:04
 | [archiva](https://github.com/apache/archiva) | Apache Archiva Repository | Java | 333 | Apache License 2.0 | 2014-04-10 | 2026-11-19 | 2023-09-04 |
 | [archiva-redback-core](https://github.com/apache/archiva-redback-core) | Apache Archiva Redback Repository | Java | 4 | - | 2014-04-11 | 2026-11-19 | 2023-09-21 |
 | [olingo-odata2](https://github.com/apache/olingo-odata2) | Mirror of Apache Olingo | Java | 43 | Apache License 2.0 | 2014-04-16 | 2026-06-11 | 2026-05-15 |
-| [olingo-odata4-js](https://github.com/apache/olingo-odata4-js) | Mirror of Apache Olingo | JavaScript | 43 | Apache License 2.0 | 2014-04-16 | 2026-10-28 | 2026-05-15 |
+| [olingo-odata4-js](https://github.com/apache/olingo-odata4-js) | Mirror of Apache Olingo | JavaScript | 42 | Apache License 2.0 | 2014-04-16 | 2026-12-20 | 2026-05-15 |
 | [olingo-odata4](https://github.com/apache/olingo-odata4) | Mirror of Apache Olingo | Java | 183 | Apache License 2.0 | 2014-04-16 | 2026-12-18 | 2026-05-15 |
 | [maven-indexer](https://github.com/apache/maven-indexer) | Apache Maven Indexer | Java | 73 | Apache License 2.0 | 2014-04-22 | 2026-11-19 | 2026-12-19 |
 | [incubator-brooklyn](https://github.com/apache/incubator-brooklyn) | Mirror of Apache Brooklyn | Java | 143 | Other | 2014-05-02 | 2026-11-19 | 2023-07-06 |
 | [cordova-lib](https://github.com/apache/cordova-lib) | Apache Cordova Tooling Library | JavaScript | 232 | Apache License 2.0 | 2014-05-07 | 2026-11-05 | 2026-12-18 |
 | [flex-blazeds](https://github.com/apache/flex-blazeds) | Mirror of Apache Flex BlazeDS | Java | 57 | Apache License 2.0 | 2014-05-12 | 2026-10-30 | 2026-05-15 |
 | [gora](https://github.com/apache/gora) | The Apache Gora open source framework provides an in-memory data model and persistence for big data. | Java | 123 | Apache License 2.0 | 2014-05-19 | 2026-10-15 | 2026-05-15 |
-| [pinot](https://github.com/apache/pinot) | Apache Pinot: a real-time analytics database for low-latency SQL and vector search, serving user-facing and agent-facing applications | Java | 6185 | Apache License 2.0 | 2014-05-19 | 2026-12-18 | 2026-12-19 |
+| [pinot](https://github.com/apache/pinot) | Apache Pinot: a real-time analytics database for low-latency SQL and vector search, serving user-facing and agent-facing applications | Java | 6187 | Apache License 2.0 | 2014-05-19 | 2026-12-20 | 2026-12-19 |
 | [incubator-retired-slider](https://github.com/apache/incubator-retired-slider) | Mirror of Apache Slider | Java | 79 | Apache License 2.0 | 2014-05-22 | 2026-05-22 | 2018-12-11 |
-| [hbase](https://github.com/apache/hbase) | Apache HBase | Java | 5577 | Apache License 2.0 | 2014-05-23 | 2026-12-19 | 2026-12-18 |
+| [hbase](https://github.com/apache/hbase) | Apache HBase | Java | 5576 | Apache License 2.0 | 2014-05-23 | 2026-12-20 | 2026-12-20 |
 | [mahout](https://github.com/apache/mahout) | Apache Mahout - an environment for quickly creating scalable, performant machine learning applications. | Rust | 2312 | Apache License 2.0 | 2014-05-23 | 2026-12-11 | 2026-12-17 |
 | [portals-pluto](https://github.com/apache/portals-pluto) | Mirror of Apache Pluto | Java | 27 | Apache License 2.0 | 2014-05-23 | 2026-05-13 | 2025-04-04 |
 | [ant-antlibs-antunit](https://github.com/apache/ant-antlibs-antunit) | Mirror of Apache AntUnit - Unit Test Framework for Ant Tasks  | Java | 10 | Apache License 2.0 | 2014-05-28 | 2026-08-18 | 2026-12-16 |
@@ -518,10 +518,10 @@ Statistics Date: 2026-12-19 13:56:04
 | [stratos](https://github.com/apache/stratos) | Mirror of Apache Stratos | Java | 160 | Apache License 2.0 | 2014-06-03 | 2026-03-24 | 2018-12-11 |
 | [airavata-sandbox](https://github.com/apache/airavata-sandbox) | Sanbox repository for explaratory Apache Airavata features | JavaScript | 1 | - | 2014-06-04 | 2026-07-22 | 2026-05-15 |
 | [phoenix](https://github.com/apache/phoenix) | Apache Phoenix | Java | 1056 | Apache License 2.0 | 2014-06-04 | 2026-12-15 | 2026-12-18 |
-| [flink](https://github.com/apache/flink) | Apache Flink | Java | 26529 | Apache License 2.0 | 2014-06-07 | 2026-12-19 | 2026-12-18 |
+| [flink](https://github.com/apache/flink) | Apache Flink | Java | 26531 | Apache License 2.0 | 2014-06-07 | 2026-12-20 | 2026-12-20 |
 | [parquet-cpp](https://github.com/apache/parquet-cpp) | Apache Parquet | None | 446 | Apache License 2.0 | 2014-06-10 | 2026-11-19 | 2024-05-07 |
 | [parquet-format](https://github.com/apache/parquet-format) | Apache Parquet Format | Thrift | 2701 | Apache License 2.0 | 2014-06-10 | 2026-12-18 | 2026-12-14 |
-| [parquet-java](https://github.com/apache/parquet-java) | Apache Parquet Java | Java | 3099 | Apache License 2.0 | 2014-06-10 | 2026-12-16 | 2026-12-16 |
+| [parquet-java](https://github.com/apache/parquet-java) | Apache Parquet Java | Java | 3099 | Apache License 2.0 | 2014-06-10 | 2026-12-16 | 2026-12-20 |
 | [ant-easyant-buildtypes](https://github.com/apache/ant-easyant-buildtypes) | Mirror of Apache EasyAnt build types | Java | 3 | Apache License 2.0 | 2014-06-17 | 2026-05-17 | 2026-05-16 |
 | [ant-easyant-core](https://github.com/apache/ant-easyant-core) | Mirror of Apache EasyAnt core | Java | 4 | Apache License 2.0 | 2014-06-17 | 2026-05-17 | 2026-05-16 |
 | [ant-easyant-easyant4e](https://github.com/apache/ant-easyant-easyant4e) | Mirror of Apache EasyAnt for Eclipse | Java | 2 | - | 2014-06-17 | 2026-05-17 | 2026-05-16 |
@@ -531,20 +531,20 @@ Statistics Date: 2026-12-19 13:56:04
 | [incubator-brooklyn-site](https://github.com/apache/incubator-brooklyn-site) | Mirror of Apache Brooklyn | None | 2 | - | 2014-06-24 | 2026-11-19 | 2017-04-28 |
 | [incubator-optiq-csv](https://github.com/apache/incubator-optiq-csv) | Mirror of Apache Optiq | Java | 2 | Apache License 2.0 | 2014-06-25 | 2026-07-22 | 2026-06-30 |
 | [incubator-optiq-linq4j](https://github.com/apache/incubator-optiq-linq4j) | Mirror of Apache Optiq | Java | 4 | Apache License 2.0 | 2014-06-25 | 2026-07-22 | 2026-05-15 |
-| [calcite](https://github.com/apache/calcite) | Apache Calcite | Java | 5224 | Apache License 2.0 | 2014-06-25 | 2026-12-19 | 2026-12-19 |
+| [calcite](https://github.com/apache/calcite) | Apache Calcite | Java | 5224 | Apache License 2.0 | 2014-06-25 | 2026-12-19 | 2026-12-20 |
 | [toolchain](https://github.com/apache/toolchain) | Ansible | Shell | 5 | - | 2014-06-27 | 2023-11-20 | 2016-02-11 |
 | [cassandra-spark-connector](https://github.com/apache/cassandra-spark-connector) | Apache Spark to Apache Cassandra connector | Scala | 1960 | Apache License 2.0 | 2014-06-27 | 2026-12-10 | 2025-04-29 |
 | [cordova-plugin-test-framework](https://github.com/apache/cordova-plugin-test-framework) | Apache Cordova | JavaScript | 74 | Apache License 2.0 | 2014-07-09 | 2026-09-17 | 2026-12-10 |
 | [couchdb-ioq](https://github.com/apache/couchdb-ioq) | Mirror of Apache CouchDB | Erlang | 7 | - | 2014-07-15 | 2026-07-22 | 2026-12-11 |
 | [activemq-openwire](https://github.com/apache/activemq-openwire) | Mirror of Apache ActiveMQ OpenWire | Java | 17 | Apache License 2.0 | 2014-07-23 | 2026-11-24 | 2026-05-15 |
-| [ranger](https://github.com/apache/ranger) | Apache Ranger - Centralized, fine-grained authorization and auditing across data and AI platforms | Java | 1095 | Apache License 2.0 | 2014-07-27 | 2026-12-10 | 2026-12-18 |
+| [ranger](https://github.com/apache/ranger) | Apache Ranger - Centralized, fine-grained authorization and auditing across data and AI platforms | Java | 1095 | Apache License 2.0 | 2014-07-27 | 2026-12-10 | 2026-12-19 |
 | [couchdb-b64url](https://github.com/apache/couchdb-b64url) | URL-safe Base64 encoder | None | 1 | Apache License 2.0 | 2014-08-01 | 2023-01-27 | 2022-10-28 |
 | [couchdb-cassim](https://github.com/apache/couchdb-cassim) | Mirror of Apache CouchDB | Erlang | 3 | Apache License 2.0 | 2014-08-01 | 2026-03-10 | 2018-12-10 |
 | [couchdb-couch-event](https://github.com/apache/couchdb-couch-event) | Mirror of Apache CouchDB | Erlang | 3 | Apache License 2.0 | 2014-08-01 | 2026-03-10 | 2017-04-28 |
 | [couchdb-global-changes](https://github.com/apache/couchdb-global-changes) | Mirror of Apache CouchDB | Erlang | 7 | Apache License 2.0 | 2014-08-01 | 2026-03-10 | 2017-04-28 |
 | [couchdb-khash](https://github.com/apache/couchdb-khash) | Mirror of Apache CouchDB | None | 5 | Other | 2014-08-01 | 2026-03-10 | 2022-10-28 |
-| [celix](https://github.com/apache/celix) | Apache Celix is a framework for C and C++14 to develop dynamic modular software applications using component and in-process service-oriented programming. | C | 200 | Apache License 2.0 | 2014-08-09 | 2026-11-12 | 2026-11-26 |
-| [hadoop](https://github.com/apache/hadoop) | Apache Hadoop | Java | 15742 | Apache License 2.0 | 2014-08-28 | 2026-12-19 | 2026-12-19 |
+| [celix](https://github.com/apache/celix) | Apache Celix is a framework for C and C++14 to develop dynamic modular software applications using component and in-process service-oriented programming. | C | 199 | Apache License 2.0 | 2014-08-09 | 2026-12-20 | 2026-11-26 |
+| [hadoop](https://github.com/apache/hadoop) | Apache Hadoop | Java | 15743 | Apache License 2.0 | 2014-08-28 | 2026-12-20 | 2026-12-19 |
 | [cassandra-nodejs-driver](https://github.com/apache/cassandra-nodejs-driver) | Node.js Driver for Apache Cassandra | JavaScript | 1266 | Apache License 2.0 | 2014-09-05 | 2026-11-20 | 2026-10-15 |
 | [ddlutils](https://github.com/apache/ddlutils) | Mirror of Apache DB DdlUtils | Java | 30 | Apache License 2.0 | 2014-09-10 | 2026-07-22 | 2026-05-15 |
 | [johnzon](https://github.com/apache/johnzon) | Mirror of Apache Johnzon | Java | 57 | Apache License 2.0 | 2014-09-11 | 2026-10-25 | 2026-12-16 |
@@ -558,7 +558,7 @@ Statistics Date: 2026-12-19 13:56:04
 | [syncope](https://github.com/apache/syncope) | Apache Syncope | Java | 348 | Apache License 2.0 | 2014-10-23 | 2026-12-18 | 2026-12-18 |
 | [pdfbox-docs](https://github.com/apache/pdfbox-docs) | Mirror of Apache PDFBox Docs | HTML | 33 | Apache License 2.0 | 2014-11-04 | 2026-10-21 | 2026-12-10 |
 | [karaf-decanter](https://github.com/apache/karaf-decanter) | Apache Karaf Decanter, an observability framework powered by Apache Karaf | Java | 44 | Apache License 2.0 | 2014-11-06 | 2026-12-12 | 2026-10-21 |
-| [qpid-proton](https://github.com/apache/qpid-proton) | Mirror of Apache Qpid Proton | C++ | 249 | Apache License 2.0 | 2014-11-07 | 2026-12-19 | 2026-11-20 |
+| [qpid-proton](https://github.com/apache/qpid-proton) | Mirror of Apache Qpid Proton | C++ | 250 | Apache License 2.0 | 2014-11-07 | 2026-12-20 | 2026-11-20 |
 | [xmlgraphics-fop-pdf-images](https://github.com/apache/xmlgraphics-fop-pdf-images) | Apache XML Graphics FOP PDF Images | Java | 20 | Apache License 2.0 | 2014-11-08 | 2026-10-29 | 2026-11-27 |
 | [tomcat80](https://github.com/apache/tomcat80) | Mirror of Apache Tomcat 8.0.x | Java | 122 | Apache License 2.0 | 2014-11-09 | 2026-11-25 | 2018-08-12 |
 | [commons-text](https://github.com/apache/commons-text) | Apache Commons Text | Java | 381 | Apache License 2.0 | 2014-11-10 | 2026-11-15 | 2026-12-18 |
@@ -602,7 +602,7 @@ Statistics Date: 2026-12-19 13:56:04
 | [airavata-php-gateway](https://github.com/apache/airavata-php-gateway) | Mirror of Apache Airavata PHP Gateway | PHP | 20 | - | 2015-03-10 | 2026-07-22 | 2026-05-15 |
 | [cordova-plugin-legacy-whitelist](https://github.com/apache/cordova-plugin-legacy-whitelist) | [DEPRECATED] Apache Cordova plugin legacy whitelist | Objective-C | 4 | Apache License 2.0 | 2015-03-10 | 2026-06-11 | 2019-02-11 |
 | [cordova-plugin-whitelist](https://github.com/apache/cordova-plugin-whitelist) | [DEPRECATED] Apache Cordova - Whitelist Plugin | JavaScript | 437 | Apache License 2.0 | 2015-03-10 | 2026-11-19 | 2021-10-14 |
-| [asterixdb](https://github.com/apache/asterixdb) | Mirror of Apache AsterixDB | Java | 325 | - | 2015-03-10 | 2026-12-18 | 2026-12-19 |
+| [asterixdb](https://github.com/apache/asterixdb) | Mirror of Apache AsterixDB | Java | 326 | - | 2015-03-10 | 2026-12-20 | 2026-12-20 |
 | [servicemix-bundles](https://github.com/apache/servicemix-bundles) | Mirror of Apache ServiceMix Bundles | Java | 62 | Apache License 2.0 | 2015-03-10 | 2026-07-30 | 2026-05-15 |
 | [servicemix-specs](https://github.com/apache/servicemix-specs) | Mirror of Apache ServiceMix Specs | Java | 1 | Apache License 2.0 | 2015-03-10 | 2026-07-30 | 2026-05-15 |
 | [struts-annotations](https://github.com/apache/struts-annotations) | Mirror of Apache Struts Annotations | Java | 4 | - | 2015-03-10 | 2026-09-26 | 2026-09-26 |
@@ -613,7 +613,7 @@ Statistics Date: 2026-12-19 13:56:04
 | [directory-kerby](https://github.com/apache/directory-kerby) | Mirror of Apache Directory Kerby | Java | 119 | Apache License 2.0 | 2015-03-17 | 2026-11-05 | 2026-12-18 |
 | [vxquery](https://github.com/apache/vxquery) | Mirror of Apache VXQuery | Java | 21 | Apache License 2.0 | 2015-03-17 | 2026-05-12 | 2019-01-11 |
 | [commons-rdf](https://github.com/apache/commons-rdf) | Apache Commons RDF | Java | 59 | Apache License 2.0 | 2015-03-19 | 2026-11-19 | 2026-12-18 |
-| [zeppelin](https://github.com/apache/zeppelin) | Web-based notebook that enables data-driven, interactive data analytics and collaborative documents with SQL, Scala and more. | Java | 6675 | Apache License 2.0 | 2015-03-25 | 2026-12-18 | 2026-12-19 |
+| [zeppelin](https://github.com/apache/zeppelin) | Web-based notebook that enables data-driven, interactive data analytics and collaborative documents with SQL, Scala and more. | Java | 6675 | Apache License 2.0 | 2015-03-25 | 2026-12-18 | 2026-12-20 |
 | [asterixdb-hyracks](https://github.com/apache/asterixdb-hyracks) | Apache AsterixDB Hyracks | Java | 19 | Apache License 2.0 | 2015-03-27 | 2026-07-22 | 2026-05-15 |
 | [polygene-java](https://github.com/apache/polygene-java) | Mirror of Apache Polygene java | Java | 95 | Apache License 2.0 | 2015-03-28 | 2026-12-03 | 2019-03-14 |
 | [polygene-sandbox](https://github.com/apache/polygene-sandbox) | Mirror of Apache Polygene sandbox | Java | 2 | - | 2015-03-28 | 2023-01-28 | 2017-04-28 |
@@ -625,18 +625,18 @@ Statistics Date: 2026-12-19 13:56:04
 | [cordova-discuss](https://github.com/apache/cordova-discuss) | Discussions on features and the future | None | 19 | - | 2015-04-10 | 2026-07-22 | 2026-05-15 |
 | [incubator-retired-openaz](https://github.com/apache/incubator-retired-openaz) | Mirror of Apache OpenAZ (Incubating) | Java | 17 | Apache License 2.0 | 2015-04-11 | 2024-07-08 | 2017-04-28 |
 | [struts-archive](https://github.com/apache/struts-archive) | Mirror of Apache Struts Archive | HTML | 1 | - | 2015-04-11 | 2026-07-22 | 2026-05-26 |
-| [airflow](https://github.com/apache/airflow) | Apache Airflow - A platform to programmatically author, schedule, and monitor workflows | Python | 47986 | Apache License 2.0 | 2015-04-13 | 2026-12-19 | 2026-12-19 |
-| [groovy](https://github.com/apache/groovy) | Apache Groovy: A powerful multi-faceted programming language for the JVM platform | Groovy | 5508 | Apache License 2.0 | 2015-04-16 | 2026-12-19 | 2026-12-19 |
+| [airflow](https://github.com/apache/airflow) | Apache Airflow - A platform to programmatically author, schedule, and monitor workflows | Python | 47996 | Apache License 2.0 | 2015-04-13 | 2026-12-20 | 2026-12-20 |
+| [groovy](https://github.com/apache/groovy) | Apache Groovy: A powerful multi-faceted programming language for the JVM platform | Groovy | 5508 | Apache License 2.0 | 2015-04-16 | 2026-12-19 | 2026-12-20 |
 | [incubator-retired-mrql](https://github.com/apache/incubator-retired-mrql) | Mirror of Apache MRQL (Incubating) | Java | 17 | Apache License 2.0 | 2015-04-18 | 2023-01-28 | 2017-08-22 |
 | [incubator-retired-htrace](https://github.com/apache/incubator-retired-htrace) | Mirror of Apache HTrace (Incubating) | Java | 106 | Other | 2015-04-22 | 2026-03-19 | 2018-12-11 |
 | [incubator-parquet-cpp](https://github.com/apache/incubator-parquet-cpp) | Mirror of Apache Parquet | None | 1 | - | 2015-04-23 | 2025-11-12 | 2015-04-23 |
 | [incubator-parquet-format](https://github.com/apache/incubator-parquet-format) | Mirror of Apache Parquet | None | 1 | - | 2015-04-23 | 2025-11-12 | 2015-04-23 |
 | [incubator-parquet-mr](https://github.com/apache/incubator-parquet-mr) | Mirror of Apache Parquet | None | 1 | - | 2015-04-23 | 2025-11-12 | 2015-04-23 |
-| [sedona](https://github.com/apache/sedona) | A cluster computing framework for processing large-scale geospatial data | Java | 2440 | Apache License 2.0 | 2015-04-24 | 2026-12-15 | 2026-12-18 |
+| [sedona](https://github.com/apache/sedona) | A cluster computing framework for processing large-scale geospatial data | Java | 2440 | Apache License 2.0 | 2015-04-24 | 2026-12-15 | 2026-12-20 |
 | [couchdb-erlang-tests](https://github.com/apache/couchdb-erlang-tests) | Mirror of Apache CouchDB Erlang Tests | Erlang | 3 | - | 2015-04-30 | 2026-03-10 | 2017-04-28 |
 | [couchdb-javascript-tests](https://github.com/apache/couchdb-javascript-tests) | Mirror of Apache CouchDB Javascript Tests | None | 3 | - | 2015-04-30 | 2026-06-05 | 2015-04-30 |
-| [couchdb-www](https://github.com/apache/couchdb-www) | The official Apache CouchDB website | HTML | 40 | Apache License 2.0 | 2015-04-30 | 2026-12-08 | 2026-12-14 |
-| [geode](https://github.com/apache/geode) | Apache Geode | Java | 2385 | Apache License 2.0 | 2015-04-30 | 2026-12-19 | 2026-12-18 |
+| [couchdb-www](https://github.com/apache/couchdb-www) | The official Apache CouchDB website | HTML | 40 | Apache License 2.0 | 2015-04-30 | 2026-12-08 | 2026-12-20 |
+| [geode](https://github.com/apache/geode) | Apache Geode | Java | 2385 | Apache License 2.0 | 2015-04-30 | 2026-12-19 | 2026-12-19 |
 | [mxnet](https://github.com/apache/mxnet) | Lightweight, Portable, Flexible Distributed/Mobile Deep Learning with Dynamic, Mutation-aware Dataflow Dep Scheduler; for Python, R, Julia, Scala, Go, Javascript and more | C++ | 20783 | Apache License 2.0 | 2015-04-30 | 2026-12-18 | 2023-10-25 |
 | [incubator-retired-wave-docs](https://github.com/apache/incubator-retired-wave-docs) | Apache Wave Docs retired. | Python | 11 | Apache License 2.0 | 2015-05-01 | 2026-04-15 | 2018-01-27 |
 | [predictionio-template-java-ecom-recommender](https://github.com/apache/predictionio-template-java-ecom-recommender) | PredictionIO E-Commerce Recommendation Engine Template (Java-based parallelized engine)  | Java | 40 | Apache License 2.0 | 2015-05-01 | 2026-06-16 | 2019-03-12 |
@@ -661,14 +661,14 @@ Statistics Date: 2026-12-19 13:56:04
 | [couchdb-couch-epi](https://github.com/apache/couchdb-couch-epi) | Mirror of Apache CouchDB Couch EPI | Erlang | 5 | Apache License 2.0 | 2015-06-23 | 2026-03-10 | 2017-04-28 |
 | [datasketches-hive](https://github.com/apache/datasketches-hive) | Sketch adaptors for Hive. | Java | 51 | Apache License 2.0 | 2015-06-30 | 2026-08-09 | 2026-08-09 |
 | [datasketches-pig](https://github.com/apache/datasketches-pig) | Sketch adaptors for Pig. | Java | 10 | Apache License 2.0 | 2015-06-30 | 2026-08-09 | 2026-08-09 |
-| [datasketches-java](https://github.com/apache/datasketches-java) | A software library of stochastic streaming algorithms, a.k.a. sketches. | Java | 967 | Apache License 2.0 | 2015-06-30 | 2026-12-13 | 2026-12-18 |
+| [datasketches-java](https://github.com/apache/datasketches-java) | A software library of stochastic streaming algorithms, a.k.a. sketches. | Java | 967 | Apache License 2.0 | 2015-06-30 | 2026-12-13 | 2026-12-20 |
 | [couchdb-ci](https://github.com/apache/couchdb-ci) | Apache CouchDB Continuous Integration (CI) support repository | Shell | 12 | - | 2015-07-04 | 2026-09-25 | 2026-12-12 |
 | [commons-scxml](https://github.com/apache/commons-scxml) | Apache Commons SCXML | Java | 69 | Apache License 2.0 | 2015-07-10 | 2026-11-09 | 2026-12-18 |
 | [james-project](https://github.com/apache/james-project) | Emails at the heart of your business logic! | Java | 1056 | Apache License 2.0 | 2015-07-11 | 2026-12-10 | 2026-12-19 |
 | [couchdb-nano](https://github.com/apache/couchdb-nano) | Nano: The official Apache CouchDB library for Node.js | JavaScript | 693 | Apache License 2.0 | 2015-07-14 | 2026-11-28 | 2026-11-03 |
 | [couchdb-nmo](https://github.com/apache/couchdb-nmo) | Mirror of Apache CouchDB NMO | JavaScript | 13 | Apache License 2.0 | 2015-07-14 | 2026-03-10 | 2017-04-28 |
 | [incubator-kie-docs](https://github.com/apache/incubator-kie-docs) | Apache KIE documentation repository for Kogito | JavaScript | 44 | - | 2015-07-17 | 2026-10-27 | 2026-12-13 |
-| [superset](https://github.com/apache/superset) | Apache Superset is a Data Visualization and Data Exploration Platform | Python | 76021 | Apache License 2.0 | 2015-07-21 | 2026-12-19 | 2026-12-19 |
+| [superset](https://github.com/apache/superset) | Apache Superset is a Data Visualization and Data Exploration Platform | Python | 76037 | Apache License 2.0 | 2015-07-21 | 2026-12-20 | 2026-12-20 |
 | [couchdb-docker](https://github.com/apache/couchdb-docker) | Semi-official Apache CouchDB Docker images | Dockerfile | 290 | Apache License 2.0 | 2015-07-27 | 2026-12-19 | 2026-12-15 |
 | [incubator-retired-cotton](https://github.com/apache/incubator-retired-cotton) | Mirror of Apache Cotton | Python | 91 | Apache License 2.0 | 2015-08-01 | 2025-08-11 | 2017-04-28 |
 | [aurora-packaging](https://github.com/apache/aurora-packaging) | Mirror of Apache Aurora | Shell | 22 | - | 2015-08-05 | 2023-07-25 | 2019-12-17 |
@@ -680,7 +680,7 @@ Statistics Date: 2026-12-19 13:56:04
 | [nifi-site](https://github.com/apache/nifi-site) | Apache NiFi website | HTML | 20 | Apache License 2.0 | 2015-08-23 | 2026-12-01 | 2026-12-01 |
 | [apex-core](https://github.com/apache/apex-core) | Mirror of Apache Apex core | Java | 350 | Apache License 2.0 | 2015-08-25 | 2026-11-19 | 2021-06-07 |
 | [apex-malhar](https://github.com/apache/apex-malhar) | Mirror of Apache Apex malhar | Java | 134 | Apache License 2.0 | 2015-08-25 | 2026-09-07 | 2019-11-13 |
-| [kafka-site](https://github.com/apache/kafka-site) | Mirror of Apache Kafka site | HTML | 91 | Apache License 2.0 | 2015-08-25 | 2026-12-10 | 2026-12-18 |
+| [kafka-site](https://github.com/apache/kafka-site) | Mirror of Apache Kafka site | HTML | 91 | Apache License 2.0 | 2015-08-25 | 2026-12-10 | 2026-12-20 |
 | [grails-views](https://github.com/apache/grails-views) | View Technologies for Grails | None | 56 | - | 2015-08-26 | 2026-10-29 | 2026-05-15 |
 | [incubator-pegasus](https://github.com/apache/incubator-pegasus) | Apache Pegasus - A horizontally scalable, strongly consistent and high-performance key-value store | C++ | 2071 | Apache License 2.0 | 2015-09-01 | 2026-12-18 | 2026-12-17 |
 | [incubator-retired-wave-android](https://github.com/apache/incubator-retired-wave-android) | Apache Wave Android is now retired. | Java | 10 | Apache License 2.0 | 2015-09-01 | 2026-04-15 | 2018-01-27 |
@@ -711,7 +711,7 @@ Statistics Date: 2026-12-19 13:56:04
 | [mynewt-core](https://github.com/apache/mynewt-core) | An OS to build, deploy and securely manage billions of devices | C | 896 | Apache License 2.0 | 2015-10-29 | 2026-12-04 | 2026-12-18 |
 | [mynewt-newt](https://github.com/apache/mynewt-newt) | An OS to build, deploy and securely manage billions of devices | Go | 126 | Apache License 2.0 | 2015-10-29 | 2026-12-02 | 2026-12-18 |
 | [mynewt-blinky](https://github.com/apache/mynewt-blinky) | Apache Blinky is a skeleton for new Apache Mynewt projects | C | 8 | Apache License 2.0 | 2015-10-29 | 2026-07-22 | 2026-12-17 |
-| [skywalking](https://github.com/apache/skywalking) | APM, Application Performance Monitoring System | Java | 25047 | Apache License 2.0 | 2015-11-07 | 2026-12-19 | 2026-12-19 |
+| [skywalking](https://github.com/apache/skywalking) | APM, Application Performance Monitoring System | Java | 25046 | Apache License 2.0 | 2015-11-07 | 2026-12-20 | 2026-12-20 |
 | [systemds](https://github.com/apache/systemds) | An open source ML system for the end-to-end data science lifecycle | Java | 1100 | Apache License 2.0 | 2015-11-10 | 2026-11-28 | 2026-12-17 |
 | [infrastructure-packer](https://github.com/apache/infrastructure-packer) | Mirror of Apache Infrastructure packer templates | Shell | 2 | Apache License 2.0 | 2015-11-17 | 2026-07-22 | 2017-04-28 |
 | [eagle](https://github.com/apache/eagle) | Mirror of Apache Eagle | Java | 412 | Apache License 2.0 | 2015-11-18 | 2026-10-22 | 2020-08-22 |
@@ -730,22 +730,22 @@ Statistics Date: 2026-12-19 13:56:04
 | [metron](https://github.com/apache/metron) | Apache Metron | Java | 869 | Apache License 2.0 | 2015-12-08 | 2026-12-11 | 2025-08-13 |
 | [infrastructure-iampoc](https://github.com/apache/infrastructure-iampoc) | Mirror of IAM PoC | JavaScript | 2 | - | 2015-12-19 | 2026-02-12 | 2017-04-28 |
 | [fineract-site](https://github.com/apache/fineract-site) | 🌐 Apache Fineract project website | HTML | 41 | Apache License 2.0 | 2015-12-22 | 2026-12-06 | 2026-10-30 |
-| [fineract](https://github.com/apache/fineract) | Apache Fineract | Java | 2741 | Apache License 2.0 | 2015-12-22 | 2026-12-18 | 2026-12-19 |
+| [fineract](https://github.com/apache/fineract) | Apache Fineract | Java | 2743 | Apache License 2.0 | 2015-12-22 | 2026-12-20 | 2026-12-19 |
 | [incubator-toree-website](https://github.com/apache/incubator-toree-website) | Mirror of Apache Toree website (Incubating) | CSS | 5 | Apache License 2.0 | 2016-01-07 | 2026-11-09 | 2026-11-09 |
 | [incubator-toree](https://github.com/apache/incubator-toree) | Mirror of Apache Toree (Incubating) | Scala | 750 | Apache License 2.0 | 2016-01-07 | 2026-11-29 | 2026-12-18 |
 | [incubator-s2graph](https://github.com/apache/incubator-s2graph) | Mirror of Apache S2Graph (Incubating) | Scala | 269 | Apache License 2.0 | 2016-01-08 | 2026-05-20 | 2020-05-28 |
-| [shardingsphere](https://github.com/apache/shardingsphere) | Empowering Data Intelligence with Distributed SQL for Sharding, Scalability, and Security Across All Databases. | Java | 20848 | Apache License 2.0 | 2016-01-18 | 2026-12-18 | 2026-12-19 |
+| [shardingsphere](https://github.com/apache/shardingsphere) | Empowering Data Intelligence with Distributed SQL for Sharding, Scalability, and Security Across All Databases. | Java | 20848 | Apache License 2.0 | 2016-01-18 | 2026-12-18 | 2026-12-20 |
 | [lucene-solr](https://github.com/apache/lucene-solr) | Apache Lucene and Solr open-source search software | None | 4363 | Apache License 2.0 | 2016-01-23 | 2026-12-13 | 2026-05-15 |
 | [kudu](https://github.com/apache/kudu) | Mirror of Apache Kudu | C++ | 1920 | Apache License 2.0 | 2016-01-29 | 2026-11-28 | 2026-12-18 |
-| [beam](https://github.com/apache/beam) | Apache Beam is a unified programming model for Batch and Streaming data processing. | Java | 8744 | Apache License 2.0 | 2016-02-02 | 2026-12-18 | 2026-12-19 |
+| [beam](https://github.com/apache/beam) | Apache Beam is a unified programming model for Batch and Streaming data processing. | Java | 8745 | Apache License 2.0 | 2016-02-02 | 2026-12-20 | 2026-12-20 |
 | [incubator-milagro](https://github.com/apache/incubator-milagro) | Apache Milagro (Incubating) | HTML | 42 | - | 2016-02-05 | 2025-11-12 | 2024-03-21 |
 | [incubator-retired-iota-site](https://github.com/apache/incubator-retired-iota-site) | Mirror of Apache Iota site (Incubating) | CSS | 0 | Apache License 2.0 | 2016-02-06 | 2023-07-25 | 2017-04-28 |
 | [incubator-retired-iota](https://github.com/apache/incubator-retired-iota) | Mirror of Apache Iota (Incubating) | Scala | 35 | Apache License 2.0 | 2016-02-06 | 2026-05-12 | 2017-07-12 |
 | [steve](https://github.com/apache/steve) | Apache STeVe -- a set of voting tools | Python | 28 | Apache License 2.0 | 2016-02-06 | 2026-12-10 | 2026-11-12 |
 | [incubator-guacamole](https://github.com/apache/incubator-guacamole) | Mirror of Apache Guacamole (Incubating) | None | 2 | - | 2016-02-11 | 2026-07-22 | 2016-02-11 |
 | [mynewt-site](https://github.com/apache/mynewt-site) | Apache MyNewt Website Repo | HTML | 31 | - | 2016-02-11 | 2026-07-27 | 2026-12-09 |
-| [arrow-site](https://github.com/apache/arrow-site) | Apache Arrow Website | HTML | 40 | Apache License 2.0 | 2016-02-17 | 2026-11-10 | 2026-12-19 |
-| [arrow](https://github.com/apache/arrow) | Apache Arrow is the universal columnar format and multi-language toolbox for fast data interchange and in-memory analytics | C++ | 17454 | Apache License 2.0 | 2016-02-17 | 2026-12-19 | 2026-12-19 |
+| [arrow-site](https://github.com/apache/arrow-site) | Apache Arrow Website | HTML | 40 | Apache License 2.0 | 2016-02-17 | 2026-11-10 | 2026-12-20 |
+| [arrow](https://github.com/apache/arrow) | Apache Arrow is the universal columnar format and multi-language toolbox for fast data interchange and in-memory analytics | C++ | 17457 | Apache License 2.0 | 2016-02-17 | 2026-12-20 | 2026-12-20 |
 | [openwhisk](https://github.com/apache/openwhisk) | Apache OpenWhisk is an open source serverless cloud platform | Scala | 6807 | Apache License 2.0 | 2016-02-18 | 2026-12-16 | 2026-11-13 |
 | [beam-site](https://github.com/apache/beam-site) | Apache Beam Site | None | 30 | - | 2016-02-26 | 2026-07-22 | 2026-12-16 |
 | [airavata-docs](https://github.com/apache/airavata-docs) | Mirror of Apache Aravata Docs | None | 6 | - | 2016-03-03 | 2026-07-22 | 2026-05-15 |
@@ -753,11 +753,11 @@ Statistics Date: 2026-12-19 13:56:04
 | [cordova-paramedic](https://github.com/apache/cordova-paramedic) | Apache Cordova - Paramedic | JavaScript | 39 | Apache License 2.0 | 2016-03-04 | 2026-10-08 | 2026-12-10 |
 | [incubator-retired-edgent](https://github.com/apache/incubator-retired-edgent) | Mirror of Apache Edgent (Incubating) | Java | 221 | Apache License 2.0 | 2016-03-10 | 2026-11-03 | 2019-11-01 |
 | [aries-rsa](https://github.com/apache/aries-rsa) | Apache Aries Remote Services Admin | Java | 14 | Apache License 2.0 | 2016-03-11 | 2026-11-04 | 2026-11-04 |
-| [texera](https://github.com/apache/texera) | Human-AI Collaborative Data Science Using Visual Workflows | Scala | 345 | Apache License 2.0 | 2016-03-15 | 2026-12-18 | 2026-12-19 |
+| [texera](https://github.com/apache/texera) | Human-AI Collaborative Data Science Using Visual Workflows | Scala | 345 | Apache License 2.0 | 2016-03-15 | 2026-12-18 | 2026-12-20 |
 | [nifi-minifi](https://github.com/apache/nifi-minifi) | Apache MiNiFi (a subproject of Apache NiFi) | Java | 125 | Apache License 2.0 | 2016-03-19 | 2026-12-10 | 2021-01-24 |
 | [guacamole-client](https://github.com/apache/guacamole-client) | The Apache Guacamole web application, official extensions, and JavaScript library. | Java | 1780 | Apache License 2.0 | 2016-03-22 | 2026-12-17 | 2026-12-16 |
 | [guacamole-manual](https://github.com/apache/guacamole-manual) | Apache Guacamole's official documentation (the Guacamole User's Guide). A copy of this guide for each release of Guacamole can be found at the project website. | Jinja | 64 | Apache License 2.0 | 2016-03-22 | 2026-11-08 | 2026-12-10 |
-| [guacamole-server](https://github.com/apache/guacamole-server) | The Apache Guacamole proxy daemon (guacd), C API (libguac), and protocol support. | C | 4082 | Apache License 2.0 | 2016-03-22 | 2026-12-19 | 2026-12-15 |
+| [guacamole-server](https://github.com/apache/guacamole-server) | The Apache Guacamole proxy daemon (guacd), C API (libguac), and protocol support. | C | 4087 | Apache License 2.0 | 2016-03-22 | 2026-12-20 | 2026-12-15 |
 | [openwhisk-client-js](https://github.com/apache/openwhisk-client-js) | JavaScript client library for the Apache OpenWhisk platform | JavaScript | 84 | Apache License 2.0 | 2016-03-23 | 2026-07-22 | 2026-05-21 |
 | [openwhisk-client-swift](https://github.com/apache/openwhisk-client-swift) | [DEPRECATED] - openwhisk-client-swift is a Swift client SDK for OpenWhisk with support for iOS, WatchOS2, and Darwin CLI apps | Swift | 20 | Other | 2016-03-23 | 2026-06-30 | 2018-05-09 |
 | [joshua](https://github.com/apache/joshua) | Apache Joshua | Java | 113 | Apache License 2.0 | 2016-03-25 | 2026-12-11 | 2020-09-04 |
@@ -806,7 +806,7 @@ Statistics Date: 2026-12-19 13:56:04
 | [incubator-retired-pirk](https://github.com/apache/incubator-retired-pirk) | Mirror of Apache Pirk (Incubating) | Java | 59 | Apache License 2.0 | 2016-06-19 | 2026-04-17 | 2017-06-16 |
 | [accumulo-fluo-website](https://github.com/apache/accumulo-fluo-website) | Apache Fluo Website | HTML | 7 | Apache License 2.0 | 2016-06-24 | 2026-07-22 | 2026-07-09 |
 | [incubator-weex-loader](https://github.com/apache/incubator-weex-loader) | None | JavaScript | 67 | Apache License 2.0 | 2016-06-27 | 2025-10-06 | 2021-05-27 |
-| [pulsar](https://github.com/apache/pulsar) | Apache Pulsar - distributed pub-sub messaging system | Java | 15392 | Apache License 2.0 | 2016-06-28 | 2026-12-18 | 2026-12-19 |
+| [pulsar](https://github.com/apache/pulsar) | Apache Pulsar - distributed pub-sub messaging system | Java | 15394 | Apache License 2.0 | 2016-06-28 | 2026-12-20 | 2026-12-20 |
 | [carbondata](https://github.com/apache/carbondata) | High performance data store solution | Scala | 1453 | Apache License 2.0 | 2016-06-28 | 2026-12-16 | 2026-12-19 |
 | [openwhisk-package-template](https://github.com/apache/openwhisk-package-template) | [DEPRECATED] - This is a template to be use when creating new packages for OpenWhisk | Scala | 2 | Apache License 2.0 | 2016-06-28 | 2024-06-06 | 2017-08-17 |
 | [openwhisk-website](https://github.com/apache/openwhisk-website) | Apache OpenWhisk website (openwhisk.apache.org) content; built using Jekyll | HTML | 21 | Apache License 2.0 | 2016-06-29 | 2026-07-22 | 2025-11-23 |
@@ -827,7 +827,7 @@ Statistics Date: 2026-12-19 13:56:04
 | [distributedlog](https://github.com/apache/distributedlog) | Apache DistributedLog | Java | 188 | Apache License 2.0 | 2016-07-22 | 2026-07-28 | 2023-04-17 |
 | [twill](https://github.com/apache/twill) | Mirror of Apache Twill | Java | 69 | Apache License 2.0 | 2016-07-29 | 2026-05-08 | 2020-03-16 |
 | [cordova-create](https://github.com/apache/cordova-create) | Apache Cordova Create | JavaScript | 11 | Apache License 2.0 | 2016-07-31 | 2026-10-29 | 2026-12-16 |
-| [juneau](https://github.com/apache/juneau) | Apache Juneau | Java | 102 | Apache License 2.0 | 2016-08-02 | 2026-12-19 | 2026-12-18 |
+| [juneau](https://github.com/apache/juneau) | Apache Juneau | Java | 102 | Apache License 2.0 | 2016-08-02 | 2026-12-19 | 2026-12-19 |
 | [couchdb-glazier](https://github.com/apache/couchdb-glazier) | Glazier is a set of batch files, scripts and toolchains designed to ease building CouchDB on Windows. | PowerShell | 13 | Apache License 2.0 | 2016-08-05 | 2026-12-03 | 2026-12-17 |
 | [flagon-distill](https://github.com/apache/flagon-distill) | Apache Flagon Distill is a python package to support and analyze Flagon UserAle.js logs | Python | 11 | Apache License 2.0 | 2016-08-10 | 2025-02-19 | 2025-02-18 |
 | [incubator-flagon-stout](https://github.com/apache/incubator-flagon-stout) | Apache Flagon Stout (Incubating) | HTML | 3 | Apache License 2.0 | 2016-08-10 | 2024-06-06 | 2023-04-16 |
@@ -859,7 +859,7 @@ Statistics Date: 2026-12-19 13:56:04
 | [asterixdb-bad](https://github.com/apache/asterixdb-bad) | Mirror of BAD project | Java | 1 | - | 2016-09-10 | 2026-07-22 | 2026-05-15 |
 | [creadur-site](https://github.com/apache/creadur-site) | Apache Creadur website | HTML | 4 | - | 2016-09-10 | 2026-10-24 | 2026-12-10 |
 | [infrastructure-docker](https://github.com/apache/infrastructure-docker) | Mirror of Apache Infrastructure Docker | None | 1 | - | 2016-09-13 | 2026-07-22 | 2016-09-13 |
-| [maven-resolver](https://github.com/apache/maven-resolver) | Apache Maven Artifact Resolver | Java | 150 | Apache License 2.0 | 2016-09-14 | 2026-12-12 | 2026-12-19 |
+| [maven-resolver](https://github.com/apache/maven-resolver) | Apache Maven Artifact Resolver | Java | 150 | Apache License 2.0 | 2016-09-14 | 2026-12-12 | 2026-12-20 |
 | [incubator-hivemall-site](https://github.com/apache/incubator-hivemall-site) | Mirror of Apache Hivemall (incubating) Website | HTML | 3 | - | 2016-09-15 | 2024-06-06 | 2022-09-06 |
 | [incubator-hivemall](https://github.com/apache/incubator-hivemall) | Mirror of Apache Hivemall (incubating) | Java | 312 | Apache License 2.0 | 2016-09-15 | 2026-10-04 | 2022-09-06 |
 | [cordova-new-committer-and-pmc](https://github.com/apache/cordova-new-committer-and-pmc) | Apache Cordova New Committer and PMC Member Process. File a new issue for the checklist. Don't use real names since an invitation can be rejected or the Apache Board can veto pmc inclusion. | None | 2 | - | 2016-09-20 | 2026-07-22 | 2026-05-20 |
@@ -881,7 +881,7 @@ Statistics Date: 2026-12-19 13:56:04
 | [incubator-pagespeed-icu](https://github.com/apache/incubator-pagespeed-icu) | ICU modified to work with PageSpeed | C++ | 1 | Other | 2016-10-12 | 2023-04-21 | 2023-04-21 |
 | [incubator-pagespeed-zlib](https://github.com/apache/incubator-pagespeed-zlib) | gypified zlib for PageSpeed | C | 2 | Other | 2016-10-12 | 2025-11-22 | 2023-04-21 |
 | [incubator-pagespeed-optipng](https://github.com/apache/incubator-pagespeed-optipng) | Minimal OptiPNG bundled as a library for PageSpeed | C | 4 | Other | 2016-10-12 | 2025-11-22 | 2023-04-21 |
-| [tvm](https://github.com/apache/tvm) | Open Machine Learning Compiler Framework | Python | 13966 | Apache License 2.0 | 2016-10-12 | 2026-12-19 | 2026-12-13 |
+| [tvm](https://github.com/apache/tvm) | Open Machine Learning Compiler Framework | Python | 13967 | Apache License 2.0 | 2016-10-12 | 2026-12-20 | 2026-12-13 |
 | [serf](https://github.com/apache/serf) | Mirror of Apache Serf | C | 30 | Apache License 2.0 | 2016-10-14 | 2026-07-22 | 2026-12-14 |
 | [openwhisk-package-cloudant](https://github.com/apache/openwhisk-package-cloudant) | The Apache OpenWhisk cloudant package enables you to work with a Cloudant/CouchDB database | Scala | 17 | Apache License 2.0 | 2016-10-19 | 2026-07-22 | 2024-09-24 |
 | [openwhisk-package-alarms](https://github.com/apache/openwhisk-package-alarms) | Apache OpenWhisk package that can be used to create periodic, time-based alarms. | JavaScript | 25 | Apache License 2.0 | 2016-10-19 | 2026-09-22 | 2024-09-24 |
@@ -890,14 +890,14 @@ Statistics Date: 2026-12-19 13:56:04
 | [netbeans-temp](https://github.com/apache/netbeans-temp) | Apache NetBeans temporary repository | None | 2 | - | 2016-10-22 | 2025-10-17 | 2017-04-28 |
 | [commons-numbers](https://github.com/apache/commons-numbers) | Apache Commons Numbers | Java | 87 | Apache License 2.0 | 2016-10-26 | 2026-11-09 | 2026-12-18 |
 | [rya-site](https://github.com/apache/rya-site) | Apache Rya Website | SCSS | 2 | - | 2016-10-27 | 2026-07-22 | 2026-05-15 |
-| [infrastructure-website](https://github.com/apache/infrastructure-website) | ASF Infrastructure Team Website Repository | HTML | 45 | - | 2016-10-27 | 2026-12-09 | 2026-12-16 |
+| [infrastructure-website](https://github.com/apache/infrastructure-website) | ASF Infrastructure Team Website Repository | HTML | 46 | - | 2016-10-27 | 2026-12-19 | 2026-12-16 |
 | [openwhisk-devtools](https://github.com/apache/openwhisk-devtools) | Development tools for building and deploying Apache OpenWhisk | JavaScript | 181 | Apache License 2.0 | 2016-11-01 | 2026-07-22 | 2024-09-24 |
 | [openwhisk-apigateway](https://github.com/apache/openwhisk-apigateway) | Apache OpenWhisk API Gateway service for exposing actions as REST interfaces. | Lua | 65 | Apache License 2.0 | 2016-11-01 | 2026-07-22 | 2024-09-24 |
 | [grails-wrapper](https://github.com/apache/grails-wrapper) | Grails Wrapper | None | 3 | - | 2016-11-02 | 2026-05-21 | 2026-05-15 |
 | [logging-log4j-audit](https://github.com/apache/logging-log4j-audit) | Mirror of Apache Log4j Audit Logging | Java | 23 | Apache License 2.0 | 2016-11-06 | 2026-10-28 | 2026-05-15 |
 | [logging-log4j-scala](https://github.com/apache/logging-log4j-scala) | A Scala-friendly interface to log against the Log4j API | Scala | 23 | Apache License 2.0 | 2016-11-06 | 2026-11-09 | 2026-01-22 |
 | [logging-log4j-tools](https://github.com/apache/logging-log4j-tools) | Tools internally used by the Apache Log4j project | Java | 18 | Apache License 2.0 | 2016-11-06 | 2026-07-22 | 2026-04-12 |
-| [incubator](https://github.com/apache/incubator) | Apache Incubator Website | HTML | 59 | Apache License 2.0 | 2016-11-08 | 2026-12-17 | 2026-12-19 |
+| [incubator](https://github.com/apache/incubator) | Apache Incubator Website | HTML | 59 | Apache License 2.0 | 2016-11-08 | 2026-12-17 | 2026-12-20 |
 | [openwhisk-client-go](https://github.com/apache/openwhisk-client-go) | Go client library for the Apache OpenWhisk platform | Go | 36 | Apache License 2.0 | 2016-11-10 | 2026-09-26 | 2025-03-09 |
 | [echarts-examples](https://github.com/apache/echarts-examples) | Examples of Apache ECharts | TypeScript | 402 | Apache License 2.0 | 2016-11-23 | 2026-11-19 | 2026-12-16 |
 | [accumulo-bsp](https://github.com/apache/accumulo-bsp) | Apache Accumulo BSP | Java | 5 | - | 2016-11-28 | 2026-08-11 | 2026-08-10 |
@@ -913,7 +913,7 @@ Statistics Date: 2026-12-19 13:56:04
 | [netbeans-website](https://github.com/apache/netbeans-website) | Apache NetBeans Website | None | 242 | Apache License 2.0 | 2016-11-28 | 2026-07-22 | 2026-12-14 |
 | [logging-log4j-kotlin](https://github.com/apache/logging-log4j-kotlin) | A Kotlin-friendly interface to log against the Log4j API | Kotlin | 53 | Apache License 2.0 | 2016-11-28 | 2026-11-09 | 2026-11-05 |
 | [usergrid-qakka](https://github.com/apache/usergrid-qakka) | Mirror of Apache Usergrid - Qakka Queue System  | Java | 2 | Apache License 2.0 | 2016-11-29 | 2023-01-28 | 2017-04-28 |
-| [rocketmq](https://github.com/apache/rocketmq) | Apache RocketMQ is a cloud native messaging and streaming platform, making it simple to build event-driven applications. | Java | 22678 | Apache License 2.0 | 2016-11-30 | 2026-12-19 | 2026-12-18 |
+| [rocketmq](https://github.com/apache/rocketmq) | Apache RocketMQ is a cloud native messaging and streaming platform, making it simple to build event-driven applications. | Java | 22677 | Apache License 2.0 | 2016-11-30 | 2026-12-20 | 2026-12-18 |
 | [accumulo-examples](https://github.com/apache/accumulo-examples) | Apache Accumulo Examples | Java | 37 | Apache License 2.0 | 2016-12-06 | 2026-08-15 | 2026-07-14 |
 | [commons-build-plugin](https://github.com/apache/commons-build-plugin) | Apache Commons Build Plugin | None | 8 | Apache License 2.0 | 2016-12-06 | 2026-11-09 | 2026-12-18 |
 | [incubator-annotator-website](https://github.com/apache/incubator-annotator-website) | Apache Annotator (Incubating) Website | HTML | 11 | - | 2016-12-06 | 2025-08-13 | 2025-08-11 |
@@ -922,7 +922,7 @@ Statistics Date: 2026-12-19 13:56:04
 | [carbondata-site](https://github.com/apache/carbondata-site) | Mirror of Apache CarbonData Site | HTML | 5 | Apache License 2.0 | 2016-12-08 | 2026-10-09 | 2026-07-27 |
 | [openwebbeans-meecrowave](https://github.com/apache/openwebbeans-meecrowave) | Apache OpenWebBeans meecrowave | Java | 62 | Apache License 2.0 | 2016-12-10 | 2026-08-13 | 2026-08-13 |
 | [openwhisk-test](https://github.com/apache/openwhisk-test) | Test repo. for Apache OpenWhisk client-side tooling. | JavaScript | 3 | Apache License 2.0 | 2016-12-13 | 2026-07-22 | 2026-05-23 |
-| [hudi](https://github.com/apache/hudi) | Upserts, Deletes And Incremental Processing on Big Data. | Java | 6417 | Apache License 2.0 | 2016-12-14 | 2026-12-16 | 2026-12-18 |
+| [hudi](https://github.com/apache/hudi) | Upserts, Deletes And Incremental Processing on Big Data. | Java | 6418 | Apache License 2.0 | 2016-12-14 | 2026-12-20 | 2026-12-18 |
 | [qpid-proton-j](https://github.com/apache/qpid-proton-j) | Mirror of Apache Qpid Proton-J | Java | 38 | Apache License 2.0 | 2016-12-16 | 2026-09-01 | 2026-07-31 |
 | [accumulo-testing](https://github.com/apache/accumulo-testing) | Apache Accumulo Testing | Java | 19 | Apache License 2.0 | 2016-12-17 | 2026-09-23 | 2026-12-19 |
 | [rocketmq-site](https://github.com/apache/rocketmq-site) | Apache RocketMQ is a cloud native messaging and streaming platform, making it simple to build event-driven applications. | JavaScript | 68 | Apache License 2.0 | 2016-12-21 | 2026-11-12 | 2026-11-23 |
@@ -930,7 +930,7 @@ Statistics Date: 2026-12-19 13:56:04
 | [geode-examples](https://github.com/apache/geode-examples) | Apache Geode Examples | Java | 74 | Apache License 2.0 | 2016-12-30 | 2026-10-09 | 2026-11-13 |
 | [polygene-website](https://github.com/apache/polygene-website) | Mirror of Apache Polygene Website | None | 1 | - | 2016-12-31 | 2025-08-20 | 2025-04-24 |
 | [cayenne-modeler](https://github.com/apache/cayenne-modeler) | Mirror of Apache Cayenne Modeler UI | Java | 12 | Apache License 2.0 | 2017-01-04 | 2026-07-22 | 2026-05-18 |
-| [incubator-weex](https://github.com/apache/incubator-weex) | Apache Weex (Incubating) | C++ | 13576 | Apache License 2.0 | 2017-01-06 | 2026-12-19 | 2021-05-31 |
+| [incubator-weex](https://github.com/apache/incubator-weex) | Apache Weex (Incubating) | C++ | 13575 | Apache License 2.0 | 2017-01-06 | 2026-12-20 | 2021-05-31 |
 | [incubator-pagespeed-debian](https://github.com/apache/incubator-pagespeed-debian) | (Expiremental) Proper Debian packaging | C++ | 2 | - | 2017-01-09 | 2023-08-27 | 2023-04-21 |
 | [logging-log4j-boot](https://github.com/apache/logging-log4j-boot) | Mirror of Apache Log4j Boot | Java | 2 | Apache License 2.0 | 2017-01-10 | 2023-09-14 | 2017-04-28 |
 | [incubator-ariatosca-website](https://github.com/apache/incubator-ariatosca-website) | Apache ariatosca (Incubating) - Project Retired | JavaScript | 1 | Apache License 2.0 | 2017-01-11 | 2023-01-28 | 2018-07-15 |
@@ -945,7 +945,7 @@ Statistics Date: 2026-12-19 13:56:04
 | [activemq-cli-tools](https://github.com/apache/activemq-cli-tools) | Mirror of Apache ActiveMQ CLI Tools | Java | 11 | Apache License 2.0 | 2017-02-03 | 2026-07-22 | 2026-05-15 |
 | [servicemix-features](https://github.com/apache/servicemix-features) | Mirror of Apache Servicemix-Features | None | 1 | Apache License 2.0 | 2017-02-03 | 2026-07-30 | 2026-05-15 |
 | [geode-native](https://github.com/apache/geode-native) | Apache Geode Native | C++ | 44 | Apache License 2.0 | 2017-02-04 | 2026-09-08 | 2026-11-13 |
-| [ofbiz-framework](https://github.com/apache/ofbiz-framework) | Apache OFBiz is an open source ERP. It includes business applications for accounting, orders, purchasing, inventory and warehouse management, manufacturing and CRM, on a framework for building enterprise solutions. | Java | 1186 | Apache License 2.0 | 2017-02-13 | 2026-12-17 | 2026-12-19 |
+| [ofbiz-framework](https://github.com/apache/ofbiz-framework) | Apache OFBiz is an open source ERP. It includes business applications for accounting, orders, purchasing, inventory and warehouse management, manufacturing and CRM, on a framework for building enterprise solutions. | Java | 1187 | Apache License 2.0 | 2017-02-13 | 2026-12-19 | 2026-12-19 |
 | [nifi-registry](https://github.com/apache/nifi-registry) | Apache NiFi Registry | Java | 111 | Apache License 2.0 | 2017-02-14 | 2026-12-10 | 2021-07-15 |
 | [griffin](https://github.com/apache/griffin) | Mirror of Apache griffin  | Scala | 1168 | Apache License 2.0 | 2017-02-15 | 2026-12-09 | 2025-08-03 |
 | [openwhisk-GitHubSlackBot](https://github.com/apache/openwhisk-GitHubSlackBot) | [DEPRECATED] - Demonstration of integration of GitHub Pull Request management with Slack and using Alarms | JavaScript | 5 | - | 2017-02-17 | 2023-01-28 | 2017-03-16 |
@@ -975,15 +975,15 @@ Statistics Date: 2026-12-19 13:56:04
 | [couchdb-pkg](https://github.com/apache/couchdb-pkg) | Apache CouchDB Packaging support files | Shell | 33 | Apache License 2.0 | 2017-04-04 | 2026-12-06 | 2026-12-12 |
 | [cordova-node-xcode](https://github.com/apache/cordova-node-xcode) | Apache Cordova - Xcode Node | JavaScript | 219 | Apache License 2.0 | 2017-04-08 | 2026-12-15 | 2026-12-15 |
 | [cordova-test-platform](https://github.com/apache/cordova-test-platform) | Apache cordova | JavaScript | 5 | Apache License 2.0 | 2017-04-08 | 2026-07-22 | 2026-05-19 |
-| [casbin](https://github.com/apache/casbin) | Apache Casbin: an authorization library that supports access control models like ACL, RBAC, ABAC. | Go | 20557 | Apache License 2.0 | 2017-04-08 | 2026-12-19 | 2026-12-15 |
+| [casbin](https://github.com/apache/casbin) | Apache Casbin: an authorization library that supports access control models like ACL, RBAC, ABAC. | Go | 20559 | Apache License 2.0 | 2017-04-08 | 2026-12-20 | 2026-12-15 |
 | [logging-log4cxx](https://github.com/apache/logging-log4cxx) | Apache Log4cxx is a C++ port of Apache Log4j | C++ | 304 | Apache License 2.0 | 2017-04-09 | 2026-11-19 | 2026-12-19 |
 | [metron-bro-plugin-kafka](https://github.com/apache/metron-bro-plugin-kafka) | Apache Metron  | Shell | 60 | Apache License 2.0 | 2017-04-11 | 2025-07-23 | 2020-10-08 |
 | [aries-jpa](https://github.com/apache/aries-jpa) | Apache Aries JPA | Java | 15 | Apache License 2.0 | 2017-04-14 | 2026-12-01 | 2026-05-22 |
 | [qpid-broker-j](https://github.com/apache/qpid-broker-j) | Mirror of Apache Qpid Broker-J | Java | 71 | Apache License 2.0 | 2017-04-19 | 2026-11-06 | 2026-12-18 |
 | [casbin-docker-plugin](https://github.com/apache/casbin-docker-plugin) | Docker RBAC and ABAC Authorization Plugin Based on Casbin: https://github.com/casbin/casbin | Go | 221 | Apache License 2.0 | 2017-04-20 | 2026-11-22 | 2026-05-15 |
-| [groovy-dev-site](https://github.com/apache/groovy-dev-site) | Apache Groovy developer documentation and project site | HTML | 7 | - | 2017-04-24 | 2026-11-11 | 2026-12-19 |
+| [groovy-dev-site](https://github.com/apache/groovy-dev-site) | Apache Groovy developer documentation and project site | HTML | 7 | - | 2017-04-24 | 2026-11-11 | 2026-12-20 |
 | [groovy-user-site](https://github.com/apache/groovy-user-site) | Apache Groovy user documentation | None | 1 | - | 2017-04-24 | 2026-07-22 | 2026-05-21 |
-| [logging-log4net](https://github.com/apache/logging-log4net) | Apache Log4net is a versatile, feature-rich, efficient logging API and backend for .NET | C# | 940 | Apache License 2.0 | 2017-04-26 | 2026-12-17 | 2026-12-18 |
+| [logging-log4net](https://github.com/apache/logging-log4net) | Apache Log4net is a versatile, feature-rich, efficient logging API and backend for .NET | C# | 940 | Apache License 2.0 | 2017-04-26 | 2026-12-17 | 2026-12-20 |
 | [teaclave-sgx-sdk](https://github.com/apache/teaclave-sgx-sdk) | Apache Teaclave™ SGX SDK helps developers to write Intel SGX applications in the Rust programming language, and also known as Rust SGX SDK. | Rust | 1230 | Apache License 2.0 | 2017-04-27 | 2026-12-07 | 2026-06-10 |
 | [openmeetings-site](https://github.com/apache/openmeetings-site) | Mirror of Apache openmeetings | HTML | 6 | - | 2017-04-27 | 2026-10-06 | 2026-11-29 |
 | [casbin-cassandra-adapter](https://github.com/apache/casbin-cassandra-adapter) | Cassandra DB adapter for Casbin | Go | 5 | Apache License 2.0 | 2017-05-05 | 2026-07-22 | 2026-05-15 |
@@ -1010,7 +1010,7 @@ Statistics Date: 2026-12-19 13:56:04
 | [casbin-negroni-authz](https://github.com/apache/casbin-negroni-authz) | negroni-authz is an authorization middleware for Negroni | Go | 156 | MIT License | 2017-06-17 | 2026-10-02 | 2026-05-15 |
 | [groovy-release](https://github.com/apache/groovy-release) | Apache Groovy release process scripts | Groovy | 3 | Apache License 2.0 | 2017-06-17 | 2026-08-27 | 2026-12-02 |
 | [casbin-lua-casbin](https://github.com/apache/casbin-lua-casbin) | An authorization library that supports access control models like ACL, RBAC, ABAC in Lua (Kong, APISIX, OpenResty) | Lua | 68 | Apache License 2.0 | 2017-06-18 | 2026-11-22 | 2026-12-16 |
-| [sling-site](https://github.com/apache/sling-site) | Apache Sling Website | Smarty | 24 | Apache License 2.0 | 2017-06-20 | 2026-11-11 | 2026-12-17 |
+| [sling-site](https://github.com/apache/sling-site) | Apache Sling Website | Smarty | 24 | Apache License 2.0 | 2017-06-20 | 2026-11-11 | 2026-12-20 |
 | [arrow-dist](https://github.com/apache/arrow-dist) | Apache Arrow | Shell | 4 | Apache License 2.0 | 2017-06-20 | 2026-12-11 | 2020-03-10 |
 | [hbase-thirdparty](https://github.com/apache/hbase-thirdparty) | Apache HBase Third Party Libs | Java | 22 | Apache License 2.0 | 2017-06-21 | 2026-11-27 | 2026-12-11 |
 | [mxnet-test](https://github.com/apache/mxnet-test) | Mirror of Apache MXNet Test (Incubating) | C++ | 9 | Apache License 2.0 | 2017-06-21 | 2023-11-17 | 2023-07-16 |
@@ -1020,7 +1020,7 @@ Statistics Date: 2026-12-19 13:56:04
 | [livy](https://github.com/apache/livy) | Apache Livy is an open source REST interface for interacting with Apache Spark from anywhere. | Scala | 963 | Apache License 2.0 | 2017-06-25 | 2026-11-30 | 2026-12-08 |
 | [casbin-xacml-to-casbin-translator](https://github.com/apache/casbin-xacml-to-casbin-translator) | Translate XACML policy to Casbin policy | HTML | 4 | Apache License 2.0 | 2017-06-25 | 2026-07-22 | 2026-05-15 |
 | [casbin-iam-to-casbin-translator](https://github.com/apache/casbin-iam-to-casbin-translator) | Translate AWS IAM policy to Casbin policy | Go | 9 | Apache License 2.0 | 2017-06-27 | 2026-07-22 | 2026-05-15 |
-| [superset-site](https://github.com/apache/superset-site) | Apache superset (Incubating) website | HTML | 11 | - | 2017-06-27 | 2026-11-12 | 2026-12-19 |
+| [superset-site](https://github.com/apache/superset-site) | Apache superset (Incubating) website | HTML | 11 | - | 2017-06-27 | 2026-11-12 | 2026-12-20 |
 | [casbin-protobuf-adapter](https://github.com/apache/casbin-protobuf-adapter) | Google Protocol Buffers adapter for Casbin  | Go | 192 | Apache License 2.0 | 2017-06-28 | 2026-07-22 | 2026-05-15 |
 | [incubator-mynewt-documentation](https://github.com/apache/incubator-mynewt-documentation) | Mirror of Apache MyNewt Documentation (Incubating) | None | 1 | - | 2017-06-30 | 2026-07-22 | 2017-06-30 |
 | [tomee-site-generator](https://github.com/apache/tomee-site-generator) | Mirror of Apache TomEE Site Generator | Java | 13 | - | 2017-07-05 | 2026-11-10 | 2026-12-14 |
@@ -1032,7 +1032,7 @@ Statistics Date: 2026-12-19 13:56:04
 | [opennlp-corpus](https://github.com/apache/opennlp-corpus) | Apache opennlp | None | 1 | - | 2017-07-19 | 2026-07-22 | 2017-07-19 |
 | [gobblin-site](https://github.com/apache/gobblin-site) | Apache Gobblin (Incubating) | HTML | 1 | - | 2017-07-21 | 2026-11-19 | 2026-05-15 |
 | [atlas-website](https://github.com/apache/atlas-website) | Mirror of Apache Atlas Website | HTML | 4 | Other | 2017-07-22 | 2026-07-22 | 2026-05-15 |
-| [atlas](https://github.com/apache/atlas) | Apache Atlas - Open Metadata Management and Governance capabilities across the Hadoop platform and beyond | Java | 2170 | Apache License 2.0 | 2017-07-22 | 2026-12-19 | 2026-12-18 |
+| [atlas](https://github.com/apache/atlas) | Apache Atlas - Open Metadata Management and Governance capabilities across the Hadoop platform and beyond | Java | 2171 | Apache License 2.0 | 2017-07-22 | 2026-12-20 | 2026-12-18 |
 | [qpid-interop-test](https://github.com/apache/qpid-interop-test) | Mirror of Apache Qpid Interop Test | Python | 3 | Apache License 2.0 | 2017-07-22 | 2026-08-14 | 2026-08-14 |
 | [metamodel-membrane](https://github.com/apache/metamodel-membrane) | Mirror of Apache MetaModel Membrane | Java | 16 | Apache License 2.0 | 2017-07-23 | 2024-04-30 | 2019-06-04 |
 | [dubbo-docs](https://github.com/apache/dubbo-docs) | Apache Dubbo documentation | None | 75 | - | 2017-07-28 | 2026-07-22 | 2026-06-22 |
@@ -1043,11 +1043,11 @@ Statistics Date: 2026-12-19 13:56:04
 | [incubator-streams](https://github.com/apache/incubator-streams) | Mirror of Apache Streams | None | 1 | - | 2017-08-04 | 2026-07-22 | 2017-08-04 |
 | [accumulo-fluo-yarn](https://github.com/apache/accumulo-fluo-yarn) | Apache Fluo Yarn | Shell | 5 | Apache License 2.0 | 2017-08-04 | 2026-07-22 | 2026-07-09 |
 | [accumulo-bytes](https://github.com/apache/accumulo-bytes) | Apache Fluo Bytes | None | 4 | Apache License 2.0 | 2017-08-04 | 2026-08-12 | 2026-08-12 |
-| [seatunnel](https://github.com/apache/seatunnel) | SeaTunnel is a multimodal, high-performance, distributed, massive data integration tool. | Java | 9890 | Apache License 2.0 | 2017-08-05 | 2026-12-19 | 2026-12-19 |
+| [seatunnel](https://github.com/apache/seatunnel) | SeaTunnel is a multimodal, high-performance, distributed, massive data integration tool. | Java | 9893 | Apache License 2.0 | 2017-08-05 | 2026-12-20 | 2026-12-19 |
 | [storm-site](https://github.com/apache/storm-site) | Source for the Apache Storm web site | CSS | 6 | - | 2017-08-07 | 2026-11-11 | 2026-11-11 |
 | [calcite-avatica-go](https://github.com/apache/calcite-avatica-go) | Apache Calcite Go | Go | 126 | Apache License 2.0 | 2017-08-08 | 2026-10-25 | 2026-10-25 |
 | [casbin-mongodb-adapter](https://github.com/apache/casbin-mongodb-adapter) | MongoDB adapter for Casbin | Go | 266 | Apache License 2.0 | 2017-08-09 | 2026-11-13 | 2026-12-12 |
-| [doris](https://github.com/apache/doris) | Apache Doris is a real-time analytics and hybrid search database for AI agents. | Java | 16326 | Apache License 2.0 | 2017-08-10 | 2026-12-19 | 2026-12-19 |
+| [doris](https://github.com/apache/doris) | Apache Doris is a real-time analytics and hybrid search database for AI agents. | Java | 16330 | Apache License 2.0 | 2017-08-10 | 2026-12-20 | 2026-12-20 |
 | [directory-ldap-api](https://github.com/apache/directory-ldap-api) | Apache Directory LDAP API | Java | 53 | Apache License 2.0 | 2017-08-18 | 2026-11-26 | 2026-12-03 |
 | [myfaces-tobago](https://github.com/apache/myfaces-tobago) | Apache MyFaces Tobago | Java | 36 | - | 2017-08-18 | 2026-12-07 | 2026-12-18 |
 | [myfaces-trinidad](https://github.com/apache/myfaces-trinidad) | Apache MyFaces Trinidad | Java | 5 | Apache License 2.0 | 2017-08-18 | 2025-03-31 | 2024-10-03 |
@@ -1056,12 +1056,12 @@ Statistics Date: 2026-12-19 13:56:04
 | [geronimo-website](https://github.com/apache/geronimo-website) | Mirror of Apache Geronimo Website | HTML | 3 | - | 2017-09-01 | 2026-07-22 | 2026-05-18 |
 | [netbeans-html4j](https://github.com/apache/netbeans-html4j) | Apache NetBeans HTML4J | Java | 30 | Apache License 2.0 | 2017-09-01 | 2026-07-22 | 2026-11-23 |
 | [netbeans-jackpot30](https://github.com/apache/netbeans-jackpot30) | Apache NetBeans Jackpot 3.0 | Java | 6 | Apache License 2.0 | 2017-09-01 | 2026-09-09 | 2026-12-08 |
-| [netbeans](https://github.com/apache/netbeans) | Apache NetBeans | Java | 3174 | Apache License 2.0 | 2017-09-01 | 2026-12-18 | 2026-12-17 |
-| [nullaway](https://github.com/apache/nullaway) | A tool to help eliminate NullPointerExceptions (NPEs) in your Java code with low build-time overhead | Java | 4153 | MIT License | 2017-09-01 | 2026-12-19 | 2026-12-19 |
+| [netbeans](https://github.com/apache/netbeans) | Apache NetBeans | Java | 3174 | Apache License 2.0 | 2017-09-01 | 2026-12-18 | 2026-12-19 |
+| [nullaway](https://github.com/apache/nullaway) | A tool to help eliminate NullPointerExceptions (NPEs) in your Java code with low build-time overhead | Java | 4153 | MIT License | 2017-09-01 | 2026-12-19 | 2026-12-20 |
 | [airavata-django-portal](https://github.com/apache/airavata-django-portal) | Apache Airavata Django Portal Framework | Python | 36 | Apache License 2.0 | 2017-09-02 | 2026-07-22 | 2026-05-15 |
 | [hadoop-downstream-tests](https://github.com/apache/hadoop-downstream-tests) | Mirror of Apache Hadoop Downstream Tests | None | 1 | - | 2017-09-02 | 2026-07-22 | 2017-09-02 |
 | [logging-log4j-audit-sample](https://github.com/apache/logging-log4j-audit-sample) | Mirror of Apache Logging Services | Java | 13 | Apache License 2.0 | 2017-09-03 | 2026-07-22 | 2026-06-02 |
-| [brpc](https://github.com/apache/brpc) | brpc is an Industrial-grade RPC framework using C++ Language, which is often used in high performance system such as Search, Storage, Machine learning, Advertisement, Recommendation etc. "brpc" means "better RPC". | C++ | 17661 | Apache License 2.0 | 2017-09-04 | 2026-12-19 | 2026-12-19 |
+| [brpc](https://github.com/apache/brpc) | brpc is an Industrial-grade RPC framework using C++ Language, which is often used in high performance system such as Search, Storage, Machine learning, Advertisement, Recommendation etc. "brpc" means "better RPC". | C++ | 17662 | Apache License 2.0 | 2017-09-04 | 2026-12-20 | 2026-12-20 |
 | [geronimo-safeguard](https://github.com/apache/geronimo-safeguard) | Mirror of Apache Safeguard (Geronimo project around Fault Tolerance) | Java | 7 | Apache License 2.0 | 2017-09-06 | 2026-07-22 | 2026-05-18 |
 | [accumulo-fluo-docker](https://github.com/apache/accumulo-fluo-docker) | Apache Fluo Docker | Dockerfile | 4 | Apache License 2.0 | 2017-09-06 | 2026-07-22 | 2026-07-09 |
 | [mynewt-nffs](https://github.com/apache/mynewt-nffs) | Apache NFFS filesystem | C | 37 | - | 2017-09-06 | 2026-12-02 | 2026-05-15 |
@@ -1069,7 +1069,7 @@ Statistics Date: 2026-12-19 13:56:04
 | [jackrabbit-filevault-package-maven-plugin](https://github.com/apache/jackrabbit-filevault-package-maven-plugin) | Apache Jackrabbit FileVault Package Maven Plugin | Java | 8 | - | 2017-09-13 | 2026-10-21 | 2026-06-21 |
 | [myfaces-trinidad-maven](https://github.com/apache/myfaces-trinidad-maven) | Apache MyFaces Trinidad Maven Plugins | Java | 2 | Apache License 2.0 | 2017-09-17 | 2025-02-19 | 2024-10-03 |
 | [shardingsphere-example](https://github.com/apache/shardingsphere-example) | Sharding-Sphere examples | Java | 974 | Apache License 2.0 | 2017-09-19 | 2026-11-23 | 2020-08-11 |
-| [shardingsphere-doc](https://github.com/apache/shardingsphere-doc) | Sharding-Sphere website & documents | HTML | 174 | Other | 2017-09-19 | 2026-11-30 | 2026-12-19 |
+| [shardingsphere-doc](https://github.com/apache/shardingsphere-doc) | Sharding-Sphere website & documents | HTML | 174 | Other | 2017-09-19 | 2026-11-30 | 2026-12-20 |
 | [incubator-retired-amaterasu-site](https://github.com/apache/incubator-retired-amaterasu-site) | Apache Amaterasu Site Incubating | CSS | 0 | Apache License 2.0 | 2017-09-20 | 2026-11-19 | 2018-07-12 |
 | [netbeans-tools](https://github.com/apache/netbeans-tools) | Apache NetBeans Tools | PHP | 18 | Apache License 2.0 | 2017-09-21 | 2026-10-28 | 2026-10-28 |
 | [casbin-redis-adapter](https://github.com/apache/casbin-redis-adapter) | Redis adapter for Casbin | Go | 199 | Apache License 2.0 | 2017-09-22 | 2026-12-04 | 2026-05-15 |
@@ -1363,10 +1363,10 @@ Statistics Date: 2026-12-19 13:56:04
 | [shardingsphere-elasticjob-example](https://github.com/apache/shardingsphere-elasticjob-example) | Elastic-Job example | Java | 199 | Apache License 2.0 | 2017-10-27 | 2026-10-24 | 2020-06-10 |
 | [shardingsphere-elasticjob-doc](https://github.com/apache/shardingsphere-elasticjob-doc) | None | HTML | 59 | - | 2017-10-27 | 2024-06-06 | 2020-06-10 |
 | [casbin-etcd-watcher](https://github.com/apache/casbin-etcd-watcher) | Etcd watcher for Casbin | Go | 171 | Apache License 2.0 | 2017-10-28 | 2026-10-02 | 2026-05-15 |
-| [maven-dist-tool](https://github.com/apache/maven-dist-tool) | Apache Maven Distribution Tools | Shell | 14 | Apache License 2.0 | 2017-10-29 | 2026-11-19 | 2026-12-19 |
+| [maven-dist-tool](https://github.com/apache/maven-dist-tool) | Apache Maven Distribution Tools | Shell | 14 | Apache License 2.0 | 2017-10-29 | 2026-11-19 | 2026-12-20 |
 | [openwhisk-package-deploy](https://github.com/apache/openwhisk-package-deploy) | Apache openwhisk | Scala | 7 | Apache License 2.0 | 2017-10-31 | 2026-07-22 | 2026-05-23 |
 | [sling-whiteboard](https://github.com/apache/sling-whiteboard) | Apache Sling Whiteboard - testing ground for new ideas | Java | 48 | Apache License 2.0 | 2017-11-03 | 2026-10-30 | 2026-12-19 |
-| [maven-apache-parent](https://github.com/apache/maven-apache-parent) | Apache Software Foundation Parent POM | None | 48 | Apache License 2.0 | 2017-11-04 | 2026-12-07 | 2026-12-18 |
+| [maven-apache-parent](https://github.com/apache/maven-apache-parent) | Apache Software Foundation Parent POM | None | 48 | Apache License 2.0 | 2017-11-04 | 2026-12-07 | 2026-12-20 |
 | [maven-parent](https://github.com/apache/maven-parent) | Apache Maven Project Parent POMs | None | 34 | Apache License 2.0 | 2017-11-04 | 2026-11-19 | 2026-12-18 |
 | [maven-default-skin](https://github.com/apache/maven-default-skin) | Apache Maven Default Skin (RETIRED) | CSS | 2 | - | 2017-11-04 | 2026-11-19 | 2025-07-21 |
 | [maven-fluido-skin](https://github.com/apache/maven-fluido-skin) | Apache Maven Fluido Skin | Groovy | 19 | Apache License 2.0 | 2017-11-04 | 2026-11-30 | 2026-12-19 |
@@ -1385,7 +1385,7 @@ Statistics Date: 2026-12-19 13:56:04
 | [directory-mavibot](https://github.com/apache/directory-mavibot) | Apache Directory Mavibot | Java | 17 | Apache License 2.0 | 2017-11-26 | 2026-11-26 | 2026-06-02 |
 | [maven-jenkins-env](https://github.com/apache/maven-jenkins-env) | Apache Maven Jenkins Environment | Groovy | 7 | Apache License 2.0 | 2017-11-26 | 2026-11-19 | 2026-12-19 |
 | [maven-jenkins-lib](https://github.com/apache/maven-jenkins-lib) | Jenkins shared library for Apache Maven CI pipelines | Groovy | 11 | Apache License 2.0 | 2017-11-26 | 2026-12-08 | 2026-08-04 |
-| [caldera](https://github.com/apache/caldera) | Automated Adversary Emulation Platform | Python | 7647 | Apache License 2.0 | 2017-11-29 | 2026-12-19 | 2026-12-18 |
+| [caldera](https://github.com/apache/caldera) | Automated Adversary Emulation Platform | Python | 7650 | Apache License 2.0 | 2017-11-29 | 2026-12-20 | 2026-12-18 |
 | [incubator-mnemonic](https://github.com/apache/incubator-mnemonic) | Mirror of Apache Mnemonic (Incubating) | None | 1 | - | 2017-11-29 | 2025-11-12 | 2017-11-29 |
 | [incubator-crail](https://github.com/apache/incubator-crail) | Mirror of Apache crail (Incubating) | Java | 154 | Apache License 2.0 | 2017-11-30 | 2026-09-29 | 2022-07-03 |
 | [daffodil-site](https://github.com/apache/daffodil-site) | Apache Daffodil Website | HTML | 5 | Apache License 2.0 | 2017-12-04 | 2026-10-21 | 2026-12-09 |
@@ -1413,11 +1413,11 @@ Statistics Date: 2026-12-19 13:56:04
 | [maven-shared-incremental](https://github.com/apache/maven-shared-incremental) | Apache Maven Shared Incremental (RETIRED) | Java | 4 | Apache License 2.0 | 2017-12-07 | 2026-11-19 | 2026-10-02 |
 | [maven-shared-io](https://github.com/apache/maven-shared-io) | Apache Maven Shared IO (RETIRED) | Java | 5 | - | 2017-12-07 | 2026-11-19 | 2026-10-02 |
 | [maven-shared-jar](https://github.com/apache/maven-shared-jar) | Apache Maven JAR Analysis Utilities | Java | 3 | Apache License 2.0 | 2017-12-07 | 2026-11-19 | 2026-12-19 |
-| [maven-shared-resources](https://github.com/apache/maven-shared-resources) | Apache Maven Shared Resources | Shell | 8 | Apache License 2.0 | 2017-12-07 | 2026-11-26 | 2026-12-12 |
+| [maven-shared-resources](https://github.com/apache/maven-shared-resources) | Apache Maven Shared Resources | Shell | 8 | Apache License 2.0 | 2017-12-07 | 2026-11-26 | 2026-12-20 |
 | [maven-shared-utils](https://github.com/apache/maven-shared-utils) | Apache Maven Shared Utils | Java | 33 | Apache License 2.0 | 2017-12-07 | 2026-11-24 | 2026-12-19 |
 | [maven-verifier](https://github.com/apache/maven-verifier) | Apache Maven Verifier (RETIRED) | Java | 6 | Apache License 2.0 | 2017-12-07 | 2026-11-19 | 2026-10-18 |
 | [maven-common-artifact-filters](https://github.com/apache/maven-common-artifact-filters) | Apache Maven Common Artifact Filters | Java | 5 | Apache License 2.0 | 2017-12-07 | 2026-11-19 | 2026-12-19 |
-| [maven-site-plugin](https://github.com/apache/maven-site-plugin) | Apache Maven Site Plugin | Java | 54 | - | 2017-12-07 | 2026-11-29 | 2026-12-19 |
+| [maven-site-plugin](https://github.com/apache/maven-site-plugin) | Apache Maven Site Plugin | Java | 54 | - | 2017-12-07 | 2026-11-29 | 2026-12-20 |
 | [maven-pdf-plugin](https://github.com/apache/maven-pdf-plugin) | Apache Maven PDF Plugin | Java | 10 | - | 2017-12-07 | 2026-11-19 | 2025-03-11 |
 | [activemq-web](https://github.com/apache/activemq-web) | Mirror of Apache ActiveMQ | HTML | 2 | Apache License 2.0 | 2017-12-08 | 2026-03-10 | 2021-04-09 |
 | [incubator-crail-website](https://github.com/apache/incubator-crail-website) | Mirror of Apache crail website (Incubating) | HTML | 3 | - | 2017-12-08 | 2024-06-06 | 2022-07-03 |
@@ -1459,7 +1459,7 @@ Statistics Date: 2026-12-19 13:56:04
 | [maven-assembly-plugin](https://github.com/apache/maven-assembly-plugin) | Apache Maven Assembly Plugin | Java | 110 | Apache License 2.0 | 2017-12-09 | 2026-12-02 | 2026-12-19 |
 | [maven-changelog-plugin](https://github.com/apache/maven-changelog-plugin) | Apache Maven Changelog Plugin | Java | 30 | Apache License 2.0 | 2017-12-09 | 2026-12-05 | 2026-12-19 |
 | [maven-changes-plugin](https://github.com/apache/maven-changes-plugin) | Apache Maven Changes Plugin | Java | 13 | Apache License 2.0 | 2017-12-09 | 2026-12-04 | 2026-12-19 |
-| [maven-checkstyle-plugin](https://github.com/apache/maven-checkstyle-plugin) | Apache Maven Checkstyle Plugin | Java | 97 | Apache License 2.0 | 2017-12-09 | 2026-12-12 | 2026-12-19 |
+| [maven-checkstyle-plugin](https://github.com/apache/maven-checkstyle-plugin) | Apache Maven Checkstyle Plugin | Java | 97 | Apache License 2.0 | 2017-12-09 | 2026-12-12 | 2026-12-20 |
 | [maven-clean-plugin](https://github.com/apache/maven-clean-plugin) | Apache Maven Clean Plugin | Java | 96 | Apache License 2.0 | 2017-12-09 | 2026-11-19 | 2026-12-19 |
 | [maven-compiler-plugin](https://github.com/apache/maven-compiler-plugin) | Apache Maven Compiler Plugin | Java | 266 | - | 2017-12-09 | 2026-12-19 | 2026-12-19 |
 | [maven-dependency-plugin](https://github.com/apache/maven-dependency-plugin) | Apache Maven Dependency Plugin | Java | 180 | Apache License 2.0 | 2017-12-09 | 2026-12-19 | 2026-12-19 |
@@ -1472,18 +1472,18 @@ Statistics Date: 2026-12-19 13:56:04
 | [maven-help-plugin](https://github.com/apache/maven-help-plugin) | Apache Maven Help Plugin | Java | 29 | Apache License 2.0 | 2017-12-09 | 2026-12-17 | 2026-12-19 |
 | [maven-install-plugin](https://github.com/apache/maven-install-plugin) | Apache Maven Install Plugin | Java | 42 | Apache License 2.0 | 2017-12-09 | 2026-11-19 | 2026-12-19 |
 | [maven-invoker-plugin](https://github.com/apache/maven-invoker-plugin) | Apache Maven Invoker Plugin | Java | 22 | Apache License 2.0 | 2017-12-09 | 2026-11-19 | 2026-12-19 |
-| [maven-jar-plugin](https://github.com/apache/maven-jar-plugin) | Apache Maven JAR Plugin | Java | 95 | - | 2017-12-09 | 2026-12-19 | 2026-12-19 |
-| [maven-jarsigner-plugin](https://github.com/apache/maven-jarsigner-plugin) | Apache Maven Jarsigner Plugin | Java | 22 | Apache License 2.0 | 2017-12-09 | 2026-11-17 | 2026-12-19 |
+| [maven-jar-plugin](https://github.com/apache/maven-jar-plugin) | Apache Maven JAR Plugin | Java | 95 | - | 2017-12-09 | 2026-12-19 | 2026-12-20 |
+| [maven-jarsigner-plugin](https://github.com/apache/maven-jarsigner-plugin) | Apache Maven Jarsigner Plugin | Java | 22 | Apache License 2.0 | 2017-12-09 | 2026-11-17 | 2026-12-20 |
 | [maven-javadoc-plugin](https://github.com/apache/maven-javadoc-plugin) | Apache Maven Javadoc Plugin | Java | 108 | Apache License 2.0 | 2017-12-09 | 2026-11-19 | 2026-12-19 |
 | [maven-jdeprscan-plugin](https://github.com/apache/maven-jdeprscan-plugin) | Apache Maven JDeprscan Plugin | Java | 8 | Apache License 2.0 | 2017-12-09 | 2026-11-17 | 2026-12-19 |
 | [maven-jdeps-plugin](https://github.com/apache/maven-jdeps-plugin) | Apache Maven JDeps Plugin | Java | 16 | Apache License 2.0 | 2017-12-09 | 2026-11-19 | 2026-12-19 |
-| [maven-jlink-plugin](https://github.com/apache/maven-jlink-plugin) | Apache Maven JLink Plugin | Java | 63 | Apache License 2.0 | 2017-12-09 | 2026-11-26 | 2026-12-19 |
+| [maven-jlink-plugin](https://github.com/apache/maven-jlink-plugin) | Apache Maven JLink Plugin | Java | 63 | Apache License 2.0 | 2017-12-09 | 2026-11-26 | 2026-12-20 |
 | [maven-jmod-plugin](https://github.com/apache/maven-jmod-plugin) | Apache Maven JMod Plugin | Java | 14 | Apache License 2.0 | 2017-12-09 | 2026-12-06 | 2026-12-19 |
 | [maven-linkcheck-plugin](https://github.com/apache/maven-linkcheck-plugin) | Apache Maven Linkcheck Plugin | Java | 4 | Apache License 2.0 | 2017-12-09 | 2026-11-19 | 2025-09-17 |
 | [maven-patch-plugin](https://github.com/apache/maven-patch-plugin) | Apache Maven Patch Plugin | Java | 8 | - | 2017-12-09 | 2026-11-19 | 2024-12-14 |
 | [maven-pmd-plugin](https://github.com/apache/maven-pmd-plugin) | Apache Maven PMD Plugin | Java | 67 | Apache License 2.0 | 2017-12-09 | 2026-12-10 | 2026-12-19 |
 | [maven-project-info-reports-plugin](https://github.com/apache/maven-project-info-reports-plugin) | Apache Maven Project Info Reports Plugin | Java | 28 | Apache License 2.0 | 2017-12-09 | 2026-12-05 | 2026-12-19 |
-| [maven-rar-plugin](https://github.com/apache/maven-rar-plugin) | Apache Maven RAR Plugin | Java | 9 | Apache License 2.0 | 2017-12-09 | 2026-11-19 | 2026-12-19 |
+| [maven-rar-plugin](https://github.com/apache/maven-rar-plugin) | Apache Maven RAR Plugin | Java | 9 | Apache License 2.0 | 2017-12-09 | 2026-11-19 | 2026-12-20 |
 | [maven-remote-resources-plugin](https://github.com/apache/maven-remote-resources-plugin) | Apache Maven Remote Resources Plugin | Java | 17 | Apache License 2.0 | 2017-12-09 | 2026-12-04 | 2026-12-19 |
 | [maven-resources-plugin](https://github.com/apache/maven-resources-plugin) | Apache Maven Resources Plugin | Java | 62 | - | 2017-12-09 | 2026-12-19 | 2026-12-19 |
 | [maven-repository-plugin](https://github.com/apache/maven-repository-plugin) | Apache Maven Repository Plugin | Java | 1 | Apache License 2.0 | 2017-12-09 | 2026-11-19 | 2019-05-02 |
@@ -1494,16 +1494,16 @@ Statistics Date: 2026-12-19 13:56:04
 | [maven-stage-plugin](https://github.com/apache/maven-stage-plugin) | Apache Maven Stage Plugin (RETIRED) | Java | 9 | Apache License 2.0 | 2017-12-09 | 2026-11-19 | 2026-08-09 |
 | [maven-toolchains-plugin](https://github.com/apache/maven-toolchains-plugin) | Apache Maven Toolchains Plugin | Java | 26 | Apache License 2.0 | 2017-12-09 | 2026-11-17 | 2026-12-19 |
 | [maven-verifier-plugin](https://github.com/apache/maven-verifier-plugin) | Apache Maven Verifier Plugin (RETIRED) | Java | 15 | Apache License 2.0 | 2017-12-09 | 2026-11-19 | 2026-08-10 |
-| [maven-war-plugin](https://github.com/apache/maven-war-plugin) | Apache Maven WAR Plugin | Java | 48 | Apache License 2.0 | 2017-12-09 | 2026-11-19 | 2026-12-19 |
+| [maven-war-plugin](https://github.com/apache/maven-war-plugin) | Apache Maven WAR Plugin | Java | 48 | Apache License 2.0 | 2017-12-09 | 2026-11-19 | 2026-12-20 |
 | [netbeans-website-cleanup](https://github.com/apache/netbeans-website-cleanup) | A repository to cleanup the older NetBeans website sources to have a clean repository for the new website to cleanup history and big files etc | HTML | 5 | - | 2017-12-17 | 2026-12-10 | 2018-03-13 |
-| [kyuubi](https://github.com/apache/kyuubi) | Apache Kyuubi is a distributed and multi-tenant gateway to provide serverless SQL on data warehouses and lakehouses. | Scala | 2383 | Apache License 2.0 | 2017-12-18 | 2026-12-17 | 2026-12-18 |
+| [kyuubi](https://github.com/apache/kyuubi) | Apache Kyuubi is a distributed and multi-tenant gateway to provide serverless SQL on data warehouses and lakehouses. | Scala | 2384 | Apache License 2.0 | 2017-12-18 | 2026-12-20 | 2026-12-18 |
 | [shardingsphere-elasticjob-cloud](https://github.com/apache/shardingsphere-elasticjob-cloud) | None | Java | 241 | - | 2017-12-18 | 2026-10-12 | 2020-07-15 |
 | [casbin-json-adapter](https://github.com/apache/casbin-json-adapter) | JSON adapter for Casbin  | Go | 19 | Apache License 2.0 | 2017-12-20 | 2026-07-22 | 2026-05-15 |
 | [plc4x](https://github.com/apache/plc4x) | PLC4X The Industrial IoT adapter | Java | 1810 | Apache License 2.0 | 2017-12-20 | 2026-12-19 | 2026-12-18 |
 | [maven-sources](https://github.com/apache/maven-sources) | Apache Maven Sources | None | 123 | - | 2017-12-30 | 2026-11-19 | 2026-10-20 |
 | [maven-doxia-ide](https://github.com/apache/maven-doxia-ide) | [deprecated] Mirror of Apache Maven Doxia IDE | Java | 0 | - | 2017-12-31 | 2023-07-25 | 2018-01-02 |
 | [maven-archetypes](https://github.com/apache/maven-archetypes) | Apache Maven Archetype Bundles | Groovy | 37 | Apache License 2.0 | 2018-01-02 | 2026-11-19 | 2026-12-19 |
-| [commons-statistics](https://github.com/apache/commons-statistics) | Apache Commons Statistics | Java | 68 | Apache License 2.0 | 2018-01-03 | 2026-11-09 | 2026-12-18 |
+| [commons-statistics](https://github.com/apache/commons-statistics) | Apache Commons Statistics | Java | 68 | Apache License 2.0 | 2018-01-03 | 2026-11-09 | 2026-12-20 |
 | [maven-doxia-site](https://github.com/apache/maven-doxia-site) | Apache Maven Doxia site | CSS | 3 | Apache License 2.0 | 2018-01-04 | 2026-11-19 | 2026-08-22 |
 | [aries-tx-control](https://github.com/apache/aries-tx-control) | Apache Aries Transaction Control | Java | 2 | - | 2018-01-04 | 2026-07-22 | 2026-05-22 |
 | [turbine-core](https://github.com/apache/turbine-core) | Apache Turbine open-source web framework | Java | 11 | Apache License 2.0 | 2018-01-07 | 2026-11-06 | 2026-12-15 |
@@ -1515,7 +1515,7 @@ Statistics Date: 2026-12-19 13:56:04
 | [sling-org-apache-sling-serviceuser-webconsole](https://github.com/apache/sling-org-apache-sling-serviceuser-webconsole) | Apache Sling Service User Web Console | Java | 1 | Apache License 2.0 | 2018-01-10 | 2026-07-22 | 2026-04-08 |
 | [dubbo-admin](https://github.com/apache/dubbo-admin) | The ops and reference implementation for Apache Dubbo. | Go | 4051 | Apache License 2.0 | 2018-01-11 | 2026-12-18 | 2026-12-17 |
 | [mynewt-mcumgr-cli](https://github.com/apache/mynewt-mcumgr-cli) | MCU Manager CLI | Go | 85 | Apache License 2.0 | 2018-01-11 | 2026-11-24 | 2026-05-15 |
-| [skywalking-website](https://github.com/apache/skywalking-website) | Apache SkyWalking Website | HTML | 108 | Apache License 2.0 | 2018-01-13 | 2026-12-13 | 2026-12-19 |
+| [skywalking-website](https://github.com/apache/skywalking-website) | Apache SkyWalking Website | HTML | 108 | Apache License 2.0 | 2018-01-13 | 2026-12-13 | 2026-12-20 |
 | [incubator-odftoolkit-site](https://github.com/apache/incubator-odftoolkit-site) | Apache ODF Toolkit Site incubating - Project Retired | HTML | 1 | - | 2018-01-15 | 2024-06-06 | 2018-01-30 |
 | [dubbo-spring-boot-project](https://github.com/apache/dubbo-spring-boot-project) | Spring Boot Project for Apache Dubbo | Java | 5365 | Apache License 2.0 | 2018-01-18 | 2026-12-17 | 2026-05-15 |
 | [commons-testrepo](https://github.com/apache/commons-testrepo) | Apache Commons test gitbox bootstrap repository | None | 1 | - | 2018-01-25 | 2026-11-19 | 2018-01-25 |
@@ -1523,7 +1523,7 @@ Statistics Date: 2026-12-19 13:56:04
 | [sling-org-apache-sling-repoinit-it](https://github.com/apache/sling-org-apache-sling-repoinit-it) | Apache Sling RepoInit Integration Tests(deprecated) | None | 0 | Apache License 2.0 | 2018-01-30 | 2026-07-22 | 2025-08-06 |
 | [maven-studies](https://github.com/apache/maven-studies) | Apache Maven Studies | None | 14 | - | 2018-02-04 | 2026-11-19 | 2026-10-15 |
 | [casbin-editor](https://github.com/apache/casbin-editor) | Apache Casbin Editor | TypeScript | 120 | Apache License 2.0 | 2018-02-06 | 2026-12-02 | 2026-12-13 |
-| [datafusion-sqlparser-rs](https://github.com/apache/datafusion-sqlparser-rs) | Extensible SQL Lexer and Parser for Rust | Rust | 3497 | Apache License 2.0 | 2018-02-06 | 2026-12-16 | 2026-12-17 |
+| [datafusion-sqlparser-rs](https://github.com/apache/datafusion-sqlparser-rs) | Extensible SQL Lexer and Parser for Rust | Rust | 3498 | Apache License 2.0 | 2018-02-06 | 2026-12-19 | 2026-12-19 |
 | [casbin-session-role-manager](https://github.com/apache/casbin-session-role-manager) | Session based role manager for Casbin | Go | 16 | Apache License 2.0 | 2018-02-09 | 2026-07-22 | 2026-05-15 |
 | [casbin-okta-role-manager](https://github.com/apache/casbin-okta-role-manager) | Okta role manager for Casbin | Go | 6 | Apache License 2.0 | 2018-02-10 | 2026-07-22 | 2026-05-15 |
 | [casbin-auth0-role-manager](https://github.com/apache/casbin-auth0-role-manager) | Auth0 role manager for Casbin | Go | 17 | Apache License 2.0 | 2018-02-11 | 2026-07-22 | 2026-05-15 |
@@ -1571,8 +1571,8 @@ Statistics Date: 2026-12-19 13:56:04
 | [archiva-parent](https://github.com/apache/archiva-parent) | Archiva Parent Pom Project | None | 0 | - | 2018-04-18 | 2026-11-19 | 2023-10-19 |
 | [commons-signing](https://github.com/apache/commons-signing) | Project Retired - Apache Commons Code Signing | Java | 1 | Apache License 2.0 | 2018-04-19 | 2026-11-19 | 2018-04-30 |
 | [comdev-site](https://github.com/apache/comdev-site) | Website sources for the Apache Community Development Website | HTML | 309 | Apache License 2.0 | 2018-04-21 | 2026-12-18 | 2026-12-17 |
-| [comdev-projects](https://github.com/apache/comdev-projects) | Mirror of SVN Apache Comdev - Projects | JavaScript | 21 | - | 2018-04-21 | 2026-12-02 | 2026-12-19 |
-| [streampipes](https://github.com/apache/streampipes) | Apache StreamPipes is an Industrial IoT Data Management and Exploration Platform. | Java | 768 | Apache License 2.0 | 2018-04-22 | 2026-12-17 | 2026-12-19 |
+| [comdev-projects](https://github.com/apache/comdev-projects) | Mirror of SVN Apache Comdev - Projects | JavaScript | 22 | - | 2018-04-21 | 2026-12-19 | 2026-12-20 |
+| [streampipes](https://github.com/apache/streampipes) | Apache StreamPipes is an Industrial IoT Data Management and Exploration Platform. | Java | 768 | Apache License 2.0 | 2018-04-22 | 2026-12-17 | 2026-12-20 |
 | [sling-org-apache-sling-feature](https://github.com/apache/sling-org-apache-sling-feature) | Apache Sling OSGi Feature Model | Java | 13 | Apache License 2.0 | 2018-04-26 | 2026-11-11 | 2026-11-11 |
 | [sling-org-apache-sling-feature-analyser](https://github.com/apache/sling-org-apache-sling-feature-analyser) | Apache Sling Feature Model Analyser | Java | 2 | Apache License 2.0 | 2018-04-26 | 2026-10-27 | 2026-11-15 |
 | [sling-org-apache-sling-feature-applicationbuilder](https://github.com/apache/sling-org-apache-sling-feature-applicationbuilder) | Apache Sling Feature Model Application Builder | Java | 0 | Apache License 2.0 | 2018-04-26 | 2023-06-23 | 2019-01-29 |
@@ -1592,7 +1592,7 @@ Statistics Date: 2026-12-19 13:56:04
 | [myfaces-build-tools](https://github.com/apache/myfaces-build-tools) | Apache MyFaces build tools | Java | 6 | - | 2018-05-04 | 2026-07-22 | 2026-12-15 |
 | [myfaces](https://github.com/apache/myfaces) | Apache MyFaces Core | Java | 130 | - | 2018-05-08 | 2026-11-10 | 2026-12-18 |
 | [casbin-jcasbin-vertx-authz](https://github.com/apache/casbin-jcasbin-vertx-authz) | Vertx RBAC authorization middleware based on jCasbin | Java | 0 | Apache License 2.0 | 2018-05-09 | 2026-07-22 | 2026-05-15 |
-| [datasketches-cpp](https://github.com/apache/datasketches-cpp) | Core C++ Sketch Library | C++ | 274 | Apache License 2.0 | 2018-05-14 | 2026-12-11 | 2026-12-18 |
+| [datasketches-cpp](https://github.com/apache/datasketches-cpp) | Core C++ Sketch Library | C++ | 274 | Apache License 2.0 | 2018-05-14 | 2026-12-11 | 2026-12-20 |
 | [dubbo-python2](https://github.com/apache/dubbo-python2) | Python Dubbo Client | Python | 62 | Apache License 2.0 | 2018-05-15 | 2026-07-22 | 2026-05-15 |
 | [puppet-datadog-agent](https://github.com/apache/puppet-datadog-agent) | Puppet module to install the Datadog agent | Ruby | 0 | Other | 2018-05-15 | 2026-07-22 | 2026-05-15 |
 | [geronimo-opentracing](https://github.com/apache/geronimo-opentracing) | Apache Geronimo Microprofile OpenTracing implementation | Java | 3 | - | 2018-05-16 | 2026-07-22 | 2026-05-18 |
@@ -1631,7 +1631,7 @@ Statistics Date: 2026-12-19 13:56:04
 | [sling-org-apache-sling-file-optimization](https://github.com/apache/sling-org-apache-sling-file-optimization) | Apache Sling File Optimization | Java | 0 | Apache License 2.0 | 2018-07-03 | 2026-07-22 | 2025-08-06 |
 | [geronimo-health](https://github.com/apache/geronimo-health) | Apache Geronimo Microprofile Health Implementation | Java | 2 | - | 2018-07-09 | 2026-07-22 | 2026-05-18 |
 | [openwhisk-deploy-openshift](https://github.com/apache/openwhisk-deploy-openshift) | [DEPRECATED] - This project can be used to deploy Apache OpenWhisk to the OpenShift platform | Shell | 21 | Apache License 2.0 | 2018-07-10 | 2026-11-28 | 2019-05-20 |
-| [shenyu](https://github.com/apache/shenyu) | Apache ShenYu is a Java native API Gateway for service proxy, protocol conversion and API governance. | Java | 8966 | Apache License 2.0 | 2018-07-11 | 2026-12-19 | 2026-12-19 |
+| [shenyu](https://github.com/apache/shenyu) | Apache ShenYu is a Java native API Gateway for service proxy, protocol conversion and API governance. | Java | 8966 | Apache License 2.0 | 2018-07-11 | 2026-12-19 | 2026-12-20 |
 | [skywalking-oal-tool](https://github.com/apache/skywalking-oal-tool) | Apache skywalking | Java | 9 | Apache License 2.0 | 2018-07-13 | 2026-11-24 | 2018-12-06 |
 | [openwhisk-runtime-ruby](https://github.com/apache/openwhisk-runtime-ruby) | Apache OpenWhisk Runtime Ruby supports Apache OpenWhisk functions written in Ruby | Ruby | 13 | Apache License 2.0 | 2018-07-14 | 2026-07-22 | 2024-09-24 |
 | [openwhisk-runtime-ballerina](https://github.com/apache/openwhisk-runtime-ballerina) | Apache OpenWhisk Runtime Ballerina supports Apache OpenWhisk functions written in Ballerina | Java | 7 | Apache License 2.0 | 2018-07-14 | 2023-01-28 | 2021-03-10 |
@@ -1640,7 +1640,7 @@ Statistics Date: 2026-12-19 13:56:04
 | [hugegraph](https://github.com/apache/hugegraph) | A graph database that supports more than 100+ billion data, high performance and scalability (Include OLTP Engine & REST-API & Backends) | Java | 3237 | Apache License 2.0 | 2018-07-18 | 2026-12-18 | 2026-12-14 |
 | [tcl-rivet](https://github.com/apache/tcl-rivet) | Apache Tcl  Rivet | Tcl | 35 | Apache License 2.0 | 2018-07-18 | 2026-11-06 | 2026-12-16 |
 | [fineract-cn-stellar-bridge](https://github.com/apache/fineract-cn-stellar-bridge) | Apache Fineract Stellar Bridge | Java | 1 | Apache License 2.0 | 2018-07-18 | 2025-01-09 | 2018-07-18 |
-| [db-jdo](https://github.com/apache/db-jdo) | Apache JDO project | Java | 39 | Apache License 2.0 | 2018-07-20 | 2026-11-24 | 2026-12-06 |
+| [db-jdo](https://github.com/apache/db-jdo) | Apache JDO project | Java | 39 | Apache License 2.0 | 2018-07-20 | 2026-11-24 | 2026-12-19 |
 | [universal-wiki-converter](https://github.com/apache/universal-wiki-converter) | Universal Wiki Converter (UWC) is a Java tool used to convert various wikis into Confluence format. No need to fork it, ask for access! | Java | 6 | - | 2018-07-20 | 2026-08-11 | 2026-08-11 |
 | [geronimo-microprofile](https://github.com/apache/geronimo-microprofile) | Apache Geronimo Microprofile Aggregator Project | Java | 2 | - | 2018-07-21 | 2026-07-22 | 2026-05-18 |
 | [shenyu-dashboard](https://github.com/apache/shenyu-dashboard) | Apache ShenYu Dashboard | JavaScript | 210 | Apache License 2.0 | 2018-07-22 | 2026-12-03 | 2026-12-07 |
@@ -1668,14 +1668,14 @@ Statistics Date: 2026-12-19 13:56:04
 | [hugegraph-toolchain](https://github.com/apache/hugegraph-toolchain) | HugeGraph toolchain - include a series useful graph modules | Java | 123 | Apache License 2.0 | 2018-08-16 | 2026-11-12 | 2026-12-13 |
 | [casbin-sequelize-adapter](https://github.com/apache/casbin-sequelize-adapter) | Sequelize adapter for Casbin | TypeScript | 63 | Apache License 2.0 | 2018-08-17 | 2026-07-22 | 2026-05-15 |
 | [airflow-ci](https://github.com/apache/airflow-ci) | Apache Airflow CI pipeline | Dockerfile | 19 | Apache License 2.0 | 2018-08-19 | 2025-01-19 | 2019-06-12 |
-| [tcl-site](https://github.com/apache/tcl-site) | Apache tcl | HTML | 1 | - | 2018-08-21 | 2026-09-05 | 2026-12-16 |
+| [tcl-site](https://github.com/apache/tcl-site) | Apache tcl | HTML | 1 | - | 2018-08-21 | 2026-09-05 | 2026-12-20 |
 | [cordova-contribute](https://github.com/apache/cordova-contribute) | Apache Cordova Contributor Documentation | None | 4 | - | 2018-08-22 | 2026-07-22 | 2026-05-19 |
 | [sling-org-apache-sling-commons-jcr-file](https://github.com/apache/sling-org-apache-sling-commons-jcr-file) | Apache Sling Commons JCR File | Java | 1 | Apache License 2.0 | 2018-08-22 | 2026-07-22 | 2025-08-06 |
 | [sling-org-apache-sling-jcr-filetransfer](https://github.com/apache/sling-org-apache-sling-jcr-filetransfer) | Apache Sling JCR File Transfer | Java | 0 | Apache License 2.0 | 2018-08-22 | 2026-07-22 | 2025-08-06 |
 | [groovy-examples](https://github.com/apache/groovy-examples) | Apache Groovy Examples | Groovy | 15 | - | 2018-08-24 | 2026-07-22 | 2026-05-21 |
 | [servicecomb-mesher](https://github.com/apache/servicecomb-mesher) | A high performance service mesh implementation written in go | Go | 686 | Apache License 2.0 | 2018-08-29 | 2026-10-05 | 2026-05-15 |
 | [sling-org-apache-sling-installer-provider-installhook](https://github.com/apache/sling-org-apache-sling-installer-provider-installhook) | Apache Sling JCR Installer Install Hook | Java | 1 | - | 2018-08-31 | 2026-07-22 | 2025-09-09 |
-| [camel-k](https://github.com/apache/camel-k) | Apache Camel K is a lightweight integration platform, born on Kubernetes, with serverless superpowers | Go | 940 | Apache License 2.0 | 2018-08-31 | 2026-12-18 | 2026-12-19 |
+| [camel-k](https://github.com/apache/camel-k) | Apache Camel K is a lightweight integration platform, born on Kubernetes, with serverless superpowers | Go | 940 | Apache License 2.0 | 2018-08-31 | 2026-12-18 | 2026-12-20 |
 | [sling-org-apache-sling-clam](https://github.com/apache/sling-org-apache-sling-clam) | Apache Sling Clam | Java | 1 | Apache License 2.0 | 2018-09-01 | 2026-07-22 | 2025-08-06 |
 | [skywalking-query-protocol](https://github.com/apache/skywalking-query-protocol) | Query Protocol for Apache SkyWalking in GraphQL format | None | 73 | - | 2018-09-03 | 2026-11-24 | 2026-11-20 |
 | [hadoop-site](https://github.com/apache/hadoop-site) | Apache Hadoop Site | None | 13 | Apache License 2.0 | 2018-09-04 | 2026-11-11 | 2026-11-11 |
@@ -1685,8 +1685,8 @@ Statistics Date: 2026-12-19 13:56:04
 | [incubator-retired-zipkin-website](https://github.com/apache/incubator-retired-zipkin-website) | Apache Zipkin Website | HTML | 5 | Apache License 2.0 | 2018-09-19 | 2024-06-06 | 2019-11-01 |
 | [freemarker-generator](https://github.com/apache/freemarker-generator) | Apache FreeMarker Generator | Java | 37 | Apache License 2.0 | 2018-09-19 | 2026-08-16 | 2026-05-15 |
 | [casbin-pycasbin](https://github.com/apache/casbin-pycasbin) | An authorization library that supports access control models like ACL, RBAC, ABAC in Python | Python | 1785 | Apache License 2.0 | 2018-09-20 | 2026-12-16 | 2026-12-19 |
-| [doris-website](https://github.com/apache/doris-website) | Apache Doris Website | MDX | 139 | Apache License 2.0 | 2018-09-21 | 2026-12-19 | 2026-12-19 |
-| [casbin-go-client](https://github.com/apache/casbin-go-client) | Go client for Casbin-Server | Go | 26 | Apache License 2.0 | 2018-09-25 | 2026-10-08 | 2026-05-15 |
+| [doris-website](https://github.com/apache/doris-website) | Apache Doris Website | MDX | 139 | Apache License 2.0 | 2018-09-21 | 2026-12-19 | 2026-12-20 |
+| [casbin-go-client](https://github.com/apache/casbin-go-client) | Go client for Casbin-Server | Go | 27 | Apache License 2.0 | 2018-09-25 | 2026-12-20 | 2026-05-15 |
 | [ambari-logsearch](https://github.com/apache/ambari-logsearch) | Apache Ambari Logsearch is a sub project of Apache Ambari. | Java | 30 | Apache License 2.0 | 2018-09-25 | 2026-11-01 | 2026-05-15 |
 | [ambari-metrics](https://github.com/apache/ambari-metrics) | Apache Ambari Metrics is a sub project of Apache Ambari. | Java | 54 | Apache License 2.0 | 2018-09-25 | 2026-07-22 | 2026-05-15 |
 | [ambari-infra](https://github.com/apache/ambari-infra) | Apache Ambari Infra is a sub project of Apache Ambari. | Java | 22 | Apache License 2.0 | 2018-09-25 | 2026-07-22 | 2026-05-15 |
@@ -1702,7 +1702,7 @@ Statistics Date: 2026-12-19 13:56:04
 | [rocketmq-client-nodejs](https://github.com/apache/rocketmq-client-nodejs) | Apache RocketMQ nodejs client | C++ | 193 | Apache License 2.0 | 2018-10-11 | 2026-09-21 | 2026-05-15 |
 | [openwhisk-runtime-dotnet](https://github.com/apache/openwhisk-runtime-dotnet) | Apache OpenWhisk Runtime .Net supports Apache OpenWhisk functions written in .Net languages | C# | 35 | Apache License 2.0 | 2018-10-11 | 2026-11-26 | 2024-10-04 |
 | [accumulo-proxy](https://github.com/apache/accumulo-proxy) | Apache Accumulo Proxy | Java | 11 | Apache License 2.0 | 2018-10-12 | 2026-07-22 | 2026-07-09 |
-| [rocketmq-spring](https://github.com/apache/rocketmq-spring) | Apache RocketMQ Spring Integration | Java | 2275 | Apache License 2.0 | 2018-10-15 | 2026-12-19 | 2026-07-24 |
+| [rocketmq-spring](https://github.com/apache/rocketmq-spring) | Apache RocketMQ Spring Integration | Java | 2274 | Apache License 2.0 | 2018-10-15 | 2026-12-20 | 2026-07-24 |
 | [casbin-typeorm-adapter](https://github.com/apache/casbin-typeorm-adapter) | TypeORM adapter for Casbin | TypeScript | 73 | Apache License 2.0 | 2018-10-15 | 2026-08-24 | 2026-12-15 |
 | [netbeans-parent](https://github.com/apache/netbeans-parent) | Apache NetBeans parent pom | Groovy | 6 | Apache License 2.0 | 2018-10-16 | 2026-12-10 | 2026-12-03 |
 | [skywalking-rocketbot-ui](https://github.com/apache/skywalking-rocketbot-ui) | SkyWalking RocketBot UI | Vue | 777 | Apache License 2.0 | 2018-10-16 | 2026-12-02 | 2022-06-01 |
@@ -1725,12 +1725,12 @@ Statistics Date: 2026-12-19 13:56:04
 | [incubator-milagro-java](https://github.com/apache/incubator-milagro-java) | [DEPRECATED] - Apache Milagro | Java | 2 | Apache License 2.0 | 2018-11-08 | 2023-08-18 | 2018-11-08 |
 | [sling-org-apache-sling-feature-inventoryprinter](https://github.com/apache/sling-org-apache-sling-feature-inventoryprinter) | Apache Sling Feature Model - Inventory Printer | Java | 0 | Apache License 2.0 | 2018-11-12 | 2026-07-22 | 2025-08-06 |
 | [archiva-redback-site](https://github.com/apache/archiva-redback-site) | Apache Archiva Redback Web Content | Shell | 1 | - | 2018-11-14 | 2026-11-19 | 2019-11-30 |
-| [iceberg](https://github.com/apache/iceberg) | Apache Iceberg | Java | 9513 | Apache License 2.0 | 2018-11-19 | 2026-12-19 | 2026-12-19 |
+| [iceberg](https://github.com/apache/iceberg) | Apache Iceberg | Java | 9514 | Apache License 2.0 | 2018-11-19 | 2026-12-20 | 2026-12-20 |
 | [fineract-cn-postgresql](https://github.com/apache/fineract-cn-postgresql) | Apache Fineract CN library for using PostgreSQL in a multi-tenanted manner | Java | 2 | - | 2018-11-19 | 2024-01-11 | 2023-02-09 |
 | [geode-benchmarks](https://github.com/apache/geode-benchmarks) | Apache Geode Benchmarks | Java | 7 | Apache License 2.0 | 2018-11-20 | 2026-11-10 | 2026-11-13 |
-| [groovy-website](https://github.com/apache/groovy-website) | Apache Groovy content to generate sites | Groovy | 48 | Apache License 2.0 | 2018-11-20 | 2026-11-11 | 2026-12-19 |
+| [groovy-website](https://github.com/apache/groovy-website) | Apache Groovy content to generate sites | Groovy | 48 | Apache License 2.0 | 2018-11-20 | 2026-11-11 | 2026-12-20 |
 | [plc4x-website](https://github.com/apache/plc4x-website) | Apache PLC4X generated Website | HTML | 12 | - | 2018-11-23 | 2026-11-12 | 2026-12-18 |
-| [iotdb](https://github.com/apache/iotdb) | Apache IoTDB | Java | 6452 | Apache License 2.0 | 2018-11-24 | 2026-12-18 | 2026-12-19 |
+| [iotdb](https://github.com/apache/iotdb) | Apache IoTDB | Java | 6453 | Apache License 2.0 | 2018-11-24 | 2026-12-19 | 2026-12-20 |
 | [incubator-marvin-website](https://github.com/apache/incubator-marvin-website) | Apache marvin | HTML | 4 | Apache License 2.0 | 2018-11-28 | 2024-06-06 | 2023-03-07 |
 | [openwhisk-composer-python](https://github.com/apache/openwhisk-composer-python) | Apache OpenWhisk Composer Python provides a high-level programming model in Python for composing serverless functions | Python | 9 | Apache License 2.0 | 2018-11-29 | 2026-08-21 | 2024-09-24 |
 | [iotdb-website](https://github.com/apache/iotdb-website) | Apache iotdb | HTML | 33 | - | 2018-11-30 | 2026-11-10 | 2026-12-15 |
@@ -1745,11 +1745,11 @@ Statistics Date: 2026-12-19 13:56:04
 | [phoenix-connectors](https://github.com/apache/phoenix-connectors) | Apache Phoenix Connectors | Java | 56 | Apache License 2.0 | 2018-12-18 | 2026-07-22 | 2026-07-10 |
 | [cassandra-sidecar](https://github.com/apache/cassandra-sidecar) | Sidecar for Apache Cassandra® | Java | 65 | Apache License 2.0 | 2018-12-18 | 2026-11-28 | 2026-12-11 |
 | [phoenix-queryserver](https://github.com/apache/phoenix-queryserver) | Apache Phoenix Query Server | Python | 53 | - | 2018-12-19 | 2026-09-02 | 2026-09-02 |
-| [incubator-seata](https://github.com/apache/incubator-seata) | :fire: Seata is an easy-to-use, high-performance, open source distributed transaction solution. | Java | 25996 | Apache License 2.0 | 2018-12-28 | 2026-12-17 | 2026-12-16 |
+| [incubator-seata](https://github.com/apache/incubator-seata) | :fire: Seata is an easy-to-use, high-performance, open source distributed transaction solution. | Java | 25995 | Apache License 2.0 | 2018-12-28 | 2026-12-20 | 2026-12-16 |
 | [archiva-jenkins-lib](https://github.com/apache/archiva-jenkins-lib) | Apache Archiva Shared Jenkins Pipeline | Groovy | 1 | - | 2018-12-28 | 2026-11-19 | 2022-08-06 |
 | [aries-journaled-events](https://github.com/apache/aries-journaled-events) | Apache aries | Java | 1 | Apache License 2.0 | 2018-12-30 | 2026-07-22 | 2026-05-22 |
 | [samza-beam-examples](https://github.com/apache/samza-beam-examples) | Apache samza | Java | 7 | Apache License 2.0 | 2019-01-04 | 2026-07-22 | 2026-05-15 |
-| [airflow-site](https://github.com/apache/airflow-site) | Apache Airflow Website | HTML | 179 | - | 2019-01-05 | 2026-12-17 | 2026-12-19 |
+| [airflow-site](https://github.com/apache/airflow-site) | Apache Airflow Website | HTML | 179 | - | 2019-01-05 | 2026-12-17 | 2026-12-20 |
 | [jclouds-labs-google](https://github.com/apache/jclouds-labs-google) | Apache jClouds Labs Google | None | 1 | - | 2019-01-06 | 2026-11-19 | 2019-01-06 |
 | [jclouds-labs](https://github.com/apache/jclouds-labs) | Apache jClouds Labs | Java | 3 | - | 2019-01-06 | 2026-11-19 | 2022-03-26 |
 | [jclouds-chef](https://github.com/apache/jclouds-chef) | Apache jClouds Chef | None | 1 | - | 2019-01-06 | 2026-11-19 | 2019-01-06 |
@@ -1759,7 +1759,7 @@ Statistics Date: 2026-12-19 13:56:04
 | [jclouds-site](https://github.com/apache/jclouds-site) | Apache jClouds Site | HTML | 2 | - | 2019-01-06 | 2026-06-27 | 2025-06-21 |
 | [karaf-jclouds](https://github.com/apache/karaf-jclouds) | Apache jClouds Karaf | Java | 5 | - | 2019-01-06 | 2026-09-08 | 2026-05-15 |
 | [jclouds-examples](https://github.com/apache/jclouds-examples) | Apache jClouds Examples | Java | 22 | Apache License 2.0 | 2019-01-06 | 2026-09-08 | 2025-04-15 |
-| [whimsy-whimsical-site](https://github.com/apache/whimsy-whimsical-site) | Apache Whimsy Site | HTML | 5 | - | 2019-01-07 | 2026-12-06 | 2026-05-15 |
+| [whimsy-whimsical-site](https://github.com/apache/whimsy-whimsical-site) | Apache Whimsy Site | HTML | 6 | - | 2019-01-07 | 2026-12-20 | 2026-05-15 |
 | [incubator-baremaps](https://github.com/apache/incubator-baremaps) | Create custom vector tiles from OpenStreetMap and other data sources with Postgis and Java. | Java | 566 | Apache License 2.0 | 2019-01-07 | 2026-11-19 | 2026-05-18 |
 | [flex-radii8](https://github.com/apache/flex-radii8) | Apache Flex Radii8 | ActionScript | 3 | Apache License 2.0 | 2019-01-08 | 2026-08-01 | 2026-05-15 |
 | [flex-site-ng](https://github.com/apache/flex-site-ng) | Apache Flex Website (NG) | HTML | 2 | Other | 2019-01-08 | 2026-08-01 | 2026-05-15 |
@@ -1775,7 +1775,7 @@ Statistics Date: 2026-12-19 13:56:04
 | [tomee-tck](https://github.com/apache/tomee-tck) | Apache TomEE TCK Setup | Java | 8 | - | 2019-01-13 | 2026-08-23 | 2026-12-19 |
 | [phoenix-omid-site](https://github.com/apache/phoenix-omid-site) | Apache Omid Site (Incubating) | HTML | 1 | Other | 2019-01-17 | 2026-07-22 | 2026-05-15 |
 | [allura-site](https://github.com/apache/allura-site) | Apache Allura Website | None | 4 | - | 2019-01-17 | 2026-07-22 | 2026-11-23 |
-| [incubator-seata-website](https://github.com/apache/incubator-seata-website) | Apache Seata(incubating) Website | JavaScript | 110 | Apache License 2.0 | 2019-01-18 | 2026-09-26 | 2026-12-19 |
+| [incubator-seata-website](https://github.com/apache/incubator-seata-website) | Apache Seata(incubating) Website | JavaScript | 110 | Apache License 2.0 | 2019-01-18 | 2026-09-26 | 2026-12-20 |
 | [joshua-site](https://github.com/apache/joshua-site) | Apache Joshua Site | HTML | 1 | - | 2019-01-20 | 2024-06-06 | 2019-01-20 |
 | [sling-org-apache-sling-bnd-plugins](https://github.com/apache/sling-org-apache-sling-bnd-plugins) | [Archived] Apache Sling bnd Plugins | Java | 1 | Apache License 2.0 | 2019-01-21 | 2023-01-28 | 2019-01-31 |
 | [causeway-site](https://github.com/apache/causeway-site) | Apache Isis Website | HTML | 2 | - | 2019-01-23 | 2026-07-22 | 2026-07-12 |
@@ -1783,7 +1783,7 @@ Statistics Date: 2026-12-19 13:56:04
 | [any23-committers](https://github.com/apache/any23-committers) | Apache Any23 - committers repo | Shell | 2 | - | 2019-01-25 | 2023-07-03 | 2022-03-03 |
 | [onami](https://github.com/apache/onami) | Apache Onami (retired) | Java | 10 | - | 2019-01-25 | 2026-11-24 | 2019-01-25 |
 | [tuscany-js](https://github.com/apache/tuscany-js) | Apache Tuscani (retired) JS | None | 1 | - | 2019-01-25 | 2023-01-28 | 2019-01-25 |
-| [ozone-site](https://github.com/apache/ozone-site) | Website for Apache Ozone | HTML | 34 | Apache License 2.0 | 2019-01-25 | 2026-11-12 | 2026-12-18 |
+| [ozone-site](https://github.com/apache/ozone-site) | Website for Apache Ozone | HTML | 34 | Apache License 2.0 | 2019-01-25 | 2026-11-12 | 2026-12-19 |
 | [james-site](https://github.com/apache/james-site) | Repository used to build the Apache James website | CSS | 6 | - | 2019-01-25 | 2026-07-22 | 2026-12-19 |
 | [mnemonic-site](https://github.com/apache/mnemonic-site) | Apache Mnemonic Site | SCSS | 5 | Apache License 2.0 | 2019-01-25 | 2025-04-21 | 2022-04-23 |
 | [incubator-retired-cmda](https://github.com/apache/incubator-retired-cmda) | Apache CMDA (Incubating, retired) | JavaScript | 1 | - | 2019-01-25 | 2023-01-28 | 2019-01-25 |
@@ -1809,11 +1809,11 @@ Statistics Date: 2026-12-19 13:56:04
 | [artemis-native](https://github.com/apache/artemis-native) | Apache Artemis Native | Java | 12 | Apache License 2.0 | 2019-02-27 | 2026-12-04 | 2026-12-09 |
 | [openwhisk-runtime-rust](https://github.com/apache/openwhisk-runtime-rust) | Apache OpenWhisk Runtime Rust supports Apache OpenWhisk functions written in Rust | Python | 25 | Apache License 2.0 | 2019-02-28 | 2026-07-22 | 2024-09-24 |
 | [pulsar-client-node](https://github.com/apache/pulsar-client-node) | Apache Pulsar NodeJS Client | C++ | 166 | Apache License 2.0 | 2019-03-01 | 2026-11-25 | 2026-12-17 |
-| [dolphinscheduler](https://github.com/apache/dolphinscheduler) | Apache DolphinScheduler is the modern data orchestration platform. Agile to create high performance workflow with low-code | Java | 14597 | Apache License 2.0 | 2019-03-01 | 2026-12-19 | 2026-12-19 |
+| [dolphinscheduler](https://github.com/apache/dolphinscheduler) | Apache DolphinScheduler is the modern data orchestration platform. Agile to create high performance workflow with low-code | Java | 14599 | Apache License 2.0 | 2019-03-01 | 2026-12-20 | 2026-12-19 |
 | [tomee-chatterbox](https://github.com/apache/tomee-chatterbox) | Apache tomee | Java | 4 | Apache License 2.0 | 2019-03-05 | 2026-07-22 | 2026-05-17 |
 | [rocketmq-v6](https://github.com/apache/rocketmq-v6) | Apache RocketMQ v6.0 | None | 1 | - | 2019-03-07 | 2026-08-18 | 2026-05-15 |
 | [incubator-kie-kogito-runtimes](https://github.com/apache/incubator-kie-kogito-runtimes) | Kogito Runtimes has moved to https://github.com/apache/incubator-kie-drools. This repository is archived. Kogito Runtimes is a cloud-native business automation technology for building cloud-ready business applications | Java | 606 | Apache License 2.0 | 2019-03-07 | 2026-11-29 | 2026-07-22 |
-| [incubator-kie-examples](https://github.com/apache/incubator-kie-examples) | Apache KIE Examples repository with showcases on how to use Kogito, Drools, and jBPM | Java | 301 | - | 2019-03-07 | 2026-12-07 | 2026-12-04 |
+| [incubator-kie-examples](https://github.com/apache/incubator-kie-examples) | Apache KIE Examples repository with showcases on how to use Kogito, Drools, and jBPM | Java | 301 | - | 2019-03-07 | 2026-12-07 | 2026-12-19 |
 | [jmeter-site](https://github.com/apache/jmeter-site) | Apache JMeter site | HTML | 5 | - | 2019-03-15 | 2026-07-22 | 2026-05-15 |
 | [openwhisk-pluggable-provider](https://github.com/apache/openwhisk-pluggable-provider) | Apache OpenWhisk pluggable trigger feed event provider  | JavaScript | 2 | Apache License 2.0 | 2019-03-19 | 2026-07-22 | 2026-05-23 |
 | [mynewt-imgmod](https://github.com/apache/mynewt-imgmod) | Apache mynewt image modification tool | Go | 2 | - | 2019-03-19 | 2026-07-22 | 2026-05-15 |
@@ -1828,14 +1828,14 @@ Statistics Date: 2026-12-19 13:56:04
 | [incubator-tuweni-website](https://github.com/apache/incubator-tuweni-website) | Apache tuweni website | HTML | 2 | - | 2019-04-07 | 2024-06-06 | 2023-07-29 |
 | [incubator-seata-k8s](https://github.com/apache/incubator-seata-k8s) | Kubernetes operator for Apache Seata (incubating) | Go | 49 | Apache License 2.0 | 2019-04-08 | 2026-11-28 | 2026-12-11 |
 | [infrastructure-oraclejava](https://github.com/apache/infrastructure-oraclejava) | manage oracle java7 and java8 with unlimited JCE | Puppet | 1 | - | 2019-04-08 | 2026-07-22 | 2019-04-11 |
-| [apisix-website](https://github.com/apache/apisix-website) | Apache APISIX Website | JavaScript | 148 | Apache License 2.0 | 2019-04-09 | 2026-11-22 | 2026-12-19 |
-| [apisix](https://github.com/apache/apisix) | The Cloud-Native API Gateway and AI Gateway | Lua | 17451 | Apache License 2.0 | 2019-04-10 | 2026-12-19 | 2026-12-17 |
+| [apisix-website](https://github.com/apache/apisix-website) | Apache APISIX Website | JavaScript | 148 | Apache License 2.0 | 2019-04-09 | 2026-11-22 | 2026-12-20 |
+| [apisix](https://github.com/apache/apisix) | The Cloud-Native API Gateway and AI Gateway | Lua | 17453 | Apache License 2.0 | 2019-04-10 | 2026-12-20 | 2026-12-17 |
 | [hbase-native-client](https://github.com/apache/hbase-native-client) | Apache HBase Native Client | C++ | 36 | - | 2019-04-10 | 2026-07-22 | 2026-05-15 |
 | [sling-org-apache-sling-feature-apiregions-model](https://github.com/apache/sling-org-apache-sling-feature-apiregions-model) | Apache Sling Feature Model API Regions | Java | 0 | Apache License 2.0 | 2019-04-10 | 2026-07-22 | 2025-08-06 |
 | [xalan-pmc](https://github.com/apache/xalan-pmc) | Apache Xalan-PMC | None | 0 | - | 2019-04-14 | 2026-07-22 | 2026-05-15 |
 | [cayenne-examples](https://github.com/apache/cayenne-examples) | Apache Cayenne examples and tutorials | Java | 5 | - | 2019-04-15 | 2026-07-24 | 2026-07-24 |
 | [xalan-site](https://github.com/apache/xalan-site) | Apache Xalan-Site | HTML | 4 | - | 2019-04-15 | 2026-08-07 | 2026-12-18 |
-| [xalan-java](https://github.com/apache/xalan-java) | Apache Xalan-Java | Java | 30 | Other | 2019-04-15 | 2026-12-01 | 2026-12-18 |
+| [xalan-java](https://github.com/apache/xalan-java) | Apache Xalan-Java | Java | 30 | Other | 2019-04-15 | 2026-12-01 | 2026-12-19 |
 | [sling-org-apache-sling-distribution-journal](https://github.com/apache/sling-org-apache-sling-distribution-journal) | Apache Sling Journal based Content Distribution - Core | Java | 9 | Apache License 2.0 | 2019-04-16 | 2026-11-01 | 2026-11-26 |
 | [sling-org-apache-sling-distribution-journal-messages](https://github.com/apache/sling-org-apache-sling-distribution-journal-messages) | Apache Sling Journal based Content Distribution - Messages | Java | 2 | Apache License 2.0 | 2019-04-16 | 2026-07-22 | 2026-11-19 |
 | [sling-org-apache-sling-distribution-journal-kafka](https://github.com/apache/sling-org-apache-sling-distribution-journal-kafka) | Apache Sling Journal Messaging based on Apache Kafka | Java | 0 | Apache License 2.0 | 2019-04-16 | 2026-07-22 | 2025-08-06 |
@@ -1886,7 +1886,7 @@ Statistics Date: 2026-12-19 13:56:04
 | [sling-org-apache-sling-connection-timeout-agent](https://github.com/apache/sling-org-apache-sling-connection-timeout-agent) | Apache Sling Connection Timeout Agent | Java | 1 | Apache License 2.0 | 2019-06-19 | 2026-07-22 | 2025-11-13 |
 | [diversity-site](https://github.com/apache/diversity-site) | Apache diversity | Python | 14 | - | 2019-06-19 | 2026-10-23 | 2026-05-15 |
 | [servicecomb-toolkit](https://github.com/apache/servicecomb-toolkit) | Apache servicecomb | Java | 440 | Apache License 2.0 | 2019-06-21 | 2026-09-05 | 2026-09-03 |
-| [camel-quarkus](https://github.com/apache/camel-quarkus) | Apache Camel Quarkus | Java | 306 | Apache License 2.0 | 2019-06-21 | 2026-12-09 | 2026-12-19 |
+| [camel-quarkus](https://github.com/apache/camel-quarkus) | Apache Camel Quarkus | Java | 306 | Apache License 2.0 | 2019-06-21 | 2026-12-09 | 2026-12-20 |
 | [airavata-mft](https://github.com/apache/airavata-mft) | Apache Airavata Managed File Transfer Services | Java | 42 | Apache License 2.0 | 2019-06-21 | 2026-10-23 | 2026-05-15 |
 | [plc4x-build-tools](https://github.com/apache/plc4x-build-tools) | Apache plc4x Build Tools | Java | 20 | Apache License 2.0 | 2019-06-24 | 2026-12-08 | 2026-12-08 |
 | [incubator-milagro-dta](https://github.com/apache/incubator-milagro-dta) | Apache Milagro Decentralized Trust Authority | Go | 11 | Apache License 2.0 | 2019-06-25 | 2023-11-24 | 2023-03-07 |
@@ -1923,8 +1923,8 @@ Statistics Date: 2026-12-19 13:56:04
 | [jmeter-site-preview](https://github.com/apache/jmeter-site-preview) | Apache JMeter site preview | HTML | 2 | - | 2019-07-29 | 2026-07-22 | 2026-05-15 |
 | [rocketmq-ons-cpp](https://github.com/apache/rocketmq-ons-cpp) | Apache RocketMQ lite cpp client | C++ | 11 | Apache License 2.0 | 2019-07-30 | 2026-08-18 | 2026-05-15 |
 | [security-vulnogram](https://github.com/apache/security-vulnogram) | Vulnogram is a tool for creating and editing CVE information in CVE JSON format | JavaScript | 8 | Other | 2019-08-06 | 2026-12-05 | 2026-12-02 |
-| [casbin-rs](https://github.com/apache/casbin-rs) | An authorization library that supports access control models like ACL, RBAC, ABAC in Rust | Rust | 1160 | Apache License 2.0 | 2019-08-14 | 2026-12-18 | 2026-12-14 |
-| [kvrocks](https://github.com/apache/kvrocks) | Apache Kvrocks is a distributed key value NoSQL database that uses RocksDB as storage engine and is compatible with Redis protocol. | C++ | 4536 | Apache License 2.0 | 2019-08-15 | 2026-12-19 | 2026-12-17 |
+| [casbin-rs](https://github.com/apache/casbin-rs) | An authorization library that supports access control models like ACL, RBAC, ABAC in Rust | Rust | 1161 | Apache License 2.0 | 2019-08-14 | 2026-12-20 | 2026-12-14 |
+| [kvrocks](https://github.com/apache/kvrocks) | Apache Kvrocks is a distributed key value NoSQL database that uses RocksDB as storage engine and is compatible with Redis protocol. | C++ | 4538 | Apache License 2.0 | 2019-08-15 | 2026-12-20 | 2026-12-17 |
 | [mxnet-ci](https://github.com/apache/mxnet-ci) | Continuous Integration and other infrastructure code that serves Apache MXNet incubating. This repository is not intended for end-users. | Python | 9 | Apache License 2.0 | 2019-08-15 | 2023-11-17 | 2023-07-25 |
 | [sling-feature-converter-maven-plugin](https://github.com/apache/sling-feature-converter-maven-plugin) | Apache Sling Feature Converter Maven Plugin | Java | 0 | Apache License 2.0 | 2019-08-16 | 2026-07-22 | 2026-05-28 |
 | [casbin-rust-diesel-adapter](https://github.com/apache/casbin-rust-diesel-adapter) | Diesel adapter for Casbin-RS | Rust | 36 | Apache License 2.0 | 2019-08-21 | 2026-11-25 | 2026-12-17 |
@@ -1938,19 +1938,19 @@ Statistics Date: 2026-12-19 13:56:04
 | [nifi-standard-libraries](https://github.com/apache/nifi-standard-libraries) | A collection of standard implementations used across the Apache NiFi ecosystem. | None | 11 | Apache License 2.0 | 2019-09-06 | 2026-04-13 | 2023-08-25 |
 | [juneau-petstore](https://github.com/apache/juneau-petstore) | Apache Juneau | Java | 9 | Apache License 2.0 | 2019-09-09 | 2026-07-22 | 2026-05-15 |
 | [sling-org-apache-sling-bnd-plugin-headers-parameters-remove](https://github.com/apache/sling-org-apache-sling-bnd-plugin-headers-parameters-remove) | Apache Sling bnd Remove Parameters from OSGi Headers Plugin | Java | 0 | Apache License 2.0 | 2019-09-11 | 2026-07-22 | 2025-08-06 |
-| [eventmesh](https://github.com/apache/eventmesh) | EventMesh is a new generation serverless event middleware for building distributed event-driven applications. | Java | 1764 | Apache License 2.0 | 2019-09-16 | 2026-12-16 | 2026-12-19 |
+| [eventmesh](https://github.com/apache/eventmesh) | EventMesh is a new generation serverless event middleware for building distributed event-driven applications. | Java | 1764 | Apache License 2.0 | 2019-09-16 | 2026-12-20 | 2026-12-20 |
 | [submarine](https://github.com/apache/submarine) | Submarine is Cloud Native Machine Learning Platform. | Java | 705 | Apache License 2.0 | 2019-09-19 | 2026-12-07 | 2024-04-03 |
-| [maven-mvnd](https://github.com/apache/maven-mvnd) | Apache Maven Daemon | Java | 3460 | Apache License 2.0 | 2019-09-21 | 2026-12-17 | 2026-12-19 |
+| [maven-mvnd](https://github.com/apache/maven-mvnd) | Apache Maven Daemon | Java | 3459 | Apache License 2.0 | 2019-09-21 | 2026-12-19 | 2026-12-19 |
 | [hadoop-thirdparty](https://github.com/apache/hadoop-thirdparty) | Apache Hadoop Thirdparty | Shell | 7 | Apache License 2.0 | 2019-09-23 | 2026-11-02 | 2026-11-02 |
 | [hop](https://github.com/apache/hop) | Hop Orchestration Platform | Java | 1571 | Apache License 2.0 | 2019-09-24 | 2026-12-19 | 2026-12-19 |
 | [echarts-bot](https://github.com/apache/echarts-bot) | A robot for Apache ECharts issues and pull requests | JavaScript | 12 | Apache License 2.0 | 2019-09-25 | 2026-10-10 | 2026-12-15 |
 | [incubator-kie-kogito-online](https://github.com/apache/incubator-kie-kogito-online) | kogito-online resources | None | 9 | Apache License 2.0 | 2019-09-26 | 2026-07-22 | 2026-05-15 |
 | [any23-server](https://github.com/apache/any23-server) | Apache Any23 Server Project | Java | 3 | Apache License 2.0 | 2019-10-01 | 2023-07-03 | 2020-03-22 |
 | [any23-plugins](https://github.com/apache/any23-plugins) | Apache Any23 Plugins Project | Java | 1 | Apache License 2.0 | 2019-10-01 | 2023-07-03 | 2022-12-14 |
-| [ozone](https://github.com/apache/ozone) | Scalable, reliable, distributed storage system optimized for data analytics and object store workloads. | Java | 1344 | Apache License 2.0 | 2019-10-02 | 2026-12-18 | 2026-12-19 |
+| [ozone](https://github.com/apache/ozone) | Scalable, reliable, distributed storage system optimized for data analytics and object store workloads. | Java | 1344 | Apache License 2.0 | 2019-10-02 | 2026-12-18 | 2026-12-20 |
 | [openoffice-org](https://github.com/apache/openoffice-org) | OpenOffice.org Website | HTML | 12 | Apache License 2.0 | 2019-10-02 | 2026-11-03 | 2026-12-18 |
 | [openoffice-project](https://github.com/apache/openoffice-project) | Apache OpenOffice Project Website | HTML | 7 | - | 2019-10-02 | 2026-10-15 | 2026-12-11 |
-| [cassandra-website](https://github.com/apache/cassandra-website) | Website for Apache Cassandra® | CSS | 28 | Apache License 2.0 | 2019-10-02 | 2026-10-25 | 2026-12-19 |
+| [cassandra-website](https://github.com/apache/cassandra-website) | Website for Apache Cassandra® | CSS | 28 | Apache License 2.0 | 2019-10-02 | 2026-10-25 | 2026-12-20 |
 | [tvm-site](https://github.com/apache/tvm-site) | repo for tvm | JavaScript | 27 | Apache License 2.0 | 2019-10-08 | 2026-11-18 | 2026-12-18 |
 | [apisix-dashboard-built](https://github.com/apache/apisix-dashboard-built) | None | CSS | 6 | Apache License 2.0 | 2019-10-14 | 2026-07-22 | 2026-05-15 |
 | [couchdb-helm](https://github.com/apache/couchdb-helm) | Apache CouchDB Helm Chart | Mustache | 55 | Apache License 2.0 | 2019-10-14 | 2026-12-03 | 2026-03-25 |
@@ -1967,7 +1967,7 @@ Statistics Date: 2026-12-19 13:56:04
 | [submarine-site](https://github.com/apache/submarine-site) | Apache Submarine website | HTML | 6 | - | 2019-10-29 | 2024-07-10 | 2023-11-12 |
 | [ws-neethi](https://github.com/apache/ws-neethi) | Apache WebService - Neethi | Java | 4 | - | 2019-10-30 | 2026-11-10 | 2026-12-14 |
 | [ws-wss4j](https://github.com/apache/ws-wss4j) | Apache WebServices - WSS4J | Java | 46 | Apache License 2.0 | 2019-10-31 | 2026-11-11 | 2026-12-16 |
-| [ws-axiom](https://github.com/apache/ws-axiom) | Apache Axiom | Java | 19 | - | 2019-10-31 | 2026-12-08 | 2026-12-18 |
+| [ws-axiom](https://github.com/apache/ws-axiom) | Apache Axiom | Java | 19 | - | 2019-10-31 | 2026-12-08 | 2026-12-19 |
 | [ws-xmlschema](https://github.com/apache/ws-xmlschema) | Apache Web Services - XmlSchema | Java | 19 | - | 2019-10-31 | 2026-11-10 | 2026-12-15 |
 | [ignite-extensions](https://github.com/apache/ignite-extensions) | Apache Ignite Extensions | Java | 58 | Apache License 2.0 | 2019-10-31 | 2026-11-26 | 2026-12-09 |
 | [skywalking-cli](https://github.com/apache/skywalking-cli) | Apache SkyWalking CLI | Go | 98 | Apache License 2.0 | 2019-11-01 | 2026-11-11 | 2026-12-16 |
@@ -1975,7 +1975,7 @@ Statistics Date: 2026-12-19 13:56:04
 | [ws-parent](https://github.com/apache/ws-parent) | Apache Web Services - Parent | None | 1 | - | 2019-11-07 | 2026-07-22 | 2026-05-16 |
 | [karaf-winegrower](https://github.com/apache/karaf-winegrower) | Apache Winegrower | Java | 13 | Apache License 2.0 | 2019-11-12 | 2026-11-28 | 2026-05-15 |
 | [streampipes-website](https://github.com/apache/streampipes-website) | Apache StreamPipes Website | HTML | 9 | Apache License 2.0 | 2019-11-13 | 2026-10-30 | 2026-12-10 |
-| [apisix-ingress-controller](https://github.com/apache/apisix-ingress-controller) | APISIX Ingress Controller for Kubernetes | Go | 1152 | Apache License 2.0 | 2019-11-13 | 2026-12-18 | 2026-12-18 |
+| [apisix-ingress-controller](https://github.com/apache/apisix-ingress-controller) | APISIX Ingress Controller for Kubernetes | Go | 1153 | Apache License 2.0 | 2019-11-13 | 2026-12-20 | 2026-12-18 |
 | [apache.github.io](https://github.com/apache/apache.github.io) | Top Level Github Pages for the Apache Software Foundation | HTML | 2 | Apache License 2.0 | 2019-11-15 | 2026-07-22 | 2026-05-15 |
 | [couchdb-passage](https://github.com/apache/couchdb-passage) | Mirror for Apache CouchDB | Erlang | 0 | MIT License | 2019-11-19 | 2026-06-05 | 2026-05-16 |
 | [couchdb-jaeger-passage](https://github.com/apache/couchdb-jaeger-passage) | Mirror for Apache CouchDB | Erlang | 0 | MIT License | 2019-11-19 | 2026-06-05 | 2026-05-16 |
@@ -1992,15 +1992,15 @@ Statistics Date: 2026-12-19 13:56:04
 | [infrastructure-otp](https://github.com/apache/infrastructure-otp) | Command-line OTP calculator, with automatic password creation/storage. | Python | 4 | Apache License 2.0 | 2019-12-05 | 2026-08-16 | 2023-02-27 |
 | [skywalking-client-js](https://github.com/apache/skywalking-client-js) | Client-side JavaScript exception and tracing library for Apache SkyWalking APM. | TypeScript | 268 | Apache License 2.0 | 2019-12-06 | 2026-12-17 | 2026-12-10 |
 | [couchdb-infra-cm](https://github.com/apache/couchdb-infra-cm) | Scripts to manage IBM cloud instances running Jenkins CI workers | Python | 2 | - | 2019-12-10 | 2026-12-06 | 2026-12-05 |
-| [nuttx-apps](https://github.com/apache/nuttx-apps) | Apache NuttX Apps is a collection of tools, shells, network utilities, libraries, interpreters and can be used with the NuttX RTOS | C | 481 | Apache License 2.0 | 2019-12-14 | 2026-12-16 | 2026-12-19 |
-| [nuttx](https://github.com/apache/nuttx) | Apache NuttX is a mature, real-time embedded operating system (RTOS) | C | 4176 | Apache License 2.0 | 2019-12-14 | 2026-12-19 | 2026-12-19 |
-| [camel-spring-boot](https://github.com/apache/camel-spring-boot) | Runs Camel on Spring Boot and provides starters for Camel components | Java | 188 | Apache License 2.0 | 2019-12-16 | 2026-12-02 | 2026-12-19 |
+| [nuttx-apps](https://github.com/apache/nuttx-apps) | Apache NuttX Apps is a collection of tools, shells, network utilities, libraries, interpreters and can be used with the NuttX RTOS | C | 481 | Apache License 2.0 | 2019-12-14 | 2026-12-16 | 2026-12-20 |
+| [nuttx](https://github.com/apache/nuttx) | Apache NuttX is a mature, real-time embedded operating system (RTOS) | C | 4177 | Apache License 2.0 | 2019-12-14 | 2026-12-20 | 2026-12-20 |
+| [camel-spring-boot](https://github.com/apache/camel-spring-boot) | Runs Camel on Spring Boot and provides starters for Camel components | Java | 188 | Apache License 2.0 | 2019-12-16 | 2026-12-02 | 2026-12-20 |
 | [singa-doc](https://github.com/apache/singa-doc) | Apache singa | JavaScript | 9 | - | 2019-12-17 | 2026-07-22 | 2026-05-15 |
 | [couchdb-esprima](https://github.com/apache/couchdb-esprima) | Mirror for Apache CouchDB | TypeScript | 0 | BSD 2-Clause "Simplified" License | 2019-12-18 | 2026-07-22 | 2026-06-01 |
 | [couchdb-escodegen](https://github.com/apache/couchdb-escodegen) | Mirror for Apache CouchDB | JavaScript | 0 | BSD 2-Clause "Simplified" License | 2019-12-18 | 2026-07-22 | 2026-06-01 |
 | [casbin-dashboard](https://github.com/apache/casbin-dashboard) | The hub for Casbin | JavaScript | 89 | Apache License 2.0 | 2019-12-20 | 2026-09-24 | 2026-05-15 |
 | [casbin-node-casbin-etcd-watcher](https://github.com/apache/casbin-node-casbin-etcd-watcher) | Etcd watcher for Node-Casbin | TypeScript | 3 | Apache License 2.0 | 2019-12-24 | 2026-07-22 | 2026-05-15 |
-| [nuttx-website](https://github.com/apache/nuttx-website) | Apache NuttX Website | CSS | 24 | Apache License 2.0 | 2019-12-26 | 2026-11-05 | 2026-12-19 |
+| [nuttx-website](https://github.com/apache/nuttx-website) | Apache NuttX Website | CSS | 24 | Apache License 2.0 | 2019-12-26 | 2026-11-05 | 2026-12-20 |
 | [casbin-pg-adapter](https://github.com/apache/casbin-pg-adapter) | A go-pg adapter for casbin | Go | 45 | Apache License 2.0 | 2019-12-28 | 2026-10-07 | 2026-10-07 |
 | [casbin-Casbin.NET-ef-adapter](https://github.com/apache/casbin-Casbin.NET-ef-adapter) | Entity Framework Adapter for Casbin.NET | C# | 6 | Apache License 2.0 | 2019-12-28 | 2026-11-28 | 2026-10-07 |
 | [inlong](https://github.com/apache/inlong) | Apache InLong - a one-stop, full-scenario integration framework for massive data | Java | 1502 | Apache License 2.0 | 2020-01-03 | 2026-12-11 | 2026-11-22 |
@@ -2015,7 +2015,7 @@ Statistics Date: 2026-12-19 13:56:04
 | [dubbo-go-pixiu](https://github.com/apache/dubbo-go-pixiu) | Based on the proxy gateway service of dubbo-go, it solves the problem that the external protocol calls the internal Dubbo cluster. At present, it supports HTTP and gRPC[developing]. | Go | 581 | Apache License 2.0 | 2020-01-16 | 2026-12-19 | 2026-12-18 |
 | [maven-doxia-book-renderer](https://github.com/apache/maven-doxia-book-renderer) | Apache Maven Doxia Book Renderer | Java | 2 | - | 2020-01-23 | 2026-11-19 | 2025-09-17 |
 | [maven-doxia-book-maven-plugin](https://github.com/apache/maven-doxia-book-maven-plugin) | Apache Maven Doxia Book Maven Plugin (RETIRED) | Java | 1 | - | 2020-01-23 | 2026-11-19 | 2026-05-26 |
-| [flink-docker](https://github.com/apache/flink-docker) | Docker packaging for Apache Flink | Shell | 358 | Apache License 2.0 | 2020-01-31 | 2026-12-05 | 2026-12-09 |
+| [flink-docker](https://github.com/apache/flink-docker) | Docker packaging for Apache Flink | Shell | 358 | Apache License 2.0 | 2020-01-31 | 2026-12-05 | 2026-12-20 |
 | [couchdb-recon](https://github.com/apache/couchdb-recon) | Apache CouchDB mirror of ferdrecon | Erlang | 0 | BSD 3-Clause "New" or "Revised" License | 2020-02-01 | 2026-07-22 | 2026-05-29 |
 | [netbeans-l10n](https://github.com/apache/netbeans-l10n) | Apache NetBeans Internationalization and localization | HTML | 16 | - | 2020-02-04 | 2026-07-22 | 2026-05-15 |
 | [geode-kafka-connector](https://github.com/apache/geode-kafka-connector) | Kafka connector for Apache Geode | Java | 5 | Apache License 2.0 | 2020-02-04 | 2026-07-22 | 2026-05-15 |
@@ -2035,7 +2035,7 @@ Statistics Date: 2026-12-19 13:56:04
 | [openwhisk-wskdebug](https://github.com/apache/openwhisk-wskdebug) | Debugging and live development tool for Apache OpenWhisk | JavaScript | 7 | Apache License 2.0 | 2020-02-24 | 2026-07-22 | 2024-09-24 |
 | [felix-atomos](https://github.com/apache/felix-atomos) | Apache Felix Atomos | Java | 44 | Apache License 2.0 | 2020-02-24 | 2026-08-06 | 2026-05-15 |
 | [felix-dev](https://github.com/apache/felix-dev) | Apache felix | Java | 165 | Apache License 2.0 | 2020-02-24 | 2026-11-13 | 2026-12-14 |
-| [casbin-cpp](https://github.com/apache/casbin-cpp) | An authorization library that supports access control models like ACL, RBAC, ABAC in C/C++ | C++ | 258 | Apache License 2.0 | 2020-02-26 | 2026-11-29 | 2026-12-13 |
+| [casbin-cpp](https://github.com/apache/casbin-cpp) | An authorization library that supports access control models like ACL, RBAC, ABAC in C/C++ | C++ | 258 | Apache License 2.0 | 2020-02-26 | 2026-11-29 | 2026-12-19 |
 | [httpd-tests](https://github.com/apache/httpd-tests) | Perl-based test framework module for Apache httpd | Perl | 8 | Apache License 2.0 | 2020-02-26 | 2026-11-05 | 2026-11-27 |
 | [infrastructure-duo_unix](https://github.com/apache/infrastructure-duo_unix) | Duo two-factor authentication for Unix systems | C | 1 | Other | 2020-02-27 | 2026-07-22 | 2026-02-24 |
 | [skywalking-agent-test-tool](https://github.com/apache/skywalking-agent-test-tool) | The integration test tool for Apache SkyWalking, including Mock OAP server and trace validator. | Java | 38 | Apache License 2.0 | 2020-02-28 | 2026-11-24 | 2026-11-22 |
@@ -2054,7 +2054,7 @@ Statistics Date: 2026-12-19 13:56:04
 | [axis-axis2-c-rampart](https://github.com/apache/axis-axis2-c-rampart) | Apache Axis2-C Rampart | C | 1 | Apache License 2.0 | 2020-03-20 | 2026-07-22 | 2026-05-18 |
 | [axis-axis2-c-sandesha](https://github.com/apache/axis-axis2-c-sandesha) | Apache Axis2-C Sandesha | C | 1 | Apache License 2.0 | 2020-03-20 | 2026-07-22 | 2026-05-18 |
 | [axis-axis2-c-savan](https://github.com/apache/axis-axis2-c-savan) | Apache Axis2-C Savan | C | 2 | Apache License 2.0 | 2020-03-20 | 2026-07-22 | 2026-05-18 |
-| [axis-axis2-java-core](https://github.com/apache/axis-axis2-java-core) | Apache Axis2-Java Core | Java | 50 | Apache License 2.0 | 2020-03-20 | 2026-12-02 | 2026-12-17 |
+| [axis-axis2-java-core](https://github.com/apache/axis-axis2-java-core) | Apache Axis2-Java Core | Java | 50 | Apache License 2.0 | 2020-03-20 | 2026-12-02 | 2026-12-20 |
 | [axis-axis2-java-kandula](https://github.com/apache/axis-axis2-java-kandula) | Apache Axis2-Java Kandula | Java | 1 | Apache License 2.0 | 2020-03-20 | 2026-10-29 | 2026-05-18 |
 | [axis-axis2-java-rampart](https://github.com/apache/axis-axis2-java-rampart) | Apache Axis2-Java Rampart | Java | 4 | Apache License 2.0 | 2020-03-20 | 2026-11-10 | 2026-11-19 |
 | [axis-axis2-java-sandesha](https://github.com/apache/axis-axis2-java-sandesha) | Apache Axis2-Java Sandesha | Java | 1 | Apache License 2.0 | 2020-03-20 | 2026-10-29 | 2026-05-18 |
@@ -2067,7 +2067,7 @@ Statistics Date: 2026-12-19 13:56:04
 | [casbin-node-casbin-hapi-authz](https://github.com/apache/casbin-node-casbin-hapi-authz) | hapi-authz is an authorization middleware for Hapi.js based on Casbin | TypeScript | 4 | Apache License 2.0 | 2020-03-20 | 2026-07-22 | 2026-05-27 |
 | [axis-axis1-site-src](https://github.com/apache/axis-axis1-site-src) | Apache axis | None | 2 | - | 2020-03-24 | 2026-07-22 | 2026-05-15 |
 | [pinot-docs](https://github.com/apache/pinot-docs) | Apache pinot docs | None | 1 | - | 2020-03-25 | 2026-11-19 | 2020-03-25 |
-| [cassandra-easy-stress](https://github.com/apache/cassandra-easy-stress) | None | Kotlin | 31 | Apache License 2.0 | 2020-03-27 | 2026-10-30 | 2026-12-03 |
+| [cassandra-easy-stress](https://github.com/apache/cassandra-easy-stress) | None | Kotlin | 32 | Apache License 2.0 | 2020-03-27 | 2026-12-20 | 2026-12-03 |
 | [tvm-vta](https://github.com/apache/tvm-vta) | Open, Modular, Deep Learning Accelerator | Scala | 378 | Apache License 2.0 | 2020-03-30 | 2026-12-08 | 2024-04-10 |
 | [flink-statefun-docker](https://github.com/apache/flink-statefun-docker) | Docker packaging for Apache Flink Stateful Functions | Shell | 18 | Apache License 2.0 | 2020-03-30 | 2026-07-22 | 2026-05-15 |
 | [couchdb-erlfdb](https://github.com/apache/couchdb-erlfdb) | Erlang API for FoundationDB | Erlang | 34 | Apache License 2.0 | 2020-04-01 | 2026-07-22 | 2026-05-15 |
@@ -2130,7 +2130,7 @@ Statistics Date: 2026-12-19 13:56:04
 | [infrastructure-kif](https://github.com/apache/infrastructure-kif) | KIF - Kill It (with) Fire. Janitorial service for ASF Infra | Python | 1 | Apache License 2.0 | 2020-06-17 | 2026-07-22 | 2025-11-14 |
 | [infrastructure-loggy](https://github.com/apache/infrastructure-loggy) | Loggy Jr. for ASF Infra | Python | 0 | Apache License 2.0 | 2020-06-17 | 2026-07-22 | 2026-12-11 |
 | [echarts-handbook](https://github.com/apache/echarts-handbook) | Apache ECharts Handbook | Vue | 93 | Apache License 2.0 | 2020-06-17 | 2026-10-23 | 2026-12-15 |
-| [apisix-helm-chart](https://github.com/apache/apisix-helm-chart) | Apache APISIX Helm Chart | Shell | 293 | Apache License 2.0 | 2020-06-19 | 2026-11-24 | 2026-12-17 |
+| [apisix-helm-chart](https://github.com/apache/apisix-helm-chart) | Apache APISIX Helm Chart | Shell | 292 | Apache License 2.0 | 2020-06-19 | 2026-12-20 | 2026-12-17 |
 | [shardingsphere-ui](https://github.com/apache/shardingsphere-ui) | Distributed database middleware | Java | 53 | Apache License 2.0 | 2020-06-19 | 2026-11-26 | 2021-08-12 |
 | [tomee-jakarta](https://github.com/apache/tomee-jakarta) | Apache TomEE for Jakarta EE 9 | Java | 3 | - | 2020-06-19 | 2026-07-22 | 2026-05-17 |
 | [casbin-node-casbin-prisma-adapter](https://github.com/apache/casbin-node-casbin-prisma-adapter) | Prisma adapter for Casbin | TypeScript | 47 | Apache License 2.0 | 2020-06-23 | 2026-08-11 | 2026-06-04 |
@@ -2158,7 +2158,7 @@ Statistics Date: 2026-12-19 13:56:04
 | [incubator-bluemarlin](https://github.com/apache/incubator-bluemarlin) | Blue Marlin is a critical web infrastructure for advertising based monetization. It is a cloud platform that adds intelligence to a plain Ad System. | Python | 2 | Apache License 2.0 | 2020-07-20 | 2024-05-15 | 2022-02-18 |
 | [casbin-enhancements](https://github.com/apache/casbin-enhancements) | None | None | 0 | - | 2020-07-22 | 2026-07-22 | 2026-05-15 |
 | [phoenix-thirdparty](https://github.com/apache/phoenix-thirdparty) | Apache phoenix Third Party Libs | None | 0 | Apache License 2.0 | 2020-07-23 | 2026-07-22 | 2026-05-15 |
-| [flink-cdc](https://github.com/apache/flink-cdc) | Flink CDC is a streaming data integration tool | Java | 6497 | Apache License 2.0 | 2020-07-27 | 2026-12-18 | 2026-12-18 |
+| [flink-cdc](https://github.com/apache/flink-cdc) | Flink CDC is a streaming data integration tool | Java | 6498 | Apache License 2.0 | 2020-07-27 | 2026-12-20 | 2026-12-18 |
 | [apisix-control-plane](https://github.com/apache/apisix-control-plane) | The Control-Plane for APISIX | Go | 34 | - | 2020-07-29 | 2026-12-17 | 2026-05-15 |
 | [infrastructure-mailstats](https://github.com/apache/infrastructure-mailstats) | Infrastructure Mail Routing Stats Collector | Python | 0 | Apache License 2.0 | 2020-07-30 | 2026-07-22 | 2023-06-26 |
 | [casbin-js-node-utils](https://github.com/apache/casbin-js-node-utils) | None | TypeScript | 0 | - | 2020-08-03 | 2026-07-22 | 2026-05-15 |
@@ -2179,13 +2179,13 @@ Statistics Date: 2026-12-19 13:56:04
 | [openwhisk-runtime-deno](https://github.com/apache/openwhisk-runtime-deno) | Apache OpenWhisk Runtime Deno supports Apache OpenWhisk functions written in Deno | Scala | 14 | Apache License 2.0 | 2020-08-19 | 2026-07-22 | 2024-09-24 |
 | [incubator-kie-optaplanner-quickstarts](https://github.com/apache/incubator-kie-optaplanner-quickstarts) | OptaPlanner quick starts for AI optimization: many use cases shown in many different technologies. | Java | 334 | Apache License 2.0 | 2020-08-19 | 2026-11-19 | 2026-05-15 |
 | [infrastructure-quota-agent](https://github.com/apache/infrastructure-quota-agent) | ASF Infra Disk Quota Agent | None | 0 | Apache License 2.0 | 2020-08-19 | 2026-07-22 | 2020-08-19 |
-| [logging-site](https://github.com/apache/logging-site) | Apache Logging Services site | HTML | 3 | - | 2020-08-23 | 2026-12-01 | 2026-12-18 |
+| [logging-site](https://github.com/apache/logging-site) | Apache Logging Services site | HTML | 3 | - | 2020-08-23 | 2026-12-01 | 2026-12-20 |
 | [logging-flume-site](https://github.com/apache/logging-flume-site) | Apache flume web site | HTML | 2 | - | 2020-08-23 | 2026-09-17 | 2026-12-01 |
 | [xmlgraphics-website](https://github.com/apache/xmlgraphics-website) | Apache XML Graphics Website | HTML | 6 | - | 2020-08-25 | 2026-11-11 | 2026-12-17 |
 | [infrastructure-uninstaller](https://github.com/apache/infrastructure-uninstaller) | ASF Infrastructure Application Uninstaller | Python | 0 | Apache License 2.0 | 2020-08-27 | 2026-07-22 | 2020-08-27 |
 | [shardingsphere-externals](https://github.com/apache/shardingsphere-externals) | Distributed database middleware | None | 2 | Apache License 2.0 | 2020-08-27 | 2026-07-22 | 2026-05-15 |
 | [sling-org-apache-sling-feature-extension-unpack](https://github.com/apache/sling-org-apache-sling-feature-extension-unpack) | Apache Sling Feature Model - Unpack Extension | Java | 0 | - | 2020-08-27 | 2026-07-22 | 2025-08-06 |
-| [tomee-site-pub](https://github.com/apache/tomee-site-pub) | Apache TomEE published website | HTML | 5 | - | 2020-08-28 | 2026-11-12 | 2026-12-19 |
+| [tomee-site-pub](https://github.com/apache/tomee-site-pub) | Apache TomEE published website | HTML | 5 | - | 2020-08-28 | 2026-11-12 | 2026-12-20 |
 | [arrow-julia](https://github.com/apache/arrow-julia) | Official Julia implementation of Apache Arrow | Julia | 316 | Apache License 2.0 | 2020-08-28 | 2026-12-17 | 2026-12-16 |
 | [logging-log4j-site](https://github.com/apache/logging-log4j-site) | Apache log4j web site | None | 3 | - | 2020-08-30 | 2026-11-09 | 2026-11-04 |
 | [logging-log4cxx-site](https://github.com/apache/logging-log4cxx-site) | Apache log4cxx web site | None | 1 | - | 2020-08-30 | 2026-07-22 | 2026-12-18 |
@@ -2233,7 +2233,7 @@ Statistics Date: 2026-12-19 13:56:04
 | [ignite-php-thin-client](https://github.com/apache/ignite-php-thin-client) | Apache Ignite PHP Thin Client | PHP | 4 | - | 2020-11-19 | 2026-07-22 | 2026-05-15 |
 | [casbin-Casbin.NET-extensions](https://github.com/apache/casbin-Casbin.NET-extensions) | Helpful extensions for Casbin.NET, such as frontend extension to casbin.js. | C# | 1 | Apache License 2.0 | 2020-11-21 | 2026-07-22 | 2026-05-15 |
 | [ignite-3](https://github.com/apache/ignite-3) | Apache Ignite 3 | Java | 338 | Apache License 2.0 | 2020-11-23 | 2026-12-04 | 2026-08-24 |
-| [camel-kamelets](https://github.com/apache/camel-kamelets) | Apache Camel Kamelets Repository | Java | 75 | Apache License 2.0 | 2020-11-26 | 2026-12-15 | 2026-12-18 |
+| [camel-kamelets](https://github.com/apache/camel-kamelets) | Apache Camel Kamelets Repository | Java | 75 | Apache License 2.0 | 2020-11-26 | 2026-12-15 | 2026-12-20 |
 | [datasketches-server](https://github.com/apache/datasketches-server) | Apache DataSketches simple server | Java | 2 | Apache License 2.0 | 2020-12-03 | 2026-08-09 | 2026-08-09 |
 | [iotdb-client-go](https://github.com/apache/iotdb-client-go) | Apache IoTDB Client for Go | Go | 77 | Apache License 2.0 | 2020-12-05 | 2026-12-03 | 2026-12-01 |
 | [apisix-ingress-docker](https://github.com/apache/apisix-ingress-docker) | the docker for Apache APISIX ingress controller | Dockerfile | 6 | - | 2020-12-15 | 2026-07-22 | 2026-05-15 |
@@ -2274,10 +2274,10 @@ Statistics Date: 2026-12-19 13:56:04
 | [infrastructure-occ](https://github.com/apache/infrastructure-occ) | On-Commit Commands | Python | 1 | Apache License 2.0 | 2021-02-16 | 2026-12-10 | 2026-12-10 |
 | [trafficserver-ci](https://github.com/apache/trafficserver-ci) | Apache Trafficserver CI | Shell | 7 | - | 2021-02-18 | 2026-11-07 | 2026-12-14 |
 | [solr-site](https://github.com/apache/solr-site) | Apache solr website | HTML | 16 | Apache License 2.0 | 2021-02-20 | 2026-11-10 | 2026-12-17 |
-| [casbin-hraft-dispatcher](https://github.com/apache/casbin-hraft-dispatcher) | A dispatcher based on Hashicorp's Raft for Casbin. | Go | 17 | Apache License 2.0 | 2021-02-21 | 2026-07-22 | 2026-05-15 |
-| [solr](https://github.com/apache/solr) | Apache Solr open-source search software | Java | 1717 | Apache License 2.0 | 2021-02-23 | 2026-12-16 | 2026-12-19 |
+| [casbin-hraft-dispatcher](https://github.com/apache/casbin-hraft-dispatcher) | A dispatcher based on Hashicorp's Raft for Casbin. | Go | 18 | Apache License 2.0 | 2021-02-21 | 2026-12-20 | 2026-05-15 |
+| [solr](https://github.com/apache/solr) | Apache Solr open-source search software | Java | 1718 | Apache License 2.0 | 2021-02-23 | 2026-12-19 | 2026-12-19 |
 | [camel-performance-tests](https://github.com/apache/camel-performance-tests) | Apache Camel Performances Tests Repository | Python | 11 | Apache License 2.0 | 2021-02-23 | 2026-11-12 | 2026-12-19 |
-| [lucene](https://github.com/apache/lucene) | Apache Lucene open-source search software | Java | 3634 | Apache License 2.0 | 2021-02-23 | 2026-12-18 | 2026-12-18 |
+| [lucene](https://github.com/apache/lucene) | Apache Lucene open-source search software | Java | 3635 | Apache License 2.0 | 2021-02-23 | 2026-12-19 | 2026-12-20 |
 | [infrastructure-aardvark-proxy](https://github.com/apache/infrastructure-aardvark-proxy) | Aardvark anti-spam proxy server | Python | 3 | Apache License 2.0 | 2021-02-24 | 2026-07-22 | 2024-06-04 |
 | [casbin-node-casbin-node-redis-adapter](https://github.com/apache/casbin-node-casbin-node-redis-adapter) | Redis adapter for Casbin | TypeScript | 3 | Apache License 2.0 | 2021-02-24 | 2026-07-22 | 2026-05-15 |
 | [tvm-rfcs](https://github.com/apache/tvm-rfcs) | A home for the final text of all TVM RFCs. | None | 110 | Apache License 2.0 | 2021-02-24 | 2026-12-16 | 2024-09-24 |
@@ -2289,7 +2289,7 @@ Statistics Date: 2026-12-19 13:56:04
 | [casbin-js-vue-authz](https://github.com/apache/casbin-js-vue-authz) | Vue 2 & 3 wrapper for Casbin.js | TypeScript | 28 | Apache License 2.0 | 2021-03-07 | 2026-11-03 | 2026-05-29 |
 | [casbin-mesh](https://github.com/apache/casbin-mesh) | A scalable authorization layer built on Casbin (The experimental project is currently unstable) | Go | 24 | Apache License 2.0 | 2021-03-08 | 2026-07-22 | 2026-05-15 |
 | [casbin-js-react-authz](https://github.com/apache/casbin-js-react-authz) | React wrapper for Casbin.js | TypeScript | 6 | Apache License 2.0 | 2021-03-09 | 2026-07-22 | 2026-05-15 |
-| [casbin-vscode-plugin](https://github.com/apache/casbin-vscode-plugin) | VSCode plugin for working with Casbin Models | JavaScript | 27 | Apache License 2.0 | 2021-03-09 | 2026-07-22 | 2026-05-15 |
+| [casbin-vscode-plugin](https://github.com/apache/casbin-vscode-plugin) | VSCode plugin for working with Casbin Models | JavaScript | 28 | Apache License 2.0 | 2021-03-09 | 2026-12-20 | 2026-05-15 |
 | [casbin-js-angular-authz](https://github.com/apache/casbin-js-angular-authz) | Angular wrapper for Casbin.js | None | 1 | Apache License 2.0 | 2021-03-12 | 2026-07-22 | 2026-05-15 |
 | [infrastructure-svnauthz](https://github.com/apache/infrastructure-svnauthz) | Daemon for maintaining svn authz files | Python | 4 | Apache License 2.0 | 2021-03-12 | 2026-11-10 | 2026-12-14 |
 | [apachecon-acasia](https://github.com/apache/apachecon-acasia) | Community Over Code Asia - Asia edition of the flagship ASF conference | HTML | 22 | - | 2021-03-12 | 2026-08-14 | 2026-08-14 |
@@ -2301,7 +2301,7 @@ Statistics Date: 2026-12-19 13:56:04
 | [casbin-jcasbin-mongo-adapter](https://github.com/apache/casbin-jcasbin-mongo-adapter) | MongoDB adapter for jCasbin | Java | 3 | Apache License 2.0 | 2021-03-24 | 2026-07-22 | 2026-05-15 |
 | [skywalking-goapi](https://github.com/apache/skywalking-goapi) | Apache SkyWalking API in Golang. | Shell | 48 | Apache License 2.0 | 2021-03-25 | 2026-11-24 | 2026-11-03 |
 | [flink-ml](https://github.com/apache/flink-ml) | Machine learning library of Apache Flink | Java | 333 | Apache License 2.0 | 2021-03-26 | 2026-11-19 | 2026-05-26 |
-| [skywalking-banyandb](https://github.com/apache/skywalking-banyandb) | An observability database aims to ingest, analyze and store Metrics, Tracing and Logging data. | Go | 361 | Apache License 2.0 | 2021-03-26 | 2026-12-15 | 2026-12-19 |
+| [skywalking-banyandb](https://github.com/apache/skywalking-banyandb) | An observability database aims to ingest, analyze and store Metrics, Tracing and Logging data. | Go | 361 | Apache License 2.0 | 2021-03-26 | 2026-12-15 | 2026-12-20 |
 | [skywalking-kubernetes-event-exporter](https://github.com/apache/skywalking-kubernetes-event-exporter) | Export Kubernetes events to Apache SkyWalking OAP. | Go | 39 | Apache License 2.0 | 2021-03-27 | 2026-11-24 | 2026-12-08 |
 | [incubator-kie-kogito-online-staging](https://github.com/apache/incubator-kie-kogito-online-staging) | None | CSS | 3 | - | 2021-03-31 | 2026-07-22 | 2026-05-15 |
 | [casbin-jcasbin-redis-adapter](https://github.com/apache/casbin-jcasbin-redis-adapter) | Redis adapter for Casbin | Java | 6 | Apache License 2.0 | 2021-04-01 | 2026-07-22 | 2026-05-15 |
@@ -2320,8 +2320,8 @@ Statistics Date: 2026-12-19 13:56:04
 | [skywalking-kong](https://github.com/apache/skywalking-kong) | Kong agent for Apache SkyWalking | Java | 34 | Apache License 2.0 | 2021-04-16 | 2026-11-24 | 2026-11-03 |
 | [tika-helm](https://github.com/apache/tika-helm) | A Helm chart to deploy Apache Tika on Kubernetes. | Go Template | 33 | Apache License 2.0 | 2021-04-16 | 2026-12-04 | 2026-12-14 |
 | [eventmesh-site](https://github.com/apache/eventmesh-site) | Apache EventMesh Website | TypeScript | 26 | Apache License 2.0 | 2021-04-17 | 2026-09-22 | 2026-12-16 |
-| [arrow-rs](https://github.com/apache/arrow-rs) | Official Rust implementation of Apache Arrow | Rust | 3695 | Apache License 2.0 | 2021-04-17 | 2026-12-19 | 2026-12-19 |
-| [datafusion](https://github.com/apache/datafusion) | Apache DataFusion SQL Query Engine | Rust | 9814 | Apache License 2.0 | 2021-04-17 | 2026-12-19 | 2026-12-19 |
+| [arrow-rs](https://github.com/apache/arrow-rs) | Official Rust implementation of Apache Arrow | Rust | 3695 | Apache License 2.0 | 2021-04-17 | 2026-12-19 | 2026-12-20 |
+| [datafusion](https://github.com/apache/datafusion) | Apache DataFusion SQL Query Engine | Rust | 9820 | Apache License 2.0 | 2021-04-17 | 2026-12-20 | 2026-12-20 |
 | [qpid-protonj2](https://github.com/apache/qpid-protonj2) | Mirror of Apache Qpid ProtonJ2 | Java | 23 | Apache License 2.0 | 2021-04-19 | 2026-11-05 | 2026-12-08 |
 | [cloudstack-terraform-provider](https://github.com/apache/cloudstack-terraform-provider) | CloudStack Terraform Provider | Go | 54 | Apache License 2.0 | 2021-04-22 | 2026-12-11 | 2026-12-18 |
 | [www-site](https://github.com/apache/www-site) | The ASF Website | JavaScript | 69 | Apache License 2.0 | 2021-04-24 | 2026-12-06 | 2026-12-16 |
@@ -2334,11 +2334,11 @@ Statistics Date: 2026-12-19 13:56:04
 | [felix-antora-ui](https://github.com/apache/felix-antora-ui) | Apache felix antora UI project | Handlebars | 1 | - | 2021-05-04 | 2026-07-22 | 2026-05-15 |
 | [felix-site-pub](https://github.com/apache/felix-site-pub) | Apache felix published website | HTML | 3 | - | 2021-05-04 | 2026-11-09 | 2026-12-17 |
 | [daffodil-vscode](https://github.com/apache/daffodil-vscode) | Apache Daffodil™ Extension for Visual Studio Code | TypeScript | 19 | Apache License 2.0 | 2021-05-04 | 2026-12-08 | 2026-12-18 |
-| [shenyu-website](https://github.com/apache/shenyu-website) | Apache ShenYu website. | TypeScript | 84 | Apache License 2.0 | 2021-05-06 | 2026-12-01 | 2026-12-13 |
+| [shenyu-website](https://github.com/apache/shenyu-website) | Apache ShenYu website. | TypeScript | 84 | Apache License 2.0 | 2021-05-06 | 2026-12-01 | 2026-12-20 |
 | [casbin-ent-adapter](https://github.com/apache/casbin-ent-adapter) | Ent adapter for Casbin | Go | 62 | Apache License 2.0 | 2021-05-06 | 2026-10-08 | 2026-08-06 |
 | [tomee-release-tools](https://github.com/apache/tomee-release-tools) | Apache TomEE Release Tools | Java | 1 | - | 2021-05-10 | 2026-07-22 | 2026-05-17 |
 | [apisix-java-plugin-runner](https://github.com/apache/apisix-java-plugin-runner) | APISIX Plugin Runner in Java | Java | 151 | Apache License 2.0 | 2021-05-13 | 2026-11-13 | 2025-04-12 |
-| [.github](https://github.com/apache/.github) | None | None | 49 | Apache License 2.0 | 2021-05-18 | 2026-12-17 | 2026-06-16 |
+| [.github](https://github.com/apache/.github) | None | None | 50 | Apache License 2.0 | 2021-05-18 | 2026-12-20 | 2026-06-16 |
 | [casbin-node-casbin-mongodb-watcher](https://github.com/apache/casbin-node-casbin-mongodb-watcher) | None | None | 2 | Apache License 2.0 | 2021-05-27 | 2026-07-22 | 2026-05-15 |
 | [apisix-go-plugin-runner](https://github.com/apache/apisix-go-plugin-runner) | Go Plugin Runner for APISIX | Go | 199 | Apache License 2.0 | 2021-05-30 | 2026-12-18 | 2024-04-19 |
 | [bval-site](https://github.com/apache/bval-site) | Apache Bval Website | HTML | 4 | Apache License 2.0 | 2021-05-31 | 2026-08-05 | 2026-08-05 |
@@ -2396,7 +2396,7 @@ Statistics Date: 2026-12-19 13:56:04
 | [incubator-resilientdb-blog](https://github.com/apache/incubator-resilientdb-blog) | None | SCSS | 5 | Apache License 2.0 | 2021-08-18 | 2026-07-22 | 2026-12-11 |
 | [age-viewer](https://github.com/apache/age-viewer) | Graph database optimized for fast analysis and real-time data processing. It is provided as an extension to PostgreSQL. | JavaScript | 396 | Apache License 2.0 | 2021-08-19 | 2026-12-08 | 2026-05-15 |
 | [rocketmq-flink](https://github.com/apache/rocketmq-flink) | RocketMQ integration for Apache Flink. This module includes the RocketMQ source and sink that allows a flink job to either write messages into a topic or read from topics in a flink job. | Java | 174 | Apache License 2.0 | 2021-08-23 | 2026-12-02 | 2026-12-14 |
-| [otava](https://github.com/apache/otava) | Change Detection for Continuous Performance Engineering | Python | 191 | Apache License 2.0 | 2021-08-24 | 2026-12-17 | 2026-12-17 |
+| [otava](https://github.com/apache/otava) | Change Detection for Continuous Performance Engineering | Python | 191 | Apache License 2.0 | 2021-08-24 | 2026-12-17 | 2026-12-20 |
 | [skywalking-java](https://github.com/apache/skywalking-java) | The Java agent for Apache SkyWalking | Java | 928 | Apache License 2.0 | 2021-08-26 | 2026-12-17 | 2026-12-16 |
 | [skywalking-banyandb-java-client](https://github.com/apache/skywalking-banyandb-java-client) | The client implementation for SkyWalking BanyanDB in Java | Java | 22 | Apache License 2.0 | 2021-08-31 | 2026-11-24 | 2026-01-26 |
 | [turbine-site](https://github.com/apache/turbine-site) |  Main website sources for the Apache Turbine Project | None | 2 | Apache License 2.0 | 2021-09-06 | 2026-07-22 | 2026-05-15 |
@@ -2416,7 +2416,7 @@ Statistics Date: 2026-12-19 13:56:04
 | [turbine-parent](https://github.com/apache/turbine-parent) | The parent POM for the Apache Turbine and Fulcrum project | None | 1 | Apache License 2.0 | 2021-09-06 | 2026-09-28 | 2026-09-28 |
 | [airflow-flask-openid-fork](https://github.com/apache/airflow-flask-openid-fork) | Flask OpenID fork with setuptools fix | Python | 0 | Other | 2021-09-08 | 2023-07-25 | 2021-09-08 |
 | [turbine-fulcrum-build](https://github.com/apache/turbine-fulcrum-build) | Website sources for the Apache Turbine Fulcrum Subproject | None | 1 | - | 2021-09-08 | 2026-07-22 | 2026-05-15 |
-| [skywalking-showcase](https://github.com/apache/skywalking-showcase) | Showcase Application to demonstrate features of Apache SkyWalking | Makefile | 136 | Apache License 2.0 | 2021-09-15 | 2026-12-14 | 2026-12-17 |
+| [skywalking-showcase](https://github.com/apache/skywalking-showcase) | Showcase Application to demonstrate features of Apache SkyWalking | Makefile | 136 | Apache License 2.0 | 2021-09-15 | 2026-12-14 | 2026-12-20 |
 | [turbine-fulcrum-site](https://github.com/apache/turbine-fulcrum-site) | Website Wrapper for Apache Turbine Fulcrum Components | None | 1 | Apache License 2.0 | 2021-09-15 | 2026-07-22 | 2026-05-15 |
 | [turbine-fulcrum-upload](https://github.com/apache/turbine-fulcrum-upload) | Apache Turbine Fulcrum Component Upload | Java | 1 | Apache License 2.0 | 2021-09-21 | 2026-07-22 | 2026-05-15 |
 | [linkis-website](https://github.com/apache/linkis-website) | Apache Linkis documents | JavaScript | 34 | Apache License 2.0 | 2021-09-28 | 2026-07-22 | 2026-10-05 |
@@ -2437,7 +2437,7 @@ Statistics Date: 2026-12-19 13:56:04
 | [cxf-site](https://github.com/apache/cxf-site) | Apache CXF website | Java | 1 | - | 2021-11-05 | 2026-07-22 | 2026-05-17 |
 | [openoffice-externals](https://github.com/apache/openoffice-externals) | Apache openoffice External Resources | None | 3 | - | 2021-11-16 | 2026-07-22 | 2026-05-15 |
 | [incubator-kie-sandbox-quarkus-accelerator](https://github.com/apache/incubator-kie-sandbox-quarkus-accelerator) | Apache KIE™ Sandbox Quarkus Accelerator (template). This repository is automatically updated based on code from `packages/kie-sandbox-accelerator-quarkus` on https://github.com/apache/incubator-kie-tools | None | 4 | Apache License 2.0 | 2021-11-16 | 2026-07-27 | 2026-06-08 |
-| [pulsar-site](https://github.com/apache/pulsar-site) | Apache Pulsar Site | HTML | 47 | - | 2021-11-17 | 2026-11-12 | 2026-12-19 |
+| [pulsar-site](https://github.com/apache/pulsar-site) | Apache Pulsar Site | HTML | 47 | - | 2021-11-17 | 2026-11-12 | 2026-12-20 |
 | [dolphinscheduler-ambari](https://github.com/apache/dolphinscheduler-ambari) | Apache DolphinScheduler's Ambari plugin, deploy DolphinScheduler easier within Apache Ambari | Python | 10 | - | 2021-11-22 | 2026-07-22 | 2023-01-30 |
 | [infrastructure-pypubsub-ldap](https://github.com/apache/infrastructure-pypubsub-ldap) | Apache Infrastructure PyPubSub LDAP Activity Extension | Python | 0 | Apache License 2.0 | 2021-11-22 | 2026-07-22 | 2025-05-21 |
 | [shenyu-nginx](https://github.com/apache/shenyu-nginx) | Apache ShenYu Nginx. | Lua | 33 | Apache License 2.0 | 2021-11-23 | 2026-10-22 | 2024-04-21 |
@@ -2445,23 +2445,23 @@ Statistics Date: 2026-12-19 13:56:04
 | [infrastructure-github-event-notifier](https://github.com/apache/infrastructure-github-event-notifier) | Apache Infra GitHub Event Notification Service | Python | 1 | - | 2021-11-24 | 2026-07-22 | 2025-07-20 |
 | [maven-wrapper](https://github.com/apache/maven-wrapper) | Apache Maven Wrapper | Java | 254 | Apache License 2.0 | 2021-12-05 | 2026-12-17 | 2026-12-19 |
 | [skywalking-booster-ui](https://github.com/apache/skywalking-booster-ui) | Apache SkyWalking 3rd generation UI | Vue | 208 | Apache License 2.0 | 2021-12-05 | 2026-12-16 | 2026-11-03 |
-| [gluten](https://github.com/apache/gluten) | Gluten is a middle layer responsible for offloading JVM-based SQL engines' execution to native engines. | Scala | 1641 | Apache License 2.0 | 2021-12-06 | 2026-12-18 | 2026-12-18 |
+| [gluten](https://github.com/apache/gluten) | Gluten is a middle layer responsible for offloading JVM-based SQL engines' execution to native engines. | Scala | 1641 | Apache License 2.0 | 2021-12-06 | 2026-12-18 | 2026-12-20 |
 | [turbine-build](https://github.com/apache/turbine-build) | Apache Turbine Build is a collection of main Turbine endpoints Core    Archetypes   shared components Parent, site, .. - provided as modules to allow transparent building. | None | 0 | - | 2021-12-09 | 2026-07-22 | 2026-05-15 |
 | [celeborn](https://github.com/apache/celeborn) | Apache Celeborn is an elastic and high-performance service for shuffle and spilled data. | Java | 1086 | Apache License 2.0 | 2021-12-10 | 2026-12-19 | 2026-12-12 |
-| [seatunnel-website](https://github.com/apache/seatunnel-website) | Apache SeaTunnel documents | MDX | 74 | Apache License 2.0 | 2021-12-13 | 2026-12-12 | 2026-12-19 |
+| [seatunnel-website](https://github.com/apache/seatunnel-website) | Apache SeaTunnel documents | MDX | 74 | Apache License 2.0 | 2021-12-13 | 2026-12-12 | 2026-12-20 |
 | [arrow-experiments](https://github.com/apache/arrow-experiments) | Apache Arrow Development Experiments | C++ | 25 | Apache License 2.0 | 2021-12-13 | 2026-12-12 | 2026-12-12 |
 | [solr-docker](https://github.com/apache/solr-docker) | Official Dockerfile for Apache Solr | Dockerfile | 33 | Apache License 2.0 | 2021-12-22 | 2026-12-09 | 2026-12-02 |
 | [echarts-wordcloud-generator](https://github.com/apache/echarts-wordcloud-generator) | WordCloud Generator for Apache ECharts | Vue | 3 | Apache License 2.0 | 2021-12-23 | 2026-08-12 | 2026-09-13 |
 | [casbin-cpp-Cvaluate](https://github.com/apache/casbin-cpp-Cvaluate) | Evaluator used by Casbin-CPP | C++ | 1 | - | 2021-12-23 | 2026-07-22 | 2026-05-15 |
 | [streampark-website](https://github.com/apache/streampark-website) | Apache streampark Website | Less | 24 | Apache License 2.0 | 2022-01-04 | 2026-12-14 | 2026-10-21 |
 | [maven-build-cache-extension](https://github.com/apache/maven-build-cache-extension) | Apache Maven Build Cache Extension | Java | 163 | Apache License 2.0 | 2022-01-04 | 2026-11-19 | 2026-12-19 |
-| [paimon](https://github.com/apache/paimon) | Apache Paimon is a lake format that enables building a Realtime Lakehouse Architecture with Flink and Spark for both streaming and batch operations. | Java | 3474 | Apache License 2.0 | 2022-01-12 | 2026-12-19 | 2026-12-19 |
+| [paimon](https://github.com/apache/paimon) | Apache Paimon is a lake format that enables building a Realtime Lakehouse Architecture with Flink and Spark for both streaming and batch operations. | Java | 3476 | Apache License 2.0 | 2022-01-12 | 2026-12-19 | 2026-12-20 |
 | [airavata-jupyter-kernel](https://github.com/apache/airavata-jupyter-kernel) | Apache Airavata Jupyter Kernels | None | 0 | - | 2022-01-17 | 2026-07-22 | 2026-05-15 |
 | [db-site](https://github.com/apache/db-site) | Apache DB project | HTML | 2 | Apache License 2.0 | 2022-01-17 | 2026-07-22 | 2025-11-05 |
 | [hive-site](https://github.com/apache/hive-site) | Apache Hive Website | CSS | 12 | - | 2022-01-21 | 2026-10-19 | 2026-12-17 |
 | [rocketmq-mqtt](https://github.com/apache/rocketmq-mqtt) | Apache rocketmq | Java | 209 | Apache License 2.0 | 2022-01-26 | 2026-08-18 | 2026-05-15 |
 | [ratis-hadoop-projects](https://github.com/apache/ratis-hadoop-projects) | Open source Java implementation for Raft consensus protocol. | Java | 1 | Apache License 2.0 | 2022-01-30 | 2026-07-22 | 2026-05-15 |
-| [hertzbeat](https://github.com/apache/hertzbeat) | An AI-powered next-generation open source real-time observability system. | Java | 7503 | Apache License 2.0 | 2022-02-04 | 2026-12-19 | 2026-12-19 |
+| [hertzbeat](https://github.com/apache/hertzbeat) | An AI-powered next-generation open source real-time observability system. | Java | 7506 | Apache License 2.0 | 2022-02-04 | 2026-12-20 | 2026-12-19 |
 | [camel-website-pub](https://github.com/apache/camel-website-pub) | Apache camel | HTML | 5 | - | 2022-02-07 | 2026-12-08 | 2026-12-18 |
 | [beam-starter-java](https://github.com/apache/beam-starter-java) | Apache Beam starter repo for Java | Java | 10 | Other | 2022-02-07 | 2026-10-31 | 2026-11-18 |
 | [beam-starter-python](https://github.com/apache/beam-starter-python) | Apache Beam starter repo for Python | Python | 23 | Other | 2022-02-07 | 2026-10-08 | 2026-10-13 |
@@ -2476,10 +2476,10 @@ Statistics Date: 2026-12-19 13:56:04
 | [flink-kubernetes-operator](https://github.com/apache/flink-kubernetes-operator) | Apache Flink Kubernetes Operator | Java | 1045 | Apache License 2.0 | 2022-02-10 | 2026-12-05 | 2026-12-18 |
 | [rocketmq-client-csharp](https://github.com/apache/rocketmq-client-csharp) | Apache rocketmq | C# | 17 | Apache License 2.0 | 2022-02-11 | 2026-11-10 | 2026-05-15 |
 | [doris-flink-connector](https://github.com/apache/doris-flink-connector) | Flink Connector for Apache Doris | Java | 386 | Apache License 2.0 | 2022-02-11 | 2026-12-09 | 2026-12-18 |
-| [opendal](https://github.com/apache/opendal) | Apache OpenDAL: One Layer, All Storage. | Rust | 5572 | Apache License 2.0 | 2022-02-14 | 2026-12-18 | 2026-12-19 |
+| [opendal](https://github.com/apache/opendal) | Apache OpenDAL: One Layer, All Storage. | Rust | 5575 | Apache License 2.0 | 2022-02-14 | 2026-12-20 | 2026-12-20 |
 | [security-site](https://github.com/apache/security-site) | Website sources for the Apache Security website | CSS | 14 | - | 2022-02-14 | 2026-11-10 | 2026-12-14 |
 | [grails-forge](https://github.com/apache/grails-forge) | This is Grails project creator. Grails projects may be created using the browser interface, Command Line, or via CURL. | None | 6 | - | 2022-02-16 | 2026-05-21 | 2026-05-15 |
-| [skywalking-rover](https://github.com/apache/skywalking-rover) | Monitor and profiler powered by eBPF to monitor network traffic, and diagnose CPU and network performance. | Go | 239 | Apache License 2.0 | 2022-02-18 | 2026-12-14 | 2026-12-12 |
+| [skywalking-rover](https://github.com/apache/skywalking-rover) | Monitor and profiler powered by eBPF to monitor network traffic, and diagnose CPU and network performance. | Go | 239 | Apache License 2.0 | 2022-02-18 | 2026-12-14 | 2026-12-20 |
 | [rocketmq-client-rust](https://github.com/apache/rocketmq-client-rust) | Apache rocketmq | Rust | 12 | Apache License 2.0 | 2022-02-18 | 2026-08-18 | 2023-03-12 |
 | [dubbo-rust](https://github.com/apache/dubbo-rust) | Apache Dubbo Rust implementation | Rust | 295 | Apache License 2.0 | 2022-03-01 | 2026-11-12 | 2024-07-15 |
 | [ant-antlibs-s3](https://github.com/apache/ant-antlibs-s3) | Apache Ant library for S3 | Java | 0 | - | 2022-03-01 | 2026-07-22 | 2026-05-16 |
@@ -2515,10 +2515,10 @@ Statistics Date: 2026-12-19 13:56:04
 | [tomee-mbean-annotation-api](https://github.com/apache/tomee-mbean-annotation-api) | Apache tomee | None | 0 | - | 2022-05-14 | 2026-07-22 | 2022-05-14 |
 | [casbin-core](https://github.com/apache/casbin-core) | An authorization library that supports access control models like ACL, RBAC, ABAC in modern JavaScript platforms | TypeScript | 8 | Apache License 2.0 | 2022-05-15 | 2026-07-22 | 2026-05-15 |
 | [dolphinscheduler-mlflow](https://github.com/apache/dolphinscheduler-mlflow) | MLFlow examples for Apache Dolphinscheduler | Python | 6 | Apache License 2.0 | 2022-05-17 | 2025-08-07 | 2023-02-15 |
-| [datafusion-ballista](https://github.com/apache/datafusion-ballista) | Apache DataFusion Ballista Distributed Query Engine | Rust | 2196 | Apache License 2.0 | 2022-05-19 | 2026-12-19 | 2026-12-18 |
+| [datafusion-ballista](https://github.com/apache/datafusion-ballista) | Apache DataFusion Ballista Distributed Query Engine | Rust | 2197 | Apache License 2.0 | 2022-05-19 | 2026-12-20 | 2026-12-19 |
 | [incubator-horaedb-proto](https://github.com/apache/incubator-horaedb-proto) | Apache HoraeDB (Incubating) Protocol Buffer Files | Rust | 8 | Apache License 2.0 | 2022-05-25 | 2026-03-11 | 2024-09-30 |
 | [asterixdb-graph](https://github.com/apache/asterixdb-graph) | Apache asterixdb | Java | 1 | - | 2022-05-25 | 2026-07-22 | 2026-05-15 |
-| [horaedb](https://github.com/apache/horaedb) | Apache HoraeDB (incubating) is a high-performance, distributed, cloud native time-series database. | Rust | 2817 | Apache License 2.0 | 2022-05-26 | 2026-11-28 | 2026-02-05 |
+| [horaedb](https://github.com/apache/horaedb) | Apache HoraeDB (incubating) is a high-performance, distributed, cloud native time-series database. | Rust | 2816 | Apache License 2.0 | 2022-05-26 | 2026-12-19 | 2026-02-05 |
 | [incubator-horaedb-meta](https://github.com/apache/incubator-horaedb-meta) | Meta service of HoraeDB cluster. | Go | 27 | Apache License 2.0 | 2022-06-01 | 2025-03-11 | 2024-01-31 |
 | [arrow-adbc](https://github.com/apache/arrow-adbc) | Database connectivity API standard and libraries for Apache Arrow | C# | 646 | Apache License 2.0 | 2022-06-01 | 2026-12-16 | 2026-12-18 |
 | [sling-maven-enforcer-rules](https://github.com/apache/sling-maven-enforcer-rules) | Apache Sling Maven Enforcer Rules | Java | 0 | Apache License 2.0 | 2022-06-03 | 2026-07-22 | 2025-08-06 |
@@ -2547,7 +2547,7 @@ Statistics Date: 2026-12-19 13:56:04
 | [casbin-tyk-authz](https://github.com/apache/casbin-tyk-authz) | Casbin authorization plugin for tyk API gateway | Go | 3 | Apache License 2.0 | 2022-07-10 | 2026-07-22 | 2026-05-15 |
 | [casbin-ldap-role-manager](https://github.com/apache/casbin-ldap-role-manager) | LDAP role manager for Casbin | Go | 2 | Apache License 2.0 | 2022-07-13 | 2026-07-22 | 2026-05-15 |
 | [amoro](https://github.com/apache/amoro) | Apache Amoro(incubating) is a Lakehouse management system built on open data lake formats. | Java | 1225 | Apache License 2.0 | 2022-07-14 | 2026-12-18 | 2026-12-19 |
-| [datafusion-python](https://github.com/apache/datafusion-python) | Apache DataFusion Python Bindings | Python | 614 | Apache License 2.0 | 2022-07-20 | 2026-12-10 | 2026-12-15 |
+| [datafusion-python](https://github.com/apache/datafusion-python) | Apache DataFusion Python Bindings | Python | 614 | Apache License 2.0 | 2022-07-20 | 2026-12-10 | 2026-12-19 |
 | [trafficcontrol-trafficops-types](https://github.com/apache/trafficcontrol-trafficops-types) | Apache trafficcontrol | TypeScript | 0 | Apache License 2.0 | 2022-07-20 | 2025-11-24 | 2023-12-13 |
 | [juddi-scout](https://github.com/apache/juddi-scout) | Apache Juddi Scout | Java | 1 | Apache License 2.0 | 2022-07-23 | 2023-02-27 | 2023-02-24 |
 | [flink-connector-aws](https://github.com/apache/flink-connector-aws) | Apache flink | Java | 83 | Apache License 2.0 | 2022-07-27 | 2026-12-06 | 2026-12-16 |
@@ -2576,13 +2576,13 @@ Statistics Date: 2026-12-19 13:56:04
 | [casbin-jcasbin-spring-boot-example](https://github.com/apache/casbin-jcasbin-spring-boot-example) | Example for casbin-spring-boot-starter | Java | 15 | Apache License 2.0 | 2022-09-16 | 2026-07-22 | 2026-05-15 |
 | [casbin-jcasbin-spring-security-starter](https://github.com/apache/casbin-jcasbin-spring-security-starter) | Spring Security example for jCasbin | Java | 0 | Apache License 2.0 | 2022-09-16 | 2026-07-22 | 2026-05-15 |
 | [jmeter-bugzilla-attachments](https://github.com/apache/jmeter-bugzilla-attachments) | Attachments migrated from Bugzilla for Apache JMeter | Java | 1 | - | 2022-09-23 | 2026-07-22 | 2026-05-15 |
-| [incubator-graphar](https://github.com/apache/incubator-graphar) | An open source, standard data file format for graph data storage and retrieval. | Java | 383 | Apache License 2.0 | 2022-09-23 | 2026-12-18 | 2026-12-18 |
+| [incubator-graphar](https://github.com/apache/incubator-graphar) | An open source, standard data file format for graph data storage and retrieval. | Java | 383 | Apache License 2.0 | 2022-09-23 | 2026-12-20 | 2026-12-20 |
 | [incubator-resilientdb-python-sdk](https://github.com/apache/incubator-resilientdb-python-sdk) | Python SDK for ResilientDB | Python | 10 | Apache License 2.0 | 2022-09-25 | 2026-12-11 | 2026-05-15 |
-| [seatunnel-web](https://github.com/apache/seatunnel-web) | SeaTunnel is a distributed, high-performance data integration platform for the synchronization and transformation of massive data (offline & real-time). | Java | 887 | Apache License 2.0 | 2022-09-26 | 2026-12-19 | 2026-01-22 |
+| [seatunnel-web](https://github.com/apache/seatunnel-web) | SeaTunnel is a distributed, high-performance data integration platform for the synchronization and transformation of massive data (offline & real-time). | Java | 886 | Apache License 2.0 | 2022-09-26 | 2026-12-20 | 2026-01-22 |
 | [dubbo-test-tools](https://github.com/apache/dubbo-test-tools) | Apache dubbo | Java | 4 | Apache License 2.0 | 2022-09-26 | 2026-07-22 | 2025-09-11 |
 | [pulsar-client-python](https://github.com/apache/pulsar-client-python) | Apache Pulsar Python client library | Python | 77 | Apache License 2.0 | 2022-09-29 | 2026-12-18 | 2026-11-17 |
 | [pulsar-client-cpp](https://github.com/apache/pulsar-client-cpp) | Apache Pulsar C++ client library | C++ | 71 | Apache License 2.0 | 2022-09-29 | 2026-12-19 | 2026-09-01 |
-| [answer](https://github.com/apache/answer) | A Q&A platform software for teams at any scales. Whether it's a community forum, help center, or knowledge management platform, you can always count on Apache Answer. | Go | 15726 | Apache License 2.0 | 2022-09-29 | 2026-12-19 | 2026-12-16 |
+| [answer](https://github.com/apache/answer) | A Q&A platform software for teams at any scales. Whether it's a community forum, help center, or knowledge management platform, you can always count on Apache Answer. | Go | 15728 | Apache License 2.0 | 2022-09-29 | 2026-12-20 | 2026-12-16 |
 | [spark-docker](https://github.com/apache/spark-docker) | Official Dockerfile for Apache Spark | Dockerfile | 176 | Apache License 2.0 | 2022-10-10 | 2026-11-05 | 2026-11-29 |
 | [flink-connector-mongodb](https://github.com/apache/flink-connector-mongodb) | Apache flink | Java | 53 | Apache License 2.0 | 2022-10-10 | 2026-11-12 | 2026-11-19 |
 | [answer-website](https://github.com/apache/answer-website) | Apache Answer official website. | TypeScript | 48 | - | 2022-10-13 | 2026-10-26 | 2026-12-09 |
@@ -2592,25 +2592,25 @@ Statistics Date: 2026-12-19 13:56:04
 | [netbeans-native-installers](https://github.com/apache/netbeans-native-installers) | Apache NetBeans Native Installers | C | 0 | Apache License 2.0 | 2022-10-24 | 2026-12-10 | 2025-10-17 |
 | [devlake-helm-chart](https://github.com/apache/devlake-helm-chart) | Apache DevLake Helm Chart | Go Template | 55 | Apache License 2.0 | 2022-10-25 | 2026-12-11 | 2026-12-06 |
 | [incubator-kie-issues](https://github.com/apache/incubator-kie-issues) | None | None | 14 | Apache License 2.0 | 2022-10-25 | 2026-08-18 | 2026-05-15 |
-| [pekko](https://github.com/apache/pekko) | Build highly concurrent, distributed, and resilient message-driven applications using Java/Scala | Scala | 1686 | Apache License 2.0 | 2022-10-31 | 2026-12-17 | 2026-12-19 |
-| [pekko-http](https://github.com/apache/pekko-http) | The Streaming-first HTTP server/module of Apache Pekko | Scala | 198 | Apache License 2.0 | 2022-10-31 | 2026-12-16 | 2026-12-18 |
-| [pekko-grpc](https://github.com/apache/pekko-grpc) | Apache Pekko gRPC | Scala | 56 | Apache License 2.0 | 2022-10-31 | 2026-12-01 | 2026-12-18 |
+| [pekko](https://github.com/apache/pekko) | Build highly concurrent, distributed, and resilient message-driven applications using Java/Scala | Scala | 1686 | Apache License 2.0 | 2022-10-31 | 2026-12-17 | 2026-12-20 |
+| [pekko-http](https://github.com/apache/pekko-http) | The Streaming-first HTTP server/module of Apache Pekko | Scala | 198 | Apache License 2.0 | 2022-10-31 | 2026-12-16 | 2026-12-19 |
+| [pekko-grpc](https://github.com/apache/pekko-grpc) | Apache Pekko gRPC | Scala | 56 | Apache License 2.0 | 2022-10-31 | 2026-12-01 | 2026-12-19 |
 | [pekko-management](https://github.com/apache/pekko-management) | Apache Pekko Management is a suite of tools for operating Pekko Clusters. | Scala | 34 | Apache License 2.0 | 2022-10-31 | 2026-12-16 | 2026-12-19 |
-| [pekko-persistence-cassandra](https://github.com/apache/pekko-persistence-cassandra) | A replicated Apache Pekko Persistence journal backed by Apache Cassandra | Scala | 15 | Apache License 2.0 | 2022-10-31 | 2026-11-26 | 2026-12-13 |
-| [pekko-persistence-dynamodb](https://github.com/apache/pekko-persistence-dynamodb) | DynamoDBJournal for Apache Pekko Persistence | Scala | 13 | Apache License 2.0 | 2022-10-31 | 2026-11-14 | 2026-12-17 |
-| [pekko-persistence-jdbc](https://github.com/apache/pekko-persistence-jdbc) | Asynchronously writes journal and snapshot entries to configured JDBC databases so that Apache Pekko Actors can recover state | Scala | 27 | Apache License 2.0 | 2022-10-31 | 2026-11-09 | 2026-12-09 |
-| [pekko-persistence-r2dbc](https://github.com/apache/pekko-persistence-r2dbc) | Asynchronously writes journal and snapshot entries to configured R2DBC databases so that Apache Pekko Actors can recover state | Scala | 22 | Apache License 2.0 | 2022-10-31 | 2026-12-13 | 2026-12-13 |
+| [pekko-persistence-cassandra](https://github.com/apache/pekko-persistence-cassandra) | A replicated Apache Pekko Persistence journal backed by Apache Cassandra | Scala | 15 | Apache License 2.0 | 2022-10-31 | 2026-11-26 | 2026-12-19 |
+| [pekko-persistence-dynamodb](https://github.com/apache/pekko-persistence-dynamodb) | DynamoDBJournal for Apache Pekko Persistence | Scala | 13 | Apache License 2.0 | 2022-10-31 | 2026-11-14 | 2026-12-19 |
+| [pekko-persistence-jdbc](https://github.com/apache/pekko-persistence-jdbc) | Asynchronously writes journal and snapshot entries to configured JDBC databases so that Apache Pekko Actors can recover state | Scala | 27 | Apache License 2.0 | 2022-10-31 | 2026-11-09 | 2026-12-19 |
+| [pekko-persistence-r2dbc](https://github.com/apache/pekko-persistence-r2dbc) | Asynchronously writes journal and snapshot entries to configured R2DBC databases so that Apache Pekko Actors can recover state | Scala | 22 | Apache License 2.0 | 2022-10-31 | 2026-12-13 | 2026-12-19 |
 | [pekko-platform-guide](https://github.com/apache/pekko-platform-guide) | Examples how to implement Microservices using Apache Pekko | Java | 3 | Apache License 2.0 | 2022-10-31 | 2026-09-06 | 2026-11-24 |
-| [pekko-projection](https://github.com/apache/pekko-projection) | Apache Pekko Projections is intended for building systems with the CQRS pattern, and facilitate in event-based service-to-service communication. | Scala | 27 | Apache License 2.0 | 2022-10-31 | 2026-11-09 | 2026-12-17 |
+| [pekko-projection](https://github.com/apache/pekko-projection) | Apache Pekko Projections is intended for building systems with the CQRS pattern, and facilitate in event-based service-to-service communication. | Scala | 27 | Apache License 2.0 | 2022-10-31 | 2026-11-09 | 2026-12-19 |
 | [pekko-samples](https://github.com/apache/pekko-samples) | Apache Pekko Sample Projects | Scala | 75 | Apache License 2.0 | 2022-10-31 | 2026-11-29 | 2026-12-04 |
-| [pekko-connectors](https://github.com/apache/pekko-connectors) | Apache Pekko Connectors is a Reactive Enterprise Integration library for Java and Scala, based on Reactive Streams and Apache Pekko. | Scala | 84 | Apache License 2.0 | 2022-10-31 | 2026-12-16 | 2026-12-18 |
-| [pekko-connectors-kafka](https://github.com/apache/pekko-connectors-kafka) | Apache Pekko Kafka Connector - Pekko-Connectors is a Reactive Enterprise Integration library for Java and Scala, based on Reactive Streams and Apache Pekko. | Scala | 32 | Apache License 2.0 | 2022-10-31 | 2026-12-14 | 2026-12-13 |
+| [pekko-connectors](https://github.com/apache/pekko-connectors) | Apache Pekko Connectors is a Reactive Enterprise Integration library for Java and Scala, based on Reactive Streams and Apache Pekko. | Scala | 84 | Apache License 2.0 | 2022-10-31 | 2026-12-16 | 2026-12-19 |
+| [pekko-connectors-kafka](https://github.com/apache/pekko-connectors-kafka) | Apache Pekko Kafka Connector - Pekko-Connectors is a Reactive Enterprise Integration library for Java and Scala, based on Reactive Streams and Apache Pekko. | Scala | 32 | Apache License 2.0 | 2022-10-31 | 2026-12-14 | 2026-12-19 |
 | [teaclave-java-tee-sdk](https://github.com/apache/teaclave-java-tee-sdk) | Apache Teaclave (incubating) Java TEE SDK is an open source universal confidential computing framework, making java computation on privacy-sensitive data safe and simple. | Java | 68 | Apache License 2.0 | 2022-11-01 | 2026-10-29 | 2026-07-01 |
 | [airavata-django-portal-commons](https://github.com/apache/airavata-django-portal-commons) | Apache airavata | Python | 0 | - | 2022-11-01 | 2026-07-22 | 2026-05-15 |
 | [dolphinscheduler-sdk-python](https://github.com/apache/dolphinscheduler-sdk-python) | Apache DolphinScheduler Python API, aka PyDolphinscheduler. | Python | 76 | Apache License 2.0 | 2022-11-07 | 2026-12-15 | 2026-12-14 |
 | [flink-connector-cassandra](https://github.com/apache/flink-connector-cassandra) | Apache flink | Java | 23 | Apache License 2.0 | 2022-11-10 | 2026-12-18 | 2026-11-17 |
 | [tsfile-viewer](https://github.com/apache/tsfile-viewer) | Apache TsFile Viewer | Java | 32 | Apache License 2.0 | 2022-11-13 | 2026-11-30 | 2026-12-08 |
-| [celeborn-website](https://github.com/apache/celeborn-website) | Apache Celeborn Site | Shell | 9 | Apache License 2.0 | 2022-11-14 | 2026-12-07 | 2026-12-19 |
+| [celeborn-website](https://github.com/apache/celeborn-website) | Apache Celeborn Site | Shell | 9 | Apache License 2.0 | 2022-11-14 | 2026-12-07 | 2026-12-20 |
 | [incubator-baremaps-site](https://github.com/apache/incubator-baremaps-site) | Apache Baremaps is a toolkit and a set of infrastructure components for creating, publishing, and operating online maps. | MDX | 15 | - | 2022-11-16 | 2026-11-16 | 2026-05-15 |
 | [sling-org-apache-sling-commons-permissions](https://github.com/apache/sling-org-apache-sling-commons-permissions) | Apache sling | Java | 0 | Apache License 2.0 | 2022-11-20 | 2026-07-22 | 2025-08-06 |
 | [sling-org-apache-sling-commons-permissions-sling](https://github.com/apache/sling-org-apache-sling-commons-permissions-sling) | Apache sling | Java | 0 | Apache License 2.0 | 2022-11-20 | 2026-07-22 | 2025-08-06 |
@@ -2627,7 +2627,7 @@ Statistics Date: 2026-12-19 13:56:04
 | [ctakes](https://github.com/apache/ctakes) | Apache cTAKES is a Natural Language Processing (NLP) platform for clinical text. | Java | 145 | Apache License 2.0 | 2022-11-29 | 2026-12-09 | 2026-11-04 |
 | [infrastructure-selfserve-portal](https://github.com/apache/infrastructure-selfserve-portal) | Apache Infrastructure | Python | 5 | - | 2022-11-29 | 2026-10-13 | 2026-11-30 |
 | [incubator-graphar-testing](https://github.com/apache/incubator-graphar-testing) | Auxiliary testing data files for Apache GraphAr (Incubating). | None | 3 | Apache License 2.0 | 2022-11-30 | 2026-07-22 | 2026-12-18 |
-| [netbeans-nbpackage](https://github.com/apache/netbeans-nbpackage) | Apache NetBeans NBPackage | Java | 37 | Apache License 2.0 | 2022-11-30 | 2026-12-02 | 2026-12-14 |
+| [netbeans-nbpackage](https://github.com/apache/netbeans-nbpackage) | Apache NetBeans NBPackage | Java | 37 | Apache License 2.0 | 2022-11-30 | 2026-12-19 | 2026-12-14 |
 | [infrastructure-jira-issues-import-test](https://github.com/apache/infrastructure-jira-issues-import-test) | Apache infrastructure | None | 0 | - | 2022-12-11 | 2026-07-22 | 2022-12-11 |
 | [dolphinscheduler-datawarehouse](https://github.com/apache/dolphinscheduler-datawarehouse) | Apache DolphinScheduler data warehouse. | None | 3 | Apache License 2.0 | 2022-12-12 | 2024-11-26 | 2023-01-18 |
 | [daffodil-extra](https://github.com/apache/daffodil-extra) | Apache Daffodil Extra | Scala | 3 | Apache License 2.0 | 2022-12-15 | 2026-07-22 | 2026-05-15 |
@@ -2638,7 +2638,7 @@ Statistics Date: 2026-12-19 13:56:04
 | [teaclave-crates](https://github.com/apache/teaclave-crates) | A collection of ported and TEE-tailored Rust dependencies. | Assembly | 10 | Apache License 2.0 | 2022-12-22 | 2026-08-06 | 2026-08-06 |
 | [dubbo-initializer](https://github.com/apache/dubbo-initializer) | Apache dubbo | Java | 19 | Apache License 2.0 | 2022-12-28 | 2026-07-22 | 2024-10-31 |
 | [grails-forge-ui](https://github.com/apache/grails-forge-ui) | None | JavaScript | 3 | Apache License 2.0 | 2022-12-30 | 2026-11-04 | 2026-12-19 |
-| [seatunnel-shade](https://github.com/apache/seatunnel-shade) | SeaTunnel is a next-generation super high-performance, distributed, massive data integration tool. | Java | 4 | Apache License 2.0 | 2023-01-04 | 2026-12-03 | 2026-12-18 |
+| [seatunnel-shade](https://github.com/apache/seatunnel-shade) | SeaTunnel is a next-generation super high-performance, distributed, massive data integration tool. | Java | 4 | Apache License 2.0 | 2023-01-04 | 2026-12-03 | 2026-12-20 |
 | [logging-log4j-transform](https://github.com/apache/logging-log4j-transform) | Tools for binary post-processing of projects using Apache Log4j. | Java | 6 | Apache License 2.0 | 2023-01-05 | 2026-07-22 | 2026-03-01 |
 | [pekko-sbt-paradox](https://github.com/apache/pekko-sbt-paradox) | Theme and sbt-paradox settings used by Pekko projects | StringTemplate | 6 | Apache License 2.0 | 2023-01-07 | 2026-11-09 | 2026-12-07 |
 | [kyuubi-client](https://github.com/apache/kyuubi-client) | Client libraries of end users of Apache Kyuubi | None | 11 | Apache License 2.0 | 2023-01-09 | 2026-07-22 | 2026-05-15 |
@@ -2661,10 +2661,10 @@ Statistics Date: 2026-12-19 13:56:04
 | [couchdb_INFRA-24179](https://github.com/apache/couchdb_INFRA-24179) | Seamless multi-master syncing database with an intuitive HTTP/JSON API, designed for reliability | None | 0 | Apache License 2.0 | 2023-02-17 | 2026-06-05 | 2023-02-17 |
 | [infrastructure-viewvc](https://github.com/apache/infrastructure-viewvc) | ViewVC is a browser interface for CVS and Subversion version control repositories. | None | 0 | Other | 2023-02-17 | 2026-07-22 | 2023-01-06 |
 | [rocketmq-test-tool](https://github.com/apache/rocketmq-test-tool) | Apache RocketMQ Test Tool | Shell | 3 | Apache License 2.0 | 2023-02-22 | 2026-10-18 | 2026-05-15 |
-| [hamilton](https://github.com/apache/hamilton) | Apache Hamilton helps data scientists and engineers define testable, modular, self-documenting dataflows, that encode lineage/tracing and metadata. Runs and scales everywhere python does. | Jupyter Notebook | 2658 | Apache License 2.0 | 2023-02-23 | 2026-12-18 | 2026-12-18 |
+| [hamilton](https://github.com/apache/hamilton) | Apache Hamilton helps data scientists and engineers define testable, modular, self-documenting dataflows, that encode lineage/tracing and metadata. Runs and scales everywhere python does. | Jupyter Notebook | 2658 | Apache License 2.0 | 2023-02-23 | 2026-12-18 | 2026-12-20 |
 | [maven-apache-resources](https://github.com/apache/maven-apache-resources) | Apache Software Foundation Resource Bundles | Java | 10 | Apache License 2.0 | 2023-03-11 | 2026-11-19 | 2026-12-19 |
 | [pekko-connectors-samples](https://github.com/apache/pekko-connectors-samples) | Example projects building Reactive Integrations using Apache Pekko Connectors | Java | 5 | Creative Commons Zero v1.0 Universal | 2023-03-12 | 2026-09-06 | 2026-12-13 |
-| [paimon-website](https://github.com/apache/paimon-website) | Apache Paimon Website | TypeScript | 20 | Apache License 2.0 | 2023-03-15 | 2026-11-11 | 2026-12-19 |
+| [paimon-website](https://github.com/apache/paimon-website) | Apache Paimon Website | TypeScript | 20 | Apache License 2.0 | 2023-03-15 | 2026-11-11 | 2026-12-20 |
 | [ambari-website](https://github.com/apache/ambari-website) | Apache Ambari Site | MDX | 4 | - | 2023-03-15 | 2026-09-30 | 2026-09-30 |
 | [logging-flume-spring-boot](https://github.com/apache/logging-flume-spring-boot) | Apache Flume Spring Boot lets you build Apache Flume agents as Spring Boot applications. | Java | 5 | Apache License 2.0 | 2023-03-16 | 2026-12-04 | 2026-12-04 |
 | [logging-flume-twitter](https://github.com/apache/logging-flume-twitter) | Apache Flume Twitter provides the Twitter Source for Apache Flume | Java | 0 | Apache License 2.0 | 2023-03-17 | 2026-09-17 | 2026-09-16 |
@@ -2676,7 +2676,7 @@ Statistics Date: 2026-12-19 13:56:04
 | [logging-flume-jms](https://github.com/apache/logging-flume-jms) | Apache Flume JMS provides the JMS source for Apache Flume. | Java | 0 | Apache License 2.0 | 2023-03-17 | 2026-12-04 | 2026-12-07 |
 | [logging-flume-irc](https://github.com/apache/logging-flume-irc) | Apache flume | Java | 0 | - | 2023-03-17 | 2026-09-17 | 2026-09-16 |
 | [logging-flume-http](https://github.com/apache/logging-flume-http) | Apache Flume HTTP provides the HTTP source and the HTTP sink for Apache Flume. | Java | 2 | Apache License 2.0 | 2023-03-17 | 2026-12-04 | 2026-12-16 |
-| [iggy](https://github.com/apache/iggy) | Apache Iggy: Hyper-Efficient Message Streaming at Laser Speed | Rust | 5461 | Apache License 2.0 | 2023-03-18 | 2026-12-19 | 2026-12-19 |
+| [iggy](https://github.com/apache/iggy) | Apache Iggy: Hyper-Efficient Message Streaming at Laser Speed | Rust | 5463 | Apache License 2.0 | 2023-03-18 | 2026-12-20 | 2026-12-20 |
 | [paimon-shade](https://github.com/apache/paimon-shade) | Shade jars for Apache Paimon. | Shell | 10 | Apache License 2.0 | 2023-03-20 | 2026-07-22 | 2026-05-15 |
 | [doris-shade](https://github.com/apache/doris-shade) | Apache Doris Shade Repository | None | 2 | Apache License 2.0 | 2023-03-21 | 2026-11-27 | 2026-12-18 |
 | [arrow-erlang](https://github.com/apache/arrow-erlang) | Official Erlang implementation of Apache Arrow | Erlang | 15 | Apache License 2.0 | 2023-03-22 | 2026-11-10 | 2026-12-01 |
@@ -2693,7 +2693,7 @@ Statistics Date: 2026-12-19 13:56:04
 | [kyuubi-shaded](https://github.com/apache/kyuubi-shaded) | Apache Kyuubi Shaded Dependencies. | Java | 6 | Apache License 2.0 | 2023-04-13 | 2026-10-28 | 2026-10-28 |
 | [casbin-node-casbin-examples](https://github.com/apache/casbin-node-casbin-examples) | None | TypeScript | 1 | MIT License | 2023-04-15 | 2026-07-22 | 2026-05-15 |
 | [maven-blog](https://github.com/apache/maven-blog) | Apache Maven Blog | None | 2 | - | 2023-04-16 | 2026-11-19 | 2026-05-15 |
-| [gravitino](https://github.com/apache/gravitino) | World's most powerful open data catalog for building a high-performance, geo-distributed and federated metadata lake. | Java | 3505 | Apache License 2.0 | 2023-04-23 | 2026-12-19 | 2026-12-19 |
+| [gravitino](https://github.com/apache/gravitino) | World's most powerful open data catalog for building a high-performance, geo-distributed and federated metadata lake. | Java | 3510 | Apache License 2.0 | 2023-04-23 | 2026-12-20 | 2026-12-19 |
 | [skywalking-terraform](https://github.com/apache/skywalking-terraform) | Terraform modules and Ansible playbook for Apache SkyWalking | HCL | 12 | Apache License 2.0 | 2023-04-23 | 2026-11-24 | 2026-05-15 |
 | [casbin-Casbin.NET-casbin-native](https://github.com/apache/casbin-Casbin.NET-casbin-native) | Provide firendly support for authorization of a .NET desktop app. | C# | 2 | Apache License 2.0 | 2023-04-24 | 2026-07-22 | 2026-05-15 |
 | [airflow-site-archive](https://github.com/apache/airflow-site-archive) | Apache Airflow Site Archive - archive of all produced documentation for Apache Airflow | None | 2 | - | 2023-04-26 | 2026-12-08 | 2026-12-14 |
@@ -2701,8 +2701,8 @@ Statistics Date: 2026-12-19 13:56:04
 | [causeway-blog](https://github.com/apache/causeway-blog) | Apache causeway | None | 1 | - | 2023-05-01 | 2026-07-22 | 2026-05-17 |
 | [casbin-node-casbin-data-permission](https://github.com/apache/casbin-node-casbin-data-permission) | Data Permissions Example for Casbin | TypeScript | 1 | Apache License 2.0 | 2023-05-02 | 2026-07-22 | 2026-05-21 |
 | [doris-sdk](https://github.com/apache/doris-sdk) | SDK for Apache Doris | Go | 11 | Apache License 2.0 | 2023-05-04 | 2026-11-26 | 2026-12-18 |
-| [pekko-quickstart-scala.g8](https://github.com/apache/pekko-quickstart-scala.g8) | A minimal seed template for an Apache Pekko in Scala | Scala | 16 | Other | 2023-05-06 | 2026-11-09 | 2026-12-07 |
-| [pekko-quickstart-java.g8](https://github.com/apache/pekko-quickstart-java.g8) | A minimal seed template for an Apache Pekko in Java | Java | 7 | Other | 2023-05-06 | 2026-11-11 | 2026-12-14 |
+| [pekko-quickstart-scala.g8](https://github.com/apache/pekko-quickstart-scala.g8) | A minimal seed template for an Apache Pekko in Scala | Scala | 16 | Other | 2023-05-06 | 2026-11-09 | 2026-12-19 |
+| [pekko-quickstart-java.g8](https://github.com/apache/pekko-quickstart-java.g8) | A minimal seed template for an Apache Pekko in Java | Java | 7 | Other | 2023-05-06 | 2026-11-11 | 2026-12-19 |
 | [cassandra-analytics](https://github.com/apache/cassandra-analytics) | Apache cassandra | Java | 43 | Apache License 2.0 | 2023-05-08 | 2026-10-19 | 2026-12-11 |
 | [cloudberry-site](https://github.com/apache/cloudberry-site) | Website sources for Apache Cloudberry™️ (Incubating) | TypeScript | 25 | Apache License 2.0 | 2023-05-12 | 2026-12-07 | 2026-12-16 |
 | [infrastructure-oauth](https://github.com/apache/infrastructure-oauth) | Apache infrastructure | Python | 14 | - | 2023-05-17 | 2026-12-01 | 2026-07-19 |
@@ -2722,15 +2722,15 @@ Statistics Date: 2026-12-19 13:56:04
 | [dubbo-go-contrib](https://github.com/apache/dubbo-go-contrib) | Apache dubbo | Go | 2 | - | 2023-06-08 | 2026-07-22 | 2023-06-12 |
 | [hbase-kustomize](https://github.com/apache/hbase-kustomize) | Apache HBase deployments on Kubernetes using Kustomize | Shell | 4 | Apache License 2.0 | 2023-06-12 | 2026-07-22 | 2026-05-15 |
 | [causeway-app-referenceapp](https://github.com/apache/causeway-app-referenceapp) | Apache causeway | Java | 2 | Apache License 2.0 | 2023-06-16 | 2026-11-03 | 2026-11-03 |
-| [infrastructure-reporting-dashboard](https://github.com/apache/infrastructure-reporting-dashboard) | Apache Infrastructure Reporting Dashboard | Python | 5 | - | 2023-06-22 | 2026-10-28 | 2026-10-28 |
+| [infrastructure-reporting-dashboard](https://github.com/apache/infrastructure-reporting-dashboard) | Apache Infrastructure Reporting Dashboard | Python | 5 | - | 2023-06-22 | 2026-10-28 | 2026-12-19 |
 | [comdev-reporter](https://github.com/apache/comdev-reporter) | ASF board report helper for top-level projects | None | 3 | - | 2023-06-29 | 2026-08-06 | 2026-05-15 |
-| [doris-operator](https://github.com/apache/doris-operator) | Doris kubernetes operator | Go | 141 | Apache License 2.0 | 2023-07-05 | 2026-12-17 | 2026-12-19 |
+| [doris-operator](https://github.com/apache/doris-operator) | Doris kubernetes operator | Go | 141 | Apache License 2.0 | 2023-07-05 | 2026-12-17 | 2026-12-20 |
 | [paimon-webui](https://github.com/apache/paimon-webui) | Web ui for Apache Paimon. | Java | 145 | Apache License 2.0 | 2023-07-06 | 2026-11-09 | 2026-11-09 |
 | [iotdb-docs](https://github.com/apache/iotdb-docs) | Apache IoTDB Documentation and Site | TypeScript | 28 | Apache License 2.0 | 2023-07-07 | 2026-11-10 | 2026-12-15 |
 | [cloudberry-bootcamp](https://github.com/apache/cloudberry-bootcamp) | Try out Apache Cloudberry (Incubating) via the Docker-based Sandbox | Shell | 20 | Apache License 2.0 | 2023-07-13 | 2026-01-25 | 2025-11-25 |
 | [shenyu-wasm](https://github.com/apache/shenyu-wasm) | Apache ShenYu WASM SDK for java. | Java | 11 | Apache License 2.0 | 2023-07-17 | 2026-11-13 | 2026-09-03 |
 | [uima-ducc](https://github.com/apache/uima-ducc) | [RETIRED 2022-12-21] Apache UIMA DUCC — Distributed UIMA Cluster Computing. No longer maintained. | Java | 1 | Apache License 2.0 | 2023-07-18 | 2026-05-19 | 2026-05-18 |
-| [iceberg-rust](https://github.com/apache/iceberg-rust) | Apache Iceberg | Rust | 1464 | Apache License 2.0 | 2023-07-21 | 2026-12-15 | 2026-12-18 |
+| [iceberg-rust](https://github.com/apache/iceberg-rust) | Apache Iceberg | Rust | 1465 | Apache License 2.0 | 2023-07-21 | 2026-12-19 | 2026-12-18 |
 | [incubator-xtable](https://github.com/apache/incubator-xtable) | Apache XTable (incubating) is a cross-table converter for lakehouse table formats that facilitates interoperability across data processing systems and query engines. | Java | 1373 | Apache License 2.0 | 2023-07-21 | 2026-12-17 | 2026-12-18 |
 | [grails-github-actions](https://github.com/apache/grails-github-actions) | Apache Grails - GitHub Actions | Groovy | 5 | Apache License 2.0 | 2023-07-22 | 2026-10-30 | 2026-12-17 |
 | [publicaffairs-website](https://github.com/apache/publicaffairs-website) | ASF Public Affairs Website | None | 1 | - | 2023-07-24 | 2026-10-23 | 2023-07-24 |
@@ -2741,8 +2741,8 @@ Statistics Date: 2026-12-19 13:56:04
 | [apachecon-eu](https://github.com/apache/apachecon-eu) | Community Over Code EU - EU edition of the flagship ASF conference | HTML | 6 | - | 2023-08-01 | 2026-11-25 | 2026-05-15 |
 | [infrastructure-paste](https://github.com/apache/infrastructure-paste) | Apache infrastructure | None | 0 | - | 2023-08-02 | 2026-07-22 | 2023-08-02 |
 | [casbin-jcasbin-lettuce-redis-watcher](https://github.com/apache/casbin-jcasbin-lettuce-redis-watcher) | Lettuce-Based Redis watcher for jCasbin | Java | 2 | Apache License 2.0 | 2023-08-07 | 2026-07-22 | 2026-05-15 |
-| [iceberg-python](https://github.com/apache/iceberg-python) | PyIceberg | Python | 1186 | Apache License 2.0 | 2023-08-11 | 2026-12-18 | 2026-12-19 |
-| [iceberg-go](https://github.com/apache/iceberg-go) | Apache Iceberg - Go | Go | 489 | Apache License 2.0 | 2023-08-11 | 2026-12-17 | 2026-12-17 |
+| [iceberg-python](https://github.com/apache/iceberg-python) | PyIceberg | Python | 1187 | Apache License 2.0 | 2023-08-11 | 2026-12-19 | 2026-12-20 |
+| [iceberg-go](https://github.com/apache/iceberg-go) | Apache Iceberg - Go | Go | 489 | Apache License 2.0 | 2023-08-11 | 2026-12-17 | 2026-12-20 |
 | [skywalking-banyandb-helm](https://github.com/apache/skywalking-banyandb-helm) | BanyanDB Helm Chart repository provides ways to install and configure BanyanDB running in a cluster natively on Kubernetes. | Go Template | 12 | Apache License 2.0 | 2023-08-11 | 2026-11-24 | 2026-12-17 |
 | [curator-site](https://github.com/apache/curator-site) | Apache Curator Website | TypeScript | 0 | - | 2023-08-15 | 2026-07-22 | 2026-12-03 |
 | [bloodhound-site](https://github.com/apache/bloodhound-site) | Apache Bloodhound Website Repository | HTML | 2 | - | 2023-08-25 | 2025-10-13 | 2023-08-26 |
@@ -2780,16 +2780,16 @@ Statistics Date: 2026-12-19 13:56:04
 | [cloudberry-backup](https://github.com/apache/cloudberry-backup) | Backup Utility for Apache Cloudberry (Incubating) | Go | 18 | Apache License 2.0 | 2023-11-15 | 2026-11-10 | 2026-12-11 |
 | [datasketches-java-common](https://github.com/apache/datasketches-java-common) | Apache datasketches | Java | 0 | Apache License 2.0 | 2023-11-15 | 2026-07-22 | 2026-08-09 |
 | [cloudberry-go-libs](https://github.com/apache/cloudberry-go-libs) | go-libs for Apache Cloudberry (Incubating) | Go | 3 | Apache License 2.0 | 2023-11-16 | 2026-11-16 | 2026-11-05 |
-| [tsfile](https://github.com/apache/tsfile) | Apache TsFile | Java | 214 | Apache License 2.0 | 2023-11-17 | 2026-12-18 | 2026-12-18 |
+| [tsfile](https://github.com/apache/tsfile) | Apache TsFile | Java | 215 | Apache License 2.0 | 2023-11-17 | 2026-12-19 | 2026-12-18 |
 | [casbin-govaluate](https://github.com/apache/casbin-govaluate) | Arbitrary expression evaluation for golang, maintained by Casbin | Go | 77 | Apache License 2.0 | 2023-11-20 | 2026-12-04 | 2026-12-13 |
 | [airavata-cerebrum](https://github.com/apache/airavata-cerebrum) | Apache Airavata Cerebrum | Python | 6 | Apache License 2.0 | 2023-11-28 | 2026-09-18 | 2026-09-08 |
 | [cloudberry-pxf](https://github.com/apache/cloudberry-pxf) | Platform Extension Framework (PXF) for Apache Cloudberry (Incubating) | Java | 14 | Apache License 2.0 | 2023-11-29 | 2026-11-05 | 2026-12-17 |
-| [pekko-http-quickstart-scala.g8](https://github.com/apache/pekko-http-quickstart-scala.g8) | Apache Pekko HTTP Quickstart for Scala | Scala | 3 | Other | 2023-12-02 | 2026-11-07 | 2026-12-07 |
+| [pekko-http-quickstart-scala.g8](https://github.com/apache/pekko-http-quickstart-scala.g8) | Apache Pekko HTTP Quickstart for Scala | Scala | 3 | Other | 2023-12-02 | 2026-11-07 | 2026-12-19 |
 | [pekko-http-quickstart-java.g8](https://github.com/apache/pekko-http-quickstart-java.g8) | Apache Pekko HTTP Quickstart for Java | Java | 2 | Other | 2023-12-02 | 2026-11-07 | 2026-12-19 |
 | [incubator-resilientdb-ResCLI](https://github.com/apache/incubator-resilientdb-ResCLI) | Global-Scale Sustainable Blockchain Fabric | Ruby | 3 | Apache License 2.0 | 2023-12-03 | 2026-07-22 | 2025-07-14 |
 | [dubbo-integration-cases](https://github.com/apache/dubbo-integration-cases) | Apache dubbo | Java | 5 | Apache License 2.0 | 2023-12-04 | 2026-07-22 | 2026-11-29 |
-| [pekko-grpc-quickstart-scala.g8](https://github.com/apache/pekko-grpc-quickstart-scala.g8) | Apache Pekko gRPC Quickstart for Scala | Scala | 4 | Other | 2023-12-04 | 2026-11-09 | 2026-12-07 |
-| [pekko-grpc-quickstart-java.g8](https://github.com/apache/pekko-grpc-quickstart-java.g8) | Apache Pekko gRPC Quickstart for Java | Java | 3 | Other | 2023-12-04 | 2026-11-09 | 2026-12-07 |
+| [pekko-grpc-quickstart-scala.g8](https://github.com/apache/pekko-grpc-quickstart-scala.g8) | Apache Pekko gRPC Quickstart for Scala | Scala | 4 | Other | 2023-12-04 | 2026-11-09 | 2026-12-19 |
+| [pekko-grpc-quickstart-java.g8](https://github.com/apache/pekko-grpc-quickstart-java.g8) | Apache Pekko gRPC Quickstart for Java | Java | 3 | Other | 2023-12-04 | 2026-11-09 | 2026-12-19 |
 | [orc-format](https://github.com/apache/orc-format) | Apache ORC - the smallest, fastest columnar storage for Hadoop workloads | None | 18 | Apache License 2.0 | 2023-12-05 | 2026-11-28 | 2026-08-04 |
 | [sling-org-apache-sling-providertype-bnd-plugin](https://github.com/apache/sling-org-apache-sling-providertype-bnd-plugin) | Apache Sling Provider Type Checker Bnd Plugin | Java | 0 | Apache License 2.0 | 2023-12-05 | 2026-07-22 | 2026-02-09 |
 | [gravitino-playground](https://github.com/apache/gravitino-playground) | A playground to experience Gravitino | Jupyter Notebook | 85 | Apache License 2.0 | 2023-12-08 | 2026-12-19 | 2026-11-17 |
@@ -2814,7 +2814,7 @@ Statistics Date: 2026-12-19 13:56:04
 | [tsfile-website](https://github.com/apache/tsfile-website) | Apache tsfile | HTML | 3 | - | 2024-01-28 | 2026-11-09 | 2026-12-16 |
 | [incubator-kie-website](https://github.com/apache/incubator-kie-website) | Apache KIE Website | TypeScript | 4 | Apache License 2.0 | 2024-01-29 | 2026-11-11 | 2026-12-17 |
 | [burr](https://github.com/apache/burr) | Build applications that make decisions (chatbots, agents, simulations, etc...). Monitor, trace, persist, and execute on your own infrastructure. | Python | 2617 | Apache License 2.0 | 2024-01-29 | 2026-12-18 | 2026-12-18 |
-| [infrastructure-asfyaml](https://github.com/apache/infrastructure-asfyaml) |  .asf.yaml documentation and schema  | Python | 18 | Apache License 2.0 | 2024-02-05 | 2026-12-13 | 2026-12-15 |
+| [infrastructure-asfyaml](https://github.com/apache/infrastructure-asfyaml) |  .asf.yaml documentation and schema  | Python | 19 | Apache License 2.0 | 2024-02-05 | 2026-12-20 | 2026-12-15 |
 | [struts-intellij-plugin](https://github.com/apache/struts-intellij-plugin) | Apache Struts IntelliJ IDEA plugin | Java | 5 | Apache License 2.0 | 2024-02-06 | 2026-11-12 | 2026-12-19 |
 | [sling-org-apache-sling-resource-observation-annotations](https://github.com/apache/sling-org-apache-sling-resource-observation-annotations) | Apache sling | Java | 1 | Apache License 2.0 | 2024-02-07 | 2026-07-22 | 2025-08-06 |
 | [gluten-site](https://github.com/apache/gluten-site) | Apache Gluten is a middle layer responsible for offloading JVM-based SQL engines' execution to native engines. | HTML | 5 | Apache License 2.0 | 2024-02-08 | 2026-11-02 | 2026-12-09 |
@@ -2838,7 +2838,7 @@ Statistics Date: 2026-12-19 13:56:04
 | [iotdb-extras](https://github.com/apache/iotdb-extras) | Apache IoTDB Extras | Java | 33 | Apache License 2.0 | 2024-04-11 | 2026-10-22 | 2026-10-22 |
 | [stormcrawler-site](https://github.com/apache/stormcrawler-site) | Source for the Apache StormCrawler web site | HTML | 4 | Apache License 2.0 | 2024-04-15 | 2026-10-22 | 2026-11-23 |
 | [infrastructure-ideas](https://github.com/apache/infrastructure-ideas) | ASF Infrastructure Suggestion Box | None | 2 | - | 2024-04-17 | 2026-07-22 | 2025-03-13 |
-| [infrastructure-actions](https://github.com/apache/infrastructure-actions) | ASF GitHub Actions Repository | Python | 33 | Apache License 2.0 | 2024-04-18 | 2026-12-02 | 2026-12-19 |
+| [infrastructure-actions](https://github.com/apache/infrastructure-actions) | ASF GitHub Actions Repository | Python | 33 | Apache License 2.0 | 2024-04-18 | 2026-12-02 | 2026-12-20 |
 | [artemis-console](https://github.com/apache/artemis-console) | Apache Artemis Console | TypeScript | 10 | Apache License 2.0 | 2024-04-22 | 2026-11-04 | 2026-12-04 |
 | [xerces-j](https://github.com/apache/xerces-j) | Apache Xerces-J | Java | 10 | Apache License 2.0 | 2024-04-26 | 2026-11-29 | 2026-12-15 |
 | [infrastructure-jira-issues-importer-2](https://github.com/apache/infrastructure-jira-issues-importer-2) | Test importing Jira tickets into Github | None | 0 | - | 2024-04-30 | 2026-07-22 | 2024-04-30 |
@@ -2847,8 +2847,8 @@ Statistics Date: 2026-12-19 13:56:04
 | [datafusion-benchmarks](https://github.com/apache/datafusion-benchmarks) | Apache DataFusion Benchmarks | Python | 24 | - | 2024-05-14 | 2026-12-02 | 2026-11-30 |
 | [datafusion-site](https://github.com/apache/datafusion-site) | Apache DataFusion Blogs  | JavaScript | 13 | - | 2024-05-15 | 2026-11-06 | 2026-12-14 |
 | [dubbo-spi-samples](https://github.com/apache/dubbo-spi-samples) | Samples For Apache Dubbo SPI. | Java | 8 | Apache License 2.0 | 2024-05-17 | 2026-07-22 | 2024-12-12 |
-| [polaris](https://github.com/apache/polaris) | Apache Polaris, the interoperable, open source catalog for Apache Iceberg | Java | 2148 | Apache License 2.0 | 2024-05-29 | 2026-12-18 | 2026-12-19 |
-| [bigtop-manager](https://github.com/apache/bigtop-manager) | Bigtop Manager is a modern, AI-driven web application designed to simplify the complexity of bigdata cluster management. | Java | 128 | Apache License 2.0 | 2024-06-01 | 2026-12-17 | 2026-12-12 |
+| [polaris](https://github.com/apache/polaris) | Apache Polaris, the interoperable, open source catalog for Apache Iceberg | Java | 2148 | Apache License 2.0 | 2024-05-29 | 2026-12-18 | 2026-12-20 |
+| [bigtop-manager](https://github.com/apache/bigtop-manager) | Bigtop Manager is a modern, AI-driven web application designed to simplify the complexity of bigdata cluster management. | Java | 128 | Apache License 2.0 | 2024-06-01 | 2026-12-17 | 2026-12-19 |
 | [datasketches-bigquery](https://github.com/apache/datasketches-bigquery) | Apache datasketches | JavaScript | 22 | Apache License 2.0 | 2024-06-08 | 2026-12-09 | 2026-08-09 |
 | [ozone-helm-charts](https://github.com/apache/ozone-helm-charts) | Helm chart for Apache Ozone | Go Template | 23 | Apache License 2.0 | 2024-06-20 | 2026-11-10 | 2026-12-05 |
 | [nifi-python-extensions](https://github.com/apache/nifi-python-extensions) | Apache NiFi Python Extensions | Python | 27 | Apache License 2.0 | 2024-06-24 | 2026-08-14 | 2024-11-13 |
@@ -2858,7 +2858,7 @@ Statistics Date: 2026-12-19 13:56:04
 | [incubator-resilientdb-ResContract](https://github.com/apache/incubator-resilientdb-ResContract) | Global-Scale Sustainable Blockchain Fabric | JavaScript | 3 | Apache License 2.0 | 2024-06-27 | 2026-07-22 | 2026-04-29 |
 | [dubbo-ai](https://github.com/apache/dubbo-ai) | Apache dubbo | Java | 6 | Apache License 2.0 | 2024-06-27 | 2026-11-13 | 2026-05-15 |
 | [gravitino-site](https://github.com/apache/gravitino-site) | Apache gravitino | HTML | 5 | Apache License 2.0 | 2024-07-01 | 2026-10-01 | 2026-12-07 |
-| [camel-upgrade-recipes](https://github.com/apache/camel-upgrade-recipes) | Apache Camel Upgrade Recipes Repository | Java | 8 | Apache License 2.0 | 2024-07-02 | 2026-11-05 | 2026-12-16 |
+| [camel-upgrade-recipes](https://github.com/apache/camel-upgrade-recipes) | Apache Camel Upgrade Recipes Repository | Java | 8 | Apache License 2.0 | 2024-07-02 | 2026-11-05 | 2026-12-20 |
 | [openserverless](https://github.com/apache/openserverless) | Apache OpenServerless (incubating) | Python | 578 | Apache License 2.0 | 2024-07-02 | 2026-11-19 | 2026-11-27 |
 | [openserverless-site](https://github.com/apache/openserverless-site) | Apache OpenServerless website | CSS | 10 | Apache License 2.0 | 2024-07-02 | 2026-11-04 | 2026-11-04 |
 | [openserverless-operator](https://github.com/apache/openserverless-operator) | Apache openserverless | Python | 10 | Apache License 2.0 | 2024-07-02 | 2026-10-22 | 2026-11-24 |
@@ -2871,11 +2871,11 @@ Statistics Date: 2026-12-19 13:56:04
 | [openserverless-nodejs-starter](https://github.com/apache/openserverless-nodejs-starter) | Apache openserverless | None | 0 | - | 2024-07-02 | 2026-07-22 | 2024-07-02 |
 | [openserverless-php-starter](https://github.com/apache/openserverless-php-starter) | Apache openserverless | None | 0 | - | 2024-07-02 | 2026-07-22 | 2024-07-02 |
 | [kafka-merge-queue-sandbox](https://github.com/apache/kafka-merge-queue-sandbox) | Apache kafka | Java | 1 | Apache License 2.0 | 2024-07-02 | 2026-11-25 | 2026-05-15 |
-| [paimon-rust](https://github.com/apache/paimon-rust) | Apache Paimon Rust The rust implementation of Apache Paimon. | Rust | 217 | Apache License 2.0 | 2024-07-05 | 2026-12-19 | 2026-12-19 |
+| [paimon-rust](https://github.com/apache/paimon-rust) | Apache Paimon Rust The rust implementation of Apache Paimon. | Rust | 217 | Apache License 2.0 | 2024-07-05 | 2026-12-19 | 2026-12-20 |
 | [maven-xinclude-extension](https://github.com/apache/maven-xinclude-extension) | Apache maven | Java | 5 | - | 2024-07-08 | 2026-11-19 | 2026-12-03 |
 | [casbin-go-cli](https://github.com/apache/casbin-go-cli) | Go CLI for Casbin | Go | 2 | Apache License 2.0 | 2024-07-10 | 2026-12-17 | 2026-05-15 |
 | [maven-build-helper-plugin](https://github.com/apache/maven-build-helper-plugin) | Apache maven | None | 0 | - | 2024-07-11 | 2026-11-19 | 2026-05-16 |
-| [opendal-go-services](https://github.com/apache/opendal-go-services) | Apache OpenDAL Go Binding Services Releases | Go | 17 | Apache License 2.0 | 2024-07-13 | 2026-11-19 | 2026-12-12 |
+| [opendal-go-services](https://github.com/apache/opendal-go-services) | Apache OpenDAL Go Binding Services Releases | Go | 18 | Apache License 2.0 | 2024-07-13 | 2026-12-20 | 2026-12-12 |
 | [openserverless-mvdansh-fork](https://github.com/apache/openserverless-mvdansh-fork) | Apache openserverless | None | 0 | - | 2024-07-16 | 2026-07-22 | 2024-07-16 |
 | [openserverless-taskfile-fork](https://github.com/apache/openserverless-taskfile-fork) | Apache openserverless | None | 0 | - | 2024-07-16 | 2026-07-22 | 2024-07-16 |
 | [hertzbeat-helm-chart](https://github.com/apache/hertzbeat-helm-chart) | An AI-powered next-generation open source real-time observability system. | Go Template | 9 | Apache License 2.0 | 2024-07-23 | 2026-12-01 | 2026-08-17 |
@@ -2899,18 +2899,18 @@ Statistics Date: 2026-12-19 13:56:04
 | [avro-rs](https://github.com/apache/avro-rs) | Rust SDK for Apache Avro - a data serialization system. | Rust | 134 | Apache License 2.0 | 2024-09-23 | 2026-12-03 | 2026-12-17 |
 | [shenyu-client-rust](https://github.com/apache/shenyu-client-rust) | Apache shenyu | Rust | 13 | Apache License 2.0 | 2024-09-30 | 2026-12-01 | 2026-05-15 |
 | [incubator-resilientdb-resvault-sdk](https://github.com/apache/incubator-resilientdb-resvault-sdk) | Global-Scale Sustainable Blockchain Fabric | TypeScript | 2 | Apache License 2.0 | 2024-10-03 | 2026-07-22 | 2025-12-15 |
-| [fesod](https://github.com/apache/fesod) | Fast. Easy. Done. Processing spreadsheets without worrying about large files causing OOM. | Java | 6316 | Apache License 2.0 | 2024-10-05 | 2026-12-18 | 2026-12-18 |
+| [fesod](https://github.com/apache/fesod) | Fast. Easy. Done. Processing spreadsheets without worrying about large files causing OOM. | Java | 6317 | Apache License 2.0 | 2024-10-05 | 2026-12-20 | 2026-12-20 |
 | [openoffice-translation](https://github.com/apache/openoffice-translation) | Apache openoffice | None | 2 | - | 2024-10-05 | 2026-11-12 | 2026-12-11 |
 | [casbin-jcasbin-mybatisplus-adapter](https://github.com/apache/casbin-jcasbin-mybatisplus-adapter) | MyBatis Plus adapter for Casbin | Java | 1 | Apache License 2.0 | 2024-10-06 | 2026-07-22 | 2026-05-15 |
 | [comdev-people](https://github.com/apache/comdev-people) | Apache Comdev source for 'PhoneBook' website | JavaScript | 10 | - | 2024-10-07 | 2026-11-20 | 2026-09-18 |
 | [casbin-jcasbin-zookeeper-watcher](https://github.com/apache/casbin-jcasbin-zookeeper-watcher) | ZooKeeper watcher for jCasbin | Java | 1 | Apache License 2.0 | 2024-10-08 | 2026-07-22 | 2026-05-15 |
-| [casbin-rust-salvo-casbin](https://github.com/apache/casbin-rust-salvo-casbin) | Salvo authorization middleware based on Casbin-RS | Rust | 13 | Apache License 2.0 | 2024-10-15 | 2026-07-22 | 2026-05-15 |
+| [casbin-rust-salvo-casbin](https://github.com/apache/casbin-rust-salvo-casbin) | Salvo authorization middleware based on Casbin-RS | Rust | 12 | Apache License 2.0 | 2024-10-15 | 2026-12-19 | 2026-05-15 |
 | [incubator-resilientdb-create-resilient-app](https://github.com/apache/incubator-resilientdb-create-resilient-app) | Global-Scale Sustainable Blockchain Fabric | Vue | 3 | Apache License 2.0 | 2024-10-17 | 2026-07-22 | 2026-04-08 |
 | [pulsar-sql](https://github.com/apache/pulsar-sql) | Pulsar SQL extracted from apache/pulsar | Java | 5 | - | 2024-10-18 | 2026-07-22 | 2026-05-15 |
 | [casbin-node-casbin-expression-eval](https://github.com/apache/casbin-node-casbin-expression-eval) | JavaScript expression parsing and evaluation, maintained by Casbin team. A hard fork from the unmaintained: https://github.com/donmccurdy/expression-eval | TypeScript | 5 | Apache License 2.0 | 2024-10-20 | 2026-07-22 | 2026-05-15 |
 | [casbin-python-postgresql-watcher](https://github.com/apache/casbin-python-postgresql-watcher) | PostgreSQL Watcher for PyCasbin | Python | 1 | Apache License 2.0 | 2024-10-25 | 2026-07-22 | 2026-05-15 |
 | [casbin-python-django-orm-adapter](https://github.com/apache/casbin-python-django-orm-adapter) | Django ORM Adapter for PyCasbin | Python | 3 | Apache License 2.0 | 2024-10-25 | 2026-08-06 | 2026-12-12 |
-| [asyncband](https://github.com/apache/asyncband) | Apache Asyncband™: Composable, runtime-agnostic concurrency building blocks for async Rust. | Rust | 324 | Apache License 2.0 | 2024-10-25 | 2026-12-17 | 2026-12-18 |
+| [asyncband](https://github.com/apache/asyncband) | Apache Asyncband™: Composable, runtime-agnostic concurrency building blocks for async Rust. | Rust | 325 | Apache License 2.0 | 2024-10-25 | 2026-12-20 | 2026-12-20 |
 | [casbin-python-sqlalchemy-adapter](https://github.com/apache/casbin-python-sqlalchemy-adapter) | SQLAlchemy Adapter for PyCasbin | Python | 7 | Apache License 2.0 | 2024-10-26 | 2026-07-22 | 2026-05-15 |
 | [casbin-python-async-django-orm-adapter](https://github.com/apache/casbin-python-async-django-orm-adapter) | Async Django ORM Adapter for PyCasbin | Python | 0 | Apache License 2.0 | 2024-10-26 | 2026-07-22 | 2026-05-15 |
 | [casbin-python-tornado-authz](https://github.com/apache/casbin-python-tornado-authz) | Tornado authorization middleware based on PyCasbin | Python | 0 | Apache License 2.0 | 2024-10-26 | 2026-07-22 | 2026-05-15 |
@@ -2921,7 +2921,7 @@ Statistics Date: 2026-12-19 13:56:04
 | [sling-tooling-github](https://github.com/apache/sling-tooling-github) | Apache sling | None | 0 | - | 2024-10-28 | 2026-07-22 | 2026-05-27 |
 | [doris-jeager](https://github.com/apache/doris-jeager) | Apache doris | None | 0 | - | 2024-10-29 | 2026-07-22 | 2024-10-29 |
 | [incubator-resilientdb-resilient-node-cache](https://github.com/apache/incubator-resilientdb-resilient-node-cache) | TypeScript library for syncing ResilientDB data via WebSocket and HTTP with seamless reconnection. | TypeScript | 3 | Apache License 2.0 | 2024-10-31 | 2026-07-22 | 2026-05-07 |
-| [fluss](https://github.com/apache/fluss) | Apache Fluss is a streaming storage built for real-time analytics. | Java | 2289 | Apache License 2.0 | 2024-10-31 | 2026-12-19 | 2026-12-19 |
+| [fluss](https://github.com/apache/fluss) | Apache Fluss is a streaming storage built for real-time analytics. | Java | 2289 | Apache License 2.0 | 2024-10-31 | 2026-12-19 | 2026-12-20 |
 | [logging-jdk](https://github.com/apache/logging-jdk) | Bridges between JDK logging frameworks (JUL and JPL) and other logging APIs | Java | 1 | Apache License 2.0 | 2024-11-06 | 2026-09-17 | 2025-02-17 |
 | [logging-slf4j](https://github.com/apache/logging-slf4j) | Bridges between Log4j API and SLF4J | Java | 0 | Apache License 2.0 | 2024-11-06 | 2026-09-17 | 2025-03-19 |
 | [incubator-resilientdb-resilient-python-cache](https://github.com/apache/incubator-resilientdb-resilient-python-cache) | Global-Scale Sustainable Blockchain Fabric | Python | 2 | Apache License 2.0 | 2024-11-08 | 2026-07-22 | 2025-12-15 |
@@ -2941,7 +2941,7 @@ Statistics Date: 2026-12-19 13:56:04
 | [camel-jbang-examples](https://github.com/apache/camel-jbang-examples) | Apache Camel JBang Examples | Shell | 15 | Apache License 2.0 | 2024-11-15 | 2026-11-11 | 2026-12-17 |
 | [incubator-resilientdb-ResLens-Middleware](https://github.com/apache/incubator-resilientdb-ResLens-Middleware) | Global-Scale Sustainable Blockchain Fabric | JavaScript | 1 | Apache License 2.0 | 2024-11-21 | 2026-07-22 | 2026-05-15 |
 | [infrastructure-gha-allowlist-manager](https://github.com/apache/infrastructure-gha-allowlist-manager) | Apache infrastructure | Python | 1 | - | 2024-11-21 | 2026-07-22 | 2026-03-20 |
-| [iceberg-cpp](https://github.com/apache/iceberg-cpp) | Apache Iceberg C++ | C++ | 228 | Apache License 2.0 | 2024-11-22 | 2026-12-04 | 2026-12-18 |
+| [iceberg-cpp](https://github.com/apache/iceberg-cpp) | Apache Iceberg C++ | C++ | 228 | Apache License 2.0 | 2024-11-22 | 2026-12-04 | 2026-12-20 |
 | [arrow-java](https://github.com/apache/arrow-java) | Official Java implementation of Apache Arrow | Java | 104 | Apache License 2.0 | 2024-11-25 | 2026-12-18 | 2026-12-19 |
 | [otava-website](https://github.com/apache/otava-website) | Website for Apache Otava (incubating) | TypeScript | 1 | Apache License 2.0 | 2024-11-28 | 2026-11-11 | 2026-12-19 |
 | [auron-sites](https://github.com/apache/auron-sites) | Apache Auron Site | TypeScript | 4 | - | 2024-12-03 | 2026-11-11 | 2026-11-19 |
@@ -2970,7 +2970,7 @@ Statistics Date: 2026-12-19 13:56:04
 | [infrastructure-voter-gateway](https://github.com/apache/infrastructure-voter-gateway) | Apache infrastructure | Python | 0 | - | 2025-01-24 | 2026-07-22 | 2025-01-27 |
 | [echarts-from-mermaid](https://github.com/apache/echarts-from-mermaid) | Apache ECharts From Mermaid | TypeScript | 25 | - | 2025-01-26 | 2026-08-17 | 2026-09-06 |
 | [casbin-rust-semantic-release-action-rust](https://github.com/apache/casbin-rust-semantic-release-action-rust) | Reusable GitHub Actions for Rust projects | Nix | 2 | ISC License | 2025-02-02 | 2026-07-22 | 2026-05-15 |
-| [iggy-website](https://github.com/apache/iggy-website) | Apache Iggy Website | HTML | 6 | Apache License 2.0 | 2025-02-09 | 2026-11-23 | 2026-12-19 |
+| [iggy-website](https://github.com/apache/iggy-website) | Apache Iggy Website | HTML | 6 | Apache License 2.0 | 2025-02-09 | 2026-11-23 | 2026-12-20 |
 | [shenyu-client-java](https://github.com/apache/shenyu-client-java) | Apache ShenYu is a Java native API Gateway for service proxy, protocol conversion and API governance. | Java | 9 | - | 2025-02-10 | 2026-12-01 | 2026-12-01 |
 | [tooling-trusted-releases](https://github.com/apache/tooling-trusted-releases) | Apache Trusted Releases | Python | 32 | Apache License 2.0 | 2025-02-10 | 2026-11-17 | 2026-12-18 |
 | [infrastructure-abc](https://github.com/apache/infrastructure-abc) | Apache Infrastructure Abuse and Connectivity Help Center | JavaScript | 0 | - | 2025-02-13 | 2026-07-22 | 2026-03-10 |
@@ -2988,12 +2988,12 @@ Statistics Date: 2026-12-19 13:56:04
 | [iotdb-mcp-server](https://github.com/apache/iotdb-mcp-server) | Apache IoTDB MCP Server | Python | 40 | Apache License 2.0 | 2025-04-02 | 2026-12-07 | 2026-12-16 |
 | [infrastructure-catalog-service](https://github.com/apache/infrastructure-catalog-service) | ASF Infrastructure Catalog Service | Python | 0 | Apache License 2.0 | 2025-04-02 | 2026-07-22 | 2026-07-16 |
 | [incubator-resilientdb-orbit](https://github.com/apache/incubator-resilientdb-orbit) | Global-Scale Sustainable Blockchain Fabric | Svelte | 0 | Apache License 2.0 | 2025-04-12 | 2026-07-22 | 2026-02-05 |
-| [attic](https://github.com/apache/attic) | Attic | Ruby | 3 | - | 2025-04-13 | 2026-11-03 | 2026-12-13 |
+| [attic](https://github.com/apache/attic) | Attic | Ruby | 3 | - | 2025-04-13 | 2026-11-03 | 2026-12-19 |
 | [hamilton-101](https://github.com/apache/hamilton-101) | Apache hamilton | None | 0 | - | 2025-04-18 | 2026-07-22 | 2025-04-18 |
 | [ambari-deploy](https://github.com/apache/ambari-deploy) | Apache ambari | Python | 2 | - | 2025-04-21 | 2026-07-22 | 2026-05-15 |
 | [doris-mcp-server](https://github.com/apache/doris-mcp-server) | Apache Doris MCP Server | Python | 363 | Apache License 2.0 | 2025-05-06 | 2026-12-15 | 2026-12-07 |
 | [skywalking-mcp](https://github.com/apache/skywalking-mcp) | Apache SkyWalking MCP Server | Go | 43 | Apache License 2.0 | 2025-05-11 | 2026-12-02 | 2026-12-16 |
-| [doris-opentelemetry-demo](https://github.com/apache/doris-opentelemetry-demo) | Apache doris | JavaScript | 14 | Apache License 2.0 | 2025-05-12 | 2026-10-30 | 2026-12-18 |
+| [doris-opentelemetry-demo](https://github.com/apache/doris-opentelemetry-demo) | Apache doris | JavaScript | 14 | Apache License 2.0 | 2025-05-12 | 2026-10-30 | 2026-12-20 |
 | [openserverless-build](https://github.com/apache/openserverless-build) | Apache openserverless | Scala | 0 | Apache License 2.0 | 2025-05-13 | 2026-11-04 | 2026-11-24 |
 | [openserverless-admin](https://github.com/apache/openserverless-admin) | Apache openserverless | None | 1 | - | 2025-05-13 | 2026-09-25 | 2025-05-13 |
 | [arrow-js](https://github.com/apache/arrow-js) | Official JavaScript implementation of Apache Arrow | TypeScript | 115 | Apache License 2.0 | 2025-05-14 | 2026-12-17 | 2026-12-07 |
@@ -3010,7 +3010,7 @@ Statistics Date: 2026-12-19 13:56:04
 | [casbin-jcasbin-postgres-watcher](https://github.com/apache/casbin-jcasbin-postgres-watcher) | PostgreSQL adapter for Casbin | Java | 3 | Apache License 2.0 | 2025-06-20 | 2026-07-22 | 2026-07-24 |
 | [airavata-portals](https://github.com/apache/airavata-portals) | Apache airavata | JavaScript | 5 | Apache License 2.0 | 2025-06-21 | 2026-07-22 | 2026-09-07 |
 | [iggy-setup](https://github.com/apache/iggy-setup) | Apache Iggy: Hyper-Efficient Message Streaming at Laser Speed | TypeScript | 2 | Apache License 2.0 | 2025-06-28 | 2026-07-24 | 2026-01-30 |
-| [fluss-website](https://github.com/apache/fluss-website) | Apache Fluss Website | None | 4 | - | 2025-07-01 | 2026-09-25 | 2026-12-18 |
+| [fluss-website](https://github.com/apache/fluss-website) | Apache Fluss Website | None | 4 | - | 2025-07-01 | 2026-09-25 | 2026-12-20 |
 | [fluss-shaded](https://github.com/apache/fluss-shaded) | Apache Fluss (Incubating) shaded artifacts repository | Java | 7 | Apache License 2.0 | 2025-07-01 | 2026-10-09 | 2026-09-18 |
 | [casbin-python-cli](https://github.com/apache/casbin-python-cli) | Python CLI for Casbin | Python | 1 | Apache License 2.0 | 2025-07-03 | 2026-07-22 | 2026-05-15 |
 | [grails-gradle-publish](https://github.com/apache/grails-gradle-publish) | Apache Grails - Gradle Plugin - Grails Publish | Groovy | 8 | Apache License 2.0 | 2025-07-05 | 2026-10-13 | 2026-12-16 |
@@ -3032,25 +3032,25 @@ Statistics Date: 2026-12-19 13:56:04
 | [fluss-rust](https://github.com/apache/fluss-rust) | Rust Client for Apache Fluss (Incubating) | Rust | 59 | Apache License 2.0 | 2025-08-22 | 2026-11-09 | 2026-08-07 |
 | [tooling-actions](https://github.com/apache/tooling-actions) | Apache Trusted Release Actions | Shell | 5 | Apache License 2.0 | 2025-08-22 | 2026-11-10 | 2026-12-16 |
 | [sedona-spatialbench](https://github.com/apache/sedona-spatialbench) | A benchmark for assessing geospatial SQL analytics query performance across database systems | Rust | 51 | Apache License 2.0 | 2025-08-25 | 2026-12-15 | 2026-12-18 |
-| [sedona-db](https://github.com/apache/sedona-db) | A single-node analytical database engine with geospatial as a first-class citizen | Rust | 537 | Apache License 2.0 | 2025-08-25 | 2026-12-18 | 2026-12-19 |
+| [sedona-db](https://github.com/apache/sedona-db) | A single-node analytical database engine with geospatial as a first-class citizen | Rust | 538 | Apache License 2.0 | 2025-08-25 | 2026-12-20 | 2026-12-19 |
 | [hertzbeat-collector-go](https://github.com/apache/hertzbeat-collector-go) | Real-time observability system with agentless, performance cluster, prometheus-compatible, custom monitoring and status page building capabilities. | Go | 25 | Apache License 2.0 | 2025-09-01 | 2026-12-02 | 2026-05-15 |
 | [lucenenet-extensions](https://github.com/apache/lucenenet-extensions) | Apache lucenenet | None | 1 | - | 2025-09-02 | 2026-07-22 | 2025-09-02 |
 | [tvm-ffi](https://github.com/apache/tvm-ffi) | Open ABI and FFI for Machine Learning Systems | C++ | 487 | Apache License 2.0 | 2025-09-13 | 2026-12-14 | 2026-12-16 |
 | [datafusion-sandbox](https://github.com/apache/datafusion-sandbox) | DataFusion Test Sandbox | Rust | 6 | Apache License 2.0 | 2025-09-17 | 2026-07-22 | 2026-12-13 |
-| [grails-website](https://github.com/apache/grails-website) | Apache Grails Website & Documentation | None | 5 | - | 2025-09-19 | 2026-11-12 | 2026-12-19 |
+| [grails-website](https://github.com/apache/grails-website) | Apache Grails Website & Documentation | None | 5 | - | 2025-09-19 | 2026-11-12 | 2026-12-20 |
 | [cloudstack-extensions](https://github.com/apache/cloudstack-extensions) | Extensions for Apache CloudStack | Shell | 4 | Apache License 2.0 | 2025-09-23 | 2026-10-13 | 2026-12-02 |
 | [casbin-rust-redis-watcher](https://github.com/apache/casbin-rust-redis-watcher) | Redis watcher for Casbin-RS | Rust | 1 | Apache License 2.0 | 2025-09-24 | 2026-07-22 | 2026-05-15 |
 | [grails-gradle-codestyle](https://github.com/apache/grails-gradle-codestyle) | Apache grails | None | 1 | - | 2025-10-14 | 2026-07-22 | 2025-10-14 |
 | [opendal-yinyang](https://github.com/apache/opendal-yinyang) | Apache OpenDAL™ YinYang: a cross-platform filesystem foundation. | Rust | 56 | Apache License 2.0 | 2025-10-15 | 2026-11-27 | 2026-11-12 |
 | [solr-mcp](https://github.com/apache/solr-mcp) | Solr MCP Server | Java | 24 | Apache License 2.0 | 2025-10-17 | 2026-11-24 | 2026-12-15 |
 | [opendal-oli](https://github.com/apache/opendal-oli) | `oli` stands for OpenDAL Command Line Interface. It aims to provide a unified and user-friendly way to manipulate data stored in various storage service. | Rust | 28 | Apache License 2.0 | 2025-10-17 | 2026-11-19 | 2026-10-03 |
-| [incubator-texera-site](https://github.com/apache/incubator-texera-site) | Apache Texera Website | SCSS | 3 | Apache License 2.0 | 2025-10-18 | 2026-10-23 | 2026-12-07 |
+| [incubator-texera-site](https://github.com/apache/incubator-texera-site) | Apache Texera Website | SCSS | 3 | Apache License 2.0 | 2025-10-18 | 2026-10-23 | 2026-12-19 |
 | [openserverless-devcontainer](https://github.com/apache/openserverless-devcontainer) | Apache openserverless | Dockerfile | 3 | Apache License 2.0 | 2025-10-30 | 2026-10-22 | 2026-11-24 |
 | [phoenix-adapters](https://github.com/apache/phoenix-adapters) | Apache Phoenix Adapters | Java | 122 | Apache License 2.0 | 2025-11-06 | 2026-11-19 | 2026-12-15 |
 | [infrastructure-staged](https://github.com/apache/infrastructure-staged) | Apache infrastructure | Python | 2 | - | 2025-11-07 | 2026-11-12 | 2026-11-12 |
-| [ossie](https://github.com/apache/ossie) | Apache Ossie, industry wide specification effort to standardize how we exchange semantic metadata across analytics, AI and BI platforms, providing a vendor neutral, single source of truth for semantic data | Python | 3015 | Apache License 2.0 | 2025-11-18 | 2026-12-19 | 2026-12-19 |
+| [ossie](https://github.com/apache/ossie) | Apache Ossie, industry wide specification effort to standardize how we exchange semantic metadata across analytics, AI and BI platforms, providing a vendor neutral, single source of truth for semantic data | Python | 3021 | Apache License 2.0 | 2025-11-18 | 2026-12-20 | 2026-12-20 |
 | [rocketmq-a2a](https://github.com/apache/rocketmq-a2a) | Integrate Apache RocketMQ with A2A | Java | 48 | Apache License 2.0 | 2025-11-21 | 2026-09-23 | 2026-09-15 |
-| [terraform-provider-iceberg](https://github.com/apache/terraform-provider-iceberg) | Iceberg Terraform Provider | Go | 20 | Apache License 2.0 | 2025-11-24 | 2026-12-14 | 2026-12-15 |
+| [terraform-provider-iceberg](https://github.com/apache/terraform-provider-iceberg) | Iceberg Terraform Provider | Go | 20 | Apache License 2.0 | 2025-11-24 | 2026-12-14 | 2026-12-20 |
 | [casbin-node-casbin-drizzle-adapter](https://github.com/apache/casbin-node-casbin-drizzle-adapter) | Drizzle adapter for Node-Casbin | TypeScript | 8 | Apache License 2.0 | 2025-11-25 | 2026-08-24 | 2026-05-15 |
 | [artemis-website](https://github.com/apache/artemis-website) | Apache Artemis Website | HTML | 6 | - | 2025-11-28 | 2026-11-12 | 2026-12-17 |
 | [skywalking-banyandb-client-proto](https://github.com/apache/skywalking-banyandb-client-proto) | BanyanDB public client Protocol Buffer and gRPC definitions | Python | 5 | Apache License 2.0 | 2025-12-08 | 2026-07-22 | 2026-12-16 |
@@ -3085,7 +3085,7 @@ Statistics Date: 2026-12-19 13:56:04
 | [infrastructure-ldifdiff](https://github.com/apache/infrastructure-ldifdiff) | A diff for LDIF files | None | 1 | GNU Lesser General Public License v3.0 | 2026-02-10 | 2026-07-22 | 2021-06-19 |
 | [pouchdb-site](https://github.com/apache/pouchdb-site) | Apache pouchdb | HTML | 1 | - | 2026-02-16 | 2026-07-22 | 2026-11-30 |
 | [druid-operator](https://github.com/apache/druid-operator) | Apache druid | Go | 11 | Apache License 2.0 | 2026-02-18 | 2026-10-05 | 2026-07-02 |
-| [fineract-backoffice-ui](https://github.com/apache/fineract-backoffice-ui) | Angular back-office UI for Apache Fineract, the open-source core banking platform | TypeScript | 24 | Apache License 2.0 | 2026-02-25 | 2026-12-16 | 2026-12-19 |
+| [fineract-backoffice-ui](https://github.com/apache/fineract-backoffice-ui) | Angular back-office UI for Apache Fineract, the open-source core banking platform | TypeScript | 24 | Apache License 2.0 | 2026-02-25 | 2026-12-16 | 2026-12-20 |
 | [flink-agents-demos](https://github.com/apache/flink-agents-demos) | Demo projects and examples for Apache Flink Agents | Python | 18 | Apache License 2.0 | 2026-03-05 | 2026-10-07 | 2026-10-07 |
 | [datasketches-cuda](https://github.com/apache/datasketches-cuda) | Apache datasketches | C++ | 5 | Apache License 2.0 | 2026-03-20 | 2026-12-08 | 2026-12-08 |
 | [comdev](https://github.com/apache/comdev) | Apache comdev | JavaScript | 4 | Apache License 2.0 | 2026-03-28 | 2026-11-08 | 2026-12-14 |
@@ -3095,7 +3095,7 @@ Statistics Date: 2026-12-19 13:56:04
 | [infrastructure-cap](https://github.com/apache/infrastructure-cap) | ASF Infra CAP - Contingent Approval Provider | Python | 3 | Apache License 2.0 | 2026-04-13 | 2026-11-04 | 2026-12-17 |
 | [fluss-blog](https://github.com/apache/fluss-blog) | Apache Fluss Blog | CSS | 10 | - | 2026-04-18 | 2026-11-02 | 2026-12-15 |
 | [ant-antlibs-cyclonedx](https://github.com/apache/ant-antlibs-cyclonedx) | Provides support for the creation of CycloneDX SBOMs via Ant. | Java | 1 | Apache License 2.0 | 2026-04-26 | 2026-12-14 | 2026-12-16 |
-| [magpie](https://github.com/apache/magpie) | Agent-assisted maintainership and development framework for Apache projects — Triage, Mentoring, Drafting (agent-authored fixes with human review), and Pairing (developer-side dev-cycle) skills shipping; Agentic Autonomous (auto-merge) on the roadmap. | Python | 176 | Apache License 2.0 | 2026-04-28 | 2026-12-19 | 2026-12-19 |
+| [magpie](https://github.com/apache/magpie) | Agent-assisted maintainership and development framework for Apache projects — Triage, Mentoring, Drafting (agent-authored fixes with human review), and Pairing (developer-side dev-cycle) skills shipping; Agentic Autonomous (auto-merge) on the roadmap. | Python | 177 | Apache License 2.0 | 2026-04-28 | 2026-12-20 | 2026-12-20 |
 | [airflow-steward-test](https://github.com/apache/airflow-steward-test) | Apache airflow | None | 1 | - | 2026-04-29 | 2026-12-16 | 2026-04-29 |
 | [maven-executor](https://github.com/apache/maven-executor) | Apache Maven Executor | Java | 5 | Apache License 2.0 | 2026-04-29 | 2026-11-07 | 2026-12-19 |
 | [iotdb-client-nodejs](https://github.com/apache/iotdb-client-nodejs) | Apache IoTDB Client for Node.js | TypeScript | 4 | Apache License 2.0 | 2026-04-30 | 2026-10-12 | 2026-10-17 |
@@ -3110,16 +3110,16 @@ Statistics Date: 2026-12-19 13:56:04
 | [bifromq-tenon](https://github.com/apache/bifromq-tenon) | Apache BifroMQ Tenon is a satellite project of Apache BifroMQ (Incubating), connecting external systems through typed plugins and Lua data processing. | Rust | 5 | Apache License 2.0 | 2026-05-19 | 2026-11-05 | 2026-12-16 |
 | [perl-apache-test](https://github.com/apache/perl-apache-test) | Mirror of SVN perl/Apache-Test | Perl | 2 | Apache License 2.0 | 2026-05-19 | 2026-10-30 | 2026-10-30 |
 | [ozone-thirdparty](https://github.com/apache/ozone-thirdparty) | Third-party libraries for use with Apache Ozone | None | 1 | Apache License 2.0 | 2026-05-19 | 2026-11-10 | 2026-11-30 |
-| [fineract-loan-origination](https://github.com/apache/fineract-loan-origination) | Apache fineract | Java | 20 | Apache License 2.0 | 2026-05-20 | 2026-12-17 | 2026-12-18 |
+| [fineract-loan-origination](https://github.com/apache/fineract-loan-origination) | Apache fineract | Java | 20 | Apache License 2.0 | 2026-05-20 | 2026-12-17 | 2026-12-20 |
 | [fineract-consumer-facing](https://github.com/apache/fineract-consumer-facing) | Apache fineract | Java | 10 | Apache License 2.0 | 2026-05-20 | 2026-12-13 | 2026-12-19 |
-| [fineract-business-intelligence](https://github.com/apache/fineract-business-intelligence) | Apache fineract | Java | 7 | Apache License 2.0 | 2026-05-20 | 2026-12-18 | 2026-12-18 |
+| [fineract-business-intelligence](https://github.com/apache/fineract-business-intelligence) | Apache fineract | Java | 7 | Apache License 2.0 | 2026-05-20 | 2026-12-18 | 2026-12-20 |
 | [tooling-asfswhid](https://github.com/apache/tooling-asfswhid) | Python bindings for the swhid-rs SWHID v1.2 reference implementation (ISO/IEC 18670:2025) | Rust | 0 | Apache License 2.0 | 2026-05-20 | 2026-06-24 | 2026-06-12 |
 | [paimon-cpp](https://github.com/apache/paimon-cpp) | Paimon-cpp is a high-performance C++ implementation of Apache Paimon. | C++ | 81 | Apache License 2.0 | 2026-05-21 | 2026-12-09 | 2026-12-18 |
 | [solr-orbit](https://github.com/apache/solr-orbit) | Apache Solr Orbit macrobenchmarking framework | Python | 4 | Apache License 2.0 | 2026-05-21 | 2026-12-02 | 2026-12-09 |
 | [solr-orbit-workloads](https://github.com/apache/solr-orbit-workloads) | Default workload specifications for the Apache Solr Orbit macrobenchmarking framework | Python | 2 | Apache License 2.0 | 2026-05-21 | 2026-11-07 | 2026-12-12 |
 | [logging-flume-rpc](https://github.com/apache/logging-flume-rpc) | Apache Flume RPC provides the Avro and Thrift RPC clients, sources and sinks for Apache Flume. | Java | 1 | Apache License 2.0 | 2026-05-22 | 2026-12-04 | 2026-12-16 |
 | [cassandra-simulator](https://github.com/apache/cassandra-simulator) | Apache cassandra | Java | 2 | - | 2026-05-25 | 2026-12-06 | 2026-12-05 |
-| [maka](https://github.com/apache/maka) | Apache Maka (Incubating) is a high-performance agent workspace that keeps a complete record of everything it did. | Rust | 6054 | Apache License 2.0 | 2026-05-27 | 2026-12-19 | 2026-12-19 |
+| [maka](https://github.com/apache/maka) | Apache Maka (Incubating) is a high-performance agent workspace that keeps a complete record of everything it did. | Rust | 6090 | Apache License 2.0 | 2026-05-27 | 2026-12-20 | 2026-12-20 |
 | [doris-skills](https://github.com/apache/doris-skills) | Agent skills for Apache Doris | Shell | 56 | Apache License 2.0 | 2026-05-28 | 2026-12-19 | 2026-12-18 |
 | [doris-cli](https://github.com/apache/doris-cli) | Agent Doris CLI | Rust | 18 | Apache License 2.0 | 2026-05-29 | 2026-11-26 | 2026-12-18 |
 | [paimon-vector-index](https://github.com/apache/paimon-vector-index) | Apache Paimon Vector Index: pure Rust IVF-PQ for data lake vector search. | Rust | 27 | Apache License 2.0 | 2026-06-05 | 2026-11-24 | 2026-12-19 |
@@ -3127,21 +3127,21 @@ Statistics Date: 2026-12-19 13:56:04
 | [grails-intellij-plugin](https://github.com/apache/grails-intellij-plugin) | Grails plugin for IntelliJ IDEA | Java | 19 | Apache License 2.0 | 2026-06-08 | 2026-11-04 | 2026-12-14 |
 | [opendal-ghac-service-continuous-integration](https://github.com/apache/opendal-ghac-service-continuous-integration) | Apache opendal | None | 1 | - | 2026-06-09 | 2026-08-06 | 2026-08-06 |
 | [flink-ci-docker](https://github.com/apache/flink-ci-docker) | Apache flink | Dockerfile | 3 | - | 2026-06-12 | 2026-11-04 | 2026-11-24 |
-| [commons-secure-xml](https://github.com/apache/commons-secure-xml) | Apache Commons Secure XML | Java | 4 | Apache License 2.0 | 2026-06-18 | 2026-11-11 | 2026-12-19 |
+| [commons-secure-xml](https://github.com/apache/commons-secure-xml) | Apache Commons Secure XML | Java | 4 | Apache License 2.0 | 2026-06-18 | 2026-11-11 | 2026-12-20 |
 | [openserverless-mcp](https://github.com/apache/openserverless-mcp) | Apache openserverless | TypeScript | 1 | Apache License 2.0 | 2026-06-22 | 2026-09-25 | 2026-11-13 |
-| [magpie-site](https://github.com/apache/magpie-site) | Website for Apache Magpie — agent-assisted repository maintainership and development. | JavaScript | 10 | Apache License 2.0 | 2026-06-27 | 2026-12-04 | 2026-12-19 |
-| [paimon-full-text](https://github.com/apache/paimon-full-text) | Apache Paimon Full Text: Rust full text index for data lake search. | HTML | 8 | Apache License 2.0 | 2026-07-03 | 2026-12-18 | 2026-12-18 |
+| [magpie-site](https://github.com/apache/magpie-site) | Website for Apache Magpie — agent-assisted repository maintainership and development. | JavaScript | 10 | Apache License 2.0 | 2026-06-27 | 2026-12-04 | 2026-12-20 |
+| [paimon-full-text](https://github.com/apache/paimon-full-text) | Apache Paimon Full Text: Rust full text index for data lake search. | HTML | 8 | Apache License 2.0 | 2026-07-03 | 2026-12-18 | 2026-12-19 |
 | [ossie-temp](https://github.com/apache/ossie-temp) | Apache Ossie, industry wide specification effort to standardize how we exchange semantic metadata across analytics, AI and BI platforms, providing a vendor neutral, single source of truth for semantic data | Java | 82 | Apache License 2.0 | 2026-07-04 | 2026-10-13 | 2026-10-07 |
 | [ossie-website](https://github.com/apache/ossie-website) | Apache Ossie Website | HTML | 7 | Apache License 2.0 | 2026-07-04 | 2026-11-07 | 2026-12-18 |
 | [magpie-economics](https://github.com/apache/magpie-economics) | Apache magpie | None | 1 | Apache License 2.0 | 2026-07-05 | 2026-07-22 | 2026-07-05 |
-| [conferences-cc-website](https://github.com/apache/conferences-cc-website) | CommunityOverCode Website | Rich Text Format | 2 | Apache License 2.0 | 2026-07-07 | 2026-11-12 | 2026-12-19 |
+| [conferences-cc-website](https://github.com/apache/conferences-cc-website) | CommunityOverCode Website | Rich Text Format | 2 | Apache License 2.0 | 2026-07-07 | 2026-11-12 | 2026-12-20 |
 | [tomcat-site](https://github.com/apache/tomcat-site) | Apache Tomcat Site Mirror | XSLT | 1 | - | 2026-07-16 | 2026-10-29 | 2026-12-17 |
 | [iotdb-client-rust](https://github.com/apache/iotdb-client-rust) | Apache IoTDB Client for Rust | Rust | 1 | Apache License 2.0 | 2026-07-20 | 2026-10-05 | 2026-12-07 |
 | [datasketches-tck](https://github.com/apache/datasketches-tck) | A Technology Compatibility Kit for the DataSketches library. | Go | 2 | Apache License 2.0 | 2026-07-23 | 2026-12-17 | 2026-12-17 |
 | [cassandra-ecosystem](https://github.com/apache/cassandra-ecosystem) | Apache Cassandra ecosystem: co-located companion projects (Analytics + Sidecar) for Apache Cassandra® | Java | 2 | Apache License 2.0 | 2026-07-27 | 2026-11-05 | 2026-11-05 |
-| [rai-site](https://github.com/apache/rai-site) | Apache Responsible AI Website | HTML | 1 | Apache License 2.0 | 2026-07-30 | 2026-11-21 | 2026-12-17 |
+| [rai-site](https://github.com/apache/rai-site) | Apache Responsible AI Website | HTML | 1 | Apache License 2.0 | 2026-07-30 | 2026-11-21 | 2026-12-20 |
 | [asterixdb-mcp](https://github.com/apache/asterixdb-mcp) | Apache asterixdb | None | 0 | - | 2026-07-30 | 2026-07-30 | 2026-07-30 |
-| [tooling-llmao](https://github.com/apache/tooling-llmao) | llmao | Python | 4 | Apache License 2.0 | 2026-08-05 | 2026-12-07 | 2026-12-15 |
+| [tooling-llmao](https://github.com/apache/tooling-llmao) | llmao | Python | 4 | Apache License 2.0 | 2026-08-05 | 2026-12-07 | 2026-12-19 |
 | [spark-connect-gateway](https://github.com/apache/spark-connect-gateway) | Apache Spark Connect Gateway | Rust | 16 | Apache License 2.0 | 2026-08-09 | 2026-11-12 | 2026-12-16 |
 | [security-dash](https://github.com/apache/security-dash) | Apache security | JavaScript | 0 | Apache License 2.0 | 2026-08-12 | 2026-11-03 | 2026-12-18 |
 | [drill-mcp](https://github.com/apache/drill-mcp) | Apache drill | Python | 2 | Apache License 2.0 | 2026-08-12 | 2026-11-18 | 2026-12-08 |
@@ -3151,20 +3151,20 @@ Statistics Date: 2026-12-19 13:56:04
 | [asyncband-site](https://github.com/apache/asyncband-site) | Apache Asyncband™ Website | TypeScript | 1 | Apache License 2.0 | 2026-08-23 | 2026-12-17 | 2026-12-17 |
 | [sourcelume-spec](https://github.com/apache/sourcelume-spec) | Apache Sourcelume is open-source instrumentation for AI training-data provenance — a metadata specification, a reference registry, and tooling that let dataset curators and model producers publish signed, independently verifiable records of where their data came from and what terms it carries. | Python | 3 | Apache License 2.0 | 2026-08-23 | 2026-10-26 | 2026-12-07 |
 | [sourcelume-registry](https://github.com/apache/sourcelume-registry) | Apache Sourcelume Registry: reference registry for AI training-data provenance records | Java | 4 | Apache License 2.0 | 2026-08-23 | 2026-12-02 | 2026-12-18 |
-| [iceberg-verification](https://github.com/apache/iceberg-verification) | Conformance fixtures for verifying Apache Iceberg implementations | Python | 18 | Apache License 2.0 | 2026-08-24 | 2026-12-10 | 2026-12-09 |
+| [iceberg-verification](https://github.com/apache/iceberg-verification) | Conformance fixtures for verifying Apache Iceberg implementations | Python | 18 | Apache License 2.0 | 2026-08-24 | 2026-12-10 | 2026-12-19 |
 | [terraform-provider-polaris](https://github.com/apache/terraform-provider-polaris) | Terraform provider for Apache Polaris, the interoperable, open source catalog for Apache Iceberg | None | 4 | Apache License 2.0 | 2026-08-24 | 2026-11-04 | 2026-08-25 |
 | [sourcelume-reports](https://github.com/apache/sourcelume-reports) | Apache sourcelume | None | 1 | - | 2026-09-01 | 2026-11-07 | 2026-11-07 |
 | [logging-flume-mongodb](https://github.com/apache/logging-flume-mongodb) | Apache Flume MongoDB provides the MongoDB sink for Apache Flume. | Java | 0 | Apache License 2.0 | 2026-09-01 | 2026-12-04 | 2026-12-08 |
 | [skywalking-ai-sessionizer](https://github.com/apache/skywalking-ai-sessionizer) | Apache SkyWalking AI Sessionizer - conversation-level observability for long-lived AI agents | Go | 8 | Apache License 2.0 | 2026-09-03 | 2026-12-18 | 2026-12-16 |
-| [grails-micronaut](https://github.com/apache/grails-micronaut) | Apache Grails Micronaut integration | Groovy | 1 | Apache License 2.0 | 2026-09-06 | 2026-12-17 | 2026-12-18 |
-| [datafusion-iceberg](https://github.com/apache/datafusion-iceberg) | Apache DataFusion Iceberg Integration | Rust | 41 | Apache License 2.0 | 2026-09-09 | 2026-12-10 | 2026-12-18 |
+| [grails-micronaut](https://github.com/apache/grails-micronaut) | Apache Grails Micronaut integration | Groovy | 1 | Apache License 2.0 | 2026-09-06 | 2026-12-17 | 2026-12-19 |
+| [datafusion-iceberg](https://github.com/apache/datafusion-iceberg) | Apache DataFusion Iceberg Integration | Rust | 42 | Apache License 2.0 | 2026-09-09 | 2026-12-19 | 2026-12-18 |
 | [comdev-metrics](https://github.com/apache/comdev-metrics) | Apache comdev | Python | 2 | Apache License 2.0 | 2026-09-09 | 2026-12-14 | 2026-12-16 |
 | [comdev-calendar](https://github.com/apache/comdev-calendar) | Apache comdev | Python | 0 | Apache License 2.0 | 2026-09-09 | 2026-11-08 | 2026-12-17 |
 | [openserverless-patches](https://github.com/apache/openserverless-patches) | Apache openserverless | Go | 0 | - | 2026-09-12 | 2026-09-12 | 2026-09-12 |
 | [rocketmq-ai](https://github.com/apache/rocketmq-ai) | Apache RocketMQ with AI | Java | 3 | Apache License 2.0 | 2026-09-14 | 2026-12-02 | 2026-11-23 |
 | [openserverless-configurator](https://github.com/apache/openserverless-configurator) | Apache openserverless | TypeScript | 1 | - | 2026-09-28 | 2026-10-07 | 2026-09-28 |
 | [tooling-gofannon-fork](https://github.com/apache/tooling-gofannon-fork) | Fork of The-AI-Alliance/gofannon, used to submit contributions upstream. Not a fork of apache/tooling-gofannon. | None | 0 | Apache License 2.0 | 2026-09-29 | 2026-10-27 | 2026-11-03 |
-| [ossie-converters](https://github.com/apache/ossie-converters) | Apache Ossie, industry wide specification effort to standardize how we exchange semantic metadata across analytics, AI and BI platforms, providing a vendor neutral, single source of truth for semantic data. This is the Ossie converters. | Python | 118 | Apache License 2.0 | 2026-09-29 | 2026-12-19 | 2026-12-19 |
+| [ossie-converters](https://github.com/apache/ossie-converters) | Apache Ossie, industry wide specification effort to standardize how we exchange semantic metadata across analytics, AI and BI platforms, providing a vendor neutral, single source of truth for semantic data. This is the Ossie converters. | Python | 118 | Apache License 2.0 | 2026-09-29 | 2026-12-19 | 2026-12-20 |
 | [hive-test-datasets](https://github.com/apache/hive-test-datasets) | Apache hive | None | 1 | Apache License 2.0 | 2026-09-29 | 2026-11-05 | 2026-11-05 |
 | [iggy-demos](https://github.com/apache/iggy-demos) | Apache Iggy demos: demo applications and use cases built on Apache Iggy | Java | 1 | Apache License 2.0 | 2026-10-07 | 2026-12-11 | 2026-12-11 |
 | [ambari-mpacks](https://github.com/apache/ambari-mpacks) | Apache ambari | Python | 0 | Apache License 2.0 | 2026-10-10 | 2026-10-10 | 2026-10-10 |
@@ -3176,18 +3176,18 @@ Statistics Date: 2026-12-19 13:56:04
 | [tooling-noisy-tokens](https://github.com/apache/tooling-noisy-tokens) | Apache tooling | None | 0 | - | 2026-10-16 | 2026-10-16 | 2026-10-16 |
 | [sourcelume-sample](https://github.com/apache/sourcelume-sample) | Apache Sourcelume Sample: a tiny char-level model trained end-to-end with full training-data provenance | Python | 2 | Apache License 2.0 | 2026-10-16 | 2026-11-10 | 2026-11-20 |
 | [tooling-noisy-secrets](https://github.com/apache/tooling-noisy-secrets) | Noisy Secrets | Python | 1 | Apache License 2.0 | 2026-10-17 | 2026-11-17 | 2026-12-15 |
-| [tooling-memory](https://github.com/apache/tooling-memory) | Durable memory for disposable agents | Rust | 6 | Apache License 2.0 | 2026-10-18 | 2026-12-08 | 2026-12-19 |
+| [tooling-memory](https://github.com/apache/tooling-memory) | Durable memory for disposable agents | Rust | 6 | Apache License 2.0 | 2026-10-18 | 2026-12-08 | 2026-12-20 |
 | [infrastructure-rename-tested-ok](https://github.com/apache/infrastructure-rename-tested-ok) | Apache infrastructure | None | 0 | - | 2026-10-19 | 2026-10-19 | 2026-10-19 |
 | [camel-kit](https://github.com/apache/camel-kit) | Apache Camel Kit | Java | 4 | Other | 2026-10-21 | 2026-11-23 | 2026-12-16 |
 | [casbin-node-extensions](https://github.com/apache/casbin-node-extensions) | Apache Casbin Node Extensions: storage adapters, watchers, framework middlewares, and utilities for Node.js - the monorepo for the node-casbin ecosystem. | TypeScript | 0 | Apache License 2.0 | 2026-10-28 | 2026-11-12 | 2026-12-10 |
-| [dubbo-net](https://github.com/apache/dubbo-net) | .NET Implementation For Apache Dubbo. | C# | 17 | Apache License 2.0 | 2026-10-30 | 2026-12-04 | 2026-12-02 |
+| [dubbo-net](https://github.com/apache/dubbo-net) | .NET Implementation For Apache Dubbo. | C# | 17 | Apache License 2.0 | 2026-10-30 | 2026-12-04 | 2026-12-19 |
 | [sling-agent-skills](https://github.com/apache/sling-agent-skills) | Apache sling | Python | 1 | Apache License 2.0 | 2026-10-30 | 2026-11-15 | 2026-10-30 |
 | [pulsar-spring](https://github.com/apache/pulsar-spring) | Apache Pulsar support for Spring | Java | 5 | Apache License 2.0 | 2026-11-04 | 2026-12-15 | 2026-12-17 |
 | [texera-security](https://github.com/apache/texera-security) | Apache texera | None | 0 | - | 2026-11-05 | 2026-12-08 | 2026-11-05 |
-| [iggy-connectors](https://github.com/apache/iggy-connectors) | Apache Iggy Connectors: move data between Apache Iggy streams and external systems | Rust | 12 | Apache License 2.0 | 2026-11-09 | 2026-12-04 | 2026-12-19 |
-| [iggy-swift-sdk](https://github.com/apache/iggy-swift-sdk) | This repository is a mirror of the Apache Iggy Swift SDK at https://github.com/apache/iggy/tree/master/foreign/swift | Swift | 2 | Apache License 2.0 | 2026-11-09 | 2026-12-14 | 2026-12-18 |
+| [iggy-connectors](https://github.com/apache/iggy-connectors) | Apache Iggy Connectors: move data between Apache Iggy streams and external systems | Rust | 12 | Apache License 2.0 | 2026-11-09 | 2026-12-04 | 2026-12-20 |
+| [iggy-swift-sdk](https://github.com/apache/iggy-swift-sdk) | This repository is a mirror of the Apache Iggy Swift SDK at https://github.com/apache/iggy/tree/master/foreign/swift | Swift | 2 | Apache License 2.0 | 2026-11-09 | 2026-12-14 | 2026-12-19 |
 | [iggy-php-sdk](https://github.com/apache/iggy-php-sdk) | This repository is a mirror of the Apache Iggy PHP SDK at https://github.com/apache/iggy/tree/master/foreign/php | PHP | 1 | Apache License 2.0 | 2026-11-09 | 2026-12-14 | 2026-12-18 |
-| [pulsar-client-rust](https://github.com/apache/pulsar-client-rust) | Apache Pulsar Rust client library | Rust | 3 | Apache License 2.0 | 2026-11-09 | 2026-11-29 | 2026-12-19 |
+| [pulsar-client-rust](https://github.com/apache/pulsar-client-rust) | Apache Pulsar Rust client library | Rust | 3 | Apache License 2.0 | 2026-11-09 | 2026-11-29 | 2026-12-20 |
 | [tooling-directory](https://github.com/apache/tooling-directory) | Directory: LDAP groups, names and member status, the LDAP audit log and the people API (in preparation) | Python | 0 | Apache License 2.0 | 2026-11-10 | 2026-11-23 | 2026-12-16 |
 | [tooling-roster](https://github.com/apache/tooling-roster) | Roster: the ASF's bodies, the people in them, invitations and account requests | Python | 0 | Apache License 2.0 | 2026-11-10 | 2026-11-24 | 2026-12-17 |
 | [logging-flume-samples](https://github.com/apache/logging-flume-samples) | Sample applications for Apache Flume | Java | 0 | Apache License 2.0 | 2026-11-11 | 2026-12-03 | 2026-12-03 |
@@ -3212,4 +3212,4 @@ Statistics Date: 2026-12-19 13:56:04
 | [commons-units](https://github.com/apache/commons-units) | Apache commons | Java | 0 | Apache License 2.0 | 2026-12-13 | 2026-12-15 | 2026-12-18 |
 | [frontrange](https://github.com/apache/frontrange) | Front Range | Python | 5 | Apache License 2.0 | 2026-12-17 | 2026-12-18 | 2026-12-18 |
 | [frontrange-site](https://github.com/apache/frontrange-site) | Front Range website (built from apache/frontrange; send changes there) | None | 2 | - | 2026-12-17 | 2026-12-18 | 2026-12-18 |
-| [datafusion-comet-unplugged](https://github.com/apache/datafusion-comet-unplugged) | Research: Spark SQL on Apache DataFusion Ballista, without Spark or a JVM (experimental) | Rust | 0 | Apache License 2.0 | 2026-12-18 | 2026-12-18 | 2026-12-18 |
+| [datafusion-comet-unplugged](https://github.com/apache/datafusion-comet-unplugged) | Research: Spark SQL on Apache DataFusion Ballista, without Spark or a JVM (experimental) | Rust | 0 | Apache License 2.0 | 2026-12-18 | 2026-12-18 | 2026-12-20 |
