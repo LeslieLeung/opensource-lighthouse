@@ -1,10 +1,10 @@
 # Uber
 
-共 193 个项目，近半年内活跃项目 42 个，2 个团队， 189510 个 Star。
+共 193 个项目，近半年内活跃项目 42 个，2 个团队， 189534 个 Star。
 
 语言 Top 3：Go, JavaScript, Python
 
-统计时间：2026-12-21 17:42:18
+统计时间：2026-12-22 15:39:58
 
 | 项目 | 简介 | 语言 | Star 数 | 协议 | 创建时间 | 最后更新时间 | 最后提交时间 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -38,7 +38,7 @@
 | [uberalls](https://github.com/uber/uberalls) | Track code coverage metrics with Jenkins and Phabricator | Go | 186 | MIT License | 2015-04-07 | 2026-07-31 | 2020-03-05 |
 | [grafana-dash-gen](https://github.com/uber/grafana-dash-gen) | grafana dash dash dash gen | TypeScript | 531 | MIT License | 2015-04-10 | 2026-12-15 | 2026-12-05 |
 | [standard](https://github.com/uber/standard) | JavaScript Standard Style — One Style to Rule Them All | JavaScript | 70 | MIT License | 2015-04-13 | 2023-04-11 | 2017-04-17 |
-| [arcanist](https://github.com/uber/arcanist) | Command line interface for Phabricator | PHP | 30 | Apache License 2.0 | 2015-05-20 | 2026-08-31 | 2026-09-03 |
+| [arcanist](https://github.com/uber/arcanist) | Command line interface for Phabricator | PHP | 30 | Apache License 2.0 | 2015-05-20 | 2026-08-31 | 2026-12-21 |
 | [libphutil](https://github.com/uber/libphutil) | A collection of PHP utility classes | C++ | 8 | Apache License 2.0 | 2015-05-20 | 2026-10-21 | 2026-06-16 |
 | [ringpop-go](https://github.com/uber/ringpop-go) | Scalable, fault-tolerant application-layer sharding for Go applications | Go | 884 | MIT License | 2015-06-05 | 2026-12-14 | 2025-10-16 |
 | [signals-ios](https://github.com/uber/signals-ios) | Typeful eventing | Objective-C | 520 | MIT License | 2015-06-18 | 2026-12-10 | 2019-01-04 |
@@ -71,18 +71,18 @@
 | [queryparser](https://github.com/uber/queryparser) | Parsing and analysis of Vertica, Hive, and Presto SQL. | Haskell | 1076 | MIT License | 2017-04-13 | 2026-12-16 | 2022-02-16 |
 | [startup-reason-reporter](https://github.com/uber/startup-reason-reporter) | Reports the reason why an iOS App started. | Objective-C | 98 | MIT License | 2017-04-25 | 2025-07-16 | 2018-07-10 |
 | [storagetapper](https://github.com/uber/storagetapper) | StorageTapper is a scalable realtime MySQL change data streaming, logical backup and logical replication service | Go | 363 | MIT License | 2017-05-07 | 2026-11-19 | 2023-03-19 |
-| [UberSignature](https://github.com/uber/UberSignature) | Provides an iOS view controller allowing a user to draw their signature with their finger in a realistic style. | Objective-C | 1282 | MIT License | 2017-05-13 | 2026-12-19 | 2020-09-16 |
+| [UberSignature](https://github.com/uber/UberSignature) | Provides an iOS view controller allowing a user to draw their signature with their finger in a realistic style. | Objective-C | 1281 | MIT License | 2017-05-13 | 2026-12-21 | 2020-09-16 |
 | [crumb](https://github.com/uber/crumb) | An annotation processor for breadcrumbing metadata across compilation boundaries. | Kotlin | 122 | Apache License 2.0 | 2017-06-21 | 2026-12-21 | 2021-12-01 |
 | [NEAL](https://github.com/uber/NEAL) | 🔎🐞 A language-agnostic linting platform  | OCaml | 429 | MIT License | 2017-08-14 | 2026-11-24 | 2022-04-15 |
-| [RIBs](https://github.com/uber/RIBs) | Uber's cross-platform mobile architecture framework - Android Repository | Kotlin | 7961 | Apache License 2.0 | 2017-10-03 | 2026-12-17 | 2026-10-22 |
+| [RIBs](https://github.com/uber/RIBs) | Uber's cross-platform mobile architecture framework - Android Repository | Kotlin | 7962 | Apache License 2.0 | 2017-10-03 | 2026-12-22 | 2026-10-22 |
 | [artist](https://github.com/uber/artist) | An artist creates views. Artist is a Gradle plugin that codegens a base set of Android Views. | Kotlin | 210 | Apache License 2.0 | 2017-11-08 | 2026-02-26 | 2023-07-27 |
 | [dynamodb-cross-region-library](https://github.com/uber/dynamodb-cross-region-library) | A library to facilitate cross-region replication with Amazon DynamoDB Streams. | Java | 3 | Other | 2017-11-16 | 2026-10-29 | 2023-03-19 |
 | [ios-snapshot-test-case](https://github.com/uber/ios-snapshot-test-case) | Snapshot view unit tests for iOS | Objective-C | 1866 | MIT License | 2017-12-13 | 2026-12-20 | 2025-12-02 |
-| [h3](https://github.com/uber/h3) | Hexagonal hierarchical geospatial indexing system | C | 6816 | Apache License 2.0 | 2017-12-21 | 2026-12-20 | 2026-12-18 |
+| [h3](https://github.com/uber/h3) | Hexagonal hierarchical geospatial indexing system | C | 6817 | Apache License 2.0 | 2017-12-21 | 2026-12-22 | 2026-12-22 |
 | [marmaray](https://github.com/uber/marmaray) | Generic Data Ingestion & Dispersal Library for Hadoop | Java | 481 | Other | 2018-01-05 | 2026-11-03 | 2023-03-19 |
 | [trucking-labor-analysis](https://github.com/uber/trucking-labor-analysis) | An economic analysis of the potential effects on the trucking labor market from self-driving trucks. | Stata | 33 | Other | 2018-01-17 | 2024-10-25 | 2023-10-02 |
-| [prototool](https://github.com/uber/prototool) | Your Swiss Army Knife for Protocol Buffers | Go | 5024 | MIT License | 2018-02-07 | 2026-12-19 | 2022-03-01 |
-| [h3-java](https://github.com/uber/h3-java) | Java bindings for H3, a hierarchical hexagonal geospatial indexing system | Java | 339 | Apache License 2.0 | 2018-02-15 | 2026-12-21 | 2026-12-20 |
+| [prototool](https://github.com/uber/prototool) | Your Swiss Army Knife for Protocol Buffers | Go | 5023 | MIT License | 2018-02-07 | 2026-12-22 | 2022-03-01 |
+| [h3-java](https://github.com/uber/h3-java) | Java bindings for H3, a hierarchical hexagonal geospatial indexing system | Java | 340 | Apache License 2.0 | 2018-02-15 | 2026-12-22 | 2026-12-21 |
 | [nebula.gl](https://github.com/uber/nebula.gl) | A suite of 3D-enabled data editing overlays, suitable for deck.gl | TypeScript | 730 | Other | 2018-02-15 | 2026-12-11 | 2024-05-28 |
 | [nanoscope-art](https://github.com/uber/nanoscope-art) | None | C++ | 50 | Apache License 2.0 | 2018-02-28 | 2026-11-04 | 2023-05-20 |
 | [nanoscope](https://github.com/uber/nanoscope) |  An extremely accurate Android method tracing tool. | HTML | 1273 | Apache License 2.0 | 2018-03-05 | 2026-11-19 | 2020-05-18 |
@@ -99,7 +99,7 @@
 | [motif](https://github.com/uber/motif) | A simple DI API for Android / Java | Kotlin | 535 | Apache License 2.0 | 2018-07-30 | 2026-12-21 | 2026-12-03 |
 | [cyborg](https://github.com/uber/cyborg) | Display Android Vectordrawables on iOS. | Swift | 303 | Apache License 2.0 | 2018-08-06 | 2026-03-10 | 2020-09-30 |
 | [stylist](https://github.com/uber/stylist) | A stylist creates cool styles. Stylist is a Gradle plugin that codegens a base set of Android XML themes. | Kotlin | 356 | Apache License 2.0 | 2018-08-14 | 2026-12-21 | 2023-05-01 |
-| [h3-go](https://github.com/uber/h3-go) | Go bindings for H3, a hierarchical hexagonal geospatial indexing system | Go | 463 | Apache License 2.0 | 2018-08-17 | 2026-12-15 | 2026-12-18 |
+| [h3-go](https://github.com/uber/h3-go) | Go bindings for H3, a hierarchical hexagonal geospatial indexing system | Go | 463 | Apache License 2.0 | 2018-08-17 | 2026-12-15 | 2026-12-22 |
 | [aresdb](https://github.com/uber/aresdb) | A GPU-powered real-time analytics storage and query engine.  | Go | 3078 | Apache License 2.0 | 2018-09-20 | 2026-12-17 | 2024-07-13 |
 | [astro](https://github.com/uber/astro) | Astro is a tool for managing multiple Terraform executions as a single command | Go | 436 | Apache License 2.0 | 2018-09-21 | 2026-09-28 | 2023-03-19 |
 | [uber-poet](https://github.com/uber/uber-poet) | A mock swift project generator & build runner to help benchmark various module dependency graphs. | Python | 98 | Apache License 2.0 | 2018-11-06 | 2026-10-26 | 2022-01-12 |
@@ -107,7 +107,7 @@
 | [uber-graph-benchmark](https://github.com/uber/uber-graph-benchmark) | A framework to benchmark different graph databases, based on generated data from customizable schema, distribution, and size. | Java | 26 | Apache License 2.0 | 2018-11-12 | 2026-03-28 | 2019-01-30 |
 | [simple-store](https://github.com/uber/simple-store) | Simple yet performant asynchronous file storage for Android | Java | 90 | Apache License 2.0 | 2018-11-21 | 2026-10-09 | 2025-07-14 |
 | [client-platform-engineering](https://github.com/uber/client-platform-engineering) | A collection of cookbooks, scripts and binaries used to manage our macOS, Ubuntu and Windows endpoints | Ruby | 79 | Apache License 2.0 | 2018-11-28 | 2026-05-28 | 2024-12-07 |
-| [kraken](https://github.com/uber/kraken) | P2P Docker registry capable of distributing TBs of data in seconds | Go | 6790 | Apache License 2.0 | 2018-12-06 | 2026-12-20 | 2026-12-21 |
+| [kraken](https://github.com/uber/kraken) | P2P Docker registry capable of distributing TBs of data in seconds | Go | 6792 | Apache License 2.0 | 2018-12-06 | 2026-12-22 | 2026-12-22 |
 | [piranha](https://github.com/uber/piranha) | A tool for refactoring code related to feature flag APIs | Rust | 2553 | Apache License 2.0 | 2018-12-06 | 2026-12-11 | 2026-10-20 |
 | [xviz-data](https://github.com/uber/xviz-data) | Public data storage related to https://github.com/uber/xviz | None | 23 | - | 2018-12-06 | 2025-08-07 | 2019-03-13 |
 | [mockolo](https://github.com/uber/mockolo) | Efficient Mock Generator for Swift | Swift | 886 | Apache License 2.0 | 2018-12-14 | 2026-12-07 | 2026-11-14 |
@@ -149,7 +149,7 @@
 | [kubernetes-test-infra](https://github.com/uber/kubernetes-test-infra) | Uber fork of kubernetes-test-infra - for contribution use only | None | 0 | Apache License 2.0 | 2023-02-21 | 2026-12-01 | 2024-03-01 |
 | [aristotle](https://github.com/uber/aristotle) | Uber Fork of Aristotle - for contribution purposes | Python | 3 | Apache License 2.0 | 2023-03-03 | 2025-10-08 | 2025-10-08 |
 | [velociraptor](https://github.com/uber/velociraptor) | Uber Fork of Velociraptor - for contribution use only, not for production | None | 0 | Other | 2023-06-05 | 2023-06-05 | 2023-06-05 |
-| [go-vertex-ai](https://github.com/uber/go-vertex-ai) | A go implementation of the Google VertexAI API | Go | 50 | Apache License 2.0 | 2023-06-12 | 2026-11-03 | 2026-07-02 |
+| [go-vertex-ai](https://github.com/uber/go-vertex-ai) | A go implementation of the Google VertexAI API | Go | 51 | Apache License 2.0 | 2023-06-12 | 2026-12-21 | 2026-07-02 |
 | [opentelemetry-go](https://github.com/uber/opentelemetry-go) | Uber Fork of OpenTelemetry Go API and SDK - for Pull Requests only | None | 1 | Apache License 2.0 | 2023-07-06 | 2024-04-05 | 2023-07-05 |
 | [opentelemetry-java](https://github.com/uber/opentelemetry-java) | Uber fork of OpenTelemetry Java SDK - for Pull Request use | None | 0 | Apache License 2.0 | 2023-07-06 | 2024-09-12 | 2023-07-06 |
 | [opentelemetry-go-contrib](https://github.com/uber/opentelemetry-go-contrib) | Uber fork of Collection of extensions for OpenTelemetry-Go - for Pull Requests | None | 0 | Apache License 2.0 | 2023-07-06 | 2023-07-06 | 2023-07-05 |
@@ -169,13 +169,13 @@
 | [Moirai-SOSP25-logs](https://github.com/uber/Moirai-SOSP25-logs) | None | None | 0 | Other | 2025-08-08 | 2025-10-15 | 2025-10-07 |
 | [Moirai-SOSP25-code](https://github.com/uber/Moirai-SOSP25-code) | None | Python | 1 | Apache License 2.0 | 2025-10-07 | 2025-11-03 | 2025-10-10 |
 | [tango](https://github.com/uber/tango) | Tango provides a way to compute the changed targets for a given base and head and conflict graph. Uber's SubmitQueue relies on it to get changed targets to speculate the requests. | Go | 23 | Apache License 2.0 | 2025-12-18 | 2026-11-16 | 2026-12-21 |
-| [submitqueue](https://github.com/uber/submitqueue) | SubmitQueue is a high-performance speculative merge queue that keeps your trunk consistently green at scale. | Go | 269 | Apache License 2.0 | 2026-01-12 | 2026-12-21 | 2026-12-19 |
+| [submitqueue](https://github.com/uber/submitqueue) | SubmitQueue is a high-performance speculative merge queue that keeps your trunk consistently green at scale. | Go | 269 | Apache License 2.0 | 2026-01-12 | 2026-12-21 | 2026-12-22 |
 | [kotlin](https://github.com/uber/kotlin) | Uber fork of Kotlin (only used for patching critical bug fixes) - no new development | None | 0 | - | 2026-04-01 | 2026-04-08 | 2026-06-10 |
-| [ADR](https://github.com/uber/ADR) | ADR secures enterprise AI agents through observability, security benchmarking, and threat detection. Deployed at Uber. | Python | 2191 | Apache License 2.0 | 2026-04-19 | 2026-12-21 | 2026-12-21 |
+| [ADR](https://github.com/uber/ADR) | ADR secures enterprise AI agents through observability, security benchmarking, and threat detection. Deployed at Uber. | Python | 2191 | Apache License 2.0 | 2026-04-19 | 2026-12-21 | 2026-12-22 |
 | [uber-career-prep-playbook](https://github.com/uber/uber-career-prep-playbook) | Uber's Career Prep Open Source Playbook outlines the steps, recommendations, and guidance for building a program that helps undergraduate engineering students enter the tech industry. | None | 5 | Creative Commons Attribution 4.0 International | 2026-06-16 | 2026-11-25 | 2026-11-19 |
 | [ussi](https://github.com/uber/ussi) | An in-memory Java library for similarity search with metadata filtering, supporting real-time ingestion, deletion, and updates. | Java | 3 | Apache License 2.0 | 2026-08-03 | 2026-11-25 | 2026-10-23 |
 | [ads-api-example](https://github.com/uber/ads-api-example) | None | TypeScript | 1 | Apache License 2.0 | 2026-08-04 | 2026-09-14 | 2026-10-18 |
-| [zap](https://github.com/uber-go/zap) | Blazing fast, structured, leveled logging in Go. | Go | 24712 | MIT License | 2016-02-18 | 2026-12-21 | 2026-09-16 |
+| [zap](https://github.com/uber-go/zap) | Blazing fast, structured, leveled logging in Go. | Go | 24730 | MIT License | 2016-02-18 | 2026-12-22 | 2026-09-16 |
 | [gwr](https://github.com/uber-go/gwr) | Get / Watch / Report -ing of operational data. This project is deprecated and not maintained. | Go | 40 | MIT License | 2016-05-16 | 2026-12-09 | 2017-01-06 |
 | [atomic](https://github.com/uber-go/atomic) | Wrapper types for sync/atomic which enforce atomic access | Go | 1456 | MIT License | 2016-05-24 | 2026-12-16 | 2026-11-23 |
 | [sally](https://github.com/uber-go/sally) | A tiny HTTP server for supporting custom Golang import paths | Go | 347 | MIT License | 2016-06-27 | 2026-12-09 | 2025-05-06 |
@@ -196,8 +196,8 @@
 | [protoidl](https://github.com/uber-go/protoidl) | None | Go | 5 | MIT License | 2017-12-12 | 2026-12-09 | 2018-06-26 |
 | [go-helix](https://github.com/uber-go/go-helix) | A Go implementation of Apache Helix (currently the participant part only). | Go | 56 | Other | 2017-12-14 | 2024-11-22 | 2018-03-23 |
 | [kafka-client](https://github.com/uber-go/kafka-client) | Go client library for Apache Kafka | Go | 222 | MIT License | 2017-12-15 | 2026-12-09 | 2020-08-28 |
-| [guide](https://github.com/uber-go/guide) | The Uber Go Style Guide. | Makefile | 17829 | Apache License 2.0 | 2018-11-10 | 2026-12-21 | 2026-04-15 |
+| [guide](https://github.com/uber-go/guide) | The Uber Go Style Guide. | Makefile | 17830 | Apache License 2.0 | 2018-11-10 | 2026-12-22 | 2026-04-15 |
 | [gopatch](https://github.com/uber-go/gopatch) | Refactoring and code transformation tool for Go. | Go | 1039 | MIT License | 2020-11-30 | 2026-12-16 | 2025-02-11 |
 | [cff](https://github.com/uber-go/cff) | Concurrency toolkit for Go | Go | 237 | Apache License 2.0 | 2022-09-28 | 2026-12-16 | 2026-05-18 |
 | [mock](https://github.com/uber-go/mock) | GoMock is a mocking framework for the Go programming language. | Go | 3437 | Apache License 2.0 | 2023-05-03 | 2026-12-20 | 2026-08-25 |
-| [nilaway](https://github.com/uber-go/nilaway) | Static analysis tool to detect potential nil panics in Go code | Go | 3954 | Apache License 2.0 | 2023-07-11 | 2026-12-21 | 2026-12-21 |
+| [nilaway](https://github.com/uber-go/nilaway) | Static analysis tool to detect potential nil panics in Go code | Go | 3955 | Apache License 2.0 | 2023-07-11 | 2026-12-22 | 2026-12-22 |
