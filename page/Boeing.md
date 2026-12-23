@@ -1,10 +1,10 @@
 # Boeing
 
-共 38 个项目，近半年内活跃项目 9 个，1 个团队， 668 个 Star。
+共 38 个项目，近半年内活跃项目 10 个，1 个团队， 668 个 Star。
 
 语言 Top 3：C++, Python, Go
 
-统计时间：2026-12-22 15:39:58
+统计时间：2026-12-23 15:37:32
 
 | 项目 | 简介 | 语言 | Star 数 | 协议 | 创建时间 | 最后更新时间 | 最后提交时间 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -36,7 +36,7 @@
 | [linux](https://github.com/Boeing/linux) | Linux kernel stable tree mirror | C | 1 | Other | 2024-04-22 | 2026-08-28 | 2026-10-03 |
 | [genai-for-multi-label](https://github.com/Boeing/genai-for-multi-label) | Fine-tuning LLMs for Multi-label Text Classification | None | 0 | - | 2024-07-01 | 2026-06-25 | 2024-07-01 |
 | [step_to_sdf](https://github.com/Boeing/step_to_sdf) | This package provides a mechanism for converting between STEP and SDF. | None | 0 | - | 2024-08-12 | 2026-06-25 | 2024-08-12 |
-| [aircraft-data-hierarchy](https://github.com/Boeing/aircraft-data-hierarchy) | The Aircraft Data Hierarchy (ADH) is a modern data definition standard for the aerospace vehicle design studies including MBSE | Python | 27 | Apache License 2.0 | 2024-09-18 | 2026-10-22 | 2025-10-17 |
+| [aircraft-data-hierarchy](https://github.com/Boeing/aircraft-data-hierarchy) | The Aircraft Data Hierarchy (ADH) is a modern data definition standard for the aerospace vehicle design studies including MBSE | Python | 27 | Apache License 2.0 | 2024-09-18 | 2026-10-22 | 2026-12-23 |
 | [standard-evaluator](https://github.com/Boeing/standard-evaluator) | Python library to wrap simulation codes for integration with MDAO systems, and replace simulations with surrogate models. | HTML | 16 | Other | 2024-09-18 | 2026-11-15 | 2026-09-29 |
 | [libc-test](https://github.com/Boeing/libc-test) | None | C | 3 | Other | 2024-11-06 | 2025-10-25 | 2024-12-04 |
 | [aviation_ner_sdr](https://github.com/Boeing/aviation_ner_sdr) | Collaboration work between FAA and Boeing on identifying safety hazards in Service Difficulty Reports (SDR) | Python | 5 | MIT License | 2024-12-10 | 2026-12-11 | 2026-09-23 |
