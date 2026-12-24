@@ -1,14 +1,14 @@
 # Sony
 
-共 156 个项目，近半年内活跃项目 39 个，1 个团队， 18631 个 Star。
+共 157 个项目，近半年内活跃项目 40 个，1 个团队， 18630 个 Star。
 
 语言 Top 3：Python, C++, JavaScript
 
-统计时间：2026-12-23 15:37:32
+统计时间：2026-12-24 15:31:24
 
 | 项目 | 简介 | 语言 | Star 数 | 协议 | 创建时间 | 最后更新时间 | 最后提交时间 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [gobreaker](https://github.com/sony/gobreaker) | Circuit Breaker implemented in Go | Go | 3724 | MIT License | 2015-05-29 | 2026-12-21 | 2026-02-07 |
+| [gobreaker](https://github.com/sony/gobreaker) | Circuit Breaker implemented in Go | Go | 3723 | MIT License | 2015-05-29 | 2026-12-24 | 2026-02-07 |
 | [sonyflake](https://github.com/sony/sonyflake) | A distributed unique ID generator inspired by Twitter's Snowflake | Go | 4427 | MIT License | 2015-05-29 | 2026-12-22 | 2026-02-12 |
 | [generator-cordova-plugin-devbed](https://github.com/sony/generator-cordova-plugin-devbed) | None | JavaScript | 14 | Apache License 2.0 | 2015-06-08 | 2017-02-19 | 2016-05-26 |
 | [cordova-plugin-cdp-nativebridge](https://github.com/sony/cordova-plugin-cdp-nativebridge) | None | JavaScript | 16 | Apache License 2.0 | 2015-09-01 | 2022-09-17 | 2016-11-24 |
@@ -23,7 +23,7 @@
 | [nnabla-ext-cuda](https://github.com/sony/nnabla-ext-cuda) | A CUDA Extension of Neural Network Libraries | Cuda | 91 | Apache License 2.0 | 2017-06-21 | 2026-07-29 | 2026-07-24 |
 | [nnabla](https://github.com/sony/nnabla) | Neural Network Libraries | Python | 2765 | Apache License 2.0 | 2017-06-26 | 2026-12-21 | 2026-07-24 |
 | [easyhttpcpp](https://github.com/sony/easyhttpcpp) | A cross-platform HTTP client library with a focus on usability and speed | C++ | 176 | MIT License | 2017-08-09 | 2026-09-16 | 2022-01-31 |
-| [nmos-cpp](https://github.com/sony/nmos-cpp) | An NMOS (Networked Media Open Specifications) Registry and Node in C++ (IS-04, IS-05) | C++ | 206 | Apache License 2.0 | 2017-09-07 | 2026-12-18 | 2026-12-21 |
+| [nmos-cpp](https://github.com/sony/nmos-cpp) | An NMOS (Networked Media Open Specifications) Registry and Node in C++ (IS-04, IS-05) | C++ | 206 | Apache License 2.0 | 2017-09-07 | 2026-12-18 | 2026-12-23 |
 | [nmos-js](https://github.com/sony/nmos-js) | An NMOS (Networked Media Open Specifications) Client in Javascript (IS-04, IS-05) | JavaScript | 60 | Apache License 2.0 | 2017-09-07 | 2026-11-14 | 2026-12-15 |
 | [cdp-js](https://github.com/sony/cdp-js) | Libraries/SDK modules for multi-platform application development | TypeScript | 22 | Apache License 2.0 | 2017-10-10 | 2024-02-11 | 2018-05-10 |
 | [cdp-lib](https://github.com/sony/cdp-lib) | Application template/libraries for cdp-js (Details: see cdp-js repository) | JavaScript | 6 | Apache License 2.0 | 2017-10-10 | 2017-11-13 | 2018-02-23 |
@@ -161,6 +161,7 @@
 | [far](https://github.com/sony/far) | None | Python | 2 | Other | 2026-09-29 | 2026-11-06 | 2026-11-06 |
 | [syn-omni](https://github.com/sony/syn-omni) | None | Python | 6 | Apache License 2.0 | 2026-10-07 | 2026-11-14 | 2026-12-03 |
 | [ALVR_webclient](https://github.com/sony/ALVR_webclient) | None | Rust | 0 | MIT License | 2026-11-24 | 2026-11-27 | 2026-12-06 |
-| [utadoli](https://github.com/sony/utadoli) | utadoli helps you meet the license obligations of the open source software in what you provide. For one package at one version, it works out the license and obligations of each file that goes into what it builds, keeps the evidence, and has a person approve every conclusion. | Python | 9 | Other | 2026-11-25 | 2026-12-21 | 2026-12-07 |
+| [utadoli](https://github.com/sony/utadoli) | utadoli helps you meet the license obligations of the open source software in what you provide. For one package at one version, it works out the license and obligations of each file that goes into what it builds, keeps the evidence, and has a person approve every conclusion. | Python | 9 | Other | 2026-11-25 | 2026-12-21 | 2026-12-24 |
 | [pp-dac-open](https://github.com/sony/pp-dac-open) | None | Python | 0 | MIT License | 2026-11-26 | 2026-12-21 | 2026-12-21 |
 | [pianopoet-open](https://github.com/sony/pianopoet-open) | None | Python | 2 | MIT License | 2026-11-26 | 2026-12-22 | 2026-12-21 |
+| [ecp_mpqc](https://github.com/sony/ecp_mpqc) | Official Repo for The Paper "ECP-Bench: Benchmarking and Learning Entertainment Content Promotion with Foundation Models (AAAI'27) | Python | 0 | - | 2026-12-04 | 2026-12-24 | 2026-12-23 |
