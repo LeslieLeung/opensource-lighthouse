@@ -1,10 +1,10 @@
 # X
 
-A total of 102 projects, 3 active projects in the last six months, 1 teams, and 217936 stars.
+A total of 102 projects, 3 active projects in the last six months, 1 teams, and 217937 stars.
 
 Top 3 Languages: Scala, Java, Python
 
-Statistics Date: 2026-12-24 15:31:24
+Statistics Date: 2026-12-25 15:33:23
 
 | Project | Description | Language | Number of Stars | License | Creation Date | Last Updated Date | Last Pushed Date |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13,7 +13,7 @@ Statistics Date: 2026-12-24 15:31:24
 | [twurl](https://github.com/twitter/twurl) | OAuth-enabled curl for the Twitter API | Ruby | 1792 | MIT License | 2009-10-18 | 2026-12-24 | 2023-07-20 |
 | [elephant-bird](https://github.com/twitter/elephant-bird) | Twitter's collection of LZO and Protocol Buffer-related Hadoop, Pig, Hive, and HBase code. | Java | 1133 | Apache License 2.0 | 2010-03-25 | 2026-11-19 | 2023-04-10 |
 | [scala_school](https://github.com/twitter/scala_school) | Lessons in the Fundamentals of Scala | HTML | 3678 | Apache License 2.0 | 2010-09-08 | 2026-12-04 | 2023-04-10 |
-| [finagle](https://github.com/twitter/finagle) | A fault tolerant, protocol-agnostic RPC system | Scala | 8866 | Apache License 2.0 | 2010-10-19 | 2026-12-23 | 2026-12-14 |
+| [finagle](https://github.com/twitter/finagle) | A fault tolerant, protocol-agnostic RPC system | Scala | 8867 | Apache License 2.0 | 2010-10-19 | 2026-12-25 | 2026-12-14 |
 | [joauth](https://github.com/twitter/joauth) | A Java library for authenticating HTTP Requests using OAuth | Java | 218 | Apache License 2.0 | 2010-12-16 | 2026-03-30 | 2023-04-10 |
 | [opensource-website](https://github.com/twitter/opensource-website) | Twitter's open source website, identifying projects we've released, organizations we support, and the work we do to support open source. | SCSS | 3391 | Apache License 2.0 | 2011-02-23 | 2026-12-24 | 2026-04-13 |
 | [util](https://github.com/twitter/util) | Wonderful reusable code from Twitter | Scala | 2716 | Apache License 2.0 | 2011-03-26 | 2026-12-09 | 2025-12-08 |
@@ -106,7 +106,7 @@ Statistics Date: 2026-12-24 15:31:24
 | [diffusion-rl](https://github.com/twitter/diffusion-rl) | None | Python | 80 | Apache License 2.0 | 2022-08-09 | 2026-01-19 | 2022-12-09 |
 | [focus](https://github.com/twitter/focus) | Focus aligns Git worktree content based on outlines of a repository's Bazel build graph. Focused repos are sparse, shallow, and thin and unlock markedly better performance in large repos. | Rust | 117 | Apache License 2.0 | 2022-08-30 | 2026-12-11 | 2023-05-12 |
 | [birdwatch](https://github.com/twitter/birdwatch) | None | None | 65 | - | 2022-11-06 | 2025-12-22 | 2023-04-03 |
-| [the-algorithm](https://github.com/twitter/the-algorithm) | Source code for the X Recommendation Algorithm | Scala | 74153 | GNU Affero General Public License v3.0 | 2023-03-27 | 2026-12-24 | 2025-09-08 |
-| [the-algorithm-ml](https://github.com/twitter/the-algorithm-ml) | Source code for Twitter's Recommendation Algorithm | Python | 10599 | GNU Affero General Public License v3.0 | 2023-03-27 | 2026-12-24 | 2024-07-10 |
+| [the-algorithm](https://github.com/twitter/the-algorithm) | Source code for the X Recommendation Algorithm | Scala | 74152 | GNU Affero General Public License v3.0 | 2023-03-27 | 2026-12-25 | 2025-09-08 |
+| [the-algorithm-ml](https://github.com/twitter/the-algorithm-ml) | Source code for Twitter's Recommendation Algorithm | Python | 10600 | GNU Affero General Public License v3.0 | 2023-03-27 | 2026-12-24 | 2024-07-10 |
 | [stitch](https://github.com/twitter/stitch) | None | Scala | 117 | Apache License 2.0 | 2024-11-05 | 2026-08-16 | 2024-11-07 |
 | [x-ads-conversion-api-gtm-template](https://github.com/twitter/x-ads-conversion-api-gtm-template) | None | Smarty | 1 | Apache License 2.0 | 2026-06-08 | 2026-08-25 | 2026-06-10 |

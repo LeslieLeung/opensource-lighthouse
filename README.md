@@ -11,78 +11,78 @@
 
 ## 统计
 
-共计 53068 个项目，62 家公司，207 个团队。
+共计 53080 个项目，62 家公司，207 个团队。
 
 > [!TIP] 
 > 可以点击公司名称查看项目详情。 
 
 | 公司 | 团队数 | 项目数 | 近半年内活跃项目数 | 总 Star 数 | 语言 Top 3 |
 | --- | --- | --- | --- | --- | --- |
-| [Microsoft](page/Microsoft.md) | 29 | 18327 | 5560 | 6331158 | C#, Python, TypeScript |
-| [Google](page/Google.md) | 60 | 12547 | 3912 | 6157329 | Python, Java, JavaScript |
-| [阿里巴巴](page/阿里巴巴.md) | 9 | 1747 | 473 | 1482072 | Python, Java, Go |
-| [The Apache Software Foundation](page/The%20Apache%20Software%20Foundation.md) | 1 | 3207 | 1407 | 1433581 | Java, Python, HTML |
-| [OpenAI](page/OpenAI.md) | 1 | 284 | 88 | 1079792 | Python, TypeScript, JavaScript |
-| [腾讯](page/腾讯.md) | 12 | 1230 | 368 | 834076 | Python, JavaScript, Java |
-| [深度求索](page/深度求索.md) | 1 | 47 | 20 | 803657 | Python, C++, TypeScript |
-| [Hugging Face](page/Hugging%20Face.md) | 1 | 499 | 273 | 757119 | Python, Jupyter Notebook, Rust |
-| [Kubernetes](page/Kubernetes.md) | 1 | 164 | 148 | 607120 | Go, Shell, HTML |
-| [Vercel](page/Vercel.md) | 1 | 248 | 96 | 536869 | TypeScript, JavaScript, Go |
-| [百度](page/百度.md) | 5 | 742 | 50 | 507633 | JavaScript, Python, C++ |
-| [Datawhale](page/Datawhale.md) | 1 | 234 | 82 | 436398 | Jupyter Notebook, Python, TypeScript |
-| [Apple](page/Apple.md) | 6 | 812 | 216 | 420962 | C, C++, Swift |
-| [字节跳动](page/字节跳动.md) | 4 | 491 | 101 | 406045 | Python, Go, C |
-| [Cloudflare](page/Cloudflare.md) | 1 | 584 | 138 | 397973 | TypeScript, Go, JavaScript |
-| [HashiCorp](page/HashiCorp.md) | 1 | 946 | 366 | 340564 | Go, HCL, Shell |
-| [Amazon](page/Amazon.md) | 1 | 598 | 385 | 273681 | Python, Go, Java |
-| [JetBrains](page/JetBrains.md) | 1 | 913 | 322 | 253537 | Java, Kotlin, C# |
-| [Cloud Native Computing Foundation (CNCF)](page/Cloud%20Native%20Computing%20Foundation%20(CNCF).md) | 4 | 431 | 260 | 247268 | Go, Shell, HTML |
-| [Netflix](page/Netflix.md) | 1 | 239 | 48 | 242473 | Java, JavaScript, Python |
-| [X](page/X.md) | 1 | 102 | 3 | 217936 | Scala, Java, Python |
-| [Grafana Labs](page/Grafana%20Labs.md) | 1 | 513 | 496 | 210409 | Go, TypeScript, JavaScript |
-| [Uber](page/Uber.md) | 2 | 192 | 41 | 189556 | Go, JavaScript, Python |
-| [Shopify](page/Shopify.md) | 1 | 1241 | 524 | 172431 | Ruby, JavaScript, Go |
-| [Docker](page/Docker.md) | 1 | 158 | 72 | 168847 | Go, TypeScript, Shell |
-| [哔哩哔哩](page/哔哩哔哩.md) | 1 | 85 | 8 | 163581 | Python, C++, C |
-| [饿了么](page/饿了么.md) | 2 | 94 | 0 | 124825 | JavaScript, Vue, Python |
-| [滴滴](page/滴滴.md) | 2 | 99 | 18 | 113557 | JavaScript, Java, Go |
-| [美团](page/美团.md) | 3 | 143 | 1 | 92855 | Java, JavaScript, Python |
-| [Canonical](page/Canonical.md) | 5 | 3109 | 1686 | 76606 | Python, Shell, Go |
-| [Jina AI](page/Jina%20AI.md) | 1 | 268 | 13 | 74276 | Python, TypeScript, Jupyter Notebook |
-| [小米](page/小米.md) | 1 | 86 | 10 | 56383 | Python, Java, Go |
-| [京东](page/京东.md) | 1 | 124 | 24 | 51855 | Java, Python, Go |
-| [IBM](page/IBM.md) | 1 | 864 | 767 | 51234 | Python, Go, Java |
-| [LLVM Foundation](page/LLVM%20Foundation.md) | 1 | 45 | 28 | 48573 | HTML, Python, C++ |
+| [Microsoft](page/Microsoft.md) | 29 | 18327 | 5558 | 6333174 | C#, Python, TypeScript |
+| [Google](page/Google.md) | 60 | 12546 | 3910 | 6161509 | Python, Java, JavaScript |
+| [阿里巴巴](page/阿里巴巴.md) | 9 | 1747 | 473 | 1482844 | Python, Java, Go |
+| [The Apache Software Foundation](page/The%20Apache%20Software%20Foundation.md) | 1 | 3207 | 1407 | 1433707 | Java, Python, HTML |
+| [OpenAI](page/OpenAI.md) | 1 | 284 | 88 | 1080537 | Python, TypeScript, JavaScript |
+| [腾讯](page/腾讯.md) | 12 | 1230 | 368 | 834399 | Python, JavaScript, Java |
+| [深度求索](page/深度求索.md) | 1 | 47 | 20 | 804345 | Python, C++, TypeScript |
+| [Hugging Face](page/Hugging%20Face.md) | 1 | 499 | 273 | 757412 | Python, Jupyter Notebook, Rust |
+| [Kubernetes](page/Kubernetes.md) | 1 | 164 | 148 | 607184 | Go, Shell, HTML |
+| [Vercel](page/Vercel.md) | 1 | 248 | 96 | 536938 | TypeScript, JavaScript, Go |
+| [百度](page/百度.md) | 5 | 742 | 50 | 507744 | JavaScript, Python, C++ |
+| [Datawhale](page/Datawhale.md) | 1 | 234 | 82 | 436693 | Jupyter Notebook, Python, TypeScript |
+| [Apple](page/Apple.md) | 6 | 812 | 216 | 421050 | C, C++, Swift |
+| [字节跳动](page/字节跳动.md) | 4 | 503 | 113 | 406108 | Python, Go, C |
+| [Cloudflare](page/Cloudflare.md) | 1 | 584 | 138 | 398336 | TypeScript, Go, JavaScript |
+| [HashiCorp](page/HashiCorp.md) | 1 | 946 | 366 | 340585 | Go, HCL, Shell |
+| [Amazon](page/Amazon.md) | 1 | 599 | 386 | 273697 | Python, Go, Java |
+| [JetBrains](page/JetBrains.md) | 1 | 913 | 322 | 253560 | Java, Kotlin, C# |
+| [Cloud Native Computing Foundation (CNCF)](page/Cloud%20Native%20Computing%20Foundation%20(CNCF).md) | 4 | 431 | 260 | 247290 | Go, Shell, HTML |
+| [Netflix](page/Netflix.md) | 1 | 239 | 48 | 242469 | Java, JavaScript, Python |
+| [X](page/X.md) | 1 | 102 | 3 | 217937 | Scala, Java, Python |
+| [Grafana Labs](page/Grafana%20Labs.md) | 1 | 513 | 496 | 210456 | Go, TypeScript, JavaScript |
+| [Uber](page/Uber.md) | 2 | 192 | 41 | 189576 | Go, JavaScript, Python |
+| [Shopify](page/Shopify.md) | 1 | 1241 | 524 | 172443 | Ruby, JavaScript, Go |
+| [Docker](page/Docker.md) | 1 | 158 | 72 | 168920 | Go, TypeScript, Shell |
+| [哔哩哔哩](page/哔哩哔哩.md) | 1 | 85 | 8 | 163628 | Python, C++, C |
+| [饿了么](page/饿了么.md) | 2 | 94 | 0 | 124822 | JavaScript, Vue, Python |
+| [滴滴](page/滴滴.md) | 2 | 99 | 18 | 113562 | JavaScript, Java, Go |
+| [美团](page/美团.md) | 3 | 143 | 1 | 92857 | Java, JavaScript, Python |
+| [Canonical](page/Canonical.md) | 5 | 3109 | 1686 | 76623 | Python, Shell, Go |
+| [Jina AI](page/Jina%20AI.md) | 1 | 268 | 13 | 74278 | Python, TypeScript, Jupyter Notebook |
+| [小米](page/小米.md) | 1 | 86 | 10 | 56388 | Python, Java, Go |
+| [京东](page/京东.md) | 1 | 124 | 24 | 51937 | Java, Python, Go |
+| [IBM](page/IBM.md) | 1 | 864 | 767 | 51253 | Python, Go, Java |
+| [LLVM Foundation](page/LLVM%20Foundation.md) | 1 | 45 | 28 | 48591 | HTML, Python, C++ |
 | [360](page/360.md) | 2 | 115 | 26 | 46587 | C++, JavaScript, Python |
-| [清华大学](page/清华大学.md) | 2 | 166 | 20 | 43152 | Python, HTML, Verilog |
+| [清华大学](page/清华大学.md) | 2 | 166 | 19 | 43154 | Python, HTML, Verilog |
 | [网易](page/网易.md) | 1 | 94 | 0 | 22858 | JavaScript, Java, Python |
-| [Buf](page/Buf.md) | 1 | 78 | 59 | 22755 | Go, TypeScript, Makefile |
-| [爱奇艺](page/爱奇艺.md) | 1 | 19 | 0 | 21083 | Java, C, Python |
+| [Buf](page/Buf.md) | 1 | 78 | 59 | 22760 | Go, TypeScript, Makefile |
+| [爱奇艺](page/爱奇艺.md) | 1 | 19 | 0 | 21084 | Java, C, Python |
 | [知乎](page/知乎.md) | 1 | 37 | 3 | 20991 | Java, C++, Python |
-| [Sony](page/Sony.md) | 1 | 157 | 40 | 18630 | Python, C++, JavaScript |
-| [七牛](page/七牛.md) | 1 | 173 | 32 | 16663 | Go, Java, JavaScript |
+| [Sony](page/Sony.md) | 1 | 157 | 40 | 18636 | Python, C++, JavaScript |
+| [七牛](page/七牛.md) | 1 | 173 | 32 | 16664 | Go, Java, JavaScript |
 | [豆瓣](page/豆瓣.md) | 1 | 70 | 6 | 15241 | Python, Go, C |
-| [唯品会](page/唯品会.md) | 1 | 37 | 4 | 14359 | Python, Go, Java |
-| [蚂蚁集团](page/蚂蚁集团.md) | 1 | 97 | 15 | 14297 | Python, Java, TypeScript |
+| [唯品会](page/唯品会.md) | 1 | 37 | 4 | 14358 | Python, Go, Java |
+| [蚂蚁集团](page/蚂蚁集团.md) | 1 | 97 | 15 | 14296 | Python, Java, TypeScript |
 | [极光开发者](page/极光开发者.md) | 1 | 99 | 14 | 13787 | Objective-C, Java, Python |
-| [开放原子开源基金会](page/开放原子开源基金会.md) | 1 | 8 | 3 | 12783 | C++, Go, JavaScript |
+| [开放原子开源基金会](page/开放原子开源基金会.md) | 1 | 8 | 3 | 12782 | C++, Go, JavaScript |
 | [携程](page/携程.md) | 1 | 54 | 11 | 11752 | Java, JavaScript, C |
 | [58同城](page/58同城.md) | 1 | 33 | 2 | 11077 | TypeScript, Java, Dart |
-| [新浪微博](page/新浪微博.md) | 1 | 21 | 4 | 9529 | Java, Go, C |
-| [去哪儿](page/去哪儿.md) | 1 | 47 | 0 | 8190 | JavaScript, Objective-C, Java |
+| [新浪微博](page/新浪微博.md) | 1 | 21 | 4 | 9528 | Java, Go, C |
+| [去哪儿](page/去哪儿.md) | 1 | 47 | 0 | 8191 | JavaScript, Objective-C, Java |
 | [陌陌](page/陌陌.md) | 1 | 15 | 0 | 7906 | Java, Python, PHP |
-| [当当](page/当当.md) | 1 | 8 | 0 | 5381 | Java, Lua |
+| [当当](page/当当.md) | 1 | 8 | 0 | 5380 | Java, Lua |
 | [斗鱼](page/斗鱼.md) | 1 | 10 | 2 | 5209 | Go, JavaScript, Shell |
-| [快手](page/快手.md) | 1 | 6 | 2 | 4068 | Python, C++, Dart |
+| [快手](page/快手.md) | 1 | 6 | 2 | 4069 | Python, C++, Dart |
 | [华为](page/华为.md) | 1 | 109 | 6 | 2170 | Python, Java, Go |
 | [环信](page/环信.md) | 1 | 120 | 25 | 1177 | Erlang, Java, JavaScript |
 | [YY](page/YY.md) | 1 | 40 | 0 | 1151 | JavaScript, Objective-C, CSS |
 | [搜狐](page/搜狐.md) | 1 | 3 | 0 | 771 | C, C++ |
-| [Boeing](page/Boeing.md) | 1 | 38 | 10 | 668 | C++, Python, Go |
+| [Boeing](page/Boeing.md) | 1 | 38 | 10 | 669 | C++, Python, Go |
 | [Meta](page/Meta.md) | 1 | 1 | 1 | 9 | Python |
 
 
-数据统计时间：2026-12-24 15:31:24
+数据统计时间：2026-12-25 15:33:23
 
 ## 团队
 
