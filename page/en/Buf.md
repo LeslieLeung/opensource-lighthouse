@@ -1,16 +1,16 @@
 # Buf
 
-A total of 78 projects, 59 active projects in the last six months, 1 teams, and 22760 stars.
+A total of 78 projects, 59 active projects in the last six months, 1 teams, and 22761 stars.
 
 Top 3 Languages: Go, TypeScript, Makefile
 
-Statistics Date: 2026-12-25 15:33:23
+Statistics Date: 2026-12-26 14:46:10
 
 | Project | Description | Language | Number of Stars | License | Creation Date | Last Updated Date | Last Pushed Date |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [protoc-gen-validate](https://github.com/bufbuild/protoc-gen-validate) | Protocol Buffer Validation - replaced by https://github.com/bufbuild/protovalidate | Go | 4108 | Apache License 2.0 | 2017-10-03 | 2026-12-20 | 2026-12-18 |
 | [homebrew-buf](https://github.com/bufbuild/homebrew-buf) | Homebrew tap for Buf. | Shell | 14 | Apache License 2.0 | 2019-10-02 | 2026-10-22 | 2026-12-03 |
-| [buf](https://github.com/bufbuild/buf) | The best way of working with Protocol Buffers. | Go | 11580 | Apache License 2.0 | 2019-10-03 | 2026-12-25 | 2026-12-24 |
+| [buf](https://github.com/bufbuild/buf) | The best way of working with Protocol Buffers. | Go | 11581 | Apache License 2.0 | 2019-10-03 | 2026-12-26 | 2026-12-24 |
 | [vim-buf](https://github.com/bufbuild/vim-buf) | Vim integration for Buf. | Vim Script | 38 | Apache License 2.0 | 2019-10-03 | 2025-09-08 | 2026-12-03 |
 | [buf-examples](https://github.com/bufbuild/buf-examples) | Example repository that uses Buf. | Go | 110 | Apache License 2.0 | 2019-10-12 | 2026-12-16 | 2026-12-24 |
 | [makego](https://github.com/bufbuild/makego) | Makefile setup for our Golang projects. | Makefile | 111 | Apache License 2.0 | 2019-11-18 | 2026-12-01 | 2026-12-22 |

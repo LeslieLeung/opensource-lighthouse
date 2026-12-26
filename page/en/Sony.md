@@ -1,14 +1,14 @@
 # Sony
 
-A total of 157 projects, 40 active projects in the last six months, 1 teams, and 18636 stars.
+A total of 157 projects, 40 active projects in the last six months, 1 teams, and 18637 stars.
 
 Top 3 Languages: Python, C++, JavaScript
 
-Statistics Date: 2026-12-25 15:33:23
+Statistics Date: 2026-12-26 14:46:10
 
 | Project | Description | Language | Number of Stars | License | Creation Date | Last Updated Date | Last Pushed Date |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [gobreaker](https://github.com/sony/gobreaker) | Circuit Breaker implemented in Go | Go | 3723 | MIT License | 2015-05-29 | 2026-12-24 | 2026-02-07 |
+| [gobreaker](https://github.com/sony/gobreaker) | Circuit Breaker implemented in Go | Go | 3724 | MIT License | 2015-05-29 | 2026-12-26 | 2026-02-07 |
 | [sonyflake](https://github.com/sony/sonyflake) | A distributed unique ID generator inspired by Twitter's Snowflake | Go | 4428 | MIT License | 2015-05-29 | 2026-12-24 | 2026-02-12 |
 | [generator-cordova-plugin-devbed](https://github.com/sony/generator-cordova-plugin-devbed) | None | JavaScript | 14 | Apache License 2.0 | 2015-06-08 | 2017-02-19 | 2016-05-26 |
 | [cordova-plugin-cdp-nativebridge](https://github.com/sony/cordova-plugin-cdp-nativebridge) | None | JavaScript | 16 | Apache License 2.0 | 2015-09-01 | 2022-09-17 | 2016-11-24 |
@@ -161,7 +161,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [far](https://github.com/sony/far) | None | Python | 2 | Other | 2026-09-29 | 2026-11-06 | 2026-11-06 |
 | [syn-omni](https://github.com/sony/syn-omni) | None | Python | 6 | Apache License 2.0 | 2026-10-07 | 2026-11-14 | 2026-12-03 |
 | [ALVR_webclient](https://github.com/sony/ALVR_webclient) | None | Rust | 0 | MIT License | 2026-11-24 | 2026-11-27 | 2026-12-06 |
-| [utadoli](https://github.com/sony/utadoli) | utadoli helps you meet the license obligations of the open source software in what you provide. For one package at one version, it works out the license and obligations of each file that goes into what it builds, keeps the evidence, and has a person approve every conclusion. | Python | 9 | Other | 2026-11-25 | 2026-12-21 | 2026-12-24 |
+| [utadoli](https://github.com/sony/utadoli) | utadoli helps you meet the license obligations of the open source software in what you provide. For one package at one version, it works out the license and obligations of each file that goes into what it builds, keeps the evidence, and has a person approve every conclusion. | Python | 9 | Other | 2026-11-25 | 2026-12-21 | 2026-12-26 |
 | [pp-dac-open](https://github.com/sony/pp-dac-open) | None | Python | 0 | MIT License | 2026-11-26 | 2026-12-21 | 2026-12-21 |
 | [pianopoet-open](https://github.com/sony/pianopoet-open) | None | Python | 2 | MIT License | 2026-11-26 | 2026-12-22 | 2026-12-21 |
 | [ecp_mpqc](https://github.com/sony/ecp_mpqc) | Official Repo for The Paper "ECP-Bench: Benchmarking and Learning Entertainment Content Promotion with Foundation Models (AAAI'27) | Python | 0 | - | 2026-12-04 | 2026-12-24 | 2026-12-23 |

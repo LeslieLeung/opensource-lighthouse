@@ -1,16 +1,16 @@
 # Buf
 
-共 78 个项目，近半年内活跃项目 59 个，1 个团队， 22760 个 Star。
+共 78 个项目，近半年内活跃项目 59 个，1 个团队， 22761 个 Star。
 
 语言 Top 3：Go, TypeScript, Makefile
 
-统计时间：2026-12-25 15:33:23
+统计时间：2026-12-26 14:46:10
 
 | 项目 | 简介 | 语言 | Star 数 | 协议 | 创建时间 | 最后更新时间 | 最后提交时间 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [protoc-gen-validate](https://github.com/bufbuild/protoc-gen-validate) | Protocol Buffer Validation - replaced by https://github.com/bufbuild/protovalidate | Go | 4108 | Apache License 2.0 | 2017-10-03 | 2026-12-20 | 2026-12-18 |
 | [homebrew-buf](https://github.com/bufbuild/homebrew-buf) | Homebrew tap for Buf. | Shell | 14 | Apache License 2.0 | 2019-10-02 | 2026-10-22 | 2026-12-03 |
-| [buf](https://github.com/bufbuild/buf) | The best way of working with Protocol Buffers. | Go | 11580 | Apache License 2.0 | 2019-10-03 | 2026-12-25 | 2026-12-24 |
+| [buf](https://github.com/bufbuild/buf) | The best way of working with Protocol Buffers. | Go | 11581 | Apache License 2.0 | 2019-10-03 | 2026-12-26 | 2026-12-24 |
 | [vim-buf](https://github.com/bufbuild/vim-buf) | Vim integration for Buf. | Vim Script | 38 | Apache License 2.0 | 2019-10-03 | 2025-09-08 | 2026-12-03 |
 | [buf-examples](https://github.com/bufbuild/buf-examples) | Example repository that uses Buf. | Go | 110 | Apache License 2.0 | 2019-10-12 | 2026-12-16 | 2026-12-24 |
 | [makego](https://github.com/bufbuild/makego) | Makefile setup for our Golang projects. | Makefile | 111 | Apache License 2.0 | 2019-11-18 | 2026-12-01 | 2026-12-22 |

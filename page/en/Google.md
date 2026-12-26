@@ -1,10 +1,10 @@
 # Google
 
-A total of 12546 projects, 3910 active projects in the last six months, 60 teams, and 6161509 stars.
+A total of 12546 projects, 3906 active projects in the last six months, 60 teams, and 6164813 stars.
 
 Top 3 Languages: Python, Java, JavaScript
 
-Statistics Date: 2026-12-25 15:33:23
+Statistics Date: 2026-12-26 14:46:10
 
 | Project | Description | Language | Number of Stars | License | Creation Date | Last Updated Date | Last Pushed Date |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12,13 +12,13 @@ Statistics Date: 2026-12-25 15:33:23
 | [buck](https://github.com/GerritCodeReview/buck) |  - (mirror of https://gerrit.googlesource.com/buck) | Java | 0 | Apache License 2.0 | 2015-12-10 | 2026-11-03 | 2025-05-01 |
 | [bucklets](https://github.com/GerritCodeReview/bucklets) | Reusable building blocks for Buck build system. - (mirror of http://gerrit.googlesource.com/bucklets) | None | 0 | Apache License 2.0 | 2015-12-10 | 2026-11-03 | 2026-08-09 |
 | [executablewar](https://github.com/GerritCodeReview/executablewar) | Support for running code directly from WAR files - (mirror of http://gerrit.googlesource.com/executablewar) | Java | 0 | Apache License 2.0 | 2015-12-10 | 2026-11-03 | 2023-09-13 |
-| [gcompute-tools](https://github.com/GerritCodeReview/gcompute-tools) | Tools for Google Compute Engine - (mirror of http://gerrit.googlesource.com/gcompute-tools) | Python | 0 | Apache License 2.0 | 2015-12-10 | 2026-11-03 | 2026-12-03 |
-| [gerrit](https://github.com/GerritCodeReview/gerrit) | Gerrit Code Review - (mirror of https://gerrit.googlesource.com/gerrit) | Java | 1250 | Apache License 2.0 | 2015-12-10 | 2026-12-23 | 2026-12-25 |
+| [gcompute-tools](https://github.com/GerritCodeReview/gcompute-tools) | Tools for Google Compute Engine - (mirror of http://gerrit.googlesource.com/gcompute-tools) | Python | 0 | Apache License 2.0 | 2015-12-10 | 2026-11-03 | 2026-12-26 |
+| [gerrit](https://github.com/GerritCodeReview/gerrit) | Gerrit Code Review - (mirror of https://gerrit.googlesource.com/gerrit) | Java | 1250 | Apache License 2.0 | 2015-12-10 | 2026-12-23 | 2026-12-26 |
 | [gerrit-attic](https://github.com/GerritCodeReview/gerrit-attic) | Aborted experiments and ancient revisions of Gerrit Code Review - (mirror of http://gerrit.googlesource.com/gerrit-attic) | Java | 0 | Apache License 2.0 | 2015-12-10 | 2026-11-03 | 2015-12-10 |
 | [gerrit-ci-scripts](https://github.com/GerritCodeReview/gerrit-ci-scripts) | Scripts used for continuous integration builds of Gerrit - (mirror of http://gerrit.googlesource.com/gerrit-ci-scripts) | Groovy | 13 | - | 2015-12-10 | 2026-11-06 | 2026-12-25 |
 | [gerrit-installer](https://github.com/GerritCodeReview/gerrit-installer) | Gerrit native installation packages for Windows, Linux and Mac OSX - (mirror of https://gerrit.googlesource.com/gerrit-installer) | Makefile | 14 | - | 2015-12-10 | 2026-11-03 | 2026-12-01 |
 | [git-repo](https://github.com/GerritCodeReview/git-repo) | repo - The Multiple Git Repository Tool - (mirror of https://gerrit.googlesource.com/git-repo) | Python | 467 | Apache License 2.0 | 2015-12-10 | 2026-12-10 | 2026-12-24 |
-| [gitiles](https://github.com/GerritCodeReview/gitiles) | A simple browser for Git repositories - (mirror of https://gerrit.googlesource.com/gitiles) | Java | 27 | Other | 2015-12-10 | 2026-11-14 | 2026-12-25 |
+| [gitiles](https://github.com/GerritCodeReview/gitiles) | A simple browser for Git repositories - (mirror of https://gerrit.googlesource.com/gitiles) | Java | 27 | Other | 2015-12-10 | 2026-11-14 | 2026-12-26 |
 | [gwtjsonrpc](https://github.com/GerritCodeReview/gwtjsonrpc) | JSON-RPC for Google Web Toolkit (GWT) - (mirror of http://gerrit.googlesource.com/gwtjsonrpc) | Java | 3 | Apache License 2.0 | 2015-12-10 | 2026-11-03 | 2022-12-13 |
 | [gwtorm](https://github.com/GerritCodeReview/gwtorm) | Tiny ORM - (mirror of http://gerrit.googlesource.com/gwtorm) | Java | 1 | Apache License 2.0 | 2015-12-10 | 2026-11-03 | 2026-03-24 |
 | [homepage](https://github.com/GerritCodeReview/homepage) | Source for Gerrit Code Review homepage at https://www.gerritcodereview.com/ - (mirror of https://gerrit.googlesource.com/homepage) | SCSS | 3 | Apache License 2.0 | 2015-12-10 | 2026-11-14 | 2026-12-24 |
@@ -343,10 +343,10 @@ Statistics Date: 2026-12-25 15:33:23
 | [medasr](https://github.com/Google-Health/medasr) | None | Jupyter Notebook | 149 | Apache License 2.0 | 2025-12-19 | 2026-12-16 | 2026-06-11 |
 | [medical-data-toolkit](https://github.com/Google-Health/medical-data-toolkit) | None | Python | 84 | Apache License 2.0 | 2026-05-14 | 2026-12-23 | 2026-12-01 |
 | [embeddinggemma-biomed](https://github.com/Google-Health/embeddinggemma-biomed) | None | Jupyter Notebook | 13 | Apache License 2.0 | 2026-12-14 | 2026-12-24 | 2026-12-16 |
-| [chrome-extensions-samples](https://github.com/GoogleChrome/chrome-extensions-samples) | Chrome Extensions Samples | JavaScript | 17935 | Apache License 2.0 | 2012-06-13 | 2026-12-25 | 2026-12-22 |
+| [chrome-extensions-samples](https://github.com/GoogleChrome/chrome-extensions-samples) | Chrome Extensions Samples | JavaScript | 17938 | Apache License 2.0 | 2012-06-13 | 2026-12-26 | 2026-12-22 |
 | [jank-busters](https://github.com/GoogleChrome/jank-busters) | Resources for jank busting on the web. | JavaScript | 64 | - | 2012-06-15 | 2026-07-20 | 2015-09-18 |
 | [chrome-app-codelab](https://github.com/GoogleChrome/chrome-app-codelab) | The goal of this tutorial is to get you building Chrome apps fast. Once you've completed the tutorial, you will have a simple Todo app. We've done our best to capture some of the trickier parts to the development process keeping the sample simple and straightforward. | JavaScript | 214 | Apache License 2.0 | 2012-11-21 | 2026-11-11 | 2018-06-04 |
-| [chromium-dashboard](https://github.com/GoogleChrome/chromium-dashboard) | Chrome Status Dashboard | Python | 751 | Apache License 2.0 | 2013-03-07 | 2026-12-20 | 2026-12-23 |
+| [chromium-dashboard](https://github.com/GoogleChrome/chromium-dashboard) | Chrome Status Dashboard | Python | 752 | Apache License 2.0 | 2013-03-07 | 2026-12-26 | 2026-12-23 |
 | [devtools-docs](https://github.com/GoogleChrome/devtools-docs) | The legacy documentation for Chrome DevTools. | HTML | 689 | - | 2013-06-24 | 2026-12-13 | 2021-07-30 |
 | [accessibility-developer-tools](https://github.com/GoogleChrome/accessibility-developer-tools) | This is a library of accessibility-related testing and utility code. | JavaScript | 2313 | Apache License 2.0 | 2013-07-12 | 2026-12-17 | 2022-10-04 |
 | [dialog-polyfill](https://github.com/GoogleChrome/dialog-polyfill) | Polyfill for the HTML dialog element | JavaScript | 2461 | BSD 3-Clause "New" or "Revised" License | 2013-07-26 | 2026-12-23 | 2026-07-02 |
@@ -358,22 +358,22 @@ Statistics Date: 2026-12-25 15:33:23
 | [custom-tabs-client](https://github.com/GoogleChrome/custom-tabs-client) | Chrome custom tabs examples | Java | 1383 | Apache License 2.0 | 2015-05-21 | 2026-12-16 | 2021-05-19 |
 | [OriginTrials](https://github.com/GoogleChrome/OriginTrials) | Enabling safe experimentation with web APIs | Bikeshed | 535 | Apache License 2.0 | 2015-10-02 | 2026-12-04 | 2024-02-15 |
 | [proxy-polyfill](https://github.com/GoogleChrome/proxy-polyfill) | Proxy object polyfill | JavaScript | 1136 | Apache License 2.0 | 2016-02-19 | 2026-11-20 | 2024-06-27 |
-| [lighthouse](https://github.com/GoogleChrome/lighthouse) | Automated auditing, performance metrics, and best practices for the web. | JavaScript | 31436 | Apache License 2.0 | 2016-03-08 | 2026-12-25 | 2026-12-24 |
-| [workbox](https://github.com/GoogleChrome/workbox) | 📦 Workbox: JavaScript libraries for Progressive Web Apps | JavaScript | 13094 | MIT License | 2016-04-04 | 2026-12-25 | 2026-12-24 |
+| [lighthouse](https://github.com/GoogleChrome/lighthouse) | Automated auditing, performance metrics, and best practices for the web. | JavaScript | 31438 | Apache License 2.0 | 2016-03-08 | 2026-12-26 | 2026-12-24 |
+| [workbox](https://github.com/GoogleChrome/workbox) | 📦 Workbox: JavaScript libraries for Progressive Web Apps | JavaScript | 13094 | MIT License | 2016-04-04 | 2026-12-26 | 2026-12-24 |
 | [omnitone](https://github.com/GoogleChrome/omnitone) | Spatial Audio Rendering on the web. | JavaScript | 920 | Apache License 2.0 | 2016-06-02 | 2026-12-03 | 2026-12-08 |
 | [audion](https://github.com/GoogleChrome/audion) | Audion is a Chrome extension that adds a Web Audio panel to Developer Tools. This panel visualizes the web audio graph in real-time. | TypeScript | 396 | Apache License 2.0 | 2016-06-17 | 2026-12-15 | 2026-06-24 |
 | [browser-bug-search](https://github.com/GoogleChrome/browser-bug-search) | Search across all major browser vendor issue trackers | JavaScript | 114 | Apache License 2.0 | 2016-09-15 | 2026-12-01 | 2021-08-04 |
 | [devtools-samples](https://github.com/GoogleChrome/devtools-samples) | Samples for demonstrating DevTools features. | HTML | 161 | Apache License 2.0 | 2016-11-17 | 2026-11-14 | 2021-03-05 |
-| [rendertron](https://github.com/GoogleChrome/rendertron) | A Headless Chrome rendering solution | TypeScript | 5947 | Apache License 2.0 | 2017-03-23 | 2026-12-25 | 2022-10-06 |
+| [rendertron](https://github.com/GoogleChrome/rendertron) | A Headless Chrome rendering solution | TypeScript | 5946 | Apache License 2.0 | 2017-03-23 | 2026-12-26 | 2022-10-06 |
 | [CertificateTransparency](https://github.com/GoogleChrome/CertificateTransparency) | None | HTML | 220 | Apache License 2.0 | 2017-04-17 | 2026-12-21 | 2026-11-17 |
 | [chrome-launcher](https://github.com/GoogleChrome/chrome-launcher) | Launch Google Chrome with ease from node. | TypeScript | 1374 | Apache License 2.0 | 2017-08-29 | 2026-12-20 | 2026-11-17 |
 | [web.dev](https://github.com/GoogleChrome/web.dev) | The frontend, backend, and content source code for web.dev | Nunjucks | 3603 | Other | 2018-09-12 | 2026-12-16 | 2024-03-13 |
 | [lighthouse-stack-packs](https://github.com/GoogleChrome/lighthouse-stack-packs) | Lighthouse Stack Packs | JavaScript | 223 | Apache License 2.0 | 2018-12-07 | 2026-11-28 | 2026-06-15 |
 | [CrUX](https://github.com/GoogleChrome/CrUX) | The place to share queries, ideas, or issues related to the Chrome UX Report | Jupyter Notebook | 225 | Apache License 2.0 | 2019-03-11 | 2026-11-21 | 2026-03-06 |
-| [lighthouse-ci](https://github.com/GoogleChrome/lighthouse-ci) | Automate running Lighthouse for every commit, viewing the changes, and preventing regressions | JavaScript | 7200 | Apache License 2.0 | 2019-04-08 | 2026-12-25 | 2026-12-22 |
+| [lighthouse-ci](https://github.com/GoogleChrome/lighthouse-ci) | Automate running Lighthouse for every commit, viewing the changes, and preventing regressions | JavaScript | 7202 | Apache License 2.0 | 2019-04-08 | 2026-12-26 | 2026-12-22 |
 | [budget.json](https://github.com/GoogleChrome/budget.json) | None | None | 38 | Apache License 2.0 | 2019-07-18 | 2026-07-20 | 2019-12-16 |
 | [android-browser-helper](https://github.com/GoogleChrome/android-browser-helper) | The Android Browser Helper library helps developers use Custom Tabs and Trusted Web Activities on top of the AndroidX browser support library. | Java | 837 | Apache License 2.0 | 2019-08-09 | 2026-12-21 | 2026-12-22 |
-| [web-vitals](https://github.com/GoogleChrome/web-vitals) | Essential metrics for a healthy site. | JavaScript | 8729 | Apache License 2.0 | 2020-03-23 | 2026-12-25 | 2026-11-12 |
+| [web-vitals](https://github.com/GoogleChrome/web-vitals) | Essential metrics for a healthy site. | JavaScript | 8728 | Apache License 2.0 | 2020-03-23 | 2026-12-26 | 2026-11-12 |
 | [web-vitals-extension](https://github.com/GoogleChrome/web-vitals-extension) | A Chrome extension to measure essential metrics for a healthy site | CSS | 2371 | Apache License 2.0 | 2020-04-09 | 2026-12-23 | 2025-02-03 |
 | [CertificateTransparency-todelete](https://github.com/GoogleChrome/CertificateTransparency-todelete) | None | HTML | 7 | Apache License 2.0 | 2020-08-21 | 2026-07-20 | 2021-07-29 |
 | [chrome-types](https://github.com/GoogleChrome/chrome-types) | Code to parse Chrome's internal extension type definitions—published on NPM as chrome-types | JavaScript | 277 | Apache License 2.0 | 2020-10-22 | 2026-12-25 | 2026-12-21 |
@@ -390,8 +390,8 @@ Statistics Date: 2026-12-25 15:33:23
 | [webstatus.dev](https://github.com/GoogleChrome/webstatus.dev) | A tool to monitor and track the status of all Web Platform features across dimensions that are related to availability and implementation quality across browsers, and adoption by web developers.  | Go | 264 | Apache License 2.0 | 2024-02-08 | 2026-12-17 | 2026-12-23 |
 | [chromerootprogram](https://github.com/GoogleChrome/chromerootprogram) | None | Python | 23 | Apache License 2.0 | 2024-10-09 | 2026-12-24 | 2026-12-23 |
 | [webai-compute-benchmark](https://github.com/GoogleChrome/webai-compute-benchmark) | None | JavaScript | 19 | Other | 2025-10-30 | 2026-12-20 | 2026-12-23 |
-| [modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src) | Keep your coding agent up to date with the latest web best practices | TypeScript | 13102 | Apache License 2.0 | 2026-01-27 | 2026-12-25 | 2026-12-25 |
-| [modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) | Keep your coding agent up to date with the latest web best practices | None | 31715 | Apache License 2.0 | 2026-03-23 | 2026-12-25 | 2026-12-14 |
+| [modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src) | Keep your coding agent up to date with the latest web best practices | TypeScript | 13113 | Apache License 2.0 | 2026-01-27 | 2026-12-26 | 2026-12-25 |
+| [modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) | Keep your coding agent up to date with the latest web best practices | None | 31817 | Apache License 2.0 | 2026-03-23 | 2026-12-26 | 2026-12-14 |
 | [guidance-dash](https://github.com/GoogleChrome/guidance-dash) | None | None | 1 | - | 2026-03-29 | 2026-07-20 | 2026-05-01 |
 | [starter-extended-blog](https://github.com/GoogleChrome/starter-extended-blog) | An Eleventy blog template with an AI-powered blog post editor. | JavaScript | 12 | MIT License | 2026-05-12 | 2026-10-06 | 2026-12-11 |
 | [text-app](https://github.com/GoogleChromeLabs/text-app) | A text editor for ChromeOS and Chrome | JavaScript | 566 | Other | 2012-11-07 | 2026-11-12 | 2023-11-28 |
@@ -457,7 +457,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [FastPageLoadDemo](https://github.com/GoogleChromeLabs/FastPageLoadDemo) | None | HTML | 12 | Apache License 2.0 | 2018-02-15 | 2024-03-20 | 2018-02-15 |
 | [clooney](https://github.com/GoogleChromeLabs/clooney) | Clooney is an actor library for the web. Use workers without thinking about workers. | JavaScript | 1418 | Apache License 2.0 | 2018-02-21 | 2026-11-19 | 2026-11-24 |
 | [timezone-app](https://github.com/GoogleChromeLabs/timezone-app) | None | None | 3 | - | 2018-03-05 | 2023-01-27 | 2018-03-05 |
-| [squoosh](https://github.com/GoogleChromeLabs/squoosh) | Make images smaller using best-in-class codecs, right in the browser. | TypeScript | 26330 | Apache License 2.0 | 2018-03-07 | 2026-12-25 | 2026-12-15 |
+| [squoosh](https://github.com/GoogleChromeLabs/squoosh) | Make images smaller using best-in-class codecs, right in the browser. | TypeScript | 26337 | Apache License 2.0 | 2018-03-07 | 2026-12-26 | 2026-12-15 |
 | [shadow-selection-polyfill](https://github.com/GoogleChromeLabs/shadow-selection-polyfill) | Polyfill for shadowRoot.getSelection() in Safari | JavaScript | 30 | Apache License 2.0 | 2018-04-19 | 2026-12-14 | 2021-04-06 |
 | [so-pwa](https://github.com/GoogleChromeLabs/so-pwa) | A progressive web app to read Stack Overflow content. | JavaScript | 263 | Apache License 2.0 | 2018-04-19 | 2026-12-11 | 2026-06-24 |
 | [perftools-runner](https://github.com/GoogleChromeLabs/perftools-runner) | Google Performance Tools runner using Puppeteer | JavaScript | 94 | Apache License 2.0 | 2018-05-01 | 2025-12-17 | 2025-09-30 |
@@ -491,7 +491,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [affilicats](https://github.com/GoogleChromeLabs/affilicats) | 🐈 Progressive Web App demo that showcases flaky network resilience measures (📶 or 🚫📶). | JavaScript | 66 | Apache License 2.0 | 2018-10-29 | 2026-03-05 | 2021-06-18 |
 | [jsbi](https://github.com/GoogleChromeLabs/jsbi) | JSBI is a pure-JavaScript implementation of the official ECMAScript BigInt proposal. | JavaScript | 960 | Apache License 2.0 | 2018-11-08 | 2026-12-12 | 2025-03-31 |
 | [babel-plugin-transform-jsbi-to-bigint](https://github.com/GoogleChromeLabs/babel-plugin-transform-jsbi-to-bigint) | Compile JSBI code that works in today’s environments to native BigInt code. | JavaScript | 44 | Apache License 2.0 | 2018-11-21 | 2025-11-20 | 2025-03-31 |
-| [quicklink](https://github.com/GoogleChromeLabs/quicklink) | ⚡️Faster subsequent page-loads by prefetching in-viewport links during idle time | JavaScript | 11313 | Apache License 2.0 | 2018-11-23 | 2026-12-25 | 2026-11-01 |
+| [quicklink](https://github.com/GoogleChromeLabs/quicklink) | ⚡️Faster subsequent page-loads by prefetching in-viewport links during idle time | JavaScript | 11314 | Apache License 2.0 | 2018-11-23 | 2026-12-26 | 2026-11-01 |
 | [tour-of-thrones](https://github.com/GoogleChromeLabs/tour-of-thrones) | A Game of Thrones app built with Angular | TypeScript | 10 | Apache License 2.0 | 2018-12-03 | 2026-04-19 | 2021-01-25 |
 | [webm-wasm](https://github.com/GoogleChromeLabs/webm-wasm) |  webm-wasm lets you create webm videos in JavaScript via WebAssembly. | C++ | 408 | Apache License 2.0 | 2018-12-31 | 2026-11-19 | 2026-05-30 |
 | [svgomg-twa](https://github.com/GoogleChromeLabs/svgomg-twa) | A sample that project Trusted Web Activities technology to wrap SVGOMG in an Android Application | Shell | 525 | Apache License 2.0 | 2019-01-15 | 2026-11-14 | 2021-02-25 |
@@ -524,7 +524,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [native-url](https://github.com/GoogleChromeLabs/native-url) | Node's url module implemented using the built-in URL API. | JavaScript | 286 | Apache License 2.0 | 2019-10-21 | 2026-08-12 | 2026-06-24 |
 | [react-adaptive-hooks](https://github.com/GoogleChromeLabs/react-adaptive-hooks) | Deliver experiences best suited to a user's device and network constraints | JavaScript | 5149 | Apache License 2.0 | 2019-11-08 | 2026-12-17 | 2026-06-16 |
 | [web-ais-viewer](https://github.com/GoogleChromeLabs/web-ais-viewer) | A demonstration of using the Web Serial API to connect to a AIS receiver. | JavaScript | 9 | Apache License 2.0 | 2019-11-08 | 2026-04-19 | 2024-06-29 |
-| [bubblewrap](https://github.com/GoogleChromeLabs/bubblewrap) | Bubblewrap is a Command Line Interface (CLI) that helps developers to create a Project for an Android application that launches an existing Progressive Web App (PWAs) using a Trusted Web Activity. | TypeScript | 3215 | Apache License 2.0 | 2019-11-08 | 2026-12-25 | 2026-12-24 |
+| [bubblewrap](https://github.com/GoogleChromeLabs/bubblewrap) | Bubblewrap is a Command Line Interface (CLI) that helps developers to create a Project for an Android application that launches an existing Progressive Web App (PWAs) using a Trusted Web Activity. | TypeScript | 3216 | Apache License 2.0 | 2019-11-08 | 2026-12-26 | 2026-12-24 |
 | [unarchiver](https://github.com/GoogleChromeLabs/unarchiver) | A Progressive Web App (PWA) that supports drag-and-drop file decompression into a user's directory | JavaScript | 29 | Apache License 2.0 | 2019-11-20 | 2026-10-10 | 2026-06-21 |
 | [android-web-payment](https://github.com/GoogleChromeLabs/android-web-payment) | None | Kotlin | 17 | Apache License 2.0 | 2019-12-03 | 2026-09-14 | 2025-07-10 |
 | [dom2html](https://github.com/GoogleChromeLabs/dom2html) | None | JavaScript | 50 | Apache License 2.0 | 2020-01-07 | 2026-04-06 | 2026-06-21 |
@@ -601,7 +601,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [block-file-types](https://github.com/GoogleChromeLabs/block-file-types) | None | JavaScript | 5 | Apache License 2.0 | 2023-03-24 | 2026-09-15 | 2026-09-15 |
 | [third-party-capital](https://github.com/GoogleChromeLabs/third-party-capital) | A library that provides best practices for loading popular third-parties | PHP | 129 | Apache License 2.0 | 2023-04-04 | 2026-10-30 | 2026-04-24 |
 | [io23-scroll-driven-animations-codelab](https://github.com/GoogleChromeLabs/io23-scroll-driven-animations-codelab) | None | HTML | 4 | Apache License 2.0 | 2023-04-14 | 2025-03-17 | 2024-03-16 |
-| [chrome-for-testing](https://github.com/GoogleChromeLabs/chrome-for-testing) | None | JavaScript | 1324 | Apache License 2.0 | 2023-04-25 | 2026-12-25 | 2026-12-25 |
+| [chrome-for-testing](https://github.com/GoogleChromeLabs/chrome-for-testing) | None | JavaScript | 1325 | Apache License 2.0 | 2023-04-25 | 2026-12-25 | 2026-12-26 |
 | [export-practice-sets-to-csv-or-sheets](https://github.com/GoogleChromeLabs/export-practice-sets-to-csv-or-sheets) | None | JavaScript | 3 | Apache License 2.0 | 2023-04-29 | 2026-09-15 | 2026-09-15 |
 | [passkeys-demo](https://github.com/GoogleChromeLabs/passkeys-demo) | passkeys-demo is a demo web application developers can have a look and try themselves to learn how to develop a similar experience. | JavaScript | 175 | Apache License 2.0 | 2023-05-30 | 2026-12-08 | 2026-11-16 |
 | [extension-update-testing-tool](https://github.com/GoogleChromeLabs/extension-update-testing-tool) | Tool for testing the update flow for Chrome Extensions during development, including permission grants. | JavaScript | 301 | Apache License 2.0 | 2023-05-30 | 2026-12-11 | 2026-09-28 |
@@ -635,7 +635,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [devtools-json-generator](https://github.com/GoogleChromeLabs/devtools-json-generator) | None | JavaScript | 9 | Apache License 2.0 | 2025-06-11 | 2026-11-09 | 2026-09-22 |
 | [iwa-project-templates](https://github.com/GoogleChromeLabs/iwa-project-templates) | None | TypeScript | 5 | Apache License 2.0 | 2025-06-16 | 2026-11-21 | 2025-10-06 |
 | [your-first-webgpu-app-codelab](https://github.com/GoogleChromeLabs/your-first-webgpu-app-codelab) | https://codelabs.developers.google.com/your-first-webgpu-app | HTML | 29 | Apache License 2.0 | 2025-07-11 | 2026-12-10 | 2025-07-16 |
-| [passkeys-codelab](https://github.com/GoogleChromeLabs/passkeys-codelab) | None | JavaScript | 4 | Apache License 2.0 | 2025-10-15 | 2026-06-10 | 2026-12-23 |
+| [passkeys-codelab](https://github.com/GoogleChromeLabs/passkeys-codelab) | None | JavaScript | 4 | Apache License 2.0 | 2025-10-15 | 2026-06-10 | 2026-12-26 |
 | [chromedriver-bug-repro-templates](https://github.com/GoogleChromeLabs/chromedriver-bug-repro-templates) | A template repository with a collection of ChromeDriver regression test templates for different operating system and technology combinations. | Java | 1 | Apache License 2.0 | 2025-10-28 | 2026-08-11 | 2026-12-09 |
 | [fedcm-demo](https://github.com/GoogleChromeLabs/fedcm-demo) | None | JavaScript | 2 | Apache License 2.0 | 2025-12-01 | 2026-12-23 | 2026-12-23 |
 | [view-transitions-mock](https://github.com/GoogleChromeLabs/view-transitions-mock) | A non-visual polyfill for Same-Document View Transitions | TypeScript | 72 | Apache License 2.0 | 2026-01-20 | 2026-12-25 | 2026-12-20 |
@@ -692,7 +692,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [appengine-guestbook-python-cloudsql](https://github.com/GoogleCloudPlatform/appengine-guestbook-python-cloudsql) | Another guestbook example with Cloud SQL as the data storage | Python | 9 | Apache License 2.0 | 2012-11-21 | 2026-05-19 | 2013-01-19 |
 | [appengine-guestbook-java](https://github.com/GoogleCloudPlatform/appengine-guestbook-java) | The guestbook App Engine demo, written in Java, built using Maven. | Java | 76 | Apache License 2.0 | 2012-12-03 | 2026-05-07 | 2026-05-04 |
 | [compute-getting-started-javascript](https://github.com/GoogleCloudPlatform/compute-getting-started-javascript) | This is a simple web-based example of calling the Google Compute Engine API in JavaScript. | None | 17 | Apache License 2.0 | 2012-12-03 | 2023-07-27 | 2013-02-08 |
-| [php-docs-samples](https://github.com/GoogleCloudPlatform/php-docs-samples) | A collection of samples that demonstrate how to call Google Cloud services from PHP. | PHP | 1046 | Apache License 2.0 | 2012-12-03 | 2026-12-23 | 2026-12-18 |
+| [php-docs-samples](https://github.com/GoogleCloudPlatform/php-docs-samples) | A collection of samples that demonstrate how to call Google Cloud services from PHP. | PHP | 1046 | Apache License 2.0 | 2012-12-03 | 2026-12-25 | 2026-12-18 |
 | [prediction-try-java-python](https://github.com/GoogleCloudPlatform/prediction-try-java-python) | Sample application illustrating use of the  Google Prediction API within the Google App Engine environment | Java | 56 | Apache License 2.0 | 2012-12-05 | 2026-09-04 | 2021-12-15 |
 | [storage-file-transfer-json-python](https://github.com/GoogleCloudPlatform/storage-file-transfer-json-python) | Uploads and downloads files between Google Cloud Storage and the local filesystem using the Google Python Client Library. | Python | 99 | Apache License 2.0 | 2012-12-05 | 2026-09-04 | 2017-03-01 |
 | [storage-metabucket-javascript](https://github.com/GoogleCloudPlatform/storage-metabucket-javascript) | A Google Cloud Storage bucket with a static website that self-displays its own contents. | JavaScript | 22 | Apache License 2.0 | 2012-12-13 | 2026-11-16 | 2017-01-26 |
@@ -808,20 +808,20 @@ Statistics Date: 2026-12-25 15:33:23
 | [prediction-appengine-guestbook-python](https://github.com/GoogleCloudPlatform/prediction-appengine-guestbook-python) | Example that shows use of the Prediction API | Python | 10 | - | 2015-01-28 | 2023-01-28 | 2018-04-12 |
 | [python-compat-runtime](https://github.com/GoogleCloudPlatform/python-compat-runtime) | DEPRECATED: gcr.io/google_appengine/python-compat-multicore | Python | 22 | Apache License 2.0 | 2015-01-29 | 2023-01-28 | 2018-03-12 |
 | [jenkernetes](https://github.com/GoogleCloudPlatform/jenkernetes) | None | Java | 26 | Apache License 2.0 | 2015-01-30 | 2023-01-28 | 2018-04-12 |
-| [gcsfuse](https://github.com/GoogleCloudPlatform/gcsfuse) | A user-space file system for interacting with Google Cloud Storage | Go | 2326 | Apache License 2.0 | 2015-02-04 | 2026-12-22 | 2026-12-24 |
+| [gcsfuse](https://github.com/GoogleCloudPlatform/gcsfuse) | A user-space file system for interacting with Google Cloud Storage | Go | 2326 | Apache License 2.0 | 2015-02-04 | 2026-12-22 | 2026-12-26 |
 | [compute-windows-drivers](https://github.com/GoogleCloudPlatform/compute-windows-drivers) | Windows paravirtualized  | C | 7 | BSD 3-Clause "New" or "Revised" License | 2015-02-19 | 2024-07-04 | 2019-06-11 |
 | [compute-image-windows](https://github.com/GoogleCloudPlatform/compute-image-windows) | Windows agents and scripts for Google Compute Engine images. | PowerShell | 113 | Apache License 2.0 | 2015-02-20 | 2026-12-15 | 2026-12-23 |
 | [appengine-dart-todos](https://github.com/GoogleCloudPlatform/appengine-dart-todos) | None | Dart | 12 | Apache License 2.0 | 2015-02-23 | 2024-09-20 | 2018-01-13 |
 | [oldisim](https://github.com/GoogleCloudPlatform/oldisim) | oldisimulator is a framework to support benchmarks that emulate OnLine Data-Intensive (OLDI) workloads. | C++ | 17 | Apache License 2.0 | 2015-02-27 | 2023-01-27 | 2018-01-08 |
 | [deploymentmanager-samples](https://github.com/GoogleCloudPlatform/deploymentmanager-samples) | [DEPRECATED] Deployment Manager samples and templates. See https://cloud.google.com/deployment-manager/docs/deprecations | Jinja | 949 | Apache License 2.0 | 2015-03-02 | 2026-12-05 | 2026-12-01 |
 | [scalable-resilient-web-app](https://github.com/GoogleCloudPlatform/scalable-resilient-web-app) | None | Ruby | 63 | Apache License 2.0 | 2015-03-19 | 2023-11-18 | 2018-11-21 |
-| [java-docs-samples](https://github.com/GoogleCloudPlatform/java-docs-samples) | Java and Kotlin Code samples used on cloud.google.com | Java | 1910 | Apache License 2.0 | 2015-03-25 | 2026-12-24 | 2026-12-23 |
+| [java-docs-samples](https://github.com/GoogleCloudPlatform/java-docs-samples) | Java and Kotlin Code samples used on cloud.google.com | Java | 1910 | Apache License 2.0 | 2015-03-25 | 2026-12-25 | 2026-12-23 |
 | [cloud-pubsub-logging-python](https://github.com/GoogleCloudPlatform/cloud-pubsub-logging-python) | Small python logging handlers that directly send the logs to Cloud Pub/Sub | Python | 23 | Apache License 2.0 | 2015-03-26 | 2022-12-30 | 2020-07-24 |
 | [SourceXCloud](https://github.com/GoogleCloudPlatform/SourceXCloud) | An experimental tool and framework for automatically exporting from any source directory to any cloud provider.  | Python | 2 | Apache License 2.0 | 2015-03-30 | 2024-07-15 | 2015-03-30 |
 | [deactivate_tunnel](https://github.com/GoogleCloudPlatform/deactivate_tunnel) | Deactivates a VPN tunnel on the Google Cloud Platform.  | Python | 5 | Apache License 2.0 | 2015-04-22 | 2026-06-22 | 2024-05-01 |
 | [CodeIgniter](https://github.com/GoogleCloudPlatform/CodeIgniter) | Open Source PHP Framework for GAE (originally from EllisLab) | HTML | 3 | MIT License | 2015-04-26 | 2023-01-27 | 2015-05-07 |
 | [appengine-python-blobstore-cors-upload](https://github.com/GoogleCloudPlatform/appengine-python-blobstore-cors-upload) | How to use CORS headers to upload to blobstore from appengine.  | Python | 7 | Apache License 2.0 | 2015-04-29 | 2023-01-27 | 2015-04-29 |
-| [python-docs-samples](https://github.com/GoogleCloudPlatform/python-docs-samples) | Code samples used on cloud.google.com | Jupyter Notebook | 8176 | Apache License 2.0 | 2015-05-04 | 2026-12-24 | 2026-12-23 |
+| [python-docs-samples](https://github.com/GoogleCloudPlatform/python-docs-samples) | Code samples used on cloud.google.com | Jupyter Notebook | 8176 | Apache License 2.0 | 2015-05-04 | 2026-12-25 | 2026-12-23 |
 | [nodejs-docs-samples](https://github.com/GoogleCloudPlatform/nodejs-docs-samples) | Node.js samples for Google Cloud Platform products. | JavaScript | 3000 | Apache License 2.0 | 2015-05-04 | 2026-12-23 | 2026-12-18 |
 | [nodejs-getting-started](https://github.com/GoogleCloudPlatform/nodejs-getting-started) | A tutorial for creating a complete application using Node.js on Google Cloud Platform | JavaScript | 820 | Apache License 2.0 | 2015-05-08 | 2026-11-23 | 2025-05-14 |
 | [jenkins-gcp-leader](https://github.com/GoogleCloudPlatform/jenkins-gcp-leader) | None | Shell | 26 | Apache License 2.0 | 2015-05-12 | 2024-09-23 | 2019-10-01 |
@@ -856,9 +856,9 @@ Statistics Date: 2026-12-25 15:33:23
 | [cloud-diagnostics-common-nodejs](https://github.com/GoogleCloudPlatform/cloud-diagnostics-common-nodejs) | None | JavaScript | 3 | Apache License 2.0 | 2015-08-28 | 2026-11-16 | 2018-01-08 |
 | [getting-started-ruby](https://github.com/GoogleCloudPlatform/getting-started-ruby) | A tutorial for creating a complete application using Ruby on Google Cloud Platform | Ruby | 100 | Apache License 2.0 | 2015-09-01 | 2026-12-02 | 2022-08-29 |
 | [cloud-trace-java](https://github.com/GoogleCloudPlatform/cloud-trace-java) | None | Java | 50 | Apache License 2.0 | 2015-09-01 | 2026-04-15 | 2018-05-07 |
-| [golang-samples](https://github.com/GoogleCloudPlatform/golang-samples) | Sample apps and code written for Google Cloud in the Go programming language. | Go | 4665 | Apache License 2.0 | 2015-09-28 | 2026-12-25 | 2026-12-22 |
-| [dotnet-docs-samples](https://github.com/GoogleCloudPlatform/dotnet-docs-samples) | .NET code samples used on https://cloud.google.com | C# | 846 | Apache License 2.0 | 2015-10-01 | 2026-12-19 | 2026-12-18 |
-| [cloud-sql-proxy](https://github.com/GoogleCloudPlatform/cloud-sql-proxy) | A utility for connecting securely to your Cloud SQL instances | Go | 1447 | Apache License 2.0 | 2015-10-01 | 2026-12-25 | 2026-12-23 |
+| [golang-samples](https://github.com/GoogleCloudPlatform/golang-samples) | Sample apps and code written for Google Cloud in the Go programming language. | Go | 4665 | Apache License 2.0 | 2015-09-28 | 2026-12-26 | 2026-12-22 |
+| [dotnet-docs-samples](https://github.com/GoogleCloudPlatform/dotnet-docs-samples) | .NET code samples used on https://cloud.google.com | C# | 846 | Apache License 2.0 | 2015-10-01 | 2026-12-25 | 2026-12-18 |
+| [cloud-sql-proxy](https://github.com/GoogleCloudPlatform/cloud-sql-proxy) | A utility for connecting securely to your Cloud SQL instances | Go | 1447 | Apache License 2.0 | 2015-10-01 | 2026-12-25 | 2026-12-25 |
 | [cloud-debug-python](https://github.com/GoogleCloudPlatform/cloud-debug-python) | Python Cloud Debugger | Python | 91 | Apache License 2.0 | 2015-10-02 | 2024-11-04 | 2023-11-17 |
 | [LabelCat](https://github.com/GoogleCloudPlatform/LabelCat) | Uses Google Prediction API to label GitHub Issues as they are created. | JavaScript | 27 | Apache License 2.0 | 2015-10-09 | 2026-11-16 | 2018-12-05 |
 | [dataflow-precipitation-pipeline](https://github.com/GoogleCloudPlatform/dataflow-precipitation-pipeline) | None | Java | 6 | Apache License 2.0 | 2015-10-12 | 2023-01-27 | 2018-04-26 |
@@ -902,12 +902,12 @@ Statistics Date: 2026-12-25 15:33:23
 | [appengine-plugins](https://github.com/GoogleCloudPlatform/appengine-plugins) | A client Java library to manage App Engine Java applications for any project that performs App Engine Java application management. For example, the Maven, Gradle and Eclipse App Engine plugins, custom user tools, etc. | Java | 48 | Apache License 2.0 | 2016-03-17 | 2026-11-24 | 2026-12-17 |
 | [app-maven-plugin](https://github.com/GoogleCloudPlatform/app-maven-plugin) | The library has moved to https://github.com/GoogleCloudPlatform/appengine-plugins/tree/main/app-maven-plugin | Java | 103 | Apache License 2.0 | 2016-03-17 | 2026-12-05 | 2024-02-07 |
 | [app-gradle-plugin](https://github.com/GoogleCloudPlatform/app-gradle-plugin) | The library has moved to https://github.com/GoogleCloudPlatform/appengine-plugins/tree/main/app-gradle-plugin | Java | 154 | Apache License 2.0 | 2016-03-17 | 2026-09-02 | 2024-02-06 |
-| [kubernetes-engine-samples](https://github.com/GoogleCloudPlatform/kubernetes-engine-samples) | Sample applications for Google Kubernetes Engine (GKE) | HCL | 1365 | Apache License 2.0 | 2016-03-17 | 2026-12-19 | 2026-12-23 |
+| [kubernetes-engine-samples](https://github.com/GoogleCloudPlatform/kubernetes-engine-samples) | Sample applications for Google Kubernetes Engine (GKE) | HCL | 1366 | Apache License 2.0 | 2016-03-17 | 2026-12-26 | 2026-12-23 |
 | [golang-builder](https://github.com/GoogleCloudPlatform/golang-builder) | Containerized build environment for compiling an executable Golang package and packaging it in a light-weight Docker container. | Shell | 6 | Apache License 2.0 | 2016-03-17 | 2026-04-18 | 2016-01-23 |
 | [ios-docs-samples](https://github.com/GoogleCloudPlatform/ios-docs-samples) | iOS samples that demonstrate APIs and services of Google Cloud Platform. | Swift | 330 | Apache License 2.0 | 2016-03-18 | 2026-11-19 | 2020-12-12 |
 | [cloud-sql-jdbc-socket-factory](https://github.com/GoogleCloudPlatform/cloud-sql-jdbc-socket-factory) | A collection of Java libraries for connecting securely to Cloud SQL | Java | 255 | Apache License 2.0 | 2016-03-23 | 2026-12-07 | 2026-12-25 |
 | [datalab-samples](https://github.com/GoogleCloudPlatform/datalab-samples) | None | Jupyter Notebook | 276 | Apache License 2.0 | 2016-04-12 | 2026-12-10 | 2016-06-01 |
-| [training-data-analyst](https://github.com/GoogleCloudPlatform/training-data-analyst) | Labs and demos for courses for GCP Training (http://cloud.google.com/training). | Jupyter Notebook | 8695 | Apache License 2.0 | 2016-04-17 | 2026-12-25 | 2026-11-13 |
+| [training-data-analyst](https://github.com/GoogleCloudPlatform/training-data-analyst) | Labs and demos for courses for GCP Training (http://cloud.google.com/training). | Jupyter Notebook | 8697 | Apache License 2.0 | 2016-04-17 | 2026-12-26 | 2026-11-13 |
 | [nodejs-repo-tools](https://github.com/GoogleCloudPlatform/nodejs-repo-tools) | A tool used to maintain and test Google GitHub repositories. | JavaScript | 47 | Apache License 2.0 | 2016-04-25 | 2026-11-16 | 2020-10-28 |
 | [firebase-appengine-backend](https://github.com/GoogleCloudPlatform/firebase-appengine-backend) | None | Java | 40 | Apache License 2.0 | 2016-04-27 | 2025-01-04 | 2022-02-11 |
 | [firebase-android-client](https://github.com/GoogleCloudPlatform/firebase-android-client) | None | Java | 33 | Apache License 2.0 | 2016-04-27 | 2025-12-03 | 2022-02-11 |
@@ -1070,7 +1070,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [tf-estimator-tutorials](https://github.com/GoogleCloudPlatform/tf-estimator-tutorials) | This repository includes tutorials on how to use the TensorFlow estimator APIs to perform various ML tasks, in a systematic and standardised way | Jupyter Notebook | 667 | Apache License 2.0 | 2018-01-15 | 2026-11-19 | 2026-05-08 |
 | [cloud-shell-tutorials](https://github.com/GoogleCloudPlatform/cloud-shell-tutorials) | None | Python | 147 | Apache License 2.0 | 2018-01-19 | 2026-11-28 | 2022-12-09 |
 | [dlp-cloud-functions-tutorials](https://github.com/GoogleCloudPlatform/dlp-cloud-functions-tutorials) | None | HCL | 32 | Apache License 2.0 | 2018-02-06 | 2026-01-05 | 2026-01-05 |
-| [DataflowTemplates](https://github.com/GoogleCloudPlatform/DataflowTemplates) | Cloud Dataflow Google-provided templates for solving in-Cloud data tasks | Java | 1325 | Apache License 2.0 | 2018-02-10 | 2026-12-21 | 2026-12-24 |
+| [DataflowTemplates](https://github.com/GoogleCloudPlatform/DataflowTemplates) | Cloud Dataflow Google-provided templates for solving in-Cloud data tasks | Java | 1325 | Apache License 2.0 | 2018-02-10 | 2026-12-21 | 2026-12-26 |
 | [solutions-vision-search](https://github.com/GoogleCloudPlatform/solutions-vision-search) | Tutorial for using Cloud Vision API and App Engine to enable search and categorization of images. | Python | 17 | Apache License 2.0 | 2018-02-12 | 2024-05-31 | 2020-05-19 |
 | [marketplace-k8s-app-example](https://github.com/GoogleCloudPlatform/marketplace-k8s-app-example) | None | Makefile | 23 | Apache License 2.0 | 2018-02-20 | 2026-04-19 | 2024-05-03 |
 | [marketplace-k8s-app-tools](https://github.com/GoogleCloudPlatform/marketplace-k8s-app-tools) | None | Python | 84 | Apache License 2.0 | 2018-02-20 | 2026-11-09 | 2026-12-23 |
@@ -1141,7 +1141,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [cloud-debug-proxy-common](https://github.com/GoogleCloudPlatform/cloud-debug-proxy-common) | None | TypeScript | 3 | Apache License 2.0 | 2018-07-26 | 2023-07-27 | 2019-04-16 |
 | [cloud-debug-proxy-chrome-devtools](https://github.com/GoogleCloudPlatform/cloud-debug-proxy-chrome-devtools) | None | TypeScript | 6 | Apache License 2.0 | 2018-07-26 | 2023-07-27 | 2019-03-29 |
 | [dlp-dataflow-deidentification](https://github.com/GoogleCloudPlatform/dlp-dataflow-deidentification) | Multi Cloud Data Tokenization Solution By Using Dataflow and Cloud DLP | Java | 99 | Apache License 2.0 | 2018-07-31 | 2026-11-05 | 2024-08-13 |
-| [microservices-demo](https://github.com/GoogleCloudPlatform/microservices-demo) | Sample cloud-first application with 10 microservices showcasing Kubernetes, Istio, and gRPC. | Go | 21285 | Apache License 2.0 | 2018-08-03 | 2026-12-25 | 2026-12-22 |
+| [microservices-demo](https://github.com/GoogleCloudPlatform/microservices-demo) | Sample cloud-first application with 10 microservices showcasing Kubernetes, Istio, and gRPC. | Go | 21288 | Apache License 2.0 | 2018-08-03 | 2026-12-26 | 2026-12-22 |
 | [k8s-cloud-provider](https://github.com/GoogleCloudPlatform/k8s-cloud-provider) | Support code for implementing a Kubernetes cloud provider for Google Cloud Platform | Go | 40 | Apache License 2.0 | 2018-08-06 | 2026-11-02 | 2026-12-22 |
 | [healthcare-api-token-generator](https://github.com/GoogleCloudPlatform/healthcare-api-token-generator) | Enables developers to programmatically generate OAuth 2 access tokens for use with Apigee and the Google Cloud Healthcare API | JavaScript | 14 | Apache License 2.0 | 2018-08-23 | 2026-11-16 | 2019-10-25 |
 | [next18-ai-in-motion](https://github.com/GoogleCloudPlatform/next18-ai-in-motion) | Sample code for the AI in Motion demo | Java | 11 | Apache License 2.0 | 2018-08-24 | 2026-02-13 | 2024-05-04 |
@@ -1192,7 +1192,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [istio-samples](https://github.com/GoogleCloudPlatform/istio-samples) | Istio demos and sample applications for GCP | Shell | 341 | Apache License 2.0 | 2019-01-31 | 2026-07-07 | 2023-08-15 |
 | [python-opencue-demo](https://github.com/GoogleCloudPlatform/python-opencue-demo) | None | Shell | 7 | Apache License 2.0 | 2019-02-11 | 2023-01-04 | 2019-02-12 |
 | [csp-config-management](https://github.com/GoogleCloudPlatform/csp-config-management) | Anthos Config Management Examples | None | 73 | Apache License 2.0 | 2019-02-12 | 2026-04-12 | 2021-10-13 |
-| [plspm-python](https://github.com/GoogleCloudPlatform/plspm-python) | A Python 3 implementation of the Partial Least Squares Path Modeling (PLS-PM) algorithm. | Python | 49 | GNU General Public License v3.0 | 2019-02-13 | 2026-07-30 | 2024-06-22 |
+| [plspm-python](https://github.com/GoogleCloudPlatform/plspm-python) | A Python 3 implementation of the Partial Least Squares Path Modeling (PLS-PM) algorithm. | Python | 48 | GNU General Public License v3.0 | 2019-02-13 | 2026-12-26 | 2024-06-22 |
 | [earth-ml](https://github.com/GoogleCloudPlatform/earth-ml) | Use a TensorFlow model to do land cover classification using Earth Engine datasets. | Python | 20 | - | 2019-02-19 | 2025-07-20 | 2024-10-21 |
 | [cloudbuild-integration-testing](https://github.com/GoogleCloudPlatform/cloudbuild-integration-testing) | Example of techniques for using Google Cloud Build to do integration tests of a microservices application | JavaScript | 88 | Apache License 2.0 | 2019-02-21 | 2026-11-16 | 2025-04-29 |
 | [terraform-google-conversion](https://github.com/GoogleCloudPlatform/terraform-google-conversion) | This is a Golang library which provides functions to map a Terraform configuration for Google Cloud Platform into GCP's native API inventory format. | Go | 133 | Apache License 2.0 | 2019-02-21 | 2026-11-12 | 2026-12-07 |
@@ -1237,7 +1237,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [kubectl-dispatcher](https://github.com/GoogleCloudPlatform/kubectl-dispatcher) | None | Go | 16 | Apache License 2.0 | 2019-04-02 | 2023-01-13 | 2021-05-13 |
 | [cloud-foundation-toolkit](https://github.com/GoogleCloudPlatform/cloud-foundation-toolkit) | The Cloud Foundation toolkit provides GCP best practices as code. | Go | 1142 | Apache License 2.0 | 2019-04-02 | 2026-12-21 | 2026-12-24 |
 | [functions-framework-nodejs](https://github.com/GoogleCloudPlatform/functions-framework-nodejs) | FaaS (Function as a service) framework for writing portable Node.js functions | TypeScript | 1387 | Apache License 2.0 | 2019-04-05 | 2026-12-24 | 2026-12-23 |
-| [k8s-config-connector](https://github.com/GoogleCloudPlatform/k8s-config-connector) | GCP Config Connector, a Kubernetes add-on for managing GCP resources | Go | 1103 | Apache License 2.0 | 2019-04-08 | 2026-12-25 | 2026-12-25 |
+| [k8s-config-connector](https://github.com/GoogleCloudPlatform/k8s-config-connector) | GCP Config Connector, a Kubernetes add-on for managing GCP resources | Go | 1103 | Apache License 2.0 | 2019-04-08 | 2026-12-25 | 2026-12-26 |
 | [k8s-sqldb-operator](https://github.com/GoogleCloudPlatform/k8s-sqldb-operator) | A simple stateful operator for managing creation, backup, and restore of PostgreSQL clusters. | Go | 13 | Apache License 2.0 | 2019-04-10 | 2023-01-03 | 2019-04-10 |
 | [berglas](https://github.com/GoogleCloudPlatform/berglas) | A tool for managing secrets on Google Cloud | Go | 1302 | Apache License 2.0 | 2019-04-11 | 2026-12-10 | 2026-12-21 |
 | [functions-framework-java](https://github.com/GoogleCloudPlatform/functions-framework-java) | FaaS (Function as a service) framework for writing portable Java functions | Java | 154 | Apache License 2.0 | 2019-04-11 | 2026-11-26 | 2026-08-05 |
@@ -1350,7 +1350,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [fda-mystudies](https://github.com/GoogleCloudPlatform/fda-mystudies) | FDA MyStudies | Java | 68 | Other | 2019-12-20 | 2026-12-19 | 2026-06-21 |
 | [functions-framework-python](https://github.com/GoogleCloudPlatform/functions-framework-python) | FaaS (Function as a service) framework for writing portable Python functions | Python | 974 | Apache License 2.0 | 2020-01-02 | 2026-12-01 | 2026-12-05 |
 | [python-token-broker](https://github.com/GoogleCloudPlatform/python-token-broker) | None | Python | 6 | Apache License 2.0 | 2020-01-07 | 2022-12-12 | 2021-02-23 |
-| [bank-of-anthos](https://github.com/GoogleCloudPlatform/bank-of-anthos) | Retail banking sample application showcasing Kubernetes and Google Cloud | Java | 1484 | Apache License 2.0 | 2020-01-07 | 2026-12-22 | 2026-12-22 |
+| [bank-of-anthos](https://github.com/GoogleCloudPlatform/bank-of-anthos) | Retail banking sample application showcasing Kubernetes and Google Cloud | Java | 1485 | Apache License 2.0 | 2020-01-07 | 2026-12-26 | 2026-12-22 |
 | [solution-acceleration-toolkit](https://github.com/GoogleCloudPlatform/solution-acceleration-toolkit) | Deploy, monitor & audit on GCP simplified | Go | 161 | Apache License 2.0 | 2020-01-09 | 2026-10-06 | 2026-07-16 |
 | [spanner-migration-tool](https://github.com/GoogleCloudPlatform/spanner-migration-tool) | Spanner migration tool helps you migrate from your existing database/dump files to Spanner | Go | 158 | Apache License 2.0 | 2020-01-13 | 2026-12-25 | 2026-12-24 |
 | [gke-deployment-testing-strategies](https://github.com/GoogleCloudPlatform/gke-deployment-testing-strategies) | None | Java | 24 | Apache License 2.0 | 2020-01-13 | 2026-12-05 | 2024-05-01 |
@@ -1383,11 +1383,11 @@ Statistics Date: 2026-12-25 15:33:23
 | [cloud-spanner-emulator](https://github.com/GoogleCloudPlatform/cloud-spanner-emulator) | An open source emulator for Cloud Spanner. | C++ | 338 | Apache License 2.0 | 2020-03-30 | 2026-12-24 | 2026-12-23 |
 | [cloud-build-notifiers](https://github.com/GoogleCloudPlatform/cloud-build-notifiers) | Notifier images for Cloud Build, complete with build status filtering and Google Secret Manager integration | Go | 160 | Apache License 2.0 | 2020-03-30 | 2026-11-08 | 2026-12-01 |
 | [cloudsql-tabs-spaces-app](https://github.com/GoogleCloudPlatform/cloudsql-tabs-spaces-app) | None | PHP | 2 | Apache License 2.0 | 2020-04-01 | 2022-12-30 | 2020-04-01 |
-| [healthcare-data-harmonization](https://github.com/GoogleCloudPlatform/healthcare-data-harmonization) | This is an engine that converts data of one structure to another, based on a configuration file which describes how. There is an accompanying syntax to make writing mappings easier and more robust. | Java | 250 | Apache License 2.0 | 2020-04-02 | 2026-10-26 | 2026-12-08 |
+| [healthcare-data-harmonization](https://github.com/GoogleCloudPlatform/healthcare-data-harmonization) | This is an engine that converts data of one structure to another, based on a configuration file which describes how. There is an accompanying syntax to make writing mappings easier and more robust. | Java | 251 | Apache License 2.0 | 2020-04-02 | 2026-12-25 | 2026-12-08 |
 | [terraform-folding-at-home](https://github.com/GoogleCloudPlatform/terraform-folding-at-home) | Terraform template for running Folding@home on Google Cloud Platform | HCL | 12 | Apache License 2.0 | 2020-04-02 | 2026-08-11 | 2020-07-20 |
 | [selkies](https://github.com/GoogleCloudPlatform/selkies) | None | Go | 21 | Apache License 2.0 | 2020-04-07 | 2026-12-15 | 2026-07-10 |
 | [bank-of-anthos-scripts](https://github.com/GoogleCloudPlatform/bank-of-anthos-scripts) | Scripts and YAML files for the Bank of Anthos sample application  | Shell | 22 | Apache License 2.0 | 2020-04-07 | 2026-12-10 | 2023-12-14 |
-| [professional-services-data-validator](https://github.com/GoogleCloudPlatform/professional-services-data-validator) | Utility to compare data between homogeneous or heterogeneous environments to ensure source and target tables match | Python | 539 | Apache License 2.0 | 2020-04-10 | 2026-12-08 | 2026-12-24 |
+| [professional-services-data-validator](https://github.com/GoogleCloudPlatform/professional-services-data-validator) | Utility to compare data between homogeneous or heterogeneous environments to ensure source and target tables match | Python | 540 | Apache License 2.0 | 2020-04-10 | 2026-12-25 | 2026-12-24 |
 | [jupyter-extensions](https://github.com/GoogleCloudPlatform/jupyter-extensions) | GCP extensions for Jupyter and JupyterLab | Python | 57 | Apache License 2.0 | 2020-04-10 | 2026-10-23 | 2026-11-17 |
 | [traffic-director-grpc-bootstrap](https://github.com/GoogleCloudPlatform/traffic-director-grpc-bootstrap) | None | Go | 23 | Apache License 2.0 | 2020-04-10 | 2026-11-02 | 2026-09-09 |
 | [serverless-log-trigger-demo](https://github.com/GoogleCloudPlatform/serverless-log-trigger-demo) | [ARCHIVED] Unmaintained 2020 demo for real-time Cloud Logging triggers on GCP (superseded by Org Policies, Eventarc, Cloud Run, and Log Analytics). | Python | 15 | Apache License 2.0 | 2020-04-14 | 2026-11-20 | 2024-05-01 |
@@ -1448,7 +1448,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [cloud-composer-mssql-dataflow-bigquery](https://github.com/GoogleCloudPlatform/cloud-composer-mssql-dataflow-bigquery) | This repository contains an example of how to leverage Cloud Composer and Cloud Dataflow to move data from a Microsoft SQL Server to BigQuery. The diagrams below demonstrate the workflow pipeline. | Python | 20 | Apache License 2.0 | 2020-07-22 | 2026-05-14 | 2026-03-25 |
 | [covid-19-open-data](https://github.com/GoogleCloudPlatform/covid-19-open-data) | Datasets of daily time-series data related to COVID-19 for over 20,000 distinct locations around the world. | Python | 489 | Apache License 2.0 | 2020-07-23 | 2026-12-04 | 2022-10-23 |
 | [dlp-filter-for-envoy](https://github.com/GoogleCloudPlatform/dlp-filter-for-envoy) | None | C++ | 16 | Apache License 2.0 | 2020-07-24 | 2024-02-17 | 2023-08-28 |
-| [traffic-director-grpc-examples](https://github.com/GoogleCloudPlatform/traffic-director-grpc-examples) | None | Java | 23 | Apache License 2.0 | 2020-07-24 | 2026-12-09 | 2024-05-01 |
+| [traffic-director-grpc-examples](https://github.com/GoogleCloudPlatform/traffic-director-grpc-examples) | None | Java | 22 | Apache License 2.0 | 2020-07-24 | 2026-12-25 | 2024-05-01 |
 | [analytics-componentized-patterns](https://github.com/GoogleCloudPlatform/analytics-componentized-patterns) | None | Jupyter Notebook | 189 | Apache License 2.0 | 2020-07-26 | 2026-11-08 | 2026-05-11 |
 | [dialogflow-log-parser-dataflow-bigquery](https://github.com/GoogleCloudPlatform/dialogflow-log-parser-dataflow-bigquery) | This repository contains an example of how to leverage Cloud Dataflow and BigQuery to view Dialogflow interactions. | Python | 23 | Apache License 2.0 | 2020-07-28 | 2026-03-02 | 2021-04-21 |
 | [gcp-ca-service-ocsp](https://github.com/GoogleCloudPlatform/gcp-ca-service-ocsp) | OCSP Server for Google Cloud Certificate Service | Go | 17 | Apache License 2.0 | 2020-07-30 | 2026-05-04 | 2021-11-15 |
@@ -1460,7 +1460,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [buzzwordbingo](https://github.com/GoogleCloudPlatform/buzzwordbingo) | None | Go | 9 | Apache License 2.0 | 2020-08-10 | 2023-01-11 | 2021-09-28 |
 | [storage-lemur](https://github.com/GoogleCloudPlatform/storage-lemur) | This repository is a fork of https://github.com/whamcloud/lemur | Go | 4 | MIT License | 2020-08-11 | 2026-04-19 | 2024-05-03 |
 | [datacatalog-templates](https://github.com/GoogleCloudPlatform/datacatalog-templates) | Data Catalog Tag Templates | Python | 30 | Apache License 2.0 | 2020-08-17 | 2026-07-14 | 2025-05-11 |
-| [inspec-gke-cis-benchmark](https://github.com/GoogleCloudPlatform/inspec-gke-cis-benchmark) | GKE CIS 1.1.0 Benchmark InSpec Profile | Ruby | 26 | Apache License 2.0 | 2020-08-18 | 2026-12-07 | 2021-09-07 |
+| [inspec-gke-cis-benchmark](https://github.com/GoogleCloudPlatform/inspec-gke-cis-benchmark) | GKE CIS 1.1.0 Benchmark InSpec Profile | Ruby | 25 | Apache License 2.0 | 2020-08-18 | 2026-12-25 | 2021-09-07 |
 | [gke-networking-recipes](https://github.com/GoogleCloudPlatform/gke-networking-recipes) | None | Shell | 325 | Apache License 2.0 | 2020-08-19 | 2026-08-17 | 2025-03-25 |
 | [firestore-securing-with-identity-platform](https://github.com/GoogleCloudPlatform/firestore-securing-with-identity-platform) | None | JavaScript | 9 | Apache License 2.0 | 2020-08-25 | 2026-11-16 | 2026-03-29 |
 | [text-to-speech-epg-demo](https://github.com/GoogleCloudPlatform/text-to-speech-epg-demo) | This repository contains a reference implementation demonstrating how the Google Cloud Text-to-Speech Service can be used to easily implement text-to-speech functionality for Electronic Program Guides (EPG's). | Go | 30 | Apache License 2.0 | 2020-09-01 | 2026-06-13 | 2024-05-04 |
@@ -1488,7 +1488,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [workflows-samples](https://github.com/GoogleCloudPlatform/workflows-samples) | This repository contains samples for Cloud Workflows. | Shell | 89 | Apache License 2.0 | 2020-11-11 | 2026-09-29 | 2026-11-27 |
 | [smart-on-fhir](https://github.com/GoogleCloudPlatform/smart-on-fhir) | None | Go | 9 | Apache License 2.0 | 2020-11-11 | 2026-09-02 | 2026-12-07 |
 | [sap-analytics-ai](https://github.com/GoogleCloudPlatform/sap-analytics-ai) | None | None | 2 | Apache License 2.0 | 2020-11-11 | 2026-07-13 | 2020-11-11 |
-| [practical-ml-vision-book](https://github.com/GoogleCloudPlatform/practical-ml-vision-book) | None | Jupyter Notebook | 657 | Apache License 2.0 | 2020-11-18 | 2026-12-25 | 2026-01-22 |
+| [practical-ml-vision-book](https://github.com/GoogleCloudPlatform/practical-ml-vision-book) | None | Jupyter Notebook | 658 | Apache License 2.0 | 2020-11-18 | 2026-12-26 | 2026-01-22 |
 | [gatekeeper-securitycenter](https://github.com/GoogleCloudPlatform/gatekeeper-securitycenter) | Report OPA Gatekeeper audit violations in Security Command Center. | Go | 41 | Apache License 2.0 | 2020-11-18 | 2025-08-11 | 2024-12-13 |
 | [dataflow-video-analysis](https://github.com/GoogleCloudPlatform/dataflow-video-analysis) | This repository contains the Video Analysis (VIA) Framework, a collection of Google Cloud services that you can use to transcribe video. | JavaScript | 6 | Apache License 2.0 | 2020-11-18 | 2026-11-16 | 2020-11-19 |
 | [functions-framework-dart](https://github.com/GoogleCloudPlatform/functions-framework-dart) | FaaS (Function as a service) framework for writing portable Dart functions | Dart | 548 | Apache License 2.0 | 2020-11-21 | 2026-12-21 | 2026-12-23 |
@@ -1579,7 +1579,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [partner-support-scripts](https://github.com/GoogleCloudPlatform/partner-support-scripts) | We are open to any script suggestions you may find helpful. Please read contributing file if you'd like to share code.  | Shell | 6 | Apache License 2.0 | 2021-06-24 | 2026-02-18 | 2021-06-28 |
 | [opentelemetry-trace-codelab-python](https://github.com/GoogleCloudPlatform/opentelemetry-trace-codelab-python) | A sample code for Cloud Trace + OpenTelemetry Trace codelab. | Python | 6 | Apache License 2.0 | 2021-06-24 | 2026-05-28 | 2025-03-22 |
 | [pacemaker-log-parser-for-sap-on-gcp](https://github.com/GoogleCloudPlatform/pacemaker-log-parser-for-sap-on-gcp) | This repository contains the program to analyze logs from Linux Pacemaker High Availability cluster for SAP solutions running in Google Cloud Platform. | Python | 11 | Apache License 2.0 | 2021-06-25 | 2026-08-04 | 2022-04-18 |
-| [terraform-google-cloud-run](https://github.com/GoogleCloudPlatform/terraform-google-cloud-run) | Deploys apps to Cloud Run, along with option to map custom domain | HCL | 212 | Apache License 2.0 | 2021-06-27 | 2026-12-13 | 2026-12-23 |
+| [terraform-google-cloud-run](https://github.com/GoogleCloudPlatform/terraform-google-cloud-run) | Deploys apps to Cloud Run, along with option to map custom domain | HCL | 213 | Apache License 2.0 | 2021-06-27 | 2026-12-25 | 2026-12-23 |
 | [metastore-disaster-recovery](https://github.com/GoogleCloudPlatform/metastore-disaster-recovery) | Disaster recovery tools for Dataproc Metastore (https://cloud.google.com/dataproc-metastore/docs/overview) | Python | 2 | Apache License 2.0 | 2021-06-28 | 2023-01-13 | 2021-06-28 |
 | [beyondcorp-clientconnector](https://github.com/GoogleCloudPlatform/beyondcorp-clientconnector) | None | HCL | 4 | Apache License 2.0 | 2021-06-28 | 2023-01-27 | 2022-08-16 |
 | [prometheus-engine](https://github.com/GoogleCloudPlatform/prometheus-engine) | Google Cloud Managed Service for Prometheus libraries and manifests. | Go | 232 | Apache License 2.0 | 2021-06-29 | 2026-12-21 | 2026-12-19 |
@@ -1617,7 +1617,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [dialogflow-email-agent-demo](https://github.com/GoogleCloudPlatform/dialogflow-email-agent-demo) | None | JavaScript | 10 | Apache License 2.0 | 2021-09-24 | 2026-04-18 | 2024-05-03 |
 | [fda-mystudies-flutter](https://github.com/GoogleCloudPlatform/fda-mystudies-flutter) | None | Dart | 9 | Apache License 2.0 | 2021-09-30 | 2026-02-04 | 2024-06-04 |
 | [rad-lab](https://github.com/GoogleCloudPlatform/rad-lab) | RAD Lab enables users to deploy infrastructure on Google Cloud Platform (GCP) to support specific use cases. Infrastructure is created and managed through Terraform in conjunction with support scripts written in Python. The templates, code, and documentation for each use case are bundled into modules. | HCL | 113 | Apache License 2.0 | 2021-10-01 | 2026-12-09 | 2026-12-10 |
-| [cluster-toolkit](https://github.com/GoogleCloudPlatform/cluster-toolkit) | Cluster Toolkit is an open-source software offered by Google Cloud which makes it easy for customers to deploy AI/ML and HPC environments on Google Cloud. | Go | 373 | Apache License 2.0 | 2021-10-06 | 2026-12-07 | 2026-12-24 |
+| [cluster-toolkit](https://github.com/GoogleCloudPlatform/cluster-toolkit) | Cluster Toolkit is an open-source software offered by Google Cloud which makes it easy for customers to deploy AI/ML and HPC environments on Google Cloud. | Go | 373 | Apache License 2.0 | 2021-10-06 | 2026-12-07 | 2026-12-26 |
 | [iam_visibility_audit](https://github.com/GoogleCloudPlatform/iam_visibility_audit) | Auditing users for IAM bindings outside of primarily Cloud Organization | Go | 3 | Apache License 2.0 | 2021-10-07 | 2024-05-07 | 2021-11-03 |
 | [cloud-iot-stream-processing-dynamic-schema](https://github.com/GoogleCloudPlatform/cloud-iot-stream-processing-dynamic-schema) | None | Java | 3 | Apache License 2.0 | 2021-10-07 | 2023-01-09 | 2021-12-28 |
 | [activeassist-anthos-toolchain](https://github.com/GoogleCloudPlatform/activeassist-anthos-toolchain) | None | TypeScript | 1 | Apache License 2.0 | 2021-10-15 | 2023-01-10 | 2021-10-15 |
@@ -1638,7 +1638,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [networking-tools-python](https://github.com/GoogleCloudPlatform/networking-tools-python) | Tools and Utilities for Google Cloud Networking Products & Services. | Python | 17 | Apache License 2.0 | 2021-11-18 | 2026-10-15 | 2024-05-04 |
 | [deploystack-storage-event-function-app](https://github.com/GoogleCloudPlatform/deploystack-storage-event-function-app) | None | Go | 6 | Apache License 2.0 | 2021-11-19 | 2026-05-29 | 2026-11-18 |
 | [deploystack-static-hosting-with-domain](https://github.com/GoogleCloudPlatform/deploystack-static-hosting-with-domain) | None | Shell | 7 | Apache License 2.0 | 2021-11-28 | 2026-01-06 | 2026-01-06 |
-| [appengine-java-standard](https://github.com/GoogleCloudPlatform/appengine-java-standard) | Google App Engine Standard Java runtime: Prod runtime, local devappserver, Cloud SDK Java components, GAE APIs, and GAE API emulators. | Java | 224 | Apache License 2.0 | 2021-12-08 | 2026-12-05 | 2026-12-24 |
+| [appengine-java-standard](https://github.com/GoogleCloudPlatform/appengine-java-standard) | Google App Engine Standard Java runtime: Prod runtime, local devappserver, Cloud SDK Java components, GAE APIs, and GAE API emulators. | Java | 224 | Apache License 2.0 | 2021-12-08 | 2026-12-05 | 2026-12-25 |
 | [deploystack-load-balanced-vms](https://github.com/GoogleCloudPlatform/deploystack-load-balanced-vms) | None | HCL | 8 | Apache License 2.0 | 2021-12-17 | 2026-04-18 | 2024-05-02 |
 | [bq-utilization-alerts](https://github.com/GoogleCloudPlatform/bq-utilization-alerts) | A serverless bot which periodically checks configured BigQuery capacity commitments, reservations and assignments against actual slot consumption of running jobs and reports findings to Slack/Google Chat. | Go | 27 | Apache License 2.0 | 2022-01-05 | 2026-09-16 | 2026-09-02 |
 | [security-analytics](https://github.com/GoogleCloudPlatform/security-analytics) | Community Security Analytics provides a set of community-driven audit & threat queries for Google Cloud | Python | 373 | Apache License 2.0 | 2022-01-11 | 2026-12-13 | 2024-06-12 |
@@ -1657,7 +1657,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [bigquery-record-manager](https://github.com/GoogleCloudPlatform/bigquery-record-manager) | None | Python | 13 | Apache License 2.0 | 2022-02-23 | 2025-09-27 | 2024-07-25 |
 | [contact-center-ai-samples](https://github.com/GoogleCloudPlatform/contact-center-ai-samples) | Samples, tutorials, and demos for Conversational AI on Google Cloud | Jupyter Notebook | 92 | Apache License 2.0 | 2022-02-23 | 2026-11-16 | 2026-11-16 |
 | [document-ai-samples](https://github.com/GoogleCloudPlatform/document-ai-samples) | Sample applications and demos for Document AI, the end-to-end document processing platform on Google Cloud | Jupyter Notebook | 331 | Apache License 2.0 | 2022-02-23 | 2026-12-20 | 2026-11-20 |
-| [google-auth-library-perl](https://github.com/GoogleCloudPlatform/google-auth-library-perl) | None | Perl | 2 | Other | 2022-02-23 | 2026-12-19 | 2026-12-23 |
+| [google-auth-library-perl](https://github.com/GoogleCloudPlatform/google-auth-library-perl) | None | Perl | 2 | Other | 2022-02-23 | 2026-12-19 | 2026-12-25 |
 | [container-developer-workshop](https://github.com/GoogleCloudPlatform/container-developer-workshop) | None | Shell | 10 | Apache License 2.0 | 2022-02-28 | 2025-12-07 | 2024-05-01 |
 | [alloydb-go-connector](https://github.com/GoogleCloudPlatform/alloydb-go-connector) | A Go library for connecting securely to your AlloyDB instances | Go | 71 | Apache License 2.0 | 2022-03-03 | 2026-11-12 | 2026-12-23 |
 | [alloydb-auth-proxy](https://github.com/GoogleCloudPlatform/alloydb-auth-proxy) | A utility for connecting securely to your AlloyDB instances | Go | 86 | Apache License 2.0 | 2022-03-03 | 2026-12-14 | 2026-12-23 |
@@ -1708,7 +1708,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [t5x-on-vertex-ai](https://github.com/GoogleCloudPlatform/t5x-on-vertex-ai) | This repository compiles prescriptive guidance and code samples demonstrating how to operationalize Google Research T5X framework on Google Cloud Vertex AI. | Jupyter Notebook | 56 | Apache License 2.0 | 2022-07-18 | 2026-10-12 | 2026-01-21 |
 | [gce-license-tracker](https://github.com/GoogleCloudPlatform/gce-license-tracker) | Tracks VM and sole-tenant node usage for the purpose of license reporting | C# | 9 | Apache License 2.0 | 2022-07-18 | 2026-09-16 | 2025-07-10 |
 | [scientific-computing-examples](https://github.com/GoogleCloudPlatform/scientific-computing-examples) | Open Source examples using Google Cloud to solve various Scientific and Technical Computing problems. | Jupyter Notebook | 29 | Apache License 2.0 | 2022-07-20 | 2026-11-01 | 2026-12-21 |
-| [devrel-demos](https://github.com/GoogleCloudPlatform/devrel-demos) | This repo is for code that supports talks, blogs, and other activities the Google Cloud Developer Relations team engages in. | Jupyter Notebook | 504 | Apache License 2.0 | 2022-08-02 | 2026-12-25 | 2026-12-23 |
+| [devrel-demos](https://github.com/GoogleCloudPlatform/devrel-demos) | This repo is for code that supports talks, blogs, and other activities the Google Cloud Developer Relations team engages in. | Jupyter Notebook | 506 | Apache License 2.0 | 2022-08-02 | 2026-12-26 | 2026-12-26 |
 | [terraform-google-load-balanced-vms](https://github.com/GoogleCloudPlatform/terraform-google-load-balanced-vms) | Creates a Managed Instance Group with a loadbalancer | HCL | 64 | Apache License 2.0 | 2022-08-03 | 2026-12-16 | 2026-11-25 |
 | [terraform-google-three-tier-web-app](https://github.com/GoogleCloudPlatform/terraform-google-three-tier-web-app) | Deploys a three tier web application using Cloud Run and Cloud SQL | HCL | 156 | Apache License 2.0 | 2022-08-04 | 2026-12-16 | 2026-12-11 |
 | [opentelemetry-collector-builder-sample](https://github.com/GoogleCloudPlatform/opentelemetry-collector-builder-sample) | None | Makefile | 16 | Apache License 2.0 | 2022-08-08 | 2025-10-06 | 2024-05-01 |
@@ -1764,7 +1764,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [deploystack-auditlogs-to-bq](https://github.com/GoogleCloudPlatform/deploystack-auditlogs-to-bq) | None | HCL | 7 | Apache License 2.0 | 2022-11-06 | 2026-10-29 | 2026-12-21 |
 | [deploystack-wordpress-on-cloudrun](https://github.com/GoogleCloudPlatform/deploystack-wordpress-on-cloudrun) | None | HCL | 37 | Apache License 2.0 | 2022-11-06 | 2026-10-29 | 2026-11-09 |
 | [terraform-google-cloud-deploy](https://github.com/GoogleCloudPlatform/terraform-google-cloud-deploy) | Create Cloud Deploy pipelines and targets | HCL | 24 | Apache License 2.0 | 2022-11-07 | 2026-11-05 | 2026-09-08 |
-| [gce-rescue](https://github.com/GoogleCloudPlatform/gce-rescue) | GCE Rescue is a command-line tool to boot Google Cloud Platform VMs in Rescue Mode.  Topics | Python | 56 | Apache License 2.0 | 2022-11-08 | 2026-10-16 | 2026-12-25 |
+| [gce-rescue](https://github.com/GoogleCloudPlatform/gce-rescue) | GCE Rescue is a command-line tool to boot Google Cloud Platform VMs in Rescue Mode.  Topics | Python | 57 | Apache License 2.0 | 2022-11-08 | 2026-12-26 | 2026-12-26 |
 | [google-cloud-ai-demos](https://github.com/GoogleCloudPlatform/google-cloud-ai-demos) | None | TypeScript | 91 | Apache License 2.0 | 2022-11-09 | 2026-12-06 | 2026-06-23 |
 | [knowledge-catalog-labs](https://github.com/GoogleCloudPlatform/knowledge-catalog-labs) | None | Python | 108 | Apache License 2.0 | 2022-11-11 | 2026-12-15 | 2026-11-19 |
 | [datalake-modernization-workshops](https://github.com/GoogleCloudPlatform/datalake-modernization-workshops) | None | Jupyter Notebook | 19 | Apache License 2.0 | 2022-11-11 | 2026-03-26 | 2026-11-17 |
@@ -1841,7 +1841,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [alloydb-java-connector](https://github.com/GoogleCloudPlatform/alloydb-java-connector) | A Java library for connecting securely to your AlloyDB instances. | Java | 21 | Apache License 2.0 | 2023-04-10 | 2026-11-11 | 2026-12-23 |
 | [alloydb-python-connector](https://github.com/GoogleCloudPlatform/alloydb-python-connector) | A Python library for connecting securely to your AlloyDB instances. | Python | 40 | Apache License 2.0 | 2023-04-11 | 2026-11-11 | 2026-12-23 |
 | [mde-looker-project-template](https://github.com/GoogleCloudPlatform/mde-looker-project-template) | None | LookML | 2 | Apache License 2.0 | 2023-04-13 | 2026-01-06 | 2026-01-06 |
-| [marketing-analytics-jumpstart](https://github.com/GoogleCloudPlatform/marketing-analytics-jumpstart) | Marketing Analytics Jumpstart consists of an easy to deploy, custom end-to-end solution that enables Marketing Technology teams to analyze and enrich marketing data, and activate to Google Ads using smart bidding to achieve X-XX% in ROAS. | Jupyter Notebook | 205 | Apache License 2.0 | 2023-04-13 | 2026-12-17 | 2026-01-05 |
+| [marketing-analytics-jumpstart](https://github.com/GoogleCloudPlatform/marketing-analytics-jumpstart) | Marketing Analytics Jumpstart consists of an easy to deploy, custom end-to-end solution that enables Marketing Technology teams to analyze and enrich marketing data, and activate to Google Ads using smart bidding to achieve X-XX% in ROAS. | Jupyter Notebook | 206 | Apache License 2.0 | 2023-04-13 | 2026-12-26 | 2026-01-05 |
 | [marketing-analytics-jumpstart-dataform](https://github.com/GoogleCloudPlatform/marketing-analytics-jumpstart-dataform) | This Dataform project processes various marketing data sources and creates a Marketing Data Store (MDS) to be used in several use cases: a)retain historical marketing data; b)create high performance dashboards; c)perform Data Analytics explorations. | JavaScript | 91 | Apache License 2.0 | 2023-04-18 | 2026-11-18 | 2026-06-15 |
 | [mqtt-broker-gcp-setup](https://github.com/GoogleCloudPlatform/mqtt-broker-gcp-setup) | None | HCL | 12 | Apache License 2.0 | 2023-04-19 | 2026-11-19 | 2026-11-19 |
 | [codelabs](https://github.com/GoogleCloudPlatform/codelabs) | None | Python | 7 | Apache License 2.0 | 2023-04-20 | 2026-10-07 | 2026-11-28 |
@@ -1853,7 +1853,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [terraform-google-out-of-band-security](https://github.com/GoogleCloudPlatform/terraform-google-out-of-band-security) | Creates a 3P out-of-band security appliance deployment | HCL | 8 | Apache License 2.0 | 2023-05-01 | 2026-10-02 | 2026-11-30 |
 | [csi-node-cache](https://github.com/GoogleCloudPlatform/csi-node-cache) | None | Go | 5 | Apache License 2.0 | 2023-05-01 | 2026-08-19 | 2026-11-14 |
 | [specialized-training-content](https://github.com/GoogleCloudPlatform/specialized-training-content) | None | Jupyter Notebook | 49 | Apache License 2.0 | 2023-05-02 | 2026-12-17 | 2026-12-14 |
-| [generative-ai](https://github.com/GoogleCloudPlatform/generative-ai) | Sample code and notebooks for Generative AI on Google Cloud, with Gemini platform | Jupyter Notebook | 18173 | Apache License 2.0 | 2023-05-05 | 2026-12-25 | 2026-12-23 |
+| [generative-ai](https://github.com/GoogleCloudPlatform/generative-ai) | Sample code and notebooks for Generative AI on Google Cloud, with Gemini platform | Jupyter Notebook | 18175 | Apache License 2.0 | 2023-05-05 | 2026-12-26 | 2026-12-23 |
 | [kafka-private-service-connect](https://github.com/GoogleCloudPlatform/kafka-private-service-connect) | None | HCL | 9 | Apache License 2.0 | 2023-05-10 | 2026-01-30 | 2024-05-02 |
 | [recaptcha-enterprise-flutter](https://github.com/GoogleCloudPlatform/recaptcha-enterprise-flutter) | None | Dart | 32 | Apache License 2.0 | 2023-05-12 | 2026-12-14 | 2026-11-30 |
 | [scala-o11y-cui-showcase](https://github.com/GoogleCloudPlatform/scala-o11y-cui-showcase) | None | Scala | 3 | Apache License 2.0 | 2023-05-15 | 2026-05-28 | 2025-03-21 |
@@ -1891,8 +1891,8 @@ Statistics Date: 2026-12-25 15:33:23
 | [party-game](https://github.com/GoogleCloudPlatform/party-game) | None | TypeScript | 3 | Apache License 2.0 | 2023-08-14 | 2026-06-30 | 2026-06-23 |
 | [multi-provider-dns-with-clouddns](https://github.com/GoogleCloudPlatform/multi-provider-dns-with-clouddns) | None | Python | 12 | Apache License 2.0 | 2023-08-14 | 2025-10-15 | 2024-06-11 |
 | [google-cloud-abap](https://github.com/GoogleCloudPlatform/google-cloud-abap) | ABAP SDK for Google Cloud and BigQuery Connector for SAP enable customers to easily consume Google Products and Services natively from their SAP Landscape.  | ABAP | 18 | Apache License 2.0 | 2023-08-21 | 2026-08-27 | 2026-08-27 |
-| [applied-ai-engineering-samples](https://github.com/GoogleCloudPlatform/applied-ai-engineering-samples) | This repository compiles code samples and notebooks demonstrating how to use Generative AI on Google Cloud Vertex AI. | Jupyter Notebook | 865 | Apache License 2.0 | 2023-08-25 | 2026-12-17 | 2026-11-20 |
-| [cymbal-air-toolbox-demo](https://github.com/GoogleCloudPlatform/cymbal-air-toolbox-demo) | Demo of a customer service agent (Cymbal Air) using LangGraph, Tools, and RAG to interact with Google Cloud Databases via MCP Toolbox. | Python | 351 | Apache License 2.0 | 2023-08-25 | 2026-12-20 | 2026-12-17 |
+| [applied-ai-engineering-samples](https://github.com/GoogleCloudPlatform/applied-ai-engineering-samples) | This repository compiles code samples and notebooks demonstrating how to use Generative AI on Google Cloud Vertex AI. | Jupyter Notebook | 865 | Apache License 2.0 | 2023-08-25 | 2026-12-26 | 2026-11-20 |
+| [cymbal-air-toolbox-demo](https://github.com/GoogleCloudPlatform/cymbal-air-toolbox-demo) | Demo of a customer service agent (Cymbal Air) using LangGraph, Tools, and RAG to interact with Google Cloud Databases via MCP Toolbox. | Python | 352 | Apache License 2.0 | 2023-08-25 | 2026-12-25 | 2026-12-17 |
 | [gke-2-scc](https://github.com/GoogleCloudPlatform/gke-2-scc) | A lightweight integration to stream GKE Control Plane Audit Logs into Security Command Center | HCL | 4 | Apache License 2.0 | 2023-08-29 | 2026-07-18 | 2026-09-02 |
 | [solutions-workshops](https://github.com/GoogleCloudPlatform/solutions-workshops) | Source code and resources for workshops created by the Google Cloud Solutions Architecture team. | Java | 7 | Apache License 2.0 | 2023-08-30 | 2026-12-16 | 2026-12-16 |
 | [datastream-bigquery-migration-toolkit](https://github.com/GoogleCloudPlatform/datastream-bigquery-migration-toolkit) | None | Python | 12 | Apache License 2.0 | 2023-08-30 | 2026-07-20 | 2026-05-20 |
@@ -1960,7 +1960,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [testing-with-duet-ai-codelab](https://github.com/GoogleCloudPlatform/testing-with-duet-ai-codelab) | None | Python | 2 | Apache License 2.0 | 2024-02-21 | 2025-06-26 | 2024-04-23 |
 | [discord-bot](https://github.com/GoogleCloudPlatform/discord-bot) | None | Python | 4 | Apache License 2.0 | 2024-02-26 | 2025-12-27 | 2026-03-26 |
 | [abapsdk-btp-samples](https://github.com/GoogleCloudPlatform/abapsdk-btp-samples) | None | ABAP | 5 | Apache License 2.0 | 2024-02-26 | 2026-04-16 | 2026-02-14 |
-| [Open_Data_QnA](https://github.com/GoogleCloudPlatform/Open_Data_QnA) | The Open Data QnA python library enables you to chat with your databases by leveraging LLM Agents on Google Cloud.  Open Data QnA enables a conversational approach to interacting with your data by implementing state-of-the-art NL2SQL / Text2SQL methods. | Python | 232 | Apache License 2.0 | 2024-02-29 | 2026-12-01 | 2026-11-18 |
+| [Open_Data_QnA](https://github.com/GoogleCloudPlatform/Open_Data_QnA) | The Open Data QnA python library enables you to chat with your databases by leveraging LLM Agents on Google Cloud.  Open Data QnA enables a conversational approach to interacting with your data by implementing state-of-the-art NL2SQL / Text2SQL methods. | Python | 233 | Apache License 2.0 | 2024-02-29 | 2026-12-26 | 2026-11-18 |
 | [pastures-poc-toolkit](https://github.com/GoogleCloudPlatform/pastures-poc-toolkit) | Google Cloud utility for rapid prototype delivery on production-ready foundations | Go | 7 | Apache License 2.0 | 2024-03-03 | 2026-03-11 | 2026-05-19 |
 | [spanner-data-validator](https://github.com/GoogleCloudPlatform/spanner-data-validator) | Spanner Data Validator is a GCP Dataflow based tool to perform data validation between JDBC sources and Spanner after migrating data to Spanner | Java | 6 | Apache License 2.0 | 2024-03-05 | 2026-01-26 | 2026-05-06 |
 | [cloud-code-test](https://github.com/GoogleCloudPlatform/cloud-code-test) | None | Go | 1 | Apache License 2.0 | 2024-03-21 | 2025-08-22 | 2024-06-19 |
@@ -1973,7 +1973,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [otlp-k8s-ingest](https://github.com/GoogleCloudPlatform/otlp-k8s-ingest) | None | Shell | 26 | Apache License 2.0 | 2024-04-05 | 2026-10-15 | 2026-11-26 |
 | [terraform-google-vertex-ai](https://github.com/GoogleCloudPlatform/terraform-google-vertex-ai) | Deploy Vertex AI resources | HCL | 28 | Apache License 2.0 | 2024-04-08 | 2026-11-11 | 2026-12-10 |
 | [assured-workloads-terraform](https://github.com/GoogleCloudPlatform/assured-workloads-terraform) | None | HCL | 19 | Apache License 2.0 | 2024-04-29 | 2026-09-01 | 2024-07-30 |
-| [gke-vsa](https://github.com/GoogleCloudPlatform/gke-vsa) | None | None | 10 | Creative Commons Zero v1.0 Universal | 2024-04-29 | 2026-11-12 | 2026-12-25 |
+| [gke-vsa](https://github.com/GoogleCloudPlatform/gke-vsa) | None | None | 10 | Creative Commons Zero v1.0 Universal | 2024-04-29 | 2026-11-12 | 2026-12-26 |
 | [gcp-lb-controller-rs](https://github.com/GoogleCloudPlatform/gcp-lb-controller-rs) | None | Rust | 7 | Apache License 2.0 | 2024-05-07 | 2026-06-10 | 2026-11-24 |
 | [chaos-engineering](https://github.com/GoogleCloudPlatform/chaos-engineering) | Chaos Engineering recipes on the Google Cloud Platform | HCL | 30 | Apache License 2.0 | 2024-05-08 | 2026-11-21 | 2026-11-25 |
 | [terraform-google-autokey](https://github.com/GoogleCloudPlatform/terraform-google-autokey) | Deploys KMS Autokey resource to simplify creation and management of customer encryption keys (CMEK) by automating provisioning and assignment. | HCL | 5 | Apache License 2.0 | 2024-05-09 | 2024-12-19 | 2026-07-02 |
@@ -2003,7 +2003,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [aef-data-orchestration](https://github.com/GoogleCloudPlatform/aef-data-orchestration) | None | Python | 2 | Apache License 2.0 | 2024-06-23 | 2026-04-27 | 2025-04-25 |
 | [aef-data-model](https://github.com/GoogleCloudPlatform/aef-data-model) | None | HCL | 1 | Apache License 2.0 | 2024-06-23 | 2026-07-09 | 2025-05-07 |
 | [aef-data-transformation](https://github.com/GoogleCloudPlatform/aef-data-transformation) | None | HCL | 1 | Apache License 2.0 | 2024-06-23 | 2026-04-27 | 2025-04-23 |
-| [bigquery-jupyter-plugin](https://github.com/GoogleCloudPlatform/bigquery-jupyter-plugin) | None | TypeScript | 8 | BSD 3-Clause "New" or "Revised" License | 2024-06-24 | 2026-10-12 | 2026-12-24 |
+| [bigquery-jupyter-plugin](https://github.com/GoogleCloudPlatform/bigquery-jupyter-plugin) | None | TypeScript | 8 | BSD 3-Clause "New" or "Revised" License | 2024-06-24 | 2026-10-12 | 2026-12-26 |
 | [accelerated-platforms](https://github.com/GoogleCloudPlatform/accelerated-platforms) | This repository is a collection of accelerated platform best practices, reference architectures, example use cases, reference implementations, and various other assets on Google Cloud. | HCL | 114 | Apache License 2.0 | 2024-06-26 | 2026-12-16 | 2026-12-24 |
 | [enterprise-knowledge-solution](https://github.com/GoogleCloudPlatform/enterprise-knowledge-solution) | None | Python | 93 | Apache License 2.0 | 2024-07-02 | 2026-11-04 | 2026-06-18 |
 | [memorystore-cluster-autoscaler](https://github.com/GoogleCloudPlatform/memorystore-cluster-autoscaler) | Automatically scale the capacity of your Memorystore Cluster instances based on their utilization. | JavaScript | 38 | Apache License 2.0 | 2024-07-12 | 2026-11-16 | 2026-06-21 |
@@ -2017,7 +2017,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [sap-genai-samples](https://github.com/GoogleCloudPlatform/sap-genai-samples) | None | ABAP | 18 | Apache License 2.0 | 2024-08-13 | 2026-08-04 | 2026-06-23 |
 | [cluster-health-scanner](https://github.com/GoogleCloudPlatform/cluster-health-scanner) | Cluster Health Scanner is an open-source E2E diagnostic tool offered by Google Cloud for evaluating the health, performance, and reliability of TPU and GPU | Python | 40 | Apache License 2.0 | 2024-08-13 | 2026-11-17 | 2026-12-25 |
 | [gke-autoscaling-benchmarking](https://github.com/GoogleCloudPlatform/gke-autoscaling-benchmarking) | None | HCL | 5 | Apache License 2.0 | 2024-08-13 | 2026-03-11 | 2026-12-14 |
-| [genmedia-creative-studio](https://github.com/GoogleCloudPlatform/genmedia-creative-studio) | GenMedia Creative Studio is a generative media user experience highlighting the use of Gemini, Gemini Omni, Veo, Gemini Image 🍌, Gemini TTS, Chirp 3, Lyria and other generative media APIs on Google Cloud. | Jupyter Notebook | 1269 | Apache License 2.0 | 2024-08-15 | 2026-12-24 | 2026-12-23 |
+| [genmedia-creative-studio](https://github.com/GoogleCloudPlatform/genmedia-creative-studio) | GenMedia Creative Studio is a generative media user experience highlighting the use of Gemini, Gemini Omni, Veo, Gemini Image 🍌, Gemini TTS, Chirp 3, Lyria and other generative media APIs on Google Cloud. | Jupyter Notebook | 1270 | Apache License 2.0 | 2024-08-15 | 2026-12-26 | 2026-12-23 |
 | [gcc-conversational_ai_analytics](https://github.com/GoogleCloudPlatform/gcc-conversational_ai_analytics) | None | LookML | 7 | Apache License 2.0 | 2024-08-27 | 2026-06-24 | 2026-11-13 |
 | [promptweaver](https://github.com/GoogleCloudPlatform/promptweaver) | None | Python | 15 | Apache License 2.0 | 2024-09-09 | 2026-01-09 | 2024-11-06 |
 | [galog](https://github.com/GoogleCloudPlatform/galog) | Galog is a logging library used by the guest agent. | Go | 1 | Apache License 2.0 | 2024-09-09 | 2026-06-10 | 2026-12-23 |
@@ -2156,7 +2156,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [ccaas-audio-redaction](https://github.com/GoogleCloudPlatform/ccaas-audio-redaction) | None | Python | 3 | Apache License 2.0 | 2026-02-19 | 2026-12-16 | 2026-12-21 |
 | [alloydb-omni-plugin](https://github.com/GoogleCloudPlatform/alloydb-omni-plugin) | Skills for AlloyDB Omni | None | 4 | Apache License 2.0 | 2026-03-02 | 2026-11-09 | 2026-12-21 |
 | [cloud-cost-management-toolkit](https://github.com/GoogleCloudPlatform/cloud-cost-management-toolkit) | None | HCL | 12 | Apache License 2.0 | 2026-03-04 | 2026-07-14 | 2026-06-25 |
-| [scion](https://github.com/GoogleCloudPlatform/scion) | None | Go | 2255 | Apache License 2.0 | 2026-03-10 | 2026-12-25 | 2026-12-25 |
+| [scion](https://github.com/GoogleCloudPlatform/scion) | None | Go | 2259 | Apache License 2.0 | 2026-03-10 | 2026-12-26 | 2026-12-26 |
 | [terraform-google-certificate-authority-service](https://github.com/GoogleCloudPlatform/terraform-google-certificate-authority-service) | Create and manage Google Cloud Certificate Authority Service resources | HCL | 3 | Apache License 2.0 | 2026-03-10 | 2026-12-10 | 2026-12-10 |
 | [next-26-keynotes](https://github.com/GoogleCloudPlatform/next-26-keynotes) | None | Python | 19 | - | 2026-03-10 | 2026-11-30 | 2026-07-28 |
 | [next-26-sessions](https://github.com/GoogleCloudPlatform/next-26-sessions) | None | JavaScript | 9 | - | 2026-03-10 | 2026-12-02 | 2026-10-18 |
@@ -2171,12 +2171,12 @@ Statistics Date: 2026-12-25 15:33:23
 | [terraform-google-iap-policy](https://github.com/GoogleCloudPlatform/terraform-google-iap-policy) | Create and manage IAP policies | HCL | 3 | Apache License 2.0 | 2026-03-26 | 2026-12-10 | 2026-12-10 |
 | [race-condition](https://github.com/GoogleCloudPlatform/race-condition) | The open source multi-agent simulation from the Developer Keynote at Google Cloud Next '26. A deployable reference architecture for autonomous AI agents using Gemini and ADK. | Python | 253 | Other | 2026-03-27 | 2026-12-21 | 2026-12-21 |
 | [bigquery-remote-mcp](https://github.com/GoogleCloudPlatform/bigquery-remote-mcp) | None | None | 6 | Apache License 2.0 | 2026-03-31 | 2026-10-11 | 2026-04-07 |
-| [data-agent-kit-plugin](https://github.com/GoogleCloudPlatform/data-agent-kit-plugin) | Your entire data stack in your favorite agentic tool. | Python | 270 | Apache License 2.0 | 2026-04-02 | 2026-12-23 | 2026-12-23 |
+| [data-agent-kit-plugin](https://github.com/GoogleCloudPlatform/data-agent-kit-plugin) | Your entire data stack in your favorite agentic tool. | Python | 271 | Apache License 2.0 | 2026-04-02 | 2026-12-25 | 2026-12-23 |
 | [genmedia-izumi-agent](https://github.com/GoogleCloudPlatform/genmedia-izumi-agent) | None | Python | 77 | Apache License 2.0 | 2026-04-02 | 2026-12-04 | 2026-11-06 |
 | [lakehouse-solutions](https://github.com/GoogleCloudPlatform/lakehouse-solutions) | None | Jupyter Notebook | 11 | Apache License 2.0 | 2026-04-03 | 2026-11-29 | 2026-11-21 |
 | [dataproc-plugin](https://github.com/GoogleCloudPlatform/dataproc-plugin) | Skills for Dataproc | None | 1 | Apache License 2.0 | 2026-04-08 | 2026-11-09 | 2026-12-21 |
 | [orchestration-pipelines](https://github.com/GoogleCloudPlatform/orchestration-pipelines) | None | Python | 17 | Apache License 2.0 | 2026-04-09 | 2026-12-23 | 2026-12-23 |
-| [BigQuery-Agent-Analytics-SDK](https://github.com/GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK) | An open-source Python SDK for analyzing, evaluating, and curating agent traces stored in BigQuery. Built on top of the BigQuery Agent Analytics, it provides a consumption-layer toolkit for agent observability, analysis, evaluation, and advanced capabilities like context graph at scale. | Python | 81 | Apache License 2.0 | 2026-04-09 | 2026-12-23 | 2026-12-25 |
+| [BigQuery-Agent-Analytics-SDK](https://github.com/GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK) | An open-source Python SDK for analyzing, evaluating, and curating agent traces stored in BigQuery. Built on top of the BigQuery Agent Analytics, it provides a consumption-layer toolkit for agent observability, analysis, evaluation, and advanced capabilities like context graph at scale. | Python | 84 | Apache License 2.0 | 2026-04-09 | 2026-12-26 | 2026-12-26 |
 | [cloud-networking-solutions](https://github.com/GoogleCloudPlatform/cloud-networking-solutions) | Validated blueprints, reference architectures, and Terraform configurations for Google Cloud Networking solutions. | Python | 20 | Apache License 2.0 | 2026-04-09 | 2026-12-19 | 2026-12-23 |
 | [data-cloud-plugins](https://github.com/GoogleCloudPlatform/data-cloud-plugins) | None | Python | 87 | Apache License 2.0 | 2026-04-13 | 2026-12-05 | 2026-12-04 |
 | [mdk-lightweight](https://github.com/GoogleCloudPlatform/mdk-lightweight) | None | Python | 7 | Apache License 2.0 | 2026-04-13 | 2026-08-13 | 2026-06-19 |
@@ -2186,9 +2186,9 @@ Statistics Date: 2026-12-25 15:33:23
 | [google-cloud-storage-plugin](https://github.com/GoogleCloudPlatform/google-cloud-storage-plugin) | Official Google Cloud Storage (GCS) agent skills — manage buckets and objects, transfer data, and configure MCP, IAM, security, lifecycle, gcsfuse, and Terraform from any coding agent. | Python | 38 | Apache License 2.0 | 2026-04-20 | 2026-12-14 | 2026-12-22 |
 | [key-protection-module](https://github.com/GoogleCloudPlatform/key-protection-module) | None | Go | 4 | Apache License 2.0 | 2026-04-23 | 2026-10-28 | 2026-12-10 |
 | [cortex-framework](https://github.com/GoogleCloudPlatform/cortex-framework) | Google Cloud Cortex Framework v7 provides solution accelerators that help you build trusted, high-quality data products ready for advanced analytics and agentic use cases. The framework uses Google Cloud's products including BigQuery, Dataform, Knowledge Catalog, and Gemini Enterprise Agent Platform. | JavaScript | 20 | Apache License 2.0 | 2026-04-28 | 2026-12-12 | 2026-12-17 |
-| [knowledge-catalog](https://github.com/GoogleCloudPlatform/knowledge-catalog) | Google Cloud Knowledge Catalog Tools and Samples | TypeScript | 9835 | Apache License 2.0 | 2026-05-04 | 2026-12-25 | 2026-12-24 |
+| [knowledge-catalog](https://github.com/GoogleCloudPlatform/knowledge-catalog) | Google Cloud Knowledge Catalog Tools and Samples | TypeScript | 9838 | Apache License 2.0 | 2026-05-04 | 2026-12-26 | 2026-12-24 |
 | [ces-genesys-chat](https://github.com/GoogleCloudPlatform/ces-genesys-chat) | None | Python | 2 | Apache License 2.0 | 2026-05-12 | 2026-10-29 | 2026-11-14 |
-| [k8s-aibom](https://github.com/GoogleCloudPlatform/k8s-aibom) | k8s-aibom makes the AI identity of every workload a Kubernetes-native fact, derived rather than declared: which model, runtime, agent framework and provider each workload runs, with evidence and a confidence grade, as a CycloneDX ML-BOM per workload and a status summary. Unprivileged, read-only, no labels required. | Go | 77 | Apache License 2.0 | 2026-05-14 | 2026-12-20 | 2026-12-23 |
+| [k8s-aibom](https://github.com/GoogleCloudPlatform/k8s-aibom) | k8s-aibom makes the AI identity of every workload a Kubernetes-native fact, derived rather than declared: which model, runtime, agent framework and provider each workload runs, with evidence and a confidence grade, as a CycloneDX ML-BOM per workload and a status summary. Unprivileged, read-only, no labels required. | Go | 77 | Apache License 2.0 | 2026-05-14 | 2026-12-20 | 2026-12-26 |
 | [opentelemetry-samples](https://github.com/GoogleCloudPlatform/opentelemetry-samples) | This repository hosts OpenTelemetry Samples for Google Cloud.  | Java | 5 | Apache License 2.0 | 2026-05-22 | 2026-10-23 | 2026-10-23 |
 | [Universal-Commerce-Protocol-Analytics](https://github.com/GoogleCloudPlatform/Universal-Commerce-Protocol-Analytics) | None | None | 4 | - | 2026-05-22 | 2026-06-30 | 2026-05-22 |
 | [cluster-autoscaler](https://github.com/GoogleCloudPlatform/cluster-autoscaler) | None | Go | 33 | Apache License 2.0 | 2026-05-29 | 2026-12-04 | 2026-12-25 |
@@ -2210,7 +2210,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [hpc-solutions](https://github.com/GoogleCloudPlatform/hpc-solutions) | None | Python | 1 | Apache License 2.0 | 2026-08-10 | 2026-11-20 | 2026-12-24 |
 | [open-knowledge-format](https://github.com/GoogleCloudPlatform/open-knowledge-format) | None | HTML | 1722 | Apache License 2.0 | 2026-08-11 | 2026-12-25 | 2026-11-18 |
 | [guest-memory-metrics-agent](https://github.com/GoogleCloudPlatform/guest-memory-metrics-agent) | A lightweight, low-overhead Linux guest daemon and CLI to record, analyze, and explain granular kernel memory, cgroup, and NUMA metrics with built-in PII scrubbing. | C++ | 0 | Apache License 2.0 | 2026-08-17 | 2026-08-18 | 2026-08-18 |
-| [spanner-omni](https://github.com/GoogleCloudPlatform/spanner-omni) | None | Go Template | 10 | Apache License 2.0 | 2026-08-24 | 2026-12-24 | 2026-12-19 |
+| [spanner-omni](https://github.com/GoogleCloudPlatform/spanner-omni) | None | Go Template | 11 | Apache License 2.0 | 2026-08-24 | 2026-12-26 | 2026-12-19 |
 | [cloud-provider-gdch](https://github.com/GoogleCloudPlatform/cloud-provider-gdch) | None | None | 1 | - | 2026-08-24 | 2026-08-25 | 2026-08-24 |
 | [cloud-provider-gdc](https://github.com/GoogleCloudPlatform/cloud-provider-gdc) | None | Go | 2 | Apache License 2.0 | 2026-08-24 | 2026-11-11 | 2026-12-23 |
 | [gemini-enterprise-for-cx](https://github.com/GoogleCloudPlatform/gemini-enterprise-for-cx) | None | PHP | 2 | GNU General Public License v3.0 | 2026-09-01 | 2026-11-11 | 2026-12-24 |
@@ -2222,12 +2222,12 @@ Statistics Date: 2026-12-25 15:33:23
 | [bigquery-samples](https://github.com/GoogleCloudPlatform/bigquery-samples) | None | Jupyter Notebook | 2 | Apache License 2.0 | 2026-09-29 | 2026-11-10 | 2026-12-10 |
 | [database-migration](https://github.com/GoogleCloudPlatform/database-migration) | None | Python | 6 | Apache License 2.0 | 2026-09-29 | 2026-12-22 | 2026-12-21 |
 | [k8s-bridge](https://github.com/GoogleCloudPlatform/k8s-bridge) | None | Go | 16 | Apache License 2.0 | 2026-10-02 | 2026-12-20 | 2026-12-22 |
-| [BQ-OTEL-Exporter](https://github.com/GoogleCloudPlatform/BQ-OTEL-Exporter) | High-throughput OpenTelemetry Collector exporter for Google Cloud BigQuery. Stream OTLP traces, logs, and metrics at scale via the Storage Write API. | Go | 4 | Apache License 2.0 | 2026-10-29 | 2026-12-20 | 2026-12-25 |
+| [BQ-OTEL-Exporter](https://github.com/GoogleCloudPlatform/BQ-OTEL-Exporter) | High-throughput OpenTelemetry Collector exporter for Google Cloud BigQuery. Stream OTLP traces, logs, and metrics at scale via the Storage Write API. | Go | 4 | Apache License 2.0 | 2026-10-29 | 2026-12-20 | 2026-12-26 |
 | [dgem](https://github.com/GoogleCloudPlatform/dgem) | Zero-shot decision model on DiffusionGemma: policy templates answered in one forward pass, with a probability for every option, a hesitation score and per-policy calibration. CLI, MCP server, HTTP gateway and web Studio. | Go | 25 | Apache License 2.0 | 2026-10-29 | 2026-12-24 | 2026-12-23 |
-| [BigQuery-Agent-Analytics-Plugins](https://github.com/GoogleCloudPlatform/BigQuery-Agent-Analytics-Plugins) | Claude Code plugin and mod that stream coding-agent sessions to BigQuery in the BigQuery Agent Analytics agent_events schema, so you can observe, analyze, and evaluate coding-agent activity alongside your ADK agents. | Python | 1 | Apache License 2.0 | 2026-11-01 | 2026-12-07 | 2026-12-25 |
+| [BigQuery-Agent-Analytics-Plugins](https://github.com/GoogleCloudPlatform/BigQuery-Agent-Analytics-Plugins) | Claude Code plugin and mod that stream coding-agent sessions to BigQuery in the BigQuery Agent Analytics agent_events schema, so you can observe, analyze, and evaluate coding-agent activity alongside your ADK agents. | Python | 1 | Apache License 2.0 | 2026-11-01 | 2026-12-07 | 2026-12-26 |
 | [ccaas-ip-info](https://github.com/GoogleCloudPlatform/ccaas-ip-info) | None | JavaScript | 0 | Apache License 2.0 | 2026-11-02 | 2026-11-16 | 2026-12-13 |
 | [conversational-analytics-prism](https://github.com/GoogleCloudPlatform/conversational-analytics-prism) | None | Python | 13 | Apache License 2.0 | 2026-11-03 | 2026-11-24 | 2026-12-04 |
-| [knowledge-compiler](https://github.com/GoogleCloudPlatform/knowledge-compiler) | Give AI coding agents persistent, local memory across sessions: compile decks, PDFs, docs, and chats into an OKF v0.3 Markdown wiki and 3D WebGL graph. | Python | 474 | Apache License 2.0 | 2026-11-04 | 2026-12-25 | 2026-12-24 |
+| [knowledge-compiler](https://github.com/GoogleCloudPlatform/knowledge-compiler) | Give AI coding agents persistent, local memory across sessions: compile decks, PDFs, docs, and chats into an OKF v0.3 Markdown wiki and 3D WebGL graph. | Python | 824 | Apache License 2.0 | 2026-11-04 | 2026-12-26 | 2026-12-24 |
 | [gemini-for-microsoft-365](https://github.com/GoogleCloudPlatform/gemini-for-microsoft-365) | None | JavaScript | 6 | Apache License 2.0 | 2026-11-05 | 2026-12-24 | 2026-12-23 |
 | [agent-substrate-workshop](https://github.com/GoogleCloudPlatform/agent-substrate-workshop) | None | Go | 19 | Apache License 2.0 | 2026-11-06 | 2026-12-13 | 2026-11-24 |
 | [security-command-center-tools](https://github.com/GoogleCloudPlatform/security-command-center-tools) | None | Python | 0 | Apache License 2.0 | 2026-11-09 | 2026-12-17 | 2026-12-17 |
@@ -2238,7 +2238,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [agent-substrate-demos](https://github.com/GoogleCloudPlatform/agent-substrate-demos) | None | Shell | 0 | Apache License 2.0 | 2026-11-21 | 2026-11-21 | 2026-11-21 |
 | [google-distributed-cloud-node](https://github.com/GoogleCloudPlatform/google-distributed-cloud-node) | None | JavaScript | 1 | Apache License 2.0 | 2026-11-23 | 2026-11-24 | 2026-12-25 |
 | [data-agent-deployer](https://github.com/GoogleCloudPlatform/data-agent-deployer) | None | Python | 5 | Apache License 2.0 | 2026-11-24 | 2026-12-22 | 2026-11-25 |
-| [firestore-ecosystem](https://github.com/GoogleCloudPlatform/firestore-ecosystem) | Open-source tools for Google Cloud Firestore | Go | 0 | Apache License 2.0 | 2026-11-30 | 2026-12-10 | 2026-12-23 |
+| [firestore-ecosystem](https://github.com/GoogleCloudPlatform/firestore-ecosystem) | Open-source tools for Google Cloud Firestore | Go | 0 | Apache License 2.0 | 2026-11-30 | 2026-12-10 | 2026-12-25 |
 | [coconut-svsm](https://github.com/GoogleCloudPlatform/coconut-svsm) | None | C | 3 | MIT License | 2026-12-01 | 2026-12-16 | 2026-12-14 |
 | [universal-ledger-solutions](https://github.com/GoogleCloudPlatform/universal-ledger-solutions) | An enterprise-level Layer-1 blockchain specifically designed for financial institutions and the payment industry | Python | 2 | Apache License 2.0 | 2026-12-01 | 2026-12-17 | 2026-12-14 |
 | [google-secops-plugin](https://github.com/GoogleCloudPlatform/google-secops-plugin) | None | Python | 2 | Apache License 2.0 | 2026-12-03 | 2026-12-22 | 2026-12-10 |
@@ -2247,7 +2247,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [gke-version-validator](https://github.com/GoogleCloudPlatform/gke-version-validator) | None | C | 1 | Apache License 2.0 | 2026-12-12 | 2026-12-14 | 2026-12-12 |
 | [knowledge-catalog-lza-to-domains-migration](https://github.com/GoogleCloudPlatform/knowledge-catalog-lza-to-domains-migration) | Standalone CLI for migrating Google Cloud Knowledge Catalog (Dataplex) Lakes, Zones, and Assets (LZA) to Data Domains. | Python | 0 | Apache License 2.0 | 2026-12-15 | 2026-12-15 | 2026-12-15 |
 | [libfabric-gcp](https://github.com/GoogleCloudPlatform/libfabric-gcp) | None | C | 0 | Other | 2026-12-16 | 2026-12-17 | 2026-12-22 |
-| [data-analytics-migration-agent](https://github.com/GoogleCloudPlatform/data-analytics-migration-agent) | None | Python | 0 | Apache License 2.0 | 2026-12-16 | 2026-12-16 | 2026-12-23 |
+| [data-analytics-migration-agent](https://github.com/GoogleCloudPlatform/data-analytics-migration-agent) | None | Python | 1 | Apache License 2.0 | 2026-12-16 | 2026-12-26 | 2026-12-23 |
 | [google-cloud-pipeline-components](https://github.com/GoogleCloudPlatform/google-cloud-pipeline-components) | None | None | 0 | - | 2026-12-22 | 2026-12-22 | 2026-12-22 |
 | [cp306-gke-pod-creation](https://github.com/GoogleCloudPlatformTraining/cp306-gke-pod-creation) | For GKE module 5 Hands-on training section | None | 1 | Apache License 2.0 | 2015-03-05 | 2016-01-13 | 2016-07-27 |
 | [cp100-compute-engine-python](https://github.com/GoogleCloudPlatformTraining/cp100-compute-engine-python) | A simple container to demonstrate deploying an application to Compute Engine | HTML | 3 | Apache License 2.0 | 2015-03-12 | 2016-11-14 | 2016-07-27 |
@@ -2304,13 +2304,13 @@ Statistics Date: 2026-12-25 15:33:23
 | [training-data-analyst](https://github.com/GoogleCloudPlatformTraining/training-data-analyst) | Labs and demos for courses in the Data Engineer track of GCP Training (http://cloud.google.com/training). | JavaScript | 56 | Apache License 2.0 | 2018-01-31 | 2026-11-24 | 2020-11-30 |
 | [gke-logging-sinks-demo](https://github.com/GoogleCloudPlatformTraining/gke-logging-sinks-demo) | This project describes the steps required to deploy a sample application to Kubernetes Engine that forwards log events to Stackdriver Logging. As a part of the exercise, you will create a Cloud Storage bucket and a BigQuery dataset for exporting log data. | Shell | 4 | Apache License 2.0 | 2019-07-01 | 2025-04-14 | 2019-10-26 |
 | [base-images-docker](https://github.com/GoogleContainerTools/base-images-docker) | Base images for Google Docker containers. | Starlark | 419 | Apache License 2.0 | 2014-04-09 | 2026-11-19 | 2024-03-12 |
-| [distroless](https://github.com/GoogleContainerTools/distroless) | 🥑  Language focused docker images, minus the operating system.   | Starlark | 23379 | Apache License 2.0 | 2017-04-18 | 2026-12-25 | 2026-12-19 |
+| [distroless](https://github.com/GoogleContainerTools/distroless) | 🥑  Language focused docker images, minus the operating system.   | Starlark | 23380 | Apache License 2.0 | 2017-04-18 | 2026-12-25 | 2026-12-19 |
 | [minikube-build-tools-for-java](https://github.com/GoogleContainerTools/minikube-build-tools-for-java) | Minikube lifecycle management tools for Gradle and Maven. | Java | 56 | Apache License 2.0 | 2017-07-12 | 2026-11-28 | 2021-05-18 |
 | [container-diff](https://github.com/GoogleContainerTools/container-diff) | container-diff: Diff your Docker containers | Go | 3790 | Apache License 2.0 | 2017-08-07 | 2026-12-08 | 2024-03-27 |
 | [container-structure-test](https://github.com/GoogleContainerTools/container-structure-test) | validate the structure of your container images | Go | 2505 | Apache License 2.0 | 2017-10-23 | 2026-12-23 | 2026-07-20 |
 | [jib](https://github.com/GoogleContainerTools/jib) | 🏗 Build container images for your Java applications. | Java | 14462 | Apache License 2.0 | 2018-01-22 | 2026-12-25 | 2026-12-16 |
-| [skaffold](https://github.com/GoogleContainerTools/skaffold) | Easy and Repeatable Kubernetes Development | Go | 15937 | Apache License 2.0 | 2018-01-23 | 2026-12-23 | 2026-12-21 |
-| [kaniko](https://github.com/GoogleContainerTools/kaniko) | Build Container Images In Kubernetes | Go | 15741 | Apache License 2.0 | 2018-01-29 | 2026-12-24 | 2025-06-03 |
+| [skaffold](https://github.com/GoogleContainerTools/skaffold) | Easy and Repeatable Kubernetes Development | Go | 15938 | Apache License 2.0 | 2018-01-23 | 2026-12-26 | 2026-12-21 |
+| [kaniko](https://github.com/GoogleContainerTools/kaniko) | Build Container Images In Kubernetes | Go | 15740 | Apache License 2.0 | 2018-01-29 | 2026-12-26 | 2025-06-03 |
 | [container-debug-support](https://github.com/GoogleContainerTools/container-debug-support) | Language-runtime support files for in-container debugging | Go | 106 | Apache License 2.0 | 2018-06-06 | 2026-11-27 | 2026-10-29 |
 | [google-container-tools-intellij](https://github.com/GoogleContainerTools/google-container-tools-intellij) | Plugin to support Kubernetes development in the IntelliJ family of IDEs - in development | Kotlin | 55 | Apache License 2.0 | 2018-08-06 | 2026-08-03 | 2019-02-28 |
 | [kubehost](https://github.com/GoogleContainerTools/kubehost) | Expose web services directly on GKE nodes during development. | Shell | 116 | Apache License 2.0 | 2018-10-01 | 2026-04-19 | 2018-10-03 |
@@ -2324,7 +2324,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [kpt-resource-group](https://github.com/GoogleContainerTools/kpt-resource-group) | None | Go | 8 | Apache License 2.0 | 2022-04-26 | 2024-01-14 | 2023-11-10 |
 | [.github](https://github.com/GoogleContainerTools/.github) | None | None | 1 | - | 2022-10-26 | 2023-12-28 | 2022-10-26 |
 | [python-container](https://github.com/GoogleContainerTools/python-container) | Migration Fork | None | 1 | Apache License 2.0 | 2022-11-02 | 2023-03-27 | 2022-10-29 |
-| [data](https://github.com/GoogleTrends/data) | An index of all open-source data | JavaScript | 4936 | Other | 2015-05-05 | 2026-12-25 | 2025-10-06 |
+| [data](https://github.com/GoogleTrends/data) | An index of all open-source data | JavaScript | 4937 | Other | 2015-05-05 | 2026-12-25 | 2025-10-06 |
 | [googletrends.github.io](https://github.com/GoogleTrends/googletrends.github.io) | None | JavaScript | 12 | - | 2015-05-12 | 2026-12-08 | 2017-10-10 |
 | [languages](https://github.com/GoogleTrends/languages) | None | HTML | 2 | Other | 2015-05-30 | 2020-04-14 | 2016-12-14 |
 | [indicators](https://github.com/GoogleTrends/indicators) | None | HTML | 1 | - | 2015-06-02 | 2026-09-16 | 2015-06-02 |
@@ -2464,7 +2464,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [magisk](https://github.com/Googlers-Repo/magisk) | None | Python | 3 | - | 2023-09-27 | 2024-05-12 | 2024-05-12 |
 | [which-source](https://github.com/Googlers-Repo/which-source) | A binariy that excludes root related binaries | C++ | 0 | GNU General Public License v3.0 | 2023-10-10 | 2023-10-10 | 2023-10-10 |
 | [.github](https://github.com/Googlers-Repo/.github) | None | None | 0 | GNU General Public License v3.0 | 2023-11-17 | 2025-01-05 | 2025-01-05 |
-| [gmr](https://github.com/Googlers-Repo/gmr) | Googlers Magisk Repo | Python | 50 | - | 2024-01-14 | 2026-11-30 | 2026-12-25 |
+| [gmr](https://github.com/Googlers-Repo/gmr) | Googlers Magisk Repo | Python | 50 | - | 2024-01-14 | 2026-11-30 | 2026-12-26 |
 | [mmar](https://github.com/Googlers-Repo/mmar) | Magisk Modules Alt Repo | None | 5 | - | 2024-01-16 | 2025-06-11 | 2024-06-24 |
 | [wpd](https://github.com/Googlers-Repo/wpd) | WiFi Password Viewer for MMRL. This module is part for experimental tests of WebUI X. | JavaScript | 44 | GNU General Public License v3.0 | 2024-02-23 | 2026-12-19 | 2026-10-10 |
 | [modconf-examples](https://github.com/Googlers-Repo/modconf-examples) | Repository to show some ModConf's I built in MMRL | JavaScript | 2 | - | 2024-05-13 | 2025-01-22 | 2024-09-18 |
@@ -2557,21 +2557,21 @@ Statistics Date: 2026-12-25 15:33:23
 | [.allstar](https://github.com/actions-on-google/.allstar) | None | None | 1 | - | 2022-10-26 | 2024-02-08 | 2022-12-06 |
 | [.github](https://github.com/actions-on-google/.github) | None | None | 0 | - | 2022-10-26 | 2023-12-28 | 2022-10-26 |
 | [android.github.io](https://github.com/android/android.github.io) | None | HTML | 116 | - | 2013-06-14 | 2026-12-09 | 2026-12-14 |
-| [testing-samples](https://github.com/android/testing-samples) | A collection of samples demonstrating different frameworks and techniques for automated testing | Java | 9288 | Apache License 2.0 | 2014-10-11 | 2026-12-25 | 2025-07-18 |
+| [testing-samples](https://github.com/android/testing-samples) | A collection of samples demonstrating different frameworks and techniques for automated testing | Java | 9289 | Apache License 2.0 | 2014-10-11 | 2026-12-25 | 2025-07-18 |
 | [location-samples](https://github.com/android/location-samples) | Multiple samples showing the best practices in location APIs on Android. | Kotlin | 2687 | Apache License 2.0 | 2014-10-14 | 2026-12-17 | 2023-08-23 |
 | [performance-samples](https://github.com/android/performance-samples) | Samples to show APIs and best practices in Performance on Android | Kotlin | 1456 | Apache License 2.0 | 2015-02-27 | 2026-12-17 | 2026-12-19 |
 | [uamp](https://github.com/android/uamp) | A sample audio app for Android | Kotlin | 13143 | Apache License 2.0 | 2015-03-10 | 2026-12-25 | 2026-01-09 |
 | [topeka](https://github.com/android/topeka) | A fun to play quiz that showcases material design on Android | Kotlin | 5086 | Apache License 2.0 | 2015-05-08 | 2026-12-21 | 2021-01-22 |
-| [ndk-samples](https://github.com/android/ndk-samples) | Android NDK samples with Android Studio | C++ | 10542 | Apache License 2.0 | 2015-05-16 | 2026-12-25 | 2026-09-25 |
-| [android-test](https://github.com/android/android-test) | An extensive framework for testing Android apps | Java | 1233 | Apache License 2.0 | 2015-08-21 | 2026-12-23 | 2026-12-22 |
+| [ndk-samples](https://github.com/android/ndk-samples) | Android NDK samples with Android Studio | C++ | 10543 | Apache License 2.0 | 2015-05-16 | 2026-12-25 | 2026-09-25 |
+| [android-test](https://github.com/android/android-test) | An extensive framework for testing Android apps | Java | 1234 | Apache License 2.0 | 2015-08-21 | 2026-12-25 | 2026-12-22 |
 | [ndk](https://github.com/android/ndk) | The Android Native Development Kit | None | 2338 | - | 2015-12-16 | 2026-12-18 | 2026-12-01 |
-| [architecture-samples](https://github.com/android/architecture-samples) | A collection of samples to discuss and showcase different architectural tools and patterns for Android apps. | Kotlin | 45932 | Apache License 2.0 | 2016-02-05 | 2026-12-25 | 2026-12-19 |
+| [architecture-samples](https://github.com/android/architecture-samples) | A collection of samples to discuss and showcase different architectural tools and patterns for Android apps. | Kotlin | 45933 | Apache License 2.0 | 2016-02-05 | 2026-12-25 | 2026-12-19 |
 | [codelab-android-accessibility](https://github.com/android/codelab-android-accessibility) | Basic Android Accessibility: making sure everyone can use what you create! | Java | 130 | Apache License 2.0 | 2016-05-11 | 2026-09-20 | 2022-11-22 |
 | [codelab-constraint-layout](https://github.com/android/codelab-constraint-layout) | Constraint Layout Codelab | Java | 468 | Apache License 2.0 | 2016-05-11 | 2026-12-21 | 2022-02-13 |
 | [codelab-complications-data-source](https://github.com/android/codelab-complications-data-source) | Exposing data to watch face Complications on Android Wear | Kotlin | 19 | Apache License 2.0 | 2016-05-11 | 2026-07-21 | 2021-12-01 |
 | [architecture-components-samples](https://github.com/android/architecture-components-samples) | Samples for Android Architecture Components.  | Kotlin | 130 | Apache License 2.0 | 2017-05-09 | 2026-11-29 | 2024-12-06 |
 | [codelab-exoplayer-intro](https://github.com/android/codelab-exoplayer-intro) | Media Streaming with ExoPlayer codelab | Kotlin | 234 | Apache License 2.0 | 2017-05-09 | 2026-12-21 | 2026-12-04 |
-| [codelab-android-network-security-config](https://github.com/android/codelab-android-network-security-config) | Android Network Security Configuration codelab | Java | 86 | Apache License 2.0 | 2017-05-09 | 2026-09-28 | 2022-01-13 |
+| [codelab-android-network-security-config](https://github.com/android/codelab-android-network-security-config) | Android Network Security Configuration codelab | Java | 85 | Apache License 2.0 | 2017-05-09 | 2026-12-26 | 2022-01-13 |
 | [codelab-android-lifecycles](https://github.com/android/codelab-android-lifecycles) | None | Java | 623 | Apache License 2.0 | 2017-05-10 | 2026-11-19 | 2022-02-16 |
 | [codelab-android-using-kotlin](https://github.com/android/codelab-android-using-kotlin) | None | Kotlin | 48 | Other | 2017-08-17 | 2026-07-21 | 2019-06-25 |
 | [codelab-android-wavemaker](https://github.com/android/codelab-android-wavemaker) | Sample app which accompanies the "Making Waves" codelab - Part 1 Build a Synthesizer | C++ | 47 | Apache License 2.0 | 2017-08-30 | 2026-11-17 | 2022-04-19 |
@@ -2594,7 +2594,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [snippets](https://github.com/android/snippets) | Main repository for snippets surfaced on developer.android.com. | Kotlin | 1171 | Apache License 2.0 | 2018-06-20 | 2026-12-25 | 2026-12-24 |
 | [codelab-android-stamp-collector-app](https://github.com/android/codelab-android-stamp-collector-app) | None | Java | 5 | Other | 2018-07-10 | 2026-07-21 | 2021-10-11 |
 | [codelab-kotlin-coroutines](https://github.com/android/codelab-kotlin-coroutines) | Kotlin Coroutines codelab | Kotlin | 552 | Apache License 2.0 | 2018-09-24 | 2026-12-13 | 2022-04-07 |
-| [codelab-android-databinding](https://github.com/android/codelab-android-databinding) | None | Kotlin | 100 | Apache License 2.0 | 2018-10-23 | 2026-10-18 | 2022-02-10 |
+| [codelab-android-databinding](https://github.com/android/codelab-android-databinding) | None | Kotlin | 99 | Apache License 2.0 | 2018-10-23 | 2026-12-26 | 2022-02-10 |
 | [codelab-android-dynamic-features](https://github.com/android/codelab-android-dynamic-features) | None | Kotlin | 129 | Apache License 2.0 | 2019-01-22 | 2026-08-01 | 2026-10-04 |
 | [storage-samples](https://github.com/android/storage-samples) | Multiple samples showing the best practices in storage APIs on Android. | Kotlin | 1645 | Apache License 2.0 | 2019-04-22 | 2026-12-19 | 2025-08-29 |
 | [codelab-android-direct-share](https://github.com/android/codelab-android-direct-share) | None | Kotlin | 12 | Apache License 2.0 | 2019-05-03 | 2026-07-21 | 2022-01-20 |
@@ -2612,20 +2612,20 @@ Statistics Date: 2026-12-25 15:33:23
 | [fit-samples](https://github.com/android/fit-samples) | Multiple samples showing the best practices using the Fit APIs on Android. | Kotlin | 151 | Apache License 2.0 | 2019-09-06 | 2026-11-23 | 2025-07-08 |
 | [identity-samples](https://github.com/android/identity-samples) | Multiple samples showing the best practices in identity on Android. | Kotlin | 521 | Apache License 2.0 | 2019-09-06 | 2026-12-10 | 2026-11-03 |
 | [sensors-samples](https://github.com/android/sensors-samples) | Multiple samples showing the best practices in sensors on Android. | Java | 138 | Apache License 2.0 | 2019-09-06 | 2026-09-24 | 2025-07-11 |
-| [user-interface-samples](https://github.com/android/user-interface-samples) | Multiple samples showing the best practices in the user interface on Android. | Kotlin | 4592 | Apache License 2.0 | 2019-09-06 | 2026-12-25 | 2025-07-11 |
+| [user-interface-samples](https://github.com/android/user-interface-samples) | Multiple samples showing the best practices in the user interface on Android. | Kotlin | 4593 | Apache License 2.0 | 2019-09-06 | 2026-12-25 | 2025-07-11 |
 | [input-samples](https://github.com/android/input-samples) | Multiple samples showing the best practices in input on Android. | Java | 330 | Apache License 2.0 | 2019-09-06 | 2026-10-05 | 2025-07-10 |
 | [connectivity-samples](https://github.com/android/connectivity-samples) | Multiple samples showing the best practices in connectivity on Android. | Java | 1789 | Apache License 2.0 | 2019-09-06 | 2026-12-17 | 2025-07-10 |
 | [views-widgets-samples](https://github.com/android/views-widgets-samples) | Multiple samples showing the best practices in views-widgets on Android. | Java | 5142 | Apache License 2.0 | 2019-09-06 | 2026-12-17 | 2025-07-11 |
 | [app-bundle-samples](https://github.com/android/app-bundle-samples) | Multiple samples showing the best practices in app bundles on Android. | C++ | 739 | Apache License 2.0 | 2019-09-06 | 2026-12-09 | 2026-12-05 |
 | [media-samples](https://github.com/android/media-samples) | Multiple samples showing the best practices in media APIs on Android (audio, video, etc.). | Kotlin | 1381 | Apache License 2.0 | 2019-09-24 | 2026-12-19 | 2026-11-03 |
 | [permissions-samples](https://github.com/android/permissions-samples) | Multiple samples showing the best practices in permissions on Android. | Kotlin | 581 | Apache License 2.0 | 2019-09-26 | 2026-11-10 | 2023-05-09 |
-| [compose-samples](https://github.com/android/compose-samples) | Official Jetpack Compose samples. | Kotlin | 23616 | Apache License 2.0 | 2019-09-27 | 2026-12-25 | 2026-12-21 |
+| [compose-samples](https://github.com/android/compose-samples) | Official Jetpack Compose samples. | Kotlin | 23615 | Apache License 2.0 | 2019-09-27 | 2026-12-26 | 2026-12-21 |
 | [codelab-android-dagger](https://github.com/android/codelab-android-dagger) | None | Kotlin | 181 | Apache License 2.0 | 2019-10-22 | 2026-12-21 | 2024-12-10 |
 | [.github](https://github.com/android/.github) | Repo hosting default community health files. | None | 14 | Apache License 2.0 | 2019-12-18 | 2026-10-24 | 2024-12-10 |
 | [tuningfork](https://github.com/android/tuningfork) | Android Performance Tuner is a library to help developers measure frame rendering time across different devices and game stages. This plugin will help developers integrate Android Performance Tuner into their game. | C# | 62 | Other | 2020-01-28 | 2026-11-17 | 2025-12-08 |
 | [codelab-tv-recommendations-kotlin](https://github.com/android/codelab-tv-recommendations-kotlin) | None | Kotlin | 13 | Apache License 2.0 | 2020-03-31 | 2026-09-20 | 2021-04-22 |
 | [codelab-android-gestural-navigation](https://github.com/android/codelab-android-gestural-navigation) | None | Kotlin | 13 | Apache License 2.0 | 2020-04-17 | 2026-07-21 | 2022-03-07 |
-| [gradle-recipes](https://github.com/android/gradle-recipes) | Ready-to-use recipes for common build customizations that showcase the Android Gradle plugin's public APIs and DSL. | Kotlin | 2368 | - | 2020-04-27 | 2026-12-24 | 2026-12-15 |
+| [gradle-recipes](https://github.com/android/gradle-recipes) | Ready-to-use recipes for common build customizations that showcase the Android Gradle plugin's public APIs and DSL. | Kotlin | 2369 | - | 2020-04-27 | 2026-12-25 | 2026-12-15 |
 | [kotlin](https://github.com/android/kotlin) | Kotlin Symbol Processing API | Kotlin | 316 | - | 2020-05-12 | 2026-12-08 | 2020-09-15 |
 | [codelab-android-dagger-to-hilt](https://github.com/android/codelab-android-dagger-to-hilt) | None | Kotlin | 98 | Apache License 2.0 | 2020-06-09 | 2026-11-18 | 2024-12-10 |
 | [codelab-android-hilt](https://github.com/android/codelab-android-hilt) | None | Kotlin | 363 | Apache License 2.0 | 2020-06-10 | 2026-12-21 | 2022-10-06 |
@@ -2656,7 +2656,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [codelab-handling-back-navigation](https://github.com/android/codelab-handling-back-navigation) | None | Kotlin | 12 | Other | 2022-03-28 | 2026-07-21 | 2023-01-19 |
 | [add-adaptive-layouts](https://github.com/android/add-adaptive-layouts) | None | Kotlin | 22 | Apache License 2.0 | 2022-04-06 | 2026-12-10 | 2025-12-08 |
 | [privacy-sandbox-samples](https://github.com/android/privacy-sandbox-samples) | None | Kotlin | 208 | Apache License 2.0 | 2022-04-12 | 2026-12-08 | 2025-05-07 |
-| [nowinandroid](https://github.com/android/nowinandroid) | A fully functional Android app built entirely with Kotlin and Jetpack Compose | Kotlin | 22239 | Apache License 2.0 | 2022-04-19 | 2026-12-25 | 2026-12-25 |
+| [nowinandroid](https://github.com/android/nowinandroid) | A fully functional Android app built entirely with Kotlin and Jetpack Compose | Kotlin | 22240 | Apache License 2.0 | 2022-04-19 | 2026-12-26 | 2026-12-26 |
 | [codelab-android-camera2-preview](https://github.com/android/codelab-android-camera2-preview) | None | Kotlin | 18 | Apache License 2.0 | 2022-04-28 | 2026-07-21 | 2025-12-08 |
 | [codelab-cronet-basics](https://github.com/android/codelab-cronet-basics) | This repository contains the starting point and solution to the Cronet Basics Android codelab. | Kotlin | 15 | Apache License 2.0 | 2022-05-04 | 2026-07-23 | 2025-12-08 |
 | [codelab-android-performance](https://github.com/android/codelab-android-performance) | None | Kotlin | 43 | Apache License 2.0 | 2022-07-07 | 2026-11-26 | 2026-12-18 |
@@ -2668,7 +2668,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [privacy-codelab](https://github.com/android/privacy-codelab) | None | Kotlin | 21 | Apache License 2.0 | 2022-10-26 | 2026-07-21 | 2025-12-08 |
 | [app-actions-samples](https://github.com/android/app-actions-samples) | Samples demonstrating the use of App Actions | Kotlin | 70 | Apache License 2.0 | 2022-12-13 | 2026-11-15 | 2023-03-16 |
 | [large-screen-codelabs](https://github.com/android/large-screen-codelabs) | None | Kotlin | 60 | Apache License 2.0 | 2023-02-13 | 2026-11-26 | 2025-12-01 |
-| [platform-samples](https://github.com/android/platform-samples) | A collection of samples of different Android OS platform APIs. | Kotlin | 1770 | Apache License 2.0 | 2023-04-04 | 2026-12-24 | 2026-12-11 |
+| [platform-samples](https://github.com/android/platform-samples) | A collection of samples of different Android OS platform APIs. | Kotlin | 1771 | Apache License 2.0 | 2023-04-04 | 2026-12-25 | 2026-12-11 |
 | [deep-links](https://github.com/android/deep-links) | None | Kotlin | 21 | - | 2023-04-11 | 2026-08-27 | 2023-04-11 |
 | [android-health-connect-codelab](https://github.com/android/android-health-connect-codelab) | None | Kotlin | 63 | Apache License 2.0 | 2023-04-12 | 2026-08-12 | 2025-12-08 |
 | [car-codelabs](https://github.com/android/car-codelabs) | Android Auto and Android Automotive OS codelabs  | Kotlin | 50 | Apache License 2.0 | 2023-05-01 | 2026-12-09 | 2026-10-05 |
@@ -2677,7 +2677,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [people-messaging-codelab](https://github.com/android/people-messaging-codelab) | None | Kotlin | 45 | Apache License 2.0 | 2023-05-18 | 2026-07-21 | 2023-05-18 |
 | [adpf-game-adaptability-codelab](https://github.com/android/adpf-game-adaptability-codelab) | None | C++ | 11 | Apache License 2.0 | 2023-06-30 | 2026-07-21 | 2024-01-19 |
 | [gradle-declarative](https://github.com/android/gradle-declarative) | None | Kotlin | 26 | Apache License 2.0 | 2023-07-14 | 2026-09-11 | 2023-10-20 |
-| [socialite](https://github.com/android/socialite) | None | Kotlin | 733 | Apache License 2.0 | 2023-12-14 | 2026-12-19 | 2026-12-20 |
+| [socialite](https://github.com/android/socialite) | None | Kotlin | 733 | Apache License 2.0 | 2023-12-14 | 2026-12-19 | 2026-12-25 |
 | [adpf-unreal-plugin](https://github.com/android/adpf-unreal-plugin) | None | C++ | 39 | Apache License 2.0 | 2024-03-18 | 2026-08-20 | 2025-04-17 |
 | [getting-started-with-vulkan-on-android-codelab](https://github.com/android/getting-started-with-vulkan-on-android-codelab) | None | C++ | 40 | Apache License 2.0 | 2024-04-01 | 2026-10-27 | 2025-12-08 |
 | [vkquality](https://github.com/android/vkquality) | None | C++ | 73 | Apache License 2.0 | 2024-05-21 | 2026-12-03 | 2026-06-04 |
@@ -2689,24 +2689,24 @@ Statistics Date: 2026-12-25 15:33:23
 | [android-xr-unity-package](https://github.com/android/android-xr-unity-package) | None | C# | 96 | Apache License 2.0 | 2024-11-25 | 2026-12-22 | 2026-10-27 |
 | [mobly-android-partner-tools](https://github.com/android/mobly-android-partner-tools) | Command-line utilities used by Android partners to run packaged Mobly tests and upload test results. | Python | 7 | Apache License 2.0 | 2024-11-25 | 2026-11-10 | 2026-08-11 |
 | [xr-samples](https://github.com/android/xr-samples) | None | Kotlin | 462 | Apache License 2.0 | 2024-11-26 | 2026-12-21 | 2026-12-11 |
-| [adaptive-apps-samples](https://github.com/android/adaptive-apps-samples) | None | Kotlin | 83 | Apache License 2.0 | 2025-01-28 | 2026-12-16 | 2026-12-20 |
+| [adaptive-apps-samples](https://github.com/android/adaptive-apps-samples) | None | Kotlin | 83 | Apache License 2.0 | 2025-01-28 | 2026-12-16 | 2026-12-25 |
 | [xr-codelabs](https://github.com/android/xr-codelabs) | Codelabs for Android XR  | Kotlin | 42 | Apache License 2.0 | 2025-01-29 | 2026-09-13 | 2026-06-18 |
 | [codelab-android-kmp](https://github.com/android/codelab-android-kmp) | None | Kotlin | 101 | Apache License 2.0 | 2025-02-04 | 2026-12-19 | 2026-12-18 |
 | [codelab-watch-face-format](https://github.com/android/codelab-watch-face-format) | None | None | 2 | Apache License 2.0 | 2025-04-22 | 2026-12-04 | 2026-12-04 |
 | [xr-unity-samples](https://github.com/android/xr-unity-samples) | None | C# | 68 | - | 2025-04-29 | 2026-12-12 | 2026-10-27 |
-| [androidify](https://github.com/android/androidify) | Sample app for Androidify | Kotlin | 2016 | Apache License 2.0 | 2025-05-09 | 2026-12-24 | 2026-12-20 |
+| [androidify](https://github.com/android/androidify) | Sample app for Androidify | Kotlin | 2018 | Apache License 2.0 | 2025-05-09 | 2026-12-26 | 2026-12-25 |
 | [nav3-recipes](https://github.com/android/nav3-recipes) | Implement common use cases with Jetpack Navigation 3 | Kotlin | 1409 | Apache License 2.0 | 2025-05-13 | 2026-12-25 | 2026-12-22 |
 | [cahier](https://github.com/android/cahier) | None | Kotlin | 364 | Apache License 2.0 | 2025-05-19 | 2026-12-24 | 2026-12-24 |
 | [codelab-live-updates](https://github.com/android/codelab-live-updates) | None | Kotlin | 8 | Apache License 2.0 | 2025-08-13 | 2026-10-28 | 2025-12-08 |
 | [haptics-tools](https://github.com/android/haptics-tools) | None | C++ | 3 | Apache License 2.0 | 2026-01-12 | 2026-12-09 | 2026-12-18 |
 | [android-binary-transparency](https://github.com/android/android-binary-transparency) | None | Python | 24 | Apache License 2.0 | 2026-03-09 | 2026-12-19 | 2026-11-24 |
-| [skills](https://github.com/android/skills) | None | Kotlin | 11172 | Apache License 2.0 | 2026-03-16 | 2026-12-25 | 2026-12-24 |
+| [skills](https://github.com/android/skills) | None | Kotlin | 11181 | Apache License 2.0 | 2026-03-16 | 2026-12-26 | 2026-12-24 |
 | [homebrew-tap](https://github.com/android/homebrew-tap) | Homebrew tap for Android developer tools | Ruby | 7 | Apache License 2.0 | 2026-05-08 | 2026-10-30 | 2026-06-13 |
 | [appfunctions](https://github.com/android/appfunctions) | Android AppFunctions samples | Kotlin | 233 | Apache License 2.0 | 2026-05-15 | 2026-12-25 | 2026-12-24 |
 | [appstate-recipes](https://github.com/android/appstate-recipes) | None | Kotlin | 32 | Apache License 2.0 | 2026-10-05 | 2026-12-21 | 2026-12-21 |
 | [android-cli-plugin](https://github.com/android/android-cli-plugin) | None | None | 17 | Apache License 2.0 | 2026-10-16 | 2026-12-24 | 2026-12-08 |
 | [build-snippets](https://github.com/android/build-snippets) | None | Kotlin | 6 | Apache License 2.0 | 2026-11-30 | 2026-12-19 | 2026-12-23 |
-| [angular.js](https://github.com/angular/angular.js) | AngularJS - HTML enhanced for web apps! | JavaScript | 58387 | MIT License | 2010-01-06 | 2026-12-25 | 2024-04-12 |
+| [angular.js](https://github.com/angular/angular.js) | AngularJS - HTML enhanced for web apps! | JavaScript | 58386 | MIT License | 2010-01-06 | 2026-12-25 | 2024-04-12 |
 | [angular-seed](https://github.com/angular/angular-seed) | Seed project for angular apps.  | JavaScript | 13045 | MIT License | 2010-12-24 | 2026-12-23 | 2022-02-28 |
 | [angular-jquery-ui](https://github.com/angular/angular-jquery-ui) | jQueryUI widgets wrapped as angular widgets | JavaScript | 85 | - | 2011-01-14 | 2025-10-08 | 2011-11-15 |
 | [angularjs.org](https://github.com/angular/angularjs.org) | code for angularjs.org site | JavaScript | 258 | MIT License | 2011-02-08 | 2025-06-05 | 2022-03-23 |
@@ -2762,12 +2762,12 @@ Statistics Date: 2026-12-25 15:33:23
 | [material-icons](https://github.com/angular/material-icons) | Common resources for material design in AngularJS | None | 63 | - | 2014-08-18 | 2026-12-01 | 2014-08-18 |
 | [bower-material](https://github.com/angular/bower-material) | This repository is used for publishing the AngularJS Material v1.x library | JavaScript | 502 | MIT License | 2014-08-19 | 2026-12-08 | 2022-04-11 |
 | [Angular2.design](https://github.com/angular/Angular2.design) | Place to discuss design ideas for Angular v2.0 | Dart | 23 | MIT License | 2014-08-29 | 2024-02-26 | 2015-06-26 |
-| [angular](https://github.com/angular/angular) | Deliver web apps with confidence 🚀 | TypeScript | 101581 | MIT License | 2014-09-18 | 2026-12-25 | 2026-12-24 |
+| [angular](https://github.com/angular/angular) | Deliver web apps with confidence 🚀 | TypeScript | 101608 | MIT License | 2014-09-18 | 2026-12-26 | 2026-12-24 |
 | [bower-angular-aria](https://github.com/angular/bower-angular-aria) | angular-aria.js bower repo | JavaScript | 24 | MIT License | 2014-09-22 | 2024-05-15 | 2022-04-07 |
 | [ng-europe-2014](https://github.com/angular/ng-europe-2014) | None | JavaScript | 2 | - | 2014-10-10 | 2024-02-26 | 2014-10-10 |
 | [atscript-playground](https://github.com/angular/atscript-playground) | A repo to play with AtScript. | JavaScript | 141 | - | 2014-10-30 | 2026-07-24 | 2018-03-25 |
 | [fakeproject](https://github.com/angular/fakeproject) | A fake Angular subproject for playing with the issue tracker APIs on github | HCL | 2 | - | 2014-11-04 | 2024-02-26 | 2019-07-03 |
-| [material-start](https://github.com/angular/material-start) | Starter Repository for AngularJS Material | JavaScript | 2180 | MIT License | 2015-01-12 | 2026-12-12 | 2022-03-08 |
+| [material-start](https://github.com/angular/material-start) | Starter Repository for AngularJS Material | JavaScript | 2179 | MIT License | 2015-01-12 | 2026-12-26 | 2022-03-08 |
 | [ngScenario](https://github.com/angular/ngScenario) | The old-school Angular scenario runner | None | 1 | Apache License 2.0 | 2015-01-29 | 2024-02-26 | 2015-01-29 |
 | [clutz](https://github.com/angular/clutz) | Closure to TypeScript `.d.ts` generator | Java | 167 | MIT License | 2015-02-20 | 2026-08-16 | 2020-10-26 |
 | [registry](https://github.com/angular/registry) | The jspm registry and package.json override service | None | 1 | - | 2015-02-27 | 2024-02-26 | 2015-02-27 |
@@ -2783,7 +2783,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [code.material.angularjs.org](https://github.com/angular/code.material.angularjs.org) | Documentation site for AngularJS Material | HTML | 50 | MIT License | 2015-05-14 | 2024-02-26 | 2022-04-11 |
 | [angularjs.org-healthchecks](https://github.com/angular/angularjs.org-healthchecks) | None | JavaScript | 2 | - | 2015-05-23 | 2024-02-26 | 2015-05-23 |
 | [tactical](https://github.com/angular/tactical) | Data access library for Angular | TypeScript | 91 | - | 2015-06-02 | 2026-02-26 | 2015-08-13 |
-| [angular-cli](https://github.com/angular/angular-cli) | CLI tool for Angular | TypeScript | 27020 | MIT License | 2015-06-04 | 2026-12-25 | 2026-12-23 |
+| [angular-cli](https://github.com/angular/angular-cli) | CLI tool for Angular | TypeScript | 27019 | MIT License | 2015-06-04 | 2026-12-26 | 2026-12-23 |
 | [react-native-renderer](https://github.com/angular/react-native-renderer) | Use Angular and React Native to build applications for Android and iOS | TypeScript | 781 | MIT License | 2015-06-17 | 2026-10-12 | 2019-01-11 |
 | [universal](https://github.com/angular/universal) | Server-side rendering and Prerendering for Angular | TypeScript | 3983 | MIT License | 2015-06-24 | 2026-12-20 | 2023-11-28 |
 | [ts-minify](https://github.com/angular/ts-minify) | A tool to aid minification of Typescript code, using Typescript's type information. | TypeScript | 119 | Apache License 2.0 | 2015-07-14 | 2026-10-10 | 2019-02-26 |
@@ -2800,9 +2800,9 @@ Statistics Date: 2026-12-25 15:33:23
 | [protractor-ng-hint-plugin](https://github.com/angular/protractor-ng-hint-plugin) | Adds run-time hinting to AngularJS projects | JavaScript | 2 | MIT License | 2015-11-06 | 2024-02-26 | 2015-11-17 |
 | [protractor-accessibility-plugin](https://github.com/angular/protractor-accessibility-plugin) | Runs a set of accessibility audits | JavaScript | 283 | MIT License | 2015-11-06 | 2026-12-08 | 2018-04-03 |
 | [protractor-timeline-plugin](https://github.com/angular/protractor-timeline-plugin) | Gathers test timeline information and presents the output visually | JavaScript | 18 | MIT License | 2015-11-08 | 2024-02-26 | 2016-11-17 |
-| [flex-layout](https://github.com/angular/flex-layout) | Provides HTML UI layout for Angular applications; using Flexbox and a Responsive API  | TypeScript | 5803 | MIT License | 2015-11-18 | 2026-12-17 | 2024-09-03 |
+| [flex-layout](https://github.com/angular/flex-layout) | Provides HTML UI layout for Angular applications; using Flexbox and a Responsive API  | TypeScript | 5802 | MIT License | 2015-11-18 | 2026-12-26 | 2024-09-03 |
 | [angular2-seed](https://github.com/angular/angular2-seed) | None | TypeScript | 995 | MIT License | 2015-12-07 | 2026-12-19 | 2018-11-05 |
-| [components](https://github.com/angular/components) | Component infrastructure and Material Design components for Angular | TypeScript | 25054 | MIT License | 2016-01-04 | 2026-12-25 | 2026-12-25 |
+| [components](https://github.com/angular/components) | Component infrastructure and Material Design components for Angular | TypeScript | 25050 | MIT License | 2016-01-04 | 2026-12-26 | 2026-12-25 |
 | [ts-api-guardian](https://github.com/angular/ts-api-guardian) | None | TypeScript | 15 | MIT License | 2016-01-06 | 2024-02-26 | 2018-03-02 |
 | [answers-app](https://github.com/angular/answers-app) | None | TypeScript | 36 | MIT License | 2016-01-11 | 2026-02-15 | 2016-03-31 |
 | [angularfire](https://github.com/angular/angularfire) | Angular + Firebase = ❤️ | TypeScript | 7792 | MIT License | 2016-01-11 | 2026-12-24 | 2026-12-19 |
@@ -2920,7 +2920,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [material-luxon-adapter-builds](https://github.com/angular/material-luxon-adapter-builds) | None | JavaScript | 0 | MIT License | 2025-10-27 | 2026-11-12 | 2026-12-25 |
 | [material-date-fns-adapter-builds](https://github.com/angular/material-date-fns-adapter-builds) | None | JavaScript | 0 | MIT License | 2025-10-27 | 2026-11-12 | 2026-12-25 |
 | [skills](https://github.com/angular/skills) | None | None | 757 | - | 2026-03-23 | 2026-12-23 | 2026-12-24 |
-| [bazel](https://github.com/bazelbuild/bazel) | a fast, scalable, multi-language and extensible build system | Java | 26245 | Apache License 2.0 | 2014-06-12 | 2026-12-25 | 2026-12-24 |
+| [bazel](https://github.com/bazelbuild/bazel) | a fast, scalable, multi-language and extensible build system | Java | 26246 | Apache License 2.0 | 2014-06-12 | 2026-12-26 | 2026-12-24 |
 | [examples](https://github.com/bazelbuild/examples) | Examples for Bazel | Starlark | 960 | Apache License 2.0 | 2015-04-24 | 2026-12-22 | 2026-12-21 |
 | [vim-ft-bzl](https://github.com/bazelbuild/vim-ft-bzl) | None | Vim script | 29 | Apache License 2.0 | 2015-08-06 | 2026-04-16 | 2021-09-22 |
 | [continuous-integration](https://github.com/bazelbuild/continuous-integration) | Bazel's Continuous Integration Setup | Python | 304 | Apache License 2.0 | 2015-10-06 | 2026-12-23 | 2026-12-24 |
@@ -2932,7 +2932,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [skydoc](https://github.com/bazelbuild/skydoc) | Documentation generator for Skylark | Python | 45 | Apache License 2.0 | 2016-03-30 | 2026-04-07 | 2020-09-25 |
 | [eclipse](https://github.com/bazelbuild/eclipse) | Eclipse For Bazel (deprecated, see https://github.com/salesforce/bazel-eclipse instead) | Java | 31 | Apache License 2.0 | 2016-06-02 | 2026-12-01 | 2021-08-16 |
 | [tulsi](https://github.com/bazelbuild/tulsi) | An Xcode Project Generator For Bazel  | Swift | 539 | Apache License 2.0 | 2016-06-02 | 2026-11-20 | 2023-02-15 |
-| [intellij](https://github.com/bazelbuild/intellij) | CLion plugin for Bazel projects | Java | 817 | Apache License 2.0 | 2016-07-08 | 2026-11-19 | 2026-12-24 |
+| [intellij](https://github.com/bazelbuild/intellij) | CLion plugin for Bazel projects | Java | 818 | Apache License 2.0 | 2016-07-08 | 2026-12-25 | 2026-12-24 |
 | [rules_gwt](https://github.com/bazelbuild/rules_gwt) | Bazel rules for GWT | Starlark | 18 | Apache License 2.0 | 2016-07-29 | 2026-03-20 | 2024-03-20 |
 | [rules_webtesting](https://github.com/bazelbuild/rules_webtesting) | Bazel rules to allow testing against a browser with WebDriver. | Go | 96 | Apache License 2.0 | 2016-09-09 | 2026-07-28 | 2025-09-11 |
 | [vim-bazel](https://github.com/bazelbuild/vim-bazel) | Vim support for Bazel | Vim script | 156 | Apache License 2.0 | 2016-12-14 | 2026-11-19 | 2022-04-09 |
@@ -2942,7 +2942,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [bazel-website](https://github.com/bazelbuild/bazel-website) | Website for Bazel, a fast, scalable, multi-language and extensible build system | HTML | 19 | Apache License 2.0 | 2017-04-25 | 2026-10-19 | 2022-07-07 |
 | [bazel-watcher](https://github.com/bazelbuild/bazel-watcher) | Tools for building Bazel targets when source files change. | Go | 522 | Apache License 2.0 | 2017-05-11 | 2026-12-22 | 2026-12-17 |
 | [rules_typescript](https://github.com/bazelbuild/rules_typescript) | MOVED to https://github.com/bazelbuild/rules_nodejs/tree/3.x/third_party/github.com/bazelbuild/rules_typescript | TypeScript | 272 | Apache License 2.0 | 2017-05-22 | 2026-11-02 | 2020-10-23 |
-| [migration-tooling](https://github.com/bazelbuild/migration-tooling) | Migration tools for Bazel | Java | 44 | Apache License 2.0 | 2017-06-07 | 2026-12-02 | 2019-01-30 |
+| [migration-tooling](https://github.com/bazelbuild/migration-tooling) | Migration tools for Bazel | Java | 45 | Apache License 2.0 | 2017-06-07 | 2026-12-25 | 2019-01-30 |
 | [bazel-toolchains](https://github.com/bazelbuild/bazel-toolchains) | Repository that hosts Bazel toolchain configs for remote execution and related support tools. | Go | 202 | Apache License 2.0 | 2017-06-29 | 2026-12-23 | 2026-12-17 |
 | [rules_angular](https://github.com/bazelbuild/rules_angular) | OBSOLETE see https://github.com/devversion/rules_angular | Starlark | 4 | Apache License 2.0 | 2017-07-20 | 2025-06-04 | 2025-06-04 |
 | [sandboxfs](https://github.com/bazelbuild/sandboxfs) | A virtual file system for sandboxing | Rust | 406 | Apache License 2.0 | 2017-08-25 | 2026-11-26 | 2025-04-16 |
@@ -2956,9 +2956,9 @@ Statistics Date: 2026-12-25 15:33:23
 | [rules_swift](https://github.com/bazelbuild/rules_swift) | Bazel rules to build Swift on Apple and Linux platforms | Starlark | 358 | Apache License 2.0 | 2018-06-05 | 2026-12-16 | 2026-12-23 |
 | [proposals](https://github.com/bazelbuild/proposals) | Index of all Bazel proposals and design documents | None | 137 | Apache License 2.0 | 2018-07-09 | 2026-12-19 | 2026-07-24 |
 | [tools_android](https://github.com/bazelbuild/tools_android) | Tools for use with building Android apps with Bazel | Starlark | 26 | Apache License 2.0 | 2018-08-02 | 2026-07-28 | 2025-10-27 |
-| [starlark](https://github.com/bazelbuild/starlark) | Starlark Language | Python | 3163 | Apache License 2.0 | 2018-08-16 | 2026-12-24 | 2026-12-18 |
+| [starlark](https://github.com/bazelbuild/starlark) | Starlark Language | Python | 3166 | Apache License 2.0 | 2018-08-16 | 2026-12-26 | 2026-12-18 |
 | [homebrew-tap](https://github.com/bazelbuild/homebrew-tap) | This repository contains a collection of Homebrew (aka, Brew) "formulae" for Bazel | None | 24 | Apache License 2.0 | 2018-08-22 | 2025-10-06 | 2022-12-08 |
-| [bazelisk](https://github.com/bazelbuild/bazelisk) | A user-friendly launcher for Bazel. | Go | 2765 | Apache License 2.0 | 2018-09-20 | 2026-12-24 | 2026-12-21 |
+| [bazelisk](https://github.com/bazelbuild/bazelisk) | A user-friendly launcher for Bazel. | Go | 2767 | Apache License 2.0 | 2018-09-20 | 2026-12-25 | 2026-12-21 |
 | [codelabs](https://github.com/bazelbuild/codelabs) | None | Shell | 43 | Apache License 2.0 | 2018-10-08 | 2025-08-08 | 2022-06-02 |
 | [apple_support](https://github.com/bazelbuild/apple_support) | Apple support for Bazel rules | Starlark | 111 | Apache License 2.0 | 2018-12-08 | 2026-12-15 | 2026-12-19 |
 | [rules_cc](https://github.com/bazelbuild/rules_cc) | C++ Rules for Bazel | Starlark | 253 | Apache License 2.0 | 2018-12-14 | 2026-12-08 | 2026-12-23 |
@@ -2974,7 +2974,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [rules_postcss](https://github.com/bazelbuild/rules_postcss) | PostCSS rules for Bazel | Starlark | 10 | Apache License 2.0 | 2019-10-15 | 2023-10-26 | 2023-10-04 |
 | [rules_license](https://github.com/bazelbuild/rules_license) | None | Starlark | 85 | Apache License 2.0 | 2020-04-16 | 2026-07-28 | 2026-12-17 |
 | [bzlmod](https://github.com/bazelbuild/bzlmod) | None | Go | 22 | Apache License 2.0 | 2020-10-27 | 2026-04-24 | 2022-06-29 |
-| [bazel-central-registry](https://github.com/bazelbuild/bazel-central-registry) | The central registry of Bazel modules for the Bzlmod external dependency system. | Starlark | 406 | Apache License 2.0 | 2020-10-27 | 2026-12-23 | 2026-12-25 |
+| [bazel-central-registry](https://github.com/bazelbuild/bazel-central-registry) | The central registry of Bazel modules for the Bzlmod external dependency system. | Starlark | 406 | Apache License 2.0 | 2020-10-27 | 2026-12-23 | 2026-12-26 |
 | [setup-bazelisk](https://github.com/bazelbuild/setup-bazelisk) | Set up your GitHub Actions workflow with a specific version of Bazelisk | TypeScript | 54 | MIT License | 2021-02-05 | 2026-07-28 | 2024-03-11 |
 | [bazelcon](https://github.com/bazelbuild/bazelcon) | Artifacts from BazelCon  | None | 16 | Apache License 2.0 | 2021-10-26 | 2026-04-19 | 2021-11-30 |
 | [community](https://github.com/bazelbuild/community) | Resources for community management efforts, such as SIGs | None | 6 | Apache License 2.0 | 2021-11-10 | 2026-04-19 | 2023-11-17 |
@@ -3010,7 +3010,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [caterpillar](https://github.com/chromium/caterpillar) | Project to investigate porting Chrome Apps to websites. | Python | 60 | Apache License 2.0 | 2016-01-05 | 2026-07-28 | 2020-10-15 |
 | [hstspreload](https://github.com/chromium/hstspreload) | 🔒🔍 A Go package to scan sites against requirements for Chromium-maintained HSTS preload list. | Go | 127 | BSD 3-Clause "New" or "Revised" License | 2016-03-17 | 2026-12-18 | 2026-07-03 |
 | [permission.site](https://github.com/chromium/permission.site) | A site to test the interaction of web APIs and browser permissions. | JavaScript | 1256 | BSD 3-Clause "New" or "Revised" License | 2016-04-04 | 2026-12-19 | 2026-11-24 |
-| [hstspreload.org](https://github.com/chromium/hstspreload.org) | :lock: Chromium's HSTS preload list submission website. | Go | 885 | BSD 3-Clause "New" or "Revised" License | 2016-04-26 | 2026-12-17 | 2026-09-02 |
+| [hstspreload.org](https://github.com/chromium/hstspreload.org) | :lock: Chromium's HSTS preload list submission website. | Go | 886 | BSD 3-Clause "New" or "Revised" License | 2016-04-26 | 2026-12-26 | 2026-09-02 |
 | [permissions.request](https://github.com/chromium/permissions.request) | A polyfill for the navigator.permissions.request() API | TypeScript | 16 | Apache License 2.0 | 2016-08-03 | 2026-07-28 | 2021-11-29 |
 | [mus-preso](https://github.com/chromium/mus-preso) | Public mus presentations | JavaScript | 35 | - | 2017-01-27 | 2026-07-28 | 2020-08-05 |
 | [crashpad](https://github.com/chromium/crashpad) | A crash-reporting system | C++ | 620 | Apache License 2.0 | 2017-05-04 | 2026-12-25 | 2026-12-18 |
@@ -3018,7 +3018,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [codesearch-py](https://github.com/chromium/codesearch-py) | Python library for accessing Chromium CodeSearch via https://cs.chromium.org | Python | 27 | BSD 3-Clause "New" or "Revised" License | 2017-05-05 | 2026-07-28 | 2021-08-30 |
 | [vim-codesearch](https://github.com/chromium/vim-codesearch) | Vim integration for Chromium Codesearch at https://cs.chromium.org | Python | 40 | Other | 2017-05-05 | 2026-07-28 | 2021-08-30 |
 | [gyp](https://github.com/chromium/gyp) | GYP is a Meta-Build system: a build system that generates other build systems. | Python | 97 | BSD 3-Clause "New" or "Revised" License | 2018-02-02 | 2026-10-15 | 2024-02-07 |
-| [chromium](https://github.com/chromium/chromium) | The official GitHub mirror of the Chromium source | None | 25660 | BSD 3-Clause "New" or "Revised" License | 2018-02-05 | 2026-12-25 | 2026-12-25 |
+| [chromium](https://github.com/chromium/chromium) | The official GitHub mirror of the Chromium source | None | 25668 | BSD 3-Clause "New" or "Revised" License | 2018-02-05 | 2026-12-26 | 2026-12-26 |
 | [trickuri](https://github.com/chromium/trickuri) | None | HTML | 143 | Apache License 2.0 | 2018-10-05 | 2026-07-28 | 2023-01-24 |
 | [suspicious-site-reporter](https://github.com/chromium/suspicious-site-reporter) | Extension for reporting suspicious sites to Safe Browsing. | JavaScript | 93 | Apache License 2.0 | 2019-06-18 | 2026-10-23 | 2020-05-05 |
 | [chromium-ads-detection](https://github.com/chromium/chromium-ads-detection) | None | None | 41 | Apache License 2.0 | 2019-10-29 | 2026-11-11 | 2026-11-23 |
@@ -3035,14 +3035,14 @@ Statistics Date: 2026-12-25 15:33:23
 | [homebrew-dart](https://github.com/dart-lang/homebrew-dart) | Dart team's official tap for homebrew. | Ruby | 166 | BSD 3-Clause "New" or "Revised" License | 2014-08-29 | 2026-11-12 | 2026-12-22 |
 | [dart_style](https://github.com/dart-lang/dart_style) | An opinionated formatter/linter for Dart code | Dart | 700 | BSD 3-Clause "New" or "Revised" License | 2014-09-26 | 2026-12-17 | 2026-12-01 |
 | [dartdoc](https://github.com/dart-lang/dartdoc) | API documentation tool for Dart. | Dart | 495 | BSD 3-Clause "New" or "Revised" License | 2014-11-11 | 2026-12-25 | 2026-12-23 |
-| [pub-dev](https://github.com/dart-lang/pub-dev) | The pub.dev website | Dart | 950 | BSD 3-Clause "New" or "Revised" License | 2014-12-15 | 2026-12-24 | 2026-12-21 |
+| [pub-dev](https://github.com/dart-lang/pub-dev) | The pub.dev website | Dart | 950 | BSD 3-Clause "New" or "Revised" License | 2014-12-15 | 2026-12-24 | 2026-12-26 |
 | [http](https://github.com/dart-lang/http) | A composable API for making HTTP requests in Dart. | Dart | 1113 | BSD 3-Clause "New" or "Revised" License | 2014-12-17 | 2026-12-15 | 2026-12-17 |
 | [test](https://github.com/dart-lang/test) | A library for writing unit tests in Dart. | Dart | 536 | - | 2014-12-18 | 2026-12-22 | 2026-12-20 |
 | [shelf](https://github.com/dart-lang/shelf) | Web server middleware for Dart | Dart | 1015 | BSD 3-Clause "New" or "Revised" License | 2014-12-19 | 2026-12-24 | 2026-12-04 |
 | [dart-pad](https://github.com/dart-lang/dart-pad) | An online Dart editor with support for console, web, and Flutter apps. | Dart | 1876 | BSD 3-Clause "New" or "Revised" License | 2015-01-06 | 2026-12-21 | 2026-12-23 |
 | [source_gen](https://github.com/dart-lang/source_gen) | Automatic source code generation for Dart | Dart | 491 | BSD 3-Clause "New" or "Revised" License | 2015-01-30 | 2026-12-05 | 2026-12-01 |
-| [pub](https://github.com/dart-lang/pub) | The pub command line tool | Dart | 1121 | BSD 3-Clause "New" or "Revised" License | 2015-05-15 | 2026-12-23 | 2026-12-18 |
-| [sdk](https://github.com/dart-lang/sdk) | The Dart SDK, including the VM, JS and Wasm compilers, analysis, core libraries, and more. | Dart | 11385 | BSD 3-Clause "New" or "Revised" License | 2015-05-16 | 2026-12-25 | 2026-12-25 |
+| [pub](https://github.com/dart-lang/pub) | The pub command line tool | Dart | 1121 | BSD 3-Clause "New" or "Revised" License | 2015-05-15 | 2026-12-23 | 2026-12-26 |
+| [sdk](https://github.com/dart-lang/sdk) | The Dart SDK, including the VM, JS and Wasm compilers, analysis, core libraries, and more. | Dart | 11384 | BSD 3-Clause "New" or "Revised" License | 2015-05-16 | 2026-12-25 | 2026-12-26 |
 | [co19](https://github.com/dart-lang/co19) | A Dart language and library conformance test suite | Dart | 40 | BSD 3-Clause "New" or "Revised" License | 2015-05-21 | 2026-11-09 | 2026-12-17 |
 | [pana](https://github.com/dart-lang/pana) | Package ANAlysis for Dart | Dart | 227 | BSD 3-Clause "New" or "Revised" License | 2015-09-24 | 2026-12-16 | 2026-12-17 |
 | [dart-lang.github.io](https://github.com/dart-lang/dart-lang.github.io) | Allows top-level web master tools registration, sitemaps, favicon, and redirecting legacy GitHub pages | HTML | 4 | - | 2015-11-19 | 2026-04-18 | 2025-01-15 |
@@ -3051,7 +3051,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [boringssl_gen](https://github.com/dart-lang/boringssl_gen) | Boring SSL build files | None | 5 | - | 2016-09-19 | 2026-02-02 | 2024-11-27 |
 | [webdev](https://github.com/dart-lang/webdev) | A CLI for Dart web development. | Dart | 225 | - | 2017-12-20 | 2026-11-27 | 2026-12-18 |
 | [chocolatey-packages](https://github.com/dart-lang/chocolatey-packages) | Chocolatey packages of the Dart SDK and Dartium | PowerShell | 3 | - | 2018-04-12 | 2026-07-31 | 2025-05-28 |
-| [language](https://github.com/dart-lang/language) | Design of the Dart language | TeX | 2947 | Other | 2018-06-13 | 2026-12-23 | 2026-12-18 |
+| [language](https://github.com/dart-lang/language) | Design of the Dart language | TeX | 2948 | Other | 2018-06-13 | 2026-12-26 | 2026-12-18 |
 | [.github](https://github.com/dart-lang/.github) | GitHub default community health file for dart-lang repos | None | 11 | - | 2019-02-26 | 2026-09-26 | 2025-10-01 |
 | [dart_ci](https://github.com/dart-lang/dart_ci) | Tools used by Dart's continuous integration (CI) testing.  Mirrored to dart.googlesource.com/dart_ci. | Dart | 22 | BSD 3-Clause "New" or "Revised" License | 2019-03-28 | 2026-09-07 | 2026-12-14 |
 | [samples](https://github.com/dart-lang/samples) | A collection of Dart code samples by Dart DevRel | Dart | 654 | BSD 3-Clause "New" or "Revised" License | 2019-09-04 | 2026-12-15 | 2026-12-01 |
@@ -3063,18 +3063,18 @@ Statistics Date: 2026-12-25 15:33:23
 | [leak_tracker](https://github.com/dart-lang/leak_tracker) | A framework for memory leak tracking for Dart and Flutter applications. | Dart | 453 | BSD 3-Clause "New" or "Revised" License | 2022-09-01 | 2026-11-27 | 2026-09-30 |
 | [ecosystem](https://github.com/dart-lang/ecosystem) | This repository is home to general Dart Ecosystem tools and packages. | Dart | 76 | BSD 3-Clause "New" or "Revised" License | 2022-09-26 | 2026-12-22 | 2026-12-22 |
 | [web](https://github.com/dart-lang/web) | Lightweight browser API bindings built around JS static interop. | Dart | 195 | BSD 3-Clause "New" or "Revised" License | 2023-01-12 | 2026-12-24 | 2026-12-21 |
-| [tools](https://github.com/dart-lang/tools) | This repository is home to tooling related Dart packages. | Dart | 123 | BSD 3-Clause "New" or "Revised" License | 2023-02-10 | 2026-12-24 | 2026-12-22 |
-| [i18n](https://github.com/dart-lang/i18n) | A general mono-repo for Dart i18n and l10n packages. | Dart | 87 | BSD 3-Clause "New" or "Revised" License | 2023-02-27 | 2026-12-23 | 2026-12-23 |
+| [tools](https://github.com/dart-lang/tools) | This repository is home to tooling related Dart packages. | Dart | 123 | BSD 3-Clause "New" or "Revised" License | 2023-02-10 | 2026-12-24 | 2026-12-26 |
+| [i18n](https://github.com/dart-lang/i18n) | A general mono-repo for Dart i18n and l10n packages. | Dart | 87 | BSD 3-Clause "New" or "Revised" License | 2023-02-27 | 2026-12-23 | 2026-12-26 |
 | [native](https://github.com/dart-lang/native) | Dart packages related to native interop and the foreign function interface. Contains code generators for generating bindings for other programming languages and packages related to the hooks system for bundling native code, | Dart | 280 | BSD 3-Clause "New" or "Revised" License | 2023-03-21 | 2026-12-21 | 2026-12-23 |
-| [core](https://github.com/dart-lang/core) | This repository is home to core Dart packages. | Dart | 78 | BSD 3-Clause "New" or "Revised" License | 2024-06-10 | 2026-12-23 | 2026-12-15 |
-| [labs](https://github.com/dart-lang/labs) | This repository is home to Dart 'labs' packages. | Dart | 52 | BSD 3-Clause "New" or "Revised" License | 2024-09-05 | 2026-11-28 | 2026-12-23 |
+| [core](https://github.com/dart-lang/core) | This repository is home to core Dart packages. | Dart | 78 | BSD 3-Clause "New" or "Revised" License | 2024-06-10 | 2026-12-23 | 2026-12-26 |
+| [labs](https://github.com/dart-lang/labs) | This repository is home to Dart 'labs' packages. | Dart | 52 | BSD 3-Clause "New" or "Revised" License | 2024-09-05 | 2026-11-28 | 2026-12-26 |
 | [ai](https://github.com/dart-lang/ai) | A general repository for AI / GenAI packages and explorations. | Dart | 317 | BSD 3-Clause "New" or "Revised" License | 2025-03-20 | 2026-12-24 | 2026-12-17 |
-| [skills](https://github.com/dart-lang/skills) | None | Dart | 577 | BSD 3-Clause "New" or "Revised" License | 2026-02-25 | 2026-12-25 | 2026-12-21 |
+| [skills](https://github.com/dart-lang/skills) | None | Dart | 578 | BSD 3-Clause "New" or "Revised" License | 2026-02-25 | 2026-12-26 | 2026-12-21 |
 | [rfc](https://github.com/dart-lang/rfc) | None | None | 0 | BSD 3-Clause "New" or "Revised" License | 2026-11-16 | 2026-11-25 | 2026-12-14 |
 | [finagle](https://github.com/firebase/finagle) | A fault tolerant, protocol-agnostic RPC system | Scala | 4 | Apache License 2.0 | 2013-09-23 | 2026-03-18 | 2015-03-12 |
 | [geofire-js](https://github.com/firebase/geofire-js) | GeoFire for JavaScript - Realtime location queries with Firebase | TypeScript | 1446 | MIT License | 2013-09-25 | 2026-12-24 | 2026-12-15 |
 | [superstatic](https://github.com/firebase/superstatic) | Superstatic: a static file server for fancy apps. | TypeScript | 1114 | MIT License | 2013-10-11 | 2026-12-18 | 2026-12-23 |
-| [firebase-tools](https://github.com/firebase/firebase-tools) | The Firebase Command Line Tools | TypeScript | 4509 | MIT License | 2013-12-23 | 2026-12-24 | 2026-12-24 |
+| [firebase-tools](https://github.com/firebase/firebase-tools) | The Firebase Command Line Tools | TypeScript | 4510 | MIT License | 2013-12-23 | 2026-12-26 | 2026-12-24 |
 | [geofire-objc](https://github.com/firebase/geofire-objc) | GeoFire for Objective-C - Realtime location queries with Firebase | Objective-C | 447 | MIT License | 2014-07-08 | 2026-09-02 | 2025-10-15 |
 | [ok](https://github.com/firebase/ok) | HTTPS CDN Proxy Healthy Check | None | 4 | MIT License | 2014-07-08 | 2024-03-12 | 2019-01-15 |
 | [geofire-java](https://github.com/firebase/geofire-java) | GeoFire for Java - Realtime location queries with Firebase | Java | 669 | MIT License | 2014-07-13 | 2026-11-19 | 2020-10-13 |
@@ -3087,10 +3087,10 @@ Statistics Date: 2026-12-25 15:33:23
 | [FirebaseUI-iOS](https://github.com/firebase/FirebaseUI-iOS) | iOS UI bindings for Firebase. | Swift | 1595 | Apache License 2.0 | 2015-07-09 | 2026-12-18 | 2026-12-18 |
 | [leveldb](https://github.com/firebase/leveldb) | LevelDB is a fast key-value storage library written at Google that provides an ordered mapping from string keys to string values. | C++ | 21 | BSD 3-Clause "New" or "Revised" License | 2015-09-17 | 2026-07-11 | 2024-10-28 |
 | [chef-user](https://github.com/firebase/chef-user) | A convenient Chef LWRP to manage user accounts and SSH keys | Ruby | 4 | - | 2015-11-14 | 2023-01-28 | 2015-09-23 |
-| [quickstart-android](https://github.com/firebase/quickstart-android) | Firebase Quickstart Samples for Android | Kotlin | 9352 | Apache License 2.0 | 2016-04-26 | 2026-12-25 | 2026-12-10 |
-| [quickstart-ios](https://github.com/firebase/quickstart-ios) | Firebase Quickstart Samples for iOS | Swift | 3041 | Apache License 2.0 | 2016-04-26 | 2026-12-23 | 2026-10-30 |
+| [quickstart-android](https://github.com/firebase/quickstart-android) | Firebase Quickstart Samples for Android | Kotlin | 9353 | Apache License 2.0 | 2016-04-26 | 2026-12-25 | 2026-12-10 |
+| [quickstart-ios](https://github.com/firebase/quickstart-ios) | Firebase Quickstart Samples for iOS | Swift | 3042 | Apache License 2.0 | 2016-04-26 | 2026-12-26 | 2026-10-30 |
 | [quickstart-js](https://github.com/firebase/quickstart-js) | Firebase Quickstart Samples for Web | TypeScript | 5363 | Apache License 2.0 | 2016-04-26 | 2026-12-22 | 2026-12-10 |
-| [codelab-friendlychat-web](https://github.com/firebase/codelab-friendlychat-web) | The source for the Firebase codelab for building a cross-platform chat app | JavaScript | 1862 | Apache License 2.0 | 2016-04-26 | 2026-12-13 | 2026-12-10 |
+| [codelab-friendlychat-web](https://github.com/firebase/codelab-friendlychat-web) | The source for the Firebase codelab for building a cross-platform chat app | JavaScript | 1862 | Apache License 2.0 | 2016-04-26 | 2026-12-26 | 2026-12-10 |
 | [quickstart-cpp](https://github.com/firebase/quickstart-cpp) | Firebase Quickstart Samples for C++ | C++ | 260 | Apache License 2.0 | 2016-04-26 | 2026-12-20 | 2026-02-24 |
 | [quickstart-nodejs](https://github.com/firebase/quickstart-nodejs) | None | JavaScript | 931 | Apache License 2.0 | 2016-04-26 | 2026-12-16 | 2026-12-10 |
 | [quickstart-java](https://github.com/firebase/quickstart-java) | Quickstart samples for Firebase Java Admin SDK | Java | 240 | Apache License 2.0 | 2016-04-26 | 2026-10-01 | 2023-06-30 |
@@ -3100,14 +3100,14 @@ Statistics Date: 2026-12-25 15:33:23
 | [firebase-functions](https://github.com/firebase/firebase-functions) | Firebase SDK for Cloud Functions | TypeScript | 1069 | MIT License | 2016-09-22 | 2026-12-19 | 2026-12-23 |
 | [functions-samples](https://github.com/firebase/functions-samples) | Collection of sample apps showcasing popular use cases using Cloud Functions for Firebase | JavaScript | 12219 | Apache License 2.0 | 2016-10-18 | 2026-12-24 | 2026-12-22 |
 | [SwiftLint](https://github.com/firebase/SwiftLint) | An experimental tool to enforce Swift style and conventions. | Swift | 19 | MIT License | 2017-03-07 | 2026-03-11 | 2017-08-07 |
-| [firebase-admin-node](https://github.com/firebase/firebase-admin-node) | Firebase Admin Node.js SDK | TypeScript | 1748 | Apache License 2.0 | 2017-03-14 | 2026-12-22 | 2026-12-21 |
+| [firebase-admin-node](https://github.com/firebase/firebase-admin-node) | Firebase Admin Node.js SDK | TypeScript | 1749 | Apache License 2.0 | 2017-03-14 | 2026-12-26 | 2026-12-21 |
 | [firebase-admin-java](https://github.com/firebase/firebase-admin-java) | Firebase Admin Java SDK | Java | 615 | Apache License 2.0 | 2017-03-14 | 2026-12-17 | 2026-12-18 |
 | [firebase-admin-python](https://github.com/firebase/firebase-admin-python) | Firebase Admin Python SDK | Python | 1154 | Apache License 2.0 | 2017-03-14 | 2026-12-17 | 2026-12-22 |
 | [firebase-admin-go](https://github.com/firebase/firebase-admin-go) | Firebase Admin Go SDK | Go | 1292 | Apache License 2.0 | 2017-03-14 | 2026-12-24 | 2026-12-19 |
 | [quickstart-python](https://github.com/firebase/quickstart-python) | None | Jupyter Notebook | 129 | Apache License 2.0 | 2017-03-27 | 2026-12-11 | 2022-12-07 |
 | [nginx](https://github.com/firebase/nginx) | This repo is a PUBLIC FORK | C | 8 | BSD 2-Clause "Simplified" License | 2017-03-30 | 2026-03-11 | 2017-10-23 |
 | [leveldb-library-podspec](https://github.com/firebase/leveldb-library-podspec) | None | Ruby | 6 | MIT License | 2017-04-11 | 2026-01-28 | 2024-02-07 |
-| [firebase-ios-sdk](https://github.com/firebase/firebase-ios-sdk) | Firebase SDK for Apple App Development | Swift | 7019 | Apache License 2.0 | 2017-04-22 | 2026-12-25 | 2026-12-25 |
+| [firebase-ios-sdk](https://github.com/firebase/firebase-ios-sdk) | Firebase SDK for Apple App Development | Swift | 7020 | Apache License 2.0 | 2017-04-22 | 2026-12-26 | 2026-12-26 |
 | [firebase-js-sdk](https://github.com/firebase/firebase-js-sdk) | Firebase Javascript SDK | TypeScript | 5166 | Other | 2017-04-24 | 2026-12-23 | 2026-12-25 |
 | [oss-bot](https://github.com/firebase/oss-bot) | Robot friend for open source repositories | TypeScript | 41 | Apache License 2.0 | 2017-04-28 | 2026-07-01 | 2026-07-01 |
 | [snippets-android](https://github.com/firebase/snippets-android) | Android snippets for firebase.google.com | Java | 821 | Apache License 2.0 | 2017-06-27 | 2026-12-20 | 2026-12-10 |
@@ -3137,7 +3137,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [SpecsStaging](https://github.com/firebase/SpecsStaging) | SpecsStaging | None | 14 | Apache License 2.0 | 2019-01-10 | 2026-11-07 | 2026-12-14 |
 | [firebase-cpp-sdk](https://github.com/firebase/firebase-cpp-sdk) | Firebase C++ SDK | C++ | 326 | Apache License 2.0 | 2019-03-12 | 2026-12-17 | 2026-12-23 |
 | [geofire-android](https://github.com/firebase/geofire-android) | GeoFire for Android apps | Java | 136 | Apache License 2.0 | 2019-06-13 | 2026-11-16 | 2023-09-15 |
-| [flutterfire](https://github.com/firebase/flutterfire) | 🔥 A collection of Firebase plugins for Flutter apps. | Dart | 9283 | BSD 3-Clause "New" or "Revised" License | 2019-08-14 | 2026-12-24 | 2026-12-23 |
+| [flutterfire](https://github.com/firebase/flutterfire) | 🔥 A collection of Firebase plugins for Flutter apps. | Dart | 9284 | BSD 3-Clause "New" or "Revised" License | 2019-08-14 | 2026-12-26 | 2026-12-23 |
 | [extensions](https://github.com/firebase/extensions) | Source code for official Firebase extensions | TypeScript | 979 | Apache License 2.0 | 2019-08-20 | 2026-12-20 | 2026-12-21 |
 | [emulators-codelab](https://github.com/firebase/emulators-codelab) | None | JavaScript | 52 | Apache License 2.0 | 2019-08-20 | 2026-04-17 | 2024-07-03 |
 | [fastlane-plugin-firebase_app_distribution](https://github.com/firebase/fastlane-plugin-firebase_app_distribution) | fastlane plugin for Firebase App Distribution. https://firebase.google.com/docs/app-distribution | Ruby | 194 | MIT License | 2019-09-06 | 2026-10-03 | 2026-06-25 |
@@ -3148,14 +3148,14 @@ Statistics Date: 2026-12-25 15:33:23
 | [grpc](https://github.com/firebase/grpc) | The C based gRPC (C++, Python, Ruby, Objective-C, PHP, C#) | None | 6 | Apache License 2.0 | 2020-08-11 | 2026-03-11 | 2020-09-13 |
 | [boringssl](https://github.com/firebase/boringssl) | Mirror of BoringSSL | None | 3 | Other | 2020-08-11 | 2024-03-12 | 2020-09-13 |
 | [ocmock](https://github.com/firebase/ocmock) | Mock objects for Objective-C | None | 7 | Apache License 2.0 | 2020-08-11 | 2024-03-12 | 2021-05-06 |
-| [SpecsReleasing](https://github.com/firebase/SpecsReleasing) | None | Ruby | 5 | Apache License 2.0 | 2020-09-11 | 2026-11-21 | 2026-12-25 |
+| [SpecsReleasing](https://github.com/firebase/SpecsReleasing) | None | Ruby | 5 | Apache License 2.0 | 2020-09-11 | 2026-11-21 | 2026-12-26 |
 | [firebase-unity-sdk](https://github.com/firebase/firebase-unity-sdk) | The Firebase SDK for Unity | C# | 329 | Apache License 2.0 | 2020-09-25 | 2026-12-24 | 2026-12-23 |
 | [abseil-cpp-SwiftPM](https://github.com/firebase/abseil-cpp-SwiftPM) | None | C++ | 18 | Apache License 2.0 | 2020-10-07 | 2026-10-16 | 2026-07-30 |
 | [grpc-SwiftPM](https://github.com/firebase/grpc-SwiftPM) | None | C++ | 3 | Apache License 2.0 | 2020-10-07 | 2023-02-03 | 2022-11-03 |
 | [boringSSL-SwiftPM](https://github.com/firebase/boringSSL-SwiftPM) | None | C++ | 14 | Apache License 2.0 | 2020-10-07 | 2026-12-10 | 2026-12-10 |
 | [nanopb](https://github.com/firebase/nanopb) | Protocol Buffers with small code size | C | 14 | zlib License | 2020-10-27 | 2026-12-10 | 2026-07-30 |
 | [SpecsDev](https://github.com/firebase/SpecsDev) | None | None | 7 | Apache License 2.0 | 2021-02-18 | 2026-10-02 | 2026-10-02 |
-| [SpecsTesting](https://github.com/firebase/SpecsTesting) | None | Ruby | 17 | Apache License 2.0 | 2021-04-05 | 2026-11-18 | 2026-12-25 |
+| [SpecsTesting](https://github.com/firebase/SpecsTesting) | None | Ruby | 17 | Apache License 2.0 | 2021-04-05 | 2026-11-18 | 2026-12-26 |
 | [.github](https://github.com/firebase/.github) | Default configuration for Firebase repos | None | 10 | - | 2021-09-22 | 2026-03-11 | 2024-01-28 |
 | [firebase-admin-dart](https://github.com/firebase/firebase-admin-dart) | 🔥 A Firebase Admin SDK for Dart. | Dart | 180 | Apache License 2.0 | 2022-02-10 | 2026-11-18 | 2026-12-15 |
 | [quickstart-flutter](https://github.com/firebase/quickstart-flutter) | None | Dart | 200 | Apache License 2.0 | 2022-03-07 | 2026-12-25 | 2026-12-10 |
@@ -3171,18 +3171,18 @@ Statistics Date: 2026-12-25 15:33:23
 | [data-connect-ios-sdk](https://github.com/firebase/data-connect-ios-sdk) | Firebase SQL Connect Swift SDK for use with CloudSQL (PostgreSQL) | Swift | 30 | Apache License 2.0 | 2024-08-13 | 2026-11-05 | 2026-11-12 |
 | [firebase-studio-examples](https://github.com/firebase/firebase-studio-examples) | None | TypeScript | 14 | Apache License 2.0 | 2025-03-06 | 2026-10-29 | 2026-07-01 |
 | [firebase-functions-dart](https://github.com/firebase/firebase-functions-dart) | Firebase Dart SDK for Cloud Functions | Dart | 49 | Apache License 2.0 | 2025-11-10 | 2026-11-17 | 2026-12-16 |
-| [agent-skills](https://github.com/firebase/agent-skills) | Agent Skills for Firebase | JavaScript | 562 | Apache License 2.0 | 2026-02-10 | 2026-12-25 | 2026-12-24 |
+| [agent-skills](https://github.com/firebase/agent-skills) | Agent Skills for Firebase | JavaScript | 564 | Apache License 2.0 | 2026-02-10 | 2026-12-26 | 2026-12-24 |
 | [eslint-tools](https://github.com/firebase/eslint-tools) | None | TypeScript | 1 | Apache License 2.0 | 2026-04-07 | 2026-04-22 | 2026-08-11 |
 | [firebase-telemetry-persistence](https://github.com/firebase/firebase-telemetry-persistence) | Firebase Telemetry Persistence | C++ | 1 | Apache License 2.0 | 2026-09-17 | 2026-11-10 | 2026-12-21 |
-| [flutter](https://github.com/flutter/flutter) | Flutter makes it easy and fast to build beautiful apps for mobile and beyond | Dart | 181780 | BSD 3-Clause "New" or "Revised" License | 2015-03-06 | 2026-12-25 | 2026-12-24 |
-| [website](https://github.com/flutter/website) | Flutter documentation web site | Dart | 3151 | Other | 2015-09-03 | 2026-12-23 | 2026-12-25 |
+| [flutter](https://github.com/flutter/flutter) | Flutter makes it easy and fast to build beautiful apps for mobile and beyond | Dart | 181818 | BSD 3-Clause "New" or "Revised" License | 2015-03-06 | 2026-12-26 | 2026-12-25 |
+| [website](https://github.com/flutter/website) | Flutter documentation web site | Dart | 3152 | Other | 2015-09-03 | 2026-12-25 | 2026-12-26 |
 | [cocoon](https://github.com/flutter/cocoon) | Flutter's build coordinator and aggregator | Dart | 231 | BSD 3-Clause "New" or "Revised" License | 2016-07-13 | 2026-11-28 | 2026-12-23 |
-| [flutter-intellij](https://github.com/flutter/flutter-intellij) | Flutter Plugin for IntelliJ | Java | 2018 | BSD 3-Clause "New" or "Revised" License | 2016-07-25 | 2026-12-19 | 2026-12-25 |
+| [flutter-intellij](https://github.com/flutter/flutter-intellij) | Flutter Plugin for IntelliJ | Java | 2017 | BSD 3-Clause "New" or "Revised" License | 2016-07-25 | 2026-12-26 | 2026-12-25 |
 | [assets-for-api-docs](https://github.com/flutter/assets-for-api-docs) | Static assets for embedding into docs.flutter.io | Dart | 126 | BSD 3-Clause "New" or "Revised" License | 2017-04-06 | 2026-12-15 | 2026-05-05 |
-| [packages](https://github.com/flutter/packages) | A collection of useful packages maintained by the Flutter team | Dart | 5364 | BSD 3-Clause "New" or "Revised" License | 2017-08-01 | 2026-12-24 | 2026-12-24 |
-| [samples](https://github.com/flutter/samples) | A collection of Flutter examples and demos | Dart | 19304 | Other | 2018-06-08 | 2026-12-25 | 2026-12-07 |
+| [packages](https://github.com/flutter/packages) | A collection of useful packages maintained by the Flutter team | Dart | 5365 | BSD 3-Clause "New" or "Revised" License | 2017-08-01 | 2026-12-26 | 2026-12-25 |
+| [samples](https://github.com/flutter/samples) | A collection of Flutter examples and demos | Dart | 19305 | Other | 2018-06-08 | 2026-12-26 | 2026-12-07 |
 | [codelabs](https://github.com/flutter/codelabs) | Flutter codelab examples | C++ | 2119 | BSD 3-Clause "New" or "Revised" License | 2018-07-30 | 2026-12-21 | 2026-12-24 |
-| [devtools](https://github.com/flutter/devtools) | Developer tools for Flutter & Dart | Dart | 1737 | BSD 3-Clause "New" or "Revised" License | 2018-08-06 | 2026-12-22 | 2026-12-25 |
+| [devtools](https://github.com/flutter/devtools) | Developer tools for Flutter & Dart | Dart | 1737 | BSD 3-Clause "New" or "Revised" License | 2018-08-06 | 2026-12-22 | 2026-12-26 |
 | [platform_tests](https://github.com/flutter/platform_tests) | Tools & tests to verify Flutter's fidelity on specific platforms | Dart | 54 | BSD 3-Clause "New" or "Revised" License | 2019-02-27 | 2026-10-29 | 2026-12-22 |
 | [tests](https://github.com/flutter/tests) | Contributed tests for Flutter | Dart | 310 | - | 2019-03-21 | 2026-12-25 | 2026-12-15 |
 | [flutter.github.io](https://github.com/flutter/flutter.github.io) | Root of flutter.github.io | HTML | 14 | - | 2019-05-02 | 2026-07-28 | 2025-04-17 |
@@ -3193,12 +3193,12 @@ Statistics Date: 2026-12-25 15:33:23
 | [ai](https://github.com/flutter/ai) | None | Dart | 301 | BSD 3-Clause "New" or "Revised" License | 2024-09-12 | 2026-12-18 | 2026-11-19 |
 | [demos](https://github.com/flutter/demos) | This repo is for unmaintained code that supports talks, blogs, and other experiments. | Dart | 162 | BSD 3-Clause "New" or "Revised" License | 2025-03-26 | 2026-12-14 | 2026-11-23 |
 | [dart-intellij-third-party](https://github.com/flutter/dart-intellij-third-party) | None | Python | 27 | BSD 3-Clause "New" or "Revised" License | 2025-07-07 | 2026-12-09 | 2026-12-25 |
-| [genui](https://github.com/flutter/genui) | None | Dart | 1798 | BSD 3-Clause "New" or "Revised" License | 2025-07-18 | 2026-12-25 | 2026-12-21 |
+| [genui](https://github.com/flutter/genui) | None | Dart | 1798 | BSD 3-Clause "New" or "Revised" License | 2025-07-18 | 2026-12-26 | 2026-12-21 |
 | [evals](https://github.com/flutter/evals) | None | Dart | 22 | BSD 3-Clause "New" or "Revised" License | 2026-02-24 | 2026-11-06 | 2026-08-01 |
-| [agent-plugins](https://github.com/flutter/agent-plugins) | None | Dart | 3279 | BSD 3-Clause "New" or "Revised" License | 2026-02-25 | 2026-12-25 | 2026-12-21 |
+| [agent-plugins](https://github.com/flutter/agent-plugins) | None | Dart | 3282 | BSD 3-Clause "New" or "Revised" License | 2026-02-25 | 2026-12-26 | 2026-12-21 |
 | [core-packages](https://github.com/flutter/core-packages) | None | Dart | 16 | BSD 3-Clause "New" or "Revised" License | 2026-03-13 | 2026-11-10 | 2026-11-18 |
 | [rfc](https://github.com/flutter/rfc) | None | Dart | 95 | BSD 3-Clause "New" or "Revised" License | 2026-05-07 | 2026-12-24 | 2026-12-24 |
-| [contributors](https://github.com/flutter/contributors) | None | Dart | 3 | BSD 3-Clause "New" or "Revised" License | 2026-05-07 | 2026-11-15 | 2026-12-25 |
+| [contributors](https://github.com/flutter/contributors) | None | Dart | 3 | BSD 3-Clause "New" or "Revised" License | 2026-05-07 | 2026-11-15 | 2026-12-26 |
 | [pachunk](https://github.com/flutter/pachunk) | None | None | 1 | BSD 3-Clause "New" or "Revised" License | 2026-10-07 | 2026-12-04 | 2026-10-30 |
 | [gerrit](https://github.com/gerrit-review/gerrit) | Gerrit Code Review (mirror only). DO NOT SUBMIT PULL REQUESTS HERE. Use https://gerrit-review.googlesource.com instead. | Java | 413 | Apache License 2.0 | 2015-03-19 | 2026-11-19 | 2022-12-13 |
 | [gddo](https://github.com/golang/gddo) | Go Doc Dot Org | Go | 1098 | BSD 3-Clause "New" or "Revised" License | 2011-06-18 | 2026-11-14 | 2021-01-15 |
@@ -3208,29 +3208,29 @@ Statistics Date: 2026-12-25 15:33:23
 | [appengine](https://github.com/golang/appengine) | Go App Engine packages | Go | 671 | Apache License 2.0 | 2014-02-11 | 2026-11-29 | 2026-11-13 |
 | [oauth2](https://github.com/golang/oauth2) | Go OAuth2 | Go | 5908 | BSD 3-Clause "New" or "Revised" License | 2014-04-14 | 2026-12-22 | 2026-11-09 |
 | [example](https://github.com/golang/example) | Go example projects | Go | 2987 | BSD 3-Clause "New" or "Revised" License | 2014-07-28 | 2026-12-23 | 2026-09-17 |
-| [go](https://github.com/golang/go) | The Go programming language | Go | 138544 | BSD 3-Clause "New" or "Revised" License | 2014-08-19 | 2026-12-25 | 2026-12-25 |
+| [go](https://github.com/golang/go) | The Go programming language | Go | 138591 | BSD 3-Clause "New" or "Revised" License | 2014-08-19 | 2026-12-26 | 2026-12-25 |
 | [winstrap](https://github.com/golang/winstrap) | Bootstrapping tools for windows builders | Go | 49 | BSD 3-Clause "New" or "Revised" License | 2014-09-04 | 2026-11-14 | 2022-09-06 |
 | [review](https://github.com/golang/review) | [mirror] Tool for working with Gerrit code reviews | Go | 149 | BSD 3-Clause "New" or "Revised" License | 2014-10-28 | 2026-10-09 | 2026-11-09 |
-| [protobuf](https://github.com/golang/protobuf) | Go support for Google's protocol buffers | Go | 10080 | BSD 3-Clause "New" or "Revised" License | 2014-11-23 | 2026-12-20 | 2026-12-23 |
-| [tools](https://github.com/golang/tools) | [mirror] Go Tools | Go | 8037 | BSD 3-Clause "New" or "Revised" License | 2014-11-25 | 2026-12-25 | 2026-12-23 |
-| [geo](https://github.com/golang/geo) | S2 geometry library in Go | Go | 1861 | Apache License 2.0 | 2014-12-03 | 2026-12-25 | 2026-12-23 |
+| [protobuf](https://github.com/golang/protobuf) | Go support for Google's protocol buffers | Go | 10081 | BSD 3-Clause "New" or "Revised" License | 2014-11-23 | 2026-12-26 | 2026-12-23 |
+| [tools](https://github.com/golang/tools) | [mirror] Go Tools | Go | 8038 | BSD 3-Clause "New" or "Revised" License | 2014-11-25 | 2026-12-26 | 2026-12-23 |
+| [geo](https://github.com/golang/geo) | S2 geometry library in Go | Go | 1862 | Apache License 2.0 | 2014-12-03 | 2026-12-26 | 2026-12-23 |
 | [benchmarks](https://github.com/golang/benchmarks) | Benchmarks for the perf dashboard | Go | 199 | BSD 3-Clause "New" or "Revised" License | 2014-12-04 | 2026-12-12 | 2026-12-12 |
 | [blog](https://github.com/golang/blog) | [mirror] Go Blog (obsolete) | None | 385 | - | 2014-12-04 | 2026-10-07 | 2026-06-23 |
 | [crypto](https://github.com/golang/crypto) | [mirror] Go supplementary cryptography libraries | Go | 3365 | BSD 3-Clause "New" or "Revised" License | 2014-12-04 | 2026-12-20 | 2026-12-22 |
 | [exp](https://github.com/golang/exp) | [mirror] Experimental and deprecated packages | Go | 870 | BSD 3-Clause "New" or "Revised" License | 2014-12-04 | 2026-12-18 | 2026-12-21 |
-| [image](https://github.com/golang/image) | [mirror] Go supplementary image libraries | Go | 555 | BSD 3-Clause "New" or "Revised" License | 2014-12-04 | 2026-12-20 | 2026-12-09 |
+| [image](https://github.com/golang/image) | [mirror] Go supplementary image libraries | Go | 556 | BSD 3-Clause "New" or "Revised" License | 2014-12-04 | 2026-12-26 | 2026-12-09 |
 | [mobile](https://github.com/golang/mobile) | [mirror] Go on Mobile | Go | 6234 | BSD 3-Clause "New" or "Revised" License | 2014-12-04 | 2026-12-22 | 2026-12-10 |
-| [net](https://github.com/golang/net) | [mirror] Go supplementary network libraries | Go | 3045 | BSD 3-Clause "New" or "Revised" License | 2014-12-04 | 2026-12-20 | 2026-12-17 |
+| [net](https://github.com/golang/net) | [mirror] Go supplementary network libraries | Go | 3046 | BSD 3-Clause "New" or "Revised" License | 2014-12-04 | 2026-12-26 | 2026-12-17 |
 | [sys](https://github.com/golang/sys) | [mirror] Go packages for low-level interaction with the operating system | Go | 1365 | BSD 3-Clause "New" or "Revised" License | 2014-12-04 | 2026-12-10 | 2026-12-22 |
 | [talks](https://github.com/golang/talks) | Go talks | None | 694 | - | 2014-12-04 | 2026-11-25 | 2021-12-15 |
-| [text](https://github.com/golang/text) | [mirror] Go text processing support | Go | 815 | BSD 3-Clause "New" or "Revised" License | 2014-12-04 | 2026-12-08 | 2026-12-09 |
+| [text](https://github.com/golang/text) | [mirror] Go text processing support | Go | 816 | BSD 3-Clause "New" or "Revised" License | 2014-12-04 | 2026-12-26 | 2026-12-09 |
 | [debug](https://github.com/golang/debug) | [mirror] debugging tools | Go | 248 | BSD 3-Clause "New" or "Revised" License | 2014-12-15 | 2026-11-19 | 2026-12-09 |
 | [gofrontend](https://github.com/golang/gofrontend) | Go compiler frontend (gccgo) | Go | 895 | BSD 3-Clause "New" or "Revised" License | 2015-01-07 | 2026-12-02 | 2026-02-25 |
 | [build](https://github.com/golang/build) | [mirror] Go's continuous build and release infrastructure (no stability promises) | Go | 745 | BSD 3-Clause "New" or "Revised" License | 2015-01-21 | 2026-12-08 | 2026-12-23 |
 | [playground](https://github.com/golang/playground) | [mirror] The Go Playground | Go | 806 | BSD 3-Clause "New" or "Revised" License | 2015-01-21 | 2026-11-24 | 2026-12-10 |
 | [tour](https://github.com/golang/tour) | [mirror] A Tour of Go | Go | 1646 | BSD 3-Clause "New" or "Revised" License | 2015-02-10 | 2026-12-23 | 2025-10-24 |
 | [snappy](https://github.com/golang/snappy) | The Snappy compression format in the Go programming language. | Go | 1572 | BSD 3-Clause "New" or "Revised" License | 2015-05-12 | 2026-12-17 | 2026-12-22 |
-| [mock](https://github.com/golang/mock) | GoMock is a mocking framework for the Go programming language. | Go | 9314 | Apache License 2.0 | 2015-06-12 | 2026-12-23 | 2024-01-08 |
+| [mock](https://github.com/golang/mock) | GoMock is a mocking framework for the Go programming language. | Go | 9313 | Apache License 2.0 | 2015-06-12 | 2026-12-26 | 2024-01-08 |
 | [leveldb](https://github.com/golang/leveldb) | The LevelDB key-value database in the Go programming language. | Go | 1155 | BSD 3-Clause "New" or "Revised" License | 2015-07-20 | 2026-11-19 | 2017-01-07 |
 | [proposal](https://github.com/golang/proposal) | Go Project Design Documents | HTML | 3464 | BSD 3-Clause "New" or "Revised" License | 2015-07-29 | 2026-12-14 | 2026-10-16 |
 | [freetype](https://github.com/golang/freetype) | The Freetype font rasterizer in the Go programming language. | Go | 819 | Other | 2015-08-11 | 2026-11-19 | 2024-04-15 |
@@ -3240,7 +3240,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [sync](https://github.com/golang/sync) | [mirror] concurrency primitives | Go | 941 | BSD 3-Clause "New" or "Revised" License | 2015-10-30 | 2026-12-22 | 2026-11-09 |
 | [time](https://github.com/golang/time) | [mirror] Go supplementary time packages | Go | 428 | BSD 3-Clause "New" or "Revised" License | 2015-11-03 | 2026-12-17 | 2026-09-08 |
 | [term](https://github.com/golang/term) | Go terminal and console support | Go | 313 | BSD 3-Clause "New" or "Revised" License | 2015-11-18 | 2026-12-24 | 2026-12-09 |
-| [dep](https://github.com/golang/dep) | Go dependency management tool experiment (deprecated) | Go | 12718 | BSD 3-Clause "New" or "Revised" License | 2016-10-07 | 2026-12-24 | 2020-09-05 |
+| [dep](https://github.com/golang/dep) | Go dependency management tool experiment (deprecated) | Go | 12719 | BSD 3-Clause "New" or "Revised" License | 2016-10-07 | 2026-12-26 | 2020-09-05 |
 | [go-get-issue-15410](https://github.com/golang/go-get-issue-15410) | go-get-issue-15410 | Go | 6 | - | 2016-11-03 | 2026-08-27 | 2020-08-05 |
 | [perf](https://github.com/golang/perf) | [mirror] Performance measurement, storage, and analysis. | Go | 399 | BSD 3-Clause "New" or "Revised" License | 2016-12-20 | 2026-12-07 | 2026-12-09 |
 | [cwg](https://github.com/golang/cwg) | Community outreach Working Group | None | 134 | - | 2017-07-27 | 2026-08-27 | 2018-12-25 |
@@ -3250,15 +3250,15 @@ Statistics Date: 2026-12-25 15:33:23
 | [website](https://github.com/golang/website) | [mirror] Home of the go.dev and golang.org websites | HTML | 452 | BSD 3-Clause "New" or "Revised" License | 2019-01-02 | 2026-12-22 | 2026-12-22 |
 | [xerrors](https://github.com/golang/xerrors) | [mirror] | Go | 279 | BSD 3-Clause "New" or "Revised" License | 2019-01-25 | 2026-11-02 | 2024-09-03 |
 | [mod](https://github.com/golang/mod) | [mirror] Go module mechanics libraries | Go | 215 | BSD 3-Clause "New" or "Revised" License | 2019-05-10 | 2026-12-23 | 2026-12-14 |
-| [vscode-go](https://github.com/golang/vscode-go) | Go extension for Visual Studio Code | TypeScript | 4295 | Other | 2020-03-06 | 2026-12-24 | 2026-12-23 |
+| [vscode-go](https://github.com/golang/vscode-go) | Go extension for Visual Studio Code | TypeScript | 4296 | Other | 2020-03-06 | 2026-12-26 | 2026-12-23 |
 | [pkgsite](https://github.com/golang/pkgsite) | [mirror] Home of the pkg.go.dev website | Go | 1333 | BSD 3-Clause "New" or "Revised" License | 2020-05-19 | 2026-12-21 | 2026-12-23 |
-| [vulndb](https://github.com/golang/vulndb) | [mirror] The Go Vulnerability Database | Go | 614 | Other | 2021-04-16 | 2026-12-23 | 2026-12-16 |
+| [vulndb](https://github.com/golang/vulndb) | [mirror] The Go Vulnerability Database | Go | 614 | Other | 2021-04-16 | 2026-12-25 | 2026-12-16 |
 | [vuln](https://github.com/golang/vuln) | [mirror] the database client and tools for the Go vulnerability database | Go | 540 | BSD 3-Clause "New" or "Revised" License | 2021-11-02 | 2026-12-16 | 2026-12-10 |
 | [.allstar](https://github.com/golang/.allstar) | None | None | 4 | - | 2022-10-26 | 2026-08-27 | 2022-12-06 |
 | [.github](https://github.com/golang/.github) | None | None | 3 | - | 2022-10-26 | 2026-08-27 | 2026-05-22 |
 | [pkgsite-metrics](https://github.com/golang/pkgsite-metrics) | Code to serve pkg.go.dev/metrics [mirror] | Go | 18 | BSD 3-Clause "New" or "Revised" License | 2023-01-25 | 2026-12-19 | 2026-12-12 |
-| [govulncheck-action](https://github.com/golang/govulncheck-action) | [mirror] GitHub action for govulncheck | None | 154 | BSD 3-Clause "New" or "Revised" License | 2023-05-04 | 2026-12-09 | 2026-12-01 |
-| [telemetry](https://github.com/golang/telemetry) | [mirror] Go Telemetry services and libraries | Go | 55 | BSD 3-Clause "New" or "Revised" License | 2023-05-05 | 2026-11-11 | 2026-12-23 |
+| [govulncheck-action](https://github.com/golang/govulncheck-action) | [mirror] GitHub action for govulncheck | None | 155 | BSD 3-Clause "New" or "Revised" License | 2023-05-04 | 2026-12-26 | 2026-12-01 |
+| [telemetry](https://github.com/golang/telemetry) | [mirror] Go Telemetry services and libraries | Go | 56 | BSD 3-Clause "New" or "Revised" License | 2023-05-05 | 2026-12-26 | 2026-12-23 |
 | [wiki](https://github.com/golang/wiki) | [mirror] Go Wiki | Go Template | 64 | - | 2023-10-04 | 2026-11-28 | 2026-12-22 |
 | [oscar](https://github.com/golang/oscar) | [mirror] Open source contributor agent architecture repo. | Go | 229 | BSD 3-Clause "New" or "Revised" License | 2024-07-03 | 2026-12-21 | 2026-12-12 |
 | [open2opaque](https://github.com/golang/open2opaque) | The open2opaque tool migrates Go packages from the Go Protobuf Open Struct API to the Opaque API. | Go | 27 | BSD 3-Clause "New" or "Revised" License | 2024-12-04 | 2026-12-06 | 2026-12-09 |
@@ -3284,7 +3284,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [crx2app](https://github.com/google/crx2app) | None | JavaScript | 22 | - | 2013-01-02 | 2026-07-21 | 2013-07-11 |
 | [episodes.dart](https://github.com/google/episodes.dart) | A framework for timing performance of web apps. | Dart | 14 | BSD 3-Clause "New" or "Revised" License | 2013-01-19 | 2026-07-21 | 2014-10-09 |
 | [cpp-netlib](https://github.com/google/cpp-netlib) | The C++ Network Library Project -- header-only, cross-platform, standards compliant networking library. | C++ | 340 | Boost Software License 1.0 | 2013-01-23 | 2026-10-31 | 2018-12-05 |
-| [dagger](https://github.com/google/dagger) | A fast dependency injector for Android and Java. | Java | 17686 | Apache License 2.0 | 2013-02-01 | 2026-12-24 | 2026-12-24 |
+| [dagger](https://github.com/google/dagger) | A fast dependency injector for Android and Java. | Java | 17687 | Apache License 2.0 | 2013-02-01 | 2026-12-26 | 2026-12-24 |
 | [ios-webkit-debug-proxy](https://github.com/google/ios-webkit-debug-proxy) | A DevTools proxy (Chrome Remote Debugging Protocol) for iOS devices (Safari Remote Web Inspector). | C | 6223 | BSD 3-Clause "New" or "Revised" License | 2013-02-12 | 2026-12-22 | 2026-11-11 |
 | [google.github.io](https://github.com/google/google.github.io) | None | HTML | 622 | - | 2013-02-27 | 2026-12-24 | 2025-09-30 |
 | [kratu](https://github.com/google/kratu) | None | JavaScript | 278 | Apache License 2.0 | 2013-03-04 | 2026-11-01 | 2017-08-06 |
@@ -3301,7 +3301,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [concatenate.js](https://github.com/google/concatenate.js) | None | JavaScript | 92 | Apache License 2.0 | 2013-05-19 | 2026-07-21 | 2013-06-13 |
 | [dart-collab](https://github.com/google/dart-collab) | An operational transform library for Dart | Dart | 47 | Apache License 2.0 | 2013-05-22 | 2026-07-21 | 2014-05-29 |
 | [auto](https://github.com/google/auto) | A collection of source code generators for Java. | Java | 10561 | Apache License 2.0 | 2013-05-22 | 2026-12-24 | 2026-12-24 |
-| [go-github](https://github.com/google/go-github) | ARCHIVED: Go library for accessing the GitHub v3 API | Go | 11361 | BSD 3-Clause "New" or "Revised" License | 2013-05-24 | 2026-12-25 | 2026-12-25 |
+| [go-github](https://github.com/google/go-github) | ARCHIVED: Go library for accessing the GitHub v3 API | Go | 11362 | BSD 3-Clause "New" or "Revised" License | 2013-05-24 | 2026-12-25 | 2026-12-26 |
 | [streamy-dart](https://github.com/google/streamy-dart) | None | Dart | 60 | Apache License 2.0 | 2013-06-17 | 2026-11-29 | 2017-12-12 |
 | [prerender-test](https://github.com/google/prerender-test) | None | JavaScript | 15 | Apache License 2.0 | 2013-06-18 | 2026-07-21 | 2017-03-30 |
 | [google-api-ruby-client-samples](https://github.com/google/google-api-ruby-client-samples) | Samples for the Google API Ruby Client | None | 326 | - | 2013-06-19 | 2026-12-24 | 2019-11-11 |
@@ -3357,11 +3357,11 @@ Statistics Date: 2026-12-25 15:33:23
 | [grr](https://github.com/google/grr) | GRR Rapid Response: remote live forensics for incident response | Python | 5124 | Apache License 2.0 | 2013-12-04 | 2026-12-24 | 2026-11-26 |
 | [vim-maktaba](https://github.com/google/vim-maktaba) | Consistent Vimscript | Vim Script | 587 | Apache License 2.0 | 2013-12-05 | 2026-12-14 | 2026-11-13 |
 | [vim-glaive](https://github.com/google/vim-glaive) | None | Vim Script | 77 | Apache License 2.0 | 2013-12-06 | 2026-07-21 | 2022-12-09 |
-| [benchmark](https://github.com/google/benchmark) | A microbenchmark support library | C++ | 10585 | Apache License 2.0 | 2013-12-12 | 2026-12-25 | 2026-12-23 |
+| [benchmark](https://github.com/google/benchmark) | A microbenchmark support library | C++ | 10586 | Apache License 2.0 | 2013-12-12 | 2026-12-26 | 2026-12-23 |
 | [angular_node_bind.dart](https://github.com/google/angular_node_bind.dart) | Utilities to allow Angular templates to use Node.bind() | Dart | 26 | BSD 3-Clause "New" or "Revised" License | 2013-12-12 | 2026-07-21 | 2020-03-12 |
 | [grafika](https://github.com/google/grafika) | Grafika test app | Java | 6136 | Apache License 2.0 | 2013-12-19 | 2026-12-24 | 2024-02-09 |
 | [wheelbarrow](https://github.com/google/wheelbarrow) | None | Python | 11 | - | 2014-01-06 | 2026-07-21 | 2014-05-27 |
-| [skia](https://github.com/google/skia) | Skia is a complete 2D graphic library for drawing Text, Geometries, and Images.  See documentation for contribution instructions. | C++ | 11115 | BSD 3-Clause "New" or "Revised" License | 2014-01-09 | 2026-12-25 | 2026-12-25 |
+| [skia](https://github.com/google/skia) | Skia is a complete 2D graphic library for drawing Text, Geometries, and Images.  See documentation for contribution instructions. | C++ | 11117 | BSD 3-Clause "New" or "Revised" License | 2014-01-09 | 2026-12-26 | 2026-12-25 |
 | [skia-buildbot](https://github.com/google/skia-buildbot) | Build, Test, and Analysis Tools for Skia Infrastructure | Go | 180 | BSD 3-Clause "New" or "Revised" License | 2014-01-09 | 2026-12-18 | 2026-12-25 |
 | [instant-hangouts](https://github.com/google/instant-hangouts) | Easily add Google+ Hangouts to any web page. | JavaScript | 183 | Apache License 2.0 | 2014-01-10 | 2026-11-29 | 2016-08-24 |
 | [extra-keyboards-for-chrome-os](https://github.com/google/extra-keyboards-for-chrome-os) | Extra keyboard layouts and input methods for Chrome OS | JavaScript | 219 | Apache License 2.0 | 2014-01-21 | 2026-10-26 | 2026-03-25 |
@@ -3392,7 +3392,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [palette.js](https://github.com/google/palette.js) | Script for generating colour palettes for use with graphs, charts and cartography. | JavaScript | 584 | Other | 2014-03-26 | 2026-11-19 | 2020-01-21 |
 | [pyringe](https://github.com/google/pyringe) | Debugger capable of attaching to and injecting code into python processes. | Python | 1628 | Other | 2014-03-26 | 2026-12-07 | 2019-12-10 |
 | [quiver-log](https://github.com/google/quiver-log) | Logging utility for Dart | Dart | 24 | Apache License 2.0 | 2014-03-26 | 2026-07-21 | 2022-03-16 |
-| [autofdo](https://github.com/google/autofdo) | AutoFDO | C++ | 630 | Apache License 2.0 | 2014-04-01 | 2026-12-24 | 2026-09-30 |
+| [autofdo](https://github.com/google/autofdo) | AutoFDO | C++ | 631 | Apache License 2.0 | 2014-04-01 | 2026-12-26 | 2026-09-30 |
 | [iosched](https://github.com/google/iosched) | The Google I/O Android App | Kotlin | 21600 | Apache License 2.0 | 2014-04-01 | 2026-12-24 | 2023-01-05 |
 | [souper](https://github.com/google/souper) | A superoptimizer for LLVM IR | C++ | 2388 | Apache License 2.0 | 2014-04-05 | 2026-12-12 | 2024-08-28 |
 | [web-starter-kit](https://github.com/google/web-starter-kit) | Web Starter Kit - a workflow for multi-device websites | HTML | 18253 | Apache License 2.0 | 2014-04-07 | 2026-12-25 | 2024-04-22 |
@@ -3409,9 +3409,9 @@ Statistics Date: 2026-12-25 15:33:23
 | [capsicum-man-pages](https://github.com/google/capsicum-man-pages) | Man page updates for Capsicum on Linux | Groff | 10 | - | 2014-05-09 | 2026-07-21 | 2015-09-17 |
 | [jsaction](https://github.com/google/jsaction) | JsAction is a small event delegation library that decouples event binding from the code that can handle the event. | JavaScript | 1067 | Apache License 2.0 | 2014-05-12 | 2026-11-28 | 2024-05-16 |
 | [gtest-parallel](https://github.com/google/gtest-parallel) | Run Google Test suites in parallel. | Python | 476 | Apache License 2.0 | 2014-05-15 | 2026-12-11 | 2025-07-16 |
-| [rekall](https://github.com/google/rekall) | Rekall Memory Forensic Framework | Python | 2009 | GNU General Public License v2.0 | 2014-05-16 | 2026-12-07 | 2020-10-18 |
+| [rekall](https://github.com/google/rekall) | Rekall Memory Forensic Framework | Python | 2008 | GNU General Public License v2.0 | 2014-05-16 | 2026-12-26 | 2020-10-18 |
 | [photo-sphere](https://github.com/google/photo-sphere) | None | None | 4 | - | 2014-05-16 | 2026-07-21 | 2014-05-16 |
-| [flatbuffers](https://github.com/google/flatbuffers) | FlatBuffers: Memory Efficient Serialization Library | C++ | 26706 | Apache License 2.0 | 2014-05-19 | 2026-12-25 | 2026-12-15 |
+| [flatbuffers](https://github.com/google/flatbuffers) | FlatBuffers: Memory Efficient Serialization Library | C++ | 26707 | Apache License 2.0 | 2014-05-19 | 2026-12-26 | 2026-12-15 |
 | [rekall-profiles](https://github.com/google/rekall-profiles) | Public Profile Repository for Rekall Memory Forensic. | HTML | 101 | Apache License 2.0 | 2014-05-20 | 2026-07-21 | 2020-10-20 |
 | [certificate-transparency](https://github.com/google/certificate-transparency) | Auditing for TLS certificates. | C++ | 884 | Apache License 2.0 | 2014-05-20 | 2026-12-16 | 2023-08-02 |
 | [certificate-transparency-rfcs](https://github.com/google/certificate-transparency-rfcs) | Certificate Transparency RFC | Python | 81 | - | 2014-05-22 | 2026-07-21 | 2021-08-31 |
@@ -3421,17 +3421,17 @@ Statistics Date: 2026-12-25 15:33:23
 | [nsscache](https://github.com/google/nsscache) | asynchronously synchronise local NSS databases with remote directory services | Python | 156 | GNU General Public License v2.0 | 2014-05-27 | 2026-11-12 | 2026-12-18 |
 | [cronutils](https://github.com/google/cronutils) | utilities to assist running periodic batch processing jobs | C | 118 | Apache License 2.0 | 2014-05-27 | 2026-07-21 | 2024-04-05 |
 | [mtail](https://github.com/google/mtail) | extract internal monitoring data from application logs for collection in a timeseries database | Go | 4030 | Apache License 2.0 | 2014-05-27 | 2026-12-23 | 2026-03-19 |
-| [guice](https://github.com/google/guice) | Guice (pronounced 'juice') is a lightweight dependency injection framework for Java 11 and above, brought to you by Google. | Java | 12742 | Apache License 2.0 | 2014-05-28 | 2026-12-25 | 2026-12-22 |
-| [guava](https://github.com/google/guava) | Google core libraries for Java | Java | 51932 | Apache License 2.0 | 2014-05-29 | 2026-12-25 | 2026-12-23 |
-| [kernel-sanitizers](https://github.com/google/kernel-sanitizers) | Linux Kernel Sanitizers, fast bug-detectors for the Linux kernel | Python | 468 | - | 2014-06-03 | 2026-12-06 | 2025-04-14 |
+| [guice](https://github.com/google/guice) | Guice (pronounced 'juice') is a lightweight dependency injection framework for Java 11 and above, brought to you by Google. | Java | 12743 | Apache License 2.0 | 2014-05-28 | 2026-12-26 | 2026-12-22 |
+| [guava](https://github.com/google/guava) | Google core libraries for Java | Java | 51933 | Apache License 2.0 | 2014-05-29 | 2026-12-26 | 2026-12-23 |
+| [kernel-sanitizers](https://github.com/google/kernel-sanitizers) | Linux Kernel Sanitizers, fast bug-detectors for the Linux kernel | Python | 467 | - | 2014-06-03 | 2026-12-26 | 2025-04-14 |
 | [LiquidFunPaint](https://github.com/google/LiquidFunPaint) | None | Java | 168 | Apache License 2.0 | 2014-06-06 | 2026-07-21 | 2016-08-24 |
 | [u2f-ref-code](https://github.com/google/u2f-ref-code) | U2F reference implementations | JavaScript | 590 | BSD 3-Clause "New" or "Revised" License | 2014-06-06 | 2026-11-19 | 2022-08-31 |
-| [cadvisor](https://github.com/google/cadvisor) | Analyzes resource usage and performance characteristics of running containers. | Go | 19616 | Other | 2014-06-09 | 2026-12-25 | 2026-12-24 |
+| [cadvisor](https://github.com/google/cadvisor) | Analyzes resource usage and performance characteristics of running containers. | Go | 19619 | Other | 2014-06-09 | 2026-12-26 | 2026-12-24 |
 | [deepboost](https://github.com/google/deepboost) | None | C++ | 151 | Apache License 2.0 | 2014-06-12 | 2026-10-27 | 2016-12-23 |
-| [ExoPlayer](https://github.com/google/ExoPlayer) | This project is deprecated and stale. The latest ExoPlayer code is available in https://github.com/androidx/media | Java | 21925 | Apache License 2.0 | 2014-06-13 | 2026-12-23 | 2025-12-23 |
+| [ExoPlayer](https://github.com/google/ExoPlayer) | This project is deprecated and stale. The latest ExoPlayer code is available in https://github.com/androidx/media | Java | 21925 | Apache License 2.0 | 2014-06-13 | 2026-12-26 | 2025-12-23 |
 | [fruit](https://github.com/google/fruit) | Fruit, a dependency injection framework for C++ | C++ | 1893 | Apache License 2.0 | 2014-06-16 | 2026-12-23 | 2026-04-12 |
 | [chrome-language-immersion](https://github.com/google/chrome-language-immersion) | Experience a new language while you browse the web. | JavaScript | 44 | Other | 2014-06-16 | 2026-09-08 | 2015-05-04 |
-| [timesketch](https://github.com/google/timesketch) | Collaborative forensic timeline analysis | Python | 3491 | Apache License 2.0 | 2014-06-19 | 2026-12-24 | 2026-11-26 |
+| [timesketch](https://github.com/google/timesketch) | Collaborative forensic timeline analysis | Python | 3492 | Apache License 2.0 | 2014-06-19 | 2026-12-25 | 2026-11-26 |
 | [domaintest](https://github.com/google/domaintest) | Domain Test service for new TLDs. | Java | 71 | Apache License 2.0 | 2014-06-19 | 2026-07-21 | 2021-06-24 |
 | [codeworld](https://github.com/google/codeworld) | Educational computer programming environment using Haskell | Haskell | 1274 | Apache License 2.0 | 2014-06-19 | 2026-12-24 | 2026-11-13 |
 | [xsecurelock](https://github.com/google/xsecurelock) | X11 screen lock utility with security in mind | C | 920 | Apache License 2.0 | 2014-06-20 | 2026-12-09 | 2024-03-14 |
@@ -3456,7 +3456,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [cpython-pt](https://github.com/google/cpython-pt) | Fork from python/cpython | Python | 12 | Other | 2014-07-31 | 2026-07-21 | 2018-12-05 |
 | [byterun](https://github.com/google/byterun) | A Python implementation of a Python bytecode runner | Python | 16 | Other | 2014-07-31 | 2026-07-21 | 2019-07-15 |
 | [btree](https://github.com/google/btree) | BTree provides a simple, ordered, in-memory data structure for Go programs. | Go | 4158 | Apache License 2.0 | 2014-07-31 | 2026-12-23 | 2024-08-21 |
-| [jsonnet](https://github.com/google/jsonnet) | Jsonnet - The data templating language | Jsonnet | 7612 | Apache License 2.0 | 2014-08-01 | 2026-12-25 | 2026-03-30 |
+| [jsonnet](https://github.com/google/jsonnet) | Jsonnet - The data templating language | Jsonnet | 7614 | Apache License 2.0 | 2014-08-01 | 2026-12-26 | 2026-03-30 |
 | [ktsan](https://github.com/google/ktsan) | Kernel Thread Sanitizer, a fast data race detector for the Linux kernel | None | 568 | - | 2014-08-04 | 2026-10-27 | 2021-12-23 |
 | [epr](https://github.com/google/epr) | None | JavaScript | 16 | Apache License 2.0 | 2014-08-04 | 2026-07-21 | 2015-06-11 |
 | [forcefield](https://github.com/google/forcefield) | Keep email out of your inbox when you're not at work. | Gosu | 48 | Apache License 2.0 | 2014-08-06 | 2026-07-21 | 2014-08-19 |
@@ -3474,7 +3474,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [rct-automation](https://github.com/google/rct-automation) | Radio automation software (not an official google product) | C++ | 23 | Apache License 2.0 | 2014-08-15 | 2026-07-21 | 2014-08-22 |
 | [vim-ft-go](https://github.com/google/vim-ft-go) | None | Vim script | 55 | BSD 3-Clause "New" or "Revised" License | 2014-08-18 | 2026-12-03 | 2023-02-14 |
 | [macops](https://github.com/google/macops) | Utilities, tools, and scripts for managing and tracking a fleet of Macintoshes in a corporate environment | Python | 823 | Apache License 2.0 | 2014-08-18 | 2026-11-19 | 2023-06-20 |
-| [re2](https://github.com/google/re2) | RE2 is a fast, safe, thread-friendly alternative to backtracking regular expression engines like those used in PCRE, Perl, and Python. It is a C++ library. | C++ | 9880 | BSD 3-Clause "New" or "Revised" License | 2014-08-18 | 2026-12-24 | 2026-12-08 |
+| [re2](https://github.com/google/re2) | RE2 is a fast, safe, thread-friendly alternative to backtracking regular expression engines like those used in PCRE, Perl, and Python. It is a C++ library. | C++ | 9881 | BSD 3-Clause "New" or "Revised" License | 2014-08-18 | 2026-12-26 | 2026-12-08 |
 | [novm](https://github.com/google/novm) | Experimental KVM-based VMM for containers, written in Go. | Go | 1672 | Apache License 2.0 | 2014-08-20 | 2026-12-14 | 2020-06-12 |
 | [Idris-dev](https://github.com/google/Idris-dev) | A Dependently Typed Functional Programming Language | None | 9 | Other | 2014-08-21 | 2026-07-21 | 2014-08-20 |
 | [error-prone](https://github.com/google/error-prone) | Catch common Java mistakes as compile-time errors | Java | 7298 | Apache License 2.0 | 2014-08-21 | 2026-12-25 | 2026-12-23 |
@@ -3487,19 +3487,19 @@ Statistics Date: 2026-12-25 15:33:23
 | [refr](https://github.com/google/refr) | A framework for building reranking models. | C++ | 27 | BSD 3-Clause "New" or "Revised" License | 2014-08-25 | 2026-10-27 | 2015-04-22 |
 | [infact](https://github.com/google/infact) | Provides a lightweight interpreter and factory for dynamically creating C++ objects at runtime. | C++ | 73 | BSD 3-Clause "New" or "Revised" License | 2014-08-25 | 2026-07-21 | 2021-09-10 |
 | [go-glicko2](https://github.com/google/go-glicko2) | None | None | 5 | - | 2014-08-25 | 2026-07-21 | 2014-08-25 |
-| [angle](https://github.com/google/angle) | A conformant OpenGL ES implementation for Windows, Mac, Linux, iOS and Android. | C++ | 4148 | Other | 2014-08-26 | 2026-12-25 | 2026-12-25 |
+| [angle](https://github.com/google/angle) | A conformant OpenGL ES implementation for Windows, Mac, Linux, iOS and Android. | C++ | 4149 | Other | 2014-08-26 | 2026-12-25 | 2026-12-26 |
 | [gin](https://github.com/google/gin) | None | None | 5 | - | 2014-08-26 | 2026-07-21 | 2014-08-26 |
 | [hat-backup](https://github.com/google/hat-backup) | Backend-agnostic snapshotting backup system | Rust | 251 | Apache License 2.0 | 2014-08-27 | 2026-10-23 | 2018-03-25 |
 | [python-atfork](https://github.com/google/python-atfork) | None | Python | 26 | Apache License 2.0 | 2014-08-27 | 2026-07-21 | 2020-06-16 |
 | [gae-secure-scaffold-python](https://github.com/google/gae-secure-scaffold-python) | None | Python | 111 | Apache License 2.0 | 2014-08-27 | 2026-07-21 | 2021-01-25 |
-| [leveldb](https://github.com/google/leveldb) | LevelDB is a fast key-value storage library written at Google that provides an ordered mapping from string keys to string values. | C++ | 39640 | BSD 3-Clause "New" or "Revised" License | 2014-08-27 | 2026-12-25 | 2026-11-12 |
+| [leveldb](https://github.com/google/leveldb) | LevelDB is a fast key-value storage library written at Google that provides an ordered mapping from string keys to string values. | C++ | 39641 | BSD 3-Clause "New" or "Revised" License | 2014-08-27 | 2026-12-26 | 2026-11-12 |
 | [error-prone-javac](https://github.com/google/error-prone-javac) | A mirror of the OpenJDK langtools repository | Java | 37 | GNU General Public License v2.0 | 2014-08-27 | 2026-07-21 | 2019-04-26 |
 | [xpaf](https://github.com/google/xpaf) | None | C++ | 152 | Apache License 2.0 | 2014-08-29 | 2026-07-21 | 2016-05-28 |
 | [java-thread-sanitizer](https://github.com/google/java-thread-sanitizer) | None | Java | 79 | Apache License 2.0 | 2014-08-29 | 2026-07-21 | 2014-09-01 |
 | [libaddressinput](https://github.com/google/libaddressinput) | Google’s postal address library, powering Android and Chromium | C++ | 635 | Apache License 2.0 | 2014-08-29 | 2026-12-06 | 2026-05-15 |
 | [recki-ct](https://github.com/google/recki-ct) | None | PHP | 536 | Apache License 2.0 | 2014-08-29 | 2026-12-12 | 2018-12-05 |
 | [turing-doodle](https://github.com/google/turing-doodle) | None | JavaScript | 170 | Apache License 2.0 | 2014-09-03 | 2026-07-21 | 2014-09-10 |
-| [sanitizers](https://github.com/google/sanitizers) | AddressSanitizer, ThreadSanitizer, MemorySanitizer | C | 12547 | Other | 2014-09-03 | 2026-12-25 | 2026-12-18 |
+| [sanitizers](https://github.com/google/sanitizers) | AddressSanitizer, ThreadSanitizer, MemorySanitizer | C | 12546 | Other | 2014-09-03 | 2026-12-26 | 2026-12-18 |
 | [linear-book-scanner](https://github.com/google/linear-book-scanner) | None | Python | 89 | Apache License 2.0 | 2014-09-03 | 2026-12-11 | 2014-09-05 |
 | [kv-s3105c](https://github.com/google/kv-s3105c) | None | C | 6 | Apache License 2.0 | 2014-09-03 | 2026-07-21 | 2018-06-11 |
 | [syzygy](https://github.com/google/syzygy) | Syzygy Transformation Toolchain | C++ | 380 | Apache License 2.0 | 2014-09-03 | 2026-11-30 | 2018-12-05 |
@@ -3524,24 +3524,24 @@ Statistics Date: 2026-12-25 15:33:23
 | [pubsubhubbub](https://github.com/google/pubsubhubbub) | None | None | 6 | - | 2014-09-29 | 2026-07-21 | 2014-09-29 |
 | [identity-toolkit-go-client](https://github.com/google/identity-toolkit-go-client) | Google identity Toolkit client library for Go | Go | 58 | Apache License 2.0 | 2014-09-30 | 2026-07-21 | 2016-09-01 |
 | [ebola-tools](https://github.com/google/ebola-tools) | None | Python | 16 | Apache License 2.0 | 2014-09-30 | 2026-12-14 | 2014-09-30 |
-| [open-location-code](https://github.com/google/open-location-code) | Open Location Code is a library to generate short codes, called "plus codes", that can be used as digital addresses where street addresses don't exist. | Java | 4380 | Apache License 2.0 | 2014-09-30 | 2026-12-23 | 2026-12-07 |
+| [open-location-code](https://github.com/google/open-location-code) | Open Location Code is a library to generate short codes, called "plus codes", that can be used as digital addresses where street addresses don't exist. | Java | 4382 | Apache License 2.0 | 2014-09-30 | 2026-12-26 | 2026-12-07 |
 | [lovefield](https://github.com/google/lovefield) | Lovefield is a relational database for web apps. Written in JavaScript, works cross-browser. Provides SQL-like APIs that are fast, safe, and easy to use. | JavaScript | 6748 | Apache License 2.0 | 2014-09-30 | 2026-12-22 | 2021-08-10 |
 | [recaptcha](https://github.com/google/recaptcha) | PHP client library for reCAPTCHA, a free service to protect your website from spam and abuse. | PHP | 3586 | BSD 3-Clause "New" or "Revised" License | 2014-09-30 | 2026-12-24 | 2026-12-23 |
 | [physical-web](https://github.com/google/physical-web) | The Physical Web: walk up and use anything | Java | 5952 | Apache License 2.0 | 2014-09-30 | 2026-12-23 | 2018-12-05 |
 | [vogon](https://github.com/google/vogon) | Scalable customization of video campaigns | JavaScript | 107 | Apache License 2.0 | 2014-10-02 | 2026-10-22 | 2020-12-01 |
 | [cap-library](https://github.com/google/cap-library) | Common Alerting Protocol Library | HTML | 88 | Apache License 2.0 | 2014-10-02 | 2026-07-21 | 2019-09-23 |
 | [end-to-end](https://github.com/google/end-to-end) | End-To-End is a crypto library to encrypt, decrypt, digital sign, and verify signed messages (implementing OpenPGP) | JavaScript | 4111 | Apache License 2.0 | 2014-10-07 | 2026-12-24 | 2023-04-09 |
-| [app-resource-bundle](https://github.com/google/app-resource-bundle) | None | None | 159 | Apache License 2.0 | 2014-10-07 | 2026-12-19 | 2026-09-01 |
+| [app-resource-bundle](https://github.com/google/app-resource-bundle) | None | None | 158 | Apache License 2.0 | 2014-10-07 | 2026-12-26 | 2026-09-01 |
 | [simple-pedometer](https://github.com/google/simple-pedometer) | None | Java | 76 | Apache License 2.0 | 2014-10-07 | 2026-11-02 | 2014-10-21 |
 | [sensor-data-collection-library](https://github.com/google/sensor-data-collection-library) | None | Java | 46 | Apache License 2.0 | 2014-10-07 | 2026-07-21 | 2014-10-21 |
 | [thread-weaver](https://github.com/google/thread-weaver) | A Java framework for testing multithreaded code. | Java | 308 | Apache License 2.0 | 2014-10-07 | 2026-11-19 | 2017-08-06 |
 | [google-authenticator-android](https://github.com/google/google-authenticator-android) | Open source fork of the Google Authenticator Android app | Java | 1670 | Apache License 2.0 | 2014-10-08 | 2026-12-21 | 2020-06-09 |
 | [google-authenticator](https://github.com/google/google-authenticator) | Open source version of Google Authenticator (except the Android app) | Java | 5352 | Apache License 2.0 | 2014-10-08 | 2026-12-22 | 2020-09-28 |
-| [material-design-icons](https://github.com/google/material-design-icons) | Material Design icons by Google (Material Symbols) | None | 54578 | Apache License 2.0 | 2014-10-08 | 2026-12-25 | 2026-10-23 |
+| [material-design-icons](https://github.com/google/material-design-icons) | Material Design icons by Google (Material Symbols) | None | 54588 | Apache License 2.0 | 2014-10-08 | 2026-12-26 | 2026-10-23 |
 | [autopiper](https://github.com/google/autopiper) | None | C++ | 48 | Apache License 2.0 | 2014-10-08 | 2026-08-21 | 2015-10-26 |
 | [woff2](https://github.com/google/woff2) | None | C++ | 1836 | MIT License | 2014-10-09 | 2026-12-24 | 2026-12-17 |
-| [brotli](https://github.com/google/brotli) | Brotli compression format | TypeScript | 15252 | MIT License | 2014-10-09 | 2026-12-25 | 2026-12-25 |
-| [santa](https://github.com/google/santa) | A binary authorization and monitoring system for macOS | Objective-C++ | 4503 | Apache License 2.0 | 2014-10-09 | 2026-12-24 | 2025-02-05 |
+| [brotli](https://github.com/google/brotli) | Brotli compression format | TypeScript | 15253 | MIT License | 2014-10-09 | 2026-12-25 | 2026-12-25 |
+| [santa](https://github.com/google/santa) | A binary authorization and monitoring system for macOS | Objective-C++ | 4501 | Apache License 2.0 | 2014-10-09 | 2026-12-26 | 2025-02-05 |
 | [ashier](https://github.com/google/ashier) | Automating Terminal Interactions with Templates | Python | 29 | Apache License 2.0 | 2014-10-10 | 2026-07-21 | 2014-10-14 |
 | [github-issue-mover](https://github.com/google/github-issue-mover) | Making it easy to migrate issues between repos. | Dart | 612 | Apache License 2.0 | 2014-10-13 | 2026-11-25 | 2019-05-08 |
 | [codemirror.dart](https://github.com/google/codemirror.dart) | A Dart wrapper around the CodeMirror text editor. | Dart | 89 | BSD 3-Clause "New" or "Revised" License | 2014-10-13 | 2026-09-23 | 2026-12-01 |
@@ -3552,10 +3552,10 @@ Statistics Date: 2026-12-25 15:33:23
 | [cauliflowervest](https://github.com/google/cauliflowervest) | App Engine-based escrow solution for enterprise management of disk encryption technologies for OS X (FileVault 2), Windows (BitLocker), and Linux (LUKS). | Python | 279 | Apache License 2.0 | 2014-10-16 | 2026-07-21 | 2021-01-15 |
 | [rappor](https://github.com/google/rappor) | RAPPOR: Privacy-Preserving Reporting Algorithms | R | 869 | Apache License 2.0 | 2014-10-16 | 2026-12-11 | 2022-07-14 |
 | [personfinder](https://github.com/google/personfinder) | Person Finder is a searchable missing person database written in Python and hosted on App Engine. | Python | 546 | Apache License 2.0 | 2014-10-17 | 2026-11-19 | 2024-07-15 |
-| [double-conversion](https://github.com/google/double-conversion) | Efficient binary-decimal and decimal-binary conversion routines for IEEE doubles. | C++ | 1198 | BSD 3-Clause "New" or "Revised" License | 2014-10-18 | 2026-12-20 | 2026-12-15 |
+| [double-conversion](https://github.com/google/double-conversion) | Efficient binary-decimal and decimal-binary conversion routines for IEEE doubles. | C++ | 1198 | BSD 3-Clause "New" or "Revised" License | 2014-10-18 | 2026-12-25 | 2026-12-15 |
 | [rich-test-results](https://github.com/google/rich-test-results) | Understand a test failure | Java | 56 | Apache License 2.0 | 2014-10-23 | 2026-07-21 | 2021-06-29 |
 | [go-webdav](https://github.com/google/go-webdav) | None | Go | 70 | Other | 2014-10-29 | 2026-09-24 | 2016-09-08 |
-| [nogotofail](https://github.com/google/nogotofail) | An on-path blackbox network traffic security testing tool | Python | 2944 | Apache License 2.0 | 2014-10-29 | 2026-12-08 | 2022-10-03 |
+| [nogotofail](https://github.com/google/nogotofail) | An on-path blackbox network traffic security testing tool | Python | 2943 | Apache License 2.0 | 2014-10-29 | 2026-12-26 | 2022-10-03 |
 | [search-samples](https://github.com/google/search-samples) | Sample code for integrating with Search. | Java | 538 | Apache License 2.0 | 2014-10-31 | 2026-12-11 | 2018-06-07 |
 | [identity-toolkit-node-client](https://github.com/google/identity-toolkit-node-client) | Google Identity Toolkit client library for Node.js | JavaScript | 31 | Apache License 2.0 | 2014-11-01 | 2026-07-21 | 2016-04-27 |
 | [pienoon](https://github.com/google/pienoon) | Multiplayer party game where you can throw pies at your friends. | C++ | 441 | Other | 2014-11-04 | 2026-11-17 | 2016-01-23 |
@@ -3572,12 +3572,12 @@ Statistics Date: 2026-12-25 15:33:23
 | [i18n_sanitycheck](https://github.com/google/i18n_sanitycheck) | None | Java | 14 | Apache License 2.0 | 2014-11-25 | 2026-07-21 | 2022-05-20 |
 | [acai](https://github.com/google/acai) | Testing library for JUnit4 and Guice. | Java | 82 | Apache License 2.0 | 2014-11-25 | 2026-12-15 | 2026-12-09 |
 | [ioweb2015](https://github.com/google/ioweb2015) | I/O Web App 2015 | JavaScript | 675 | Apache License 2.0 | 2014-12-01 | 2026-10-13 | 2018-10-01 |
-| [libphonenumber](https://github.com/google/libphonenumber) | Google's common Java, C++ and JavaScript library for parsing, formatting, and validating international phone numbers. | C++ | 18429 | Apache License 2.0 | 2014-12-03 | 2026-12-25 | 2026-12-23 |
+| [libphonenumber](https://github.com/google/libphonenumber) | Google's common Java, C++ and JavaScript library for parsing, formatting, and validating international phone numbers. | C++ | 18431 | Apache License 2.0 | 2014-12-03 | 2026-12-26 | 2026-12-23 |
 | [AppSpeedIndex](https://github.com/google/AppSpeedIndex) | None | Python | 13 | BSD 3-Clause "New" or "Revised" License | 2014-12-03 | 2026-07-21 | 2020-01-13 |
 | [compare-codecs](https://github.com/google/compare-codecs) | None | Python | 50 | Apache License 2.0 | 2014-12-08 | 2026-07-21 | 2021-08-31 |
 | [todo-tracks](https://github.com/google/todo-tracks) | Web dashboard for tracking the TODOs in a Git repo | Go | 186 | Apache License 2.0 | 2014-12-08 | 2026-11-25 | 2024-01-24 |
 | [TouchTime](https://github.com/google/TouchTime) | Tells the time through vibration patterns on an Android smartwatch. | Java | 39 | Apache License 2.0 | 2014-12-09 | 2026-07-21 | 2018-05-16 |
-| [google-api-javascript-client](https://github.com/google/google-api-javascript-client) | Google APIs Client Library for browser JavaScript, aka gapi. | CSS | 3534 | Apache License 2.0 | 2014-12-11 | 2026-12-21 | 2024-08-23 |
+| [google-api-javascript-client](https://github.com/google/google-api-javascript-client) | Google APIs Client Library for browser JavaScript, aka gapi. | CSS | 3534 | Apache License 2.0 | 2014-12-11 | 2026-12-26 | 2024-08-23 |
 | [bocado](https://github.com/google/bocado) | None | Python | 9 | Apache License 2.0 | 2014-12-12 | 2026-07-21 | 2017-08-27 |
 | [rysim](https://github.com/google/rysim) | RySim is a set of implementations of a simple SEIR simulation system | Erlang | 7 | Apache License 2.0 | 2014-12-17 | 2026-07-21 | 2015-02-06 |
 | [protorpc](https://github.com/google/protorpc) | None | Python | 69 | Apache License 2.0 | 2014-12-17 | 2026-10-26 | 2019-06-07 |
@@ -3591,7 +3591,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [rowhammer-test](https://github.com/google/rowhammer-test) | Test DRAM for bit flips caused by the rowhammer problem | C++ | 1001 | - | 2015-01-06 | 2026-12-13 | 2015-09-02 |
 | [coursebuilder-android-container-module](https://github.com/google/coursebuilder-android-container-module) | None | Python | 22 | Apache License 2.0 | 2015-01-09 | 2026-07-21 | 2017-10-28 |
 | [file-system-stress-testing](https://github.com/google/file-system-stress-testing) | A tool that can be used to stress test POSIX filesystems. | C | 105 | Apache License 2.0 | 2015-01-13 | 2026-07-21 | 2016-03-26 |
-| [material-design-lite](https://github.com/google/material-design-lite) | Material Design Components in HTML/CSS/JS | HTML | 32194 | Apache License 2.0 | 2015-01-14 | 2026-12-25 | 2026-05-03 |
+| [material-design-lite](https://github.com/google/material-design-lite) | Material Design Components in HTML/CSS/JS | HTML | 32197 | Apache License 2.0 | 2015-01-14 | 2026-12-26 | 2026-05-03 |
 | [reflectable.dart](https://github.com/google/reflectable.dart) | Reflectable is a Dart package that allows programmers to eliminate certain usages of dynamic reflection by specialization of reflective code to an equivalent implementation using only static techniques. The use of dynamic reflection is constrained in order to ensure that the specialized code can be generated and will have a reasonable size. | Dart | 386 | BSD 3-Clause "New" or "Revised" License | 2015-01-16 | 2026-11-19 | 2026-09-01 |
 | [vim-codefmt](https://github.com/google/vim-codefmt) | Vim plugin for syntax-aware code formatting | Vim Script | 1118 | Apache License 2.0 | 2015-01-20 | 2026-12-22 | 2024-08-31 |
 | [shipshape](https://github.com/google/shipshape) | Program analysis platform | Go | 269 | Apache License 2.0 | 2015-01-21 | 2026-07-21 | 2019-02-21 |
@@ -3601,13 +3601,13 @@ Statistics Date: 2026-12-25 15:33:23
 | [webview-local-server](https://github.com/google/webview-local-server) | None | Java | 110 | Apache License 2.0 | 2015-01-27 | 2026-07-26 | 2019-08-08 |
 | [spatial-media](https://github.com/google/spatial-media) | Specifications and tools for 360º video and spatial audio. | Python | 2134 | Other | 2015-02-11 | 2026-12-17 | 2026-07-27 |
 | [apitools](https://github.com/google/apitools) | None | Python | 159 | Apache License 2.0 | 2015-02-11 | 2026-11-12 | 2026-12-02 |
-| [fonts](https://github.com/google/fonts) | Font files available from Google Fonts, and a public issue tracker for all things Google Fonts | HTML | 20968 | - | 2015-02-11 | 2026-12-25 | 2026-12-25 |
+| [fonts](https://github.com/google/fonts) | Font files available from Google Fonts, and a public issue tracker for all things Google Fonts | HTML | 20972 | - | 2015-02-11 | 2026-12-26 | 2026-12-26 |
 | [encrypted-bigquery-client](https://github.com/google/encrypted-bigquery-client) | An experimental version of the BQ client which adds client-side encryption | Python | 173 | Apache License 2.0 | 2015-02-11 | 2026-10-29 | 2018-02-21 |
 | [box2d.dart](https://github.com/google/box2d.dart) | A Dart port of Java's Box2D libraries. | Dart | 117 | BSD 3-Clause "New" or "Revised" License | 2015-02-11 | 2026-07-21 | 2020-09-26 |
 | [allocation-instrumenter](https://github.com/google/allocation-instrumenter) | A Java agent that rewrites bytecode to instrument allocation sites | Java | 491 | Apache License 2.0 | 2015-02-12 | 2026-12-23 | 2026-12-09 |
 | [mr4c](https://github.com/google/mr4c) | None | Java | 900 | Apache License 2.0 | 2015-02-17 | 2026-12-20 | 2019-10-25 |
-| [re2j](https://github.com/google/re2j) | linear time regular expression matching in Java | Java | 1267 | Other | 2015-02-18 | 2026-12-21 | 2026-12-21 |
-| [or-tools](https://github.com/google/or-tools) | Google's Operations Research tools: | C++ | 14852 | Apache License 2.0 | 2015-02-21 | 2026-12-25 | 2026-12-24 |
+| [re2j](https://github.com/google/re2j) | linear time regular expression matching in Java | Java | 1268 | Other | 2015-02-18 | 2026-12-26 | 2026-12-21 |
+| [or-tools](https://github.com/google/or-tools) | Google's Operations Research tools: | C++ | 15078 | Apache License 2.0 | 2015-02-21 | 2026-12-26 | 2026-12-24 |
 | [cloud-cup](https://github.com/google/cloud-cup) | None | JavaScript | 23 | MIT License | 2015-02-21 | 2026-07-21 | 2018-03-16 |
 | [cloud-cup-android](https://github.com/google/cloud-cup-android) | Firebase Android client of the a multi device game | Java | 51 | Apache License 2.0 | 2015-02-21 | 2026-07-21 | 2018-03-16 |
 | [citizen-x](https://github.com/google/citizen-x) | None | None | 5 | - | 2015-02-21 | 2026-07-21 | 2015-02-21 |
@@ -3648,16 +3648,16 @@ Statistics Date: 2026-12-25 15:33:23
 | [nfc-smart-tag](https://github.com/google/nfc-smart-tag) | Automatically exported from code.google.com/p/nfc-smart-tag | Java | 12 | Apache License 2.0 | 2015-03-17 | 2026-07-21 | 2015-03-17 |
 | [password-alert](https://github.com/google/password-alert) | A Chrome Extension to help protect against phishing attacks. | JavaScript | 325 | Apache License 2.0 | 2015-03-17 | 2026-12-22 | 2025-03-14 |
 | [gcm](https://github.com/google/gcm) | Google Cloud Messaging - client libraries and sample implementations | Java | 817 | Apache License 2.0 | 2015-03-17 | 2026-12-18 | 2021-08-31 |
-| [yapf](https://github.com/google/yapf) | A formatter for Python files | Python | 13991 | Apache License 2.0 | 2015-03-18 | 2026-12-25 | 2026-12-18 |
+| [yapf](https://github.com/google/yapf) | A formatter for Python files | Python | 13992 | Apache License 2.0 | 2015-03-18 | 2026-12-25 | 2026-12-18 |
 | [pytype](https://github.com/google/pytype) | A static type analyzer for Python code | Python | 5031 | Other | 2015-03-18 | 2026-12-22 | 2026-03-16 |
 | [ipaddr-py](https://github.com/google/ipaddr-py) | Google's Python IP address manipulation library | Python | 189 | Apache License 2.0 | 2015-03-18 | 2026-12-11 | 2023-04-09 |
-| [gson](https://github.com/google/gson) | A Java serialization/deserialization library to convert Java Objects into JSON and back | Java | 24240 | Apache License 2.0 | 2015-03-19 | 2026-12-25 | 2026-12-15 |
+| [gson](https://github.com/google/gson) | A Java serialization/deserialization library to convert Java Objects into JSON and back | Java | 24241 | Apache License 2.0 | 2015-03-19 | 2026-12-25 | 2026-12-15 |
 | [cluster-insight](https://github.com/google/cluster-insight) | None | Python | 99 | Apache License 2.0 | 2015-03-20 | 2026-07-21 | 2015-10-05 |
 | [pub_cache](https://github.com/google/pub_cache) | A library to reflect on the local pub cache. | Dart | 18 | BSD 3-Clause "New" or "Revised" License | 2015-03-20 | 2026-07-21 | 2023-01-31 |
 | [cluster-scheduler-simulator](https://github.com/google/cluster-scheduler-simulator) | Automatically exported from code.google.com/p/cluster-scheduler-simulator | Scala | 172 | BSD 3-Clause "New" or "Revised" License | 2015-03-23 | 2026-12-04 | 2022-06-03 |
 | [hyou](https://github.com/google/hyou) | Pythonic Interface to manipulate Google Spreadsheet. | Python | 107 | Apache License 2.0 | 2015-03-23 | 2026-07-22 | 2019-02-26 |
 | [santa-tracker-android](https://github.com/google/santa-tracker-android) | Ho Ho Ho | Java | 2057 | Other | 2015-03-23 | 2026-12-12 | 2022-06-30 |
-| [mozc-devices](https://github.com/google/mozc-devices) | Circuit diagrams and firmware source code for Gboard DIY keyboards | C++ | 3009 | Apache License 2.0 | 2015-03-25 | 2026-12-23 | 2026-12-17 |
+| [mozc-devices](https://github.com/google/mozc-devices) | Circuit diagrams and firmware source code for Gboard DIY keyboards | C++ | 3010 | Apache License 2.0 | 2015-03-25 | 2026-12-26 | 2026-12-17 |
 | [hashing-demo](https://github.com/google/hashing-demo) | Sample implementation of a proposed C++ hashing framework | C++ | 29 | Apache License 2.0 | 2015-03-25 | 2026-07-21 | 2015-10-27 |
 | [google-drive-shell-extension](https://github.com/google/google-drive-shell-extension) | Google Drive Shell Extension is a Shell Namespace Extension for Microsoft Windows. It creates a virtual folder on My Computer that allows the user to interact with his Google Drive account transparently through Windows Explorer. | C++ | 164 | Apache License 2.0 | 2015-03-25 | 2026-12-15 | 2022-08-30 |
 | [osdetector-gradle-plugin](https://github.com/google/osdetector-gradle-plugin) | A Gradle plugin that detects the OS name and architecture, providing a uniform classifier to be used in the names of native artifacts. | Java | 118 | Apache License 2.0 | 2015-03-26 | 2026-12-04 | 2024-04-13 |
@@ -3675,7 +3675,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [pindrop](https://github.com/google/pindrop) | C++ cross-platform game audio library | C++ | 142 | Apache License 2.0 | 2015-04-06 | 2026-07-21 | 2017-02-27 |
 | [gdata-java-client](https://github.com/google/gdata-java-client) | Automatically exported from code.google.com/p/gdata-java-client | Java | 141 | Apache License 2.0 | 2015-04-06 | 2026-08-30 | 2026-01-05 |
 | [motive](https://github.com/google/motive) | A cross-platform, memory efficient, and performant animation system written in C++ | C++ | 200 | Apache License 2.0 | 2015-04-09 | 2026-11-18 | 2019-05-11 |
-| [UIforETW](https://github.com/google/UIforETW) | User interface for recording and managing ETW traces | C++ | 1661 | Apache License 2.0 | 2015-04-09 | 2026-10-15 | 2025-05-28 |
+| [UIforETW](https://github.com/google/UIforETW) | User interface for recording and managing ETW traces | C++ | 1660 | Apache License 2.0 | 2015-04-09 | 2026-12-25 | 2025-05-28 |
 | [testimony](https://github.com/google/testimony) | Testimony is a single-machine, multi-process architecture for sharing AF_PACKET data across processes, allowsing packets to be copied from NICs into memory a single time, then shared across multiple processes. | Go | 109 | Apache License 2.0 | 2015-04-10 | 2026-07-21 | 2021-08-06 |
 | [web_notifications.dart](https://github.com/google/web_notifications.dart) | None | Dart | 13 | BSD 3-Clause "New" or "Revised" License | 2015-04-11 | 2026-07-21 | 2021-09-02 |
 | [protobuf-gradle-plugin](https://github.com/google/protobuf-gradle-plugin) | Protobuf Plugin for Gradle | Groovy | 1834 | Other | 2015-04-13 | 2026-12-24 | 2026-11-26 |
@@ -3686,7 +3686,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [gdata-objectivec-client](https://github.com/google/gdata-objectivec-client) | Google Data APIs Objective-C Client Library | Objective-C | 188 | Apache License 2.0 | 2015-04-21 | 2026-12-02 | 2018-09-13 |
 | [gtm-oauth](https://github.com/google/gtm-oauth) | Google Toolbox for Mac - OAuth Controllers | Objective-C | 25 | Apache License 2.0 | 2015-04-21 | 2026-07-21 | 2016-12-12 |
 | [google-toolbox-for-mac](https://github.com/google/google-toolbox-for-mac) | Google Toolbox for Mac | Objective-C | 1229 | Apache License 2.0 | 2015-04-21 | 2026-12-17 | 2026-12-21 |
-| [earthengine-api](https://github.com/google/earthengine-api) | Python and JavaScript bindings for calling the Earth Engine API. | JavaScript | 3518 | Apache License 2.0 | 2015-04-22 | 2026-12-23 | 2026-12-24 |
+| [earthengine-api](https://github.com/google/earthengine-api) | Python and JavaScript bindings for calling the Earth Engine API. | JavaScript | 3521 | Apache License 2.0 | 2015-04-22 | 2026-12-26 | 2026-12-24 |
 | [mozc](https://github.com/google/mozc) | Mozc - a Japanese Input Method Editor designed for multi-platform | C++ | 3058 | Other | 2015-04-22 | 2026-12-23 | 2026-12-25 |
 | [json-sans-eval](https://github.com/google/json-sans-eval) | Automatically exported from code.google.com/p/json-sans-eval | HTML | 7 | - | 2015-04-22 | 2026-07-21 | 2015-04-22 |
 | [py-html-contextual-escaping](https://github.com/google/py-html-contextual-escaping) | Automatically exported from code.google.com/p/py-html-contextual-escaping | Python | 4 | - | 2015-04-22 | 2026-07-21 | 2015-04-22 |
@@ -3703,27 +3703,27 @@ Statistics Date: 2026-12-25 15:33:23
 | [honggfuzz](https://github.com/google/honggfuzz) | Security oriented software fuzzer. Supports evolutionary, feedback-driven fuzzing based on code coverage (SW and HW based) | C | 3423 | Apache License 2.0 | 2015-05-07 | 2026-12-24 | 2026-09-25 |
 | [google-visualization-issues](https://github.com/google/google-visualization-issues) | None | None | 283 | - | 2015-05-09 | 2026-08-19 | 2015-05-09 |
 | [MOE](https://github.com/google/MOE) | Make Opensource Easy - tools for synchronizing repositories | Java | 421 | Apache License 2.0 | 2015-05-10 | 2026-12-21 | 2022-06-20 |
-| [google-java-format](https://github.com/google/google-java-format) | Reformats Java source code to comply with Google Java Style. | Java | 6246 | Other | 2015-05-11 | 2026-12-24 | 2026-12-24 |
+| [google-java-format](https://github.com/google/google-java-format) | Reformats Java source code to comply with Google Java Style. | Java | 6249 | Other | 2015-05-11 | 2026-12-26 | 2026-12-24 |
 | [gmail-oauth2-tools](https://github.com/google/gmail-oauth2-tools) | Tools and sample code for authenticating to Gmail with OAuth2 | Python | 481 | Apache License 2.0 | 2015-05-12 | 2026-12-21 | 2025-07-18 |
 | [service_worker.dart](https://github.com/google/service_worker.dart) | An implementation of service workers in Dart | Dart | 9 | BSD 3-Clause "New" or "Revised" License | 2015-05-12 | 2026-07-21 | 2015-05-19 |
 | [librato.dart](https://github.com/google/librato.dart) | A Dart library to upload metrics data to librato.com. | Dart | 5 | BSD 3-Clause "New" or "Revised" License | 2015-05-12 | 2026-07-21 | 2021-08-31 |
 | [MOE-py](https://github.com/google/MOE-py) | A system for synchronizing repositories | Java | 7 | - | 2015-05-13 | 2026-07-21 | 2019-10-16 |
-| [nsjail](https://github.com/google/nsjail) | A lightweight process isolation tool that utilizes Linux namespaces, cgroups, rlimits and seccomp-bpf syscall filters, leveraging the Kafel BPF language for enhanced security. | C++ | 4246 | Apache License 2.0 | 2015-05-14 | 2026-12-25 | 2026-12-09 |
+| [nsjail](https://github.com/google/nsjail) | A lightweight process isolation tool that utilizes Linux namespaces, cgroups, rlimits and seccomp-bpf syscall filters, leveraging the Kafel BPF language for enhanced security. | C++ | 4248 | Apache License 2.0 | 2015-05-14 | 2026-12-26 | 2026-12-09 |
 | [caliper](https://github.com/google/caliper) | Deprecated micro-benchmarking library for Java | Java | 816 | Apache License 2.0 | 2015-05-19 | 2026-12-23 | 2026-12-17 |
 | [watchpresenter](https://github.com/google/watchpresenter) | Pass your slides on Google Drive using your phone or watch | Java | 24 | Apache License 2.0 | 2015-05-19 | 2026-07-21 | 2023-04-09 |
-| [styleguide](https://github.com/google/styleguide) | Style guides for Google-originated open-source projects | Emacs Lisp | 39982 | Other | 2015-05-20 | 2026-12-25 | 2026-12-17 |
+| [styleguide](https://github.com/google/styleguide) | Style guides for Google-originated open-source projects | Emacs Lisp | 39990 | Other | 2015-05-20 | 2026-12-26 | 2026-12-17 |
 | [zooshi](https://github.com/google/zooshi) | Multi-platform game where you feed well dressed animals with sushi | C++ | 291 | Apache License 2.0 | 2015-05-21 | 2026-10-16 | 2018-06-16 |
 | [gojiraw](https://github.com/google/gojiraw) | GO JIffy-fast RAW-draw | Go | 16 | Apache License 2.0 | 2015-05-22 | 2026-07-21 | 2015-07-07 |
 | [shlex](https://github.com/google/shlex) | Automatically exported from code.google.com/p/go-shlex | Go | 193 | Apache License 2.0 | 2015-05-28 | 2026-07-21 | 2019-12-02 |
 | [sensei](https://github.com/google/sensei) | Logistic regression engine for medium-sized data | C++ | 54 | Apache License 2.0 | 2015-05-29 | 2026-10-27 | 2015-05-29 |
 | [emoji4unicode](https://github.com/google/emoji4unicode) | Automatically exported from code.google.com/p/emoji4unicode | Python | 52 | Apache License 2.0 | 2015-06-02 | 2026-07-21 | 2018-12-04 |
-| [enjarify](https://github.com/google/enjarify) | None | Python | 2737 | Apache License 2.0 | 2015-06-03 | 2026-12-21 | 2019-11-06 |
+| [enjarify](https://github.com/google/enjarify) | None | Python | 2736 | Apache License 2.0 | 2015-06-03 | 2026-12-26 | 2019-11-06 |
 | [godata](https://github.com/google/godata) | None | Go | 26 | Apache License 2.0 | 2015-06-05 | 2026-07-21 | 2015-12-28 |
 | [contentbox](https://github.com/google/contentbox) | Distribution of social and virtual content with an open and collaborative educational environment, available to communities around the world in one place, with a standard format and quality | CSS | 35 | Apache License 2.0 | 2015-06-08 | 2026-07-21 | 2021-06-24 |
 | [java-sourcetools](https://github.com/google/java-sourcetools) | Automatically exported from code.google.com/p/java-sourcetools | Java | 8 | - | 2015-06-09 | 2026-07-21 | 2021-06-24 |
 | [blkcgroup](https://github.com/google/blkcgroup) | Automatically exported from code.google.com/p/blkcgroup | Python | 11 | Apache License 2.0 | 2015-06-09 | 2026-07-21 | 2018-12-05 |
 | [io-captions-gadget](https://github.com/google/io-captions-gadget) | Automatically exported from code.google.com/p/io-captions-gadget | Python | 5 | - | 2015-06-09 | 2026-07-21 | 2015-06-09 |
-| [keytransparency](https://github.com/google/keytransparency) | A transparent and secure way to look up public keys. | Go | 1570 | Apache License 2.0 | 2015-06-09 | 2026-11-30 | 2021-07-05 |
+| [keytransparency](https://github.com/google/keytransparency) | A transparent and secure way to look up public keys. | Go | 1570 | Apache License 2.0 | 2015-06-09 | 2026-12-25 | 2021-07-05 |
 | [codename-mvsv](https://github.com/google/codename-mvsv) | Automatically exported from code.google.com/p/codename-mvsv | JavaScript | 9 | - | 2015-06-10 | 2026-07-21 | 2015-06-10 |
 | [incremental-dom](https://github.com/google/incremental-dom) | An in-place DOM diffing library | TypeScript | 3527 | Apache License 2.0 | 2015-06-11 | 2026-12-20 | 2024-06-19 |
 | [o3dtoydefense](https://github.com/google/o3dtoydefense) | Automatically exported from code.google.com/p/o3dtoydefense | JavaScript | 8 | - | 2015-06-11 | 2026-07-21 | 2015-06-11 |
@@ -3751,7 +3751,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [enum_class.dart](https://github.com/google/enum_class.dart) | Deleted, use built_value instead. | None | 15 | BSD 3-Clause "New" or "Revised" License | 2015-07-15 | 2026-07-21 | 2016-11-22 |
 | [built_json.dart](https://github.com/google/built_json.dart) | Deleted, use built_value instead. | None | 19 | BSD 3-Clause "New" or "Revised" License | 2015-07-15 | 2026-07-21 | 2016-11-25 |
 | [simplecfg](https://github.com/google/simplecfg) | Simple CFG module for ExtendJ | Java | 11 | Apache License 2.0 | 2015-07-20 | 2026-07-21 | 2016-08-04 |
-| [googletest](https://github.com/google/googletest) | GoogleTest - Google Testing and Mocking Framework | C++ | 39933 | BSD 3-Clause "New" or "Revised" License | 2015-07-28 | 2026-12-25 | 2026-12-23 |
+| [googletest](https://github.com/google/googletest) | GoogleTest - Google Testing and Mocking Framework | C++ | 39935 | BSD 3-Clause "New" or "Revised" License | 2015-07-28 | 2026-12-26 | 2026-12-23 |
 | [cluster-data](https://github.com/google/cluster-data) | Borg cluster traces from Google | TeX | 1119 | - | 2015-07-29 | 2026-12-24 | 2026-08-07 |
 | [wear-screeninfo](https://github.com/google/wear-screeninfo) | Android Wear ScreenInfo | Java | 30 | Apache License 2.0 | 2015-08-04 | 2026-11-17 | 2019-07-11 |
 | [wear-displaylock](https://github.com/google/wear-displaylock) | None | Java | 5 | Apache License 2.0 | 2015-08-04 | 2026-07-21 | 2019-07-11 |
@@ -3759,11 +3759,11 @@ Statistics Date: 2026-12-25 15:33:23
 | [wear-sensors](https://github.com/google/wear-sensors) | None | Java | 52 | Apache License 2.0 | 2015-08-04 | 2026-07-21 | 2019-07-11 |
 | [capirca](https://github.com/google/capirca) | Multi-platform ACL generation system | Python | 861 | Apache License 2.0 | 2015-08-04 | 2026-12-15 | 2026-12-14 |
 | [rfmt](https://github.com/google/rfmt) | R source code formatter | Python | 86 | Apache License 2.0 | 2015-08-05 | 2026-07-21 | 2022-03-21 |
-| [shaderc](https://github.com/google/shaderc) | A collection of tools, libraries, and tests for Vulkan shader compilation. | C++ | 2217 | Other | 2015-08-06 | 2026-12-24 | 2026-12-22 |
+| [shaderc](https://github.com/google/shaderc) | A collection of tools, libraries, and tests for Vulkan shader compilation. | C++ | 2218 | Other | 2015-08-06 | 2026-12-26 | 2026-12-22 |
 | [hilbert](https://github.com/google/hilbert) | Go package for mapping values to and from space-filling curves, such as Hilbert and Peano curves. | Go | 285 | Apache License 2.0 | 2015-08-06 | 2026-11-13 | 2022-09-21 |
 | [virtualdesktops-extension](https://github.com/google/virtualdesktops-extension) | None | JavaScript | 24 | Apache License 2.0 | 2015-08-06 | 2026-07-21 | 2018-06-18 |
 | [ferret](https://github.com/google/ferret) | None | Java | 8 | - | 2015-08-06 | 2026-09-01 | 2015-08-28 |
-| [android-gradle-dsl](https://github.com/google/android-gradle-dsl) | DSL reference for the Android plugin for Gradle. | HTML | 777 | Apache License 2.0 | 2015-08-07 | 2026-12-21 | 2022-03-28 |
+| [android-gradle-dsl](https://github.com/google/android-gradle-dsl) | DSL reference for the Android plugin for Gradle. | HTML | 778 | Apache License 2.0 | 2015-08-07 | 2026-12-25 | 2022-03-28 |
 | [sagetv](https://github.com/google/sagetv) | SageTV is a cross-platform networked DVR and media management system | Java | 288 | Apache License 2.0 | 2015-08-07 | 2026-11-19 | 2026-12-10 |
 | [badwolf](https://github.com/google/badwolf) | Temporal graph store abstraction layer. | Go | 984 | Apache License 2.0 | 2015-08-08 | 2026-12-10 | 2026-02-18 |
 | [citest](https://github.com/google/citest) | Library and tools that facilitate writing integration-tests for cloud services | Python | 60 | Apache License 2.0 | 2015-08-10 | 2026-07-21 | 2021-01-22 |
@@ -3773,7 +3773,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [google-api-objectivec-client](https://github.com/google/google-api-objectivec-client) |  Google APIs Client Library for Objective-C | None | 301 | Apache License 2.0 | 2015-08-11 | 2026-11-19 | 2019-01-09 |
 | [farmhash](https://github.com/google/farmhash) | Automatically exported from code.google.com/p/farmhash | C++ | 666 | MIT License | 2015-08-14 | 2026-12-20 | 2026-06-05 |
 | [cityhash](https://github.com/google/cityhash) | Automatically exported from code.google.com/p/cityhash | Shell | 1229 | MIT License | 2015-08-14 | 2026-11-19 | 2024-04-22 |
-| [binnavi](https://github.com/google/binnavi) | BinNavi is a binary analysis IDE that allows to inspect, navigate, edit and annotate control flow graphs and call graphs of disassembled code. | Java | 2879 | Apache License 2.0 | 2015-08-19 | 2026-12-16 | 2020-10-23 |
+| [binnavi](https://github.com/google/binnavi) | BinNavi is a binary analysis IDE that allows to inspect, navigate, edit and annotate control flow graphs and call graphs of disassembled code. | Java | 2878 | Apache License 2.0 | 2015-08-19 | 2026-12-26 | 2020-10-23 |
 | [dart-glfw](https://github.com/google/dart-glfw) | Dart bindings for GLFW, a multiplatform library for creating windows with OpenGL contexts. | C++ | 37 | BSD 3-Clause "New" or "Revised" License | 2015-08-19 | 2026-07-21 | 2020-09-23 |
 | [dart-gl](https://github.com/google/dart-gl) | OpenGL ES 2.0 Dart Native Extension | C++ | 90 | BSD 3-Clause "New" or "Revised" License | 2015-08-19 | 2026-07-21 | 2021-01-22 |
 | [git-phabricator-mirror](https://github.com/google/git-phabricator-mirror) | Mirror source code metadata between git-notes and Phabricator | Go | 30 | Apache License 2.0 | 2015-08-21 | 2026-07-21 | 2019-05-31 |
@@ -3783,7 +3783,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [music-synthesizer-for-android](https://github.com/google/music-synthesizer-for-android) | Automatically exported from code.google.com/p/music-synthesizer-for-android | Jupyter Notebook | 452 | Apache License 2.0 | 2015-08-24 | 2026-11-24 | 2021-11-23 |
 | [cloud-reporting](https://github.com/google/cloud-reporting) | None | Java | 8 | Apache License 2.0 | 2015-08-24 | 2026-07-21 | 2016-05-18 |
 | [googlemock](https://github.com/google/googlemock) | Google Mock | None | 431 | - | 2015-08-24 | 2026-12-09 | 2019-07-17 |
-| [openhtf](https://github.com/google/openhtf) | The open-source hardware testing framework. | Python | 740 | Apache License 2.0 | 2015-08-28 | 2026-12-24 | 2026-12-23 |
+| [openhtf](https://github.com/google/openhtf) | The open-source hardware testing framework. | Python | 740 | Apache License 2.0 | 2015-08-28 | 2026-12-24 | 2026-12-25 |
 | [digitalassetlinks](https://github.com/google/digitalassetlinks) | None | PureBasic | 108 | Apache License 2.0 | 2015-09-02 | 2026-12-08 | 2023-04-16 |
 | [binexport](https://github.com/google/binexport) | Export disassemblies into Protocol Buffers | C++ | 1226 | Apache License 2.0 | 2015-09-02 | 2026-12-23 | 2026-12-04 |
 | [Chrome.Docs](https://github.com/google/Chrome.Docs) | Temporary documentation for developer features in the Chrome beta, canary, and dev channels. | JavaScript | 27 | Apache License 2.0 | 2015-09-03 | 2026-07-27 | 2016-07-27 |
@@ -3796,13 +3796,13 @@ Statistics Date: 2026-12-25 15:33:23
 | [inception](https://github.com/google/inception) | None | None | 876 | Other | 2015-09-13 | 2026-11-27 | 2015-10-26 |
 | [multibox](https://github.com/google/multibox) | None | None | 307 | Other | 2015-09-13 | 2026-07-21 | 2016-03-15 |
 | [Safelight](https://github.com/google/Safelight) | Safelight is a web application that aids in developing Halide programs. It currently works for x86-64 Linux and Mac OS machines running the PNaCl binary distribution of Halide. | JavaScript | 22 | Apache License 2.0 | 2015-09-14 | 2026-07-21 | 2018-12-05 |
-| [cctz](https://github.com/google/cctz) | CCTZ is a C++ library for translating between absolute and civil times using the rules of a time zone. | C++ | 663 | Apache License 2.0 | 2015-09-14 | 2026-12-23 | 2026-12-18 |
+| [cctz](https://github.com/google/cctz) | CCTZ is a C++ library for translating between absolute and civil times using the rules of a time zone. | C++ | 664 | Apache License 2.0 | 2015-09-14 | 2026-12-25 | 2026-12-18 |
 | [turbinia](https://github.com/google/turbinia) | Automation and Scaling of Digital Forensics Tools | Python | 802 | Apache License 2.0 | 2015-09-15 | 2026-12-23 | 2026-12-05 |
 | [eme_logger](https://github.com/google/eme_logger) | Logs Encrypted Media Extension (EME) events and calls to help investigate issues in premium media sites. | JavaScript | 146 | Apache License 2.0 | 2015-09-16 | 2026-12-13 | 2026-12-05 |
 | [usbinfo](https://github.com/google/usbinfo) | None | Python | 40 | Other | 2015-09-17 | 2026-07-21 | 2021-06-24 |
 | [copr-sundry](https://github.com/google/copr-sundry) | Collection of rpm spec files for various packages. | Shell | 14 | Apache License 2.0 | 2015-09-20 | 2026-07-21 | 2023-02-05 |
 | [language-jsonnet](https://github.com/google/language-jsonnet) | Jsonnet language support for the Atom text editor | None | 26 | Apache License 2.0 | 2015-09-23 | 2026-07-21 | 2023-05-28 |
-| [talkback](https://github.com/google/talkback) | The open source incarnation of Android TalkBack | Java | 536 | Apache License 2.0 | 2015-09-24 | 2026-12-22 | 2026-04-01 |
+| [talkback](https://github.com/google/talkback) | The open source incarnation of Android TalkBack | Java | 535 | Apache License 2.0 | 2015-09-24 | 2026-12-26 | 2026-04-01 |
 | [s2-geometry-library-java](https://github.com/google/s2-geometry-library-java) | Automatically exported from code.google.com/p/s2-geometry-library-java | Java | 593 | Apache License 2.0 | 2015-09-25 | 2026-12-23 | 2026-11-02 |
 | [freebase-wikidata-converter](https://github.com/google/freebase-wikidata-converter) | None | PHP | 62 | Apache License 2.0 | 2015-09-30 | 2026-07-21 | 2015-09-30 |
 | [vim-jsonnet](https://github.com/google/vim-jsonnet) | Jsonnet filetype plugin for Vim. | Vim Script | 164 | Apache License 2.0 | 2015-10-01 | 2026-12-14 | 2023-05-23 |
@@ -3815,9 +3815,9 @@ Statistics Date: 2026-12-25 15:33:23
 | [scene_lab](https://github.com/google/scene_lab) | Embedded World Editor Library for Game Developers | C++ | 57 | Apache License 2.0 | 2015-10-08 | 2026-10-27 | 2017-02-24 |
 | [macops-molcodesignchecker](https://github.com/google/macops-molcodesignchecker) | Simple Objective-C code signature validation | Objective-C | 35 | Apache License 2.0 | 2015-10-09 | 2026-07-21 | 2024-04-08 |
 | [ngx_brotli](https://github.com/google/ngx_brotli) | NGINX module for Brotli compression | C | 2252 | BSD 2-Clause "Simplified" License | 2015-10-09 | 2026-12-22 | 2026-10-22 |
-| [santa-tracker-web](https://github.com/google/santa-tracker-web) | The source code to Santa Tracker's website, by Google | JavaScript | 688 | Other | 2015-10-12 | 2026-12-25 | 2026-12-23 |
-| [syzkaller](https://github.com/google/syzkaller) | syzkaller is an unsupervised coverage-guided kernel fuzzer | Go | 6451 | Apache License 2.0 | 2015-10-12 | 2026-12-25 | 2026-12-24 |
-| [android-classyshark](https://github.com/google/android-classyshark) | Android and Java bytecode viewer | Java | 7536 | Apache License 2.0 | 2015-10-12 | 2026-12-24 | 2023-05-19 |
+| [santa-tracker-web](https://github.com/google/santa-tracker-web) | The source code to Santa Tracker's website, by Google | JavaScript | 689 | Other | 2015-10-12 | 2026-12-26 | 2026-12-23 |
+| [syzkaller](https://github.com/google/syzkaller) | syzkaller is an unsupervised coverage-guided kernel fuzzer | Go | 6453 | Apache License 2.0 | 2015-10-12 | 2026-12-26 | 2026-12-24 |
+| [android-classyshark](https://github.com/google/android-classyshark) | Android and Java bytecode viewer | Java | 7534 | Apache License 2.0 | 2015-10-12 | 2026-12-26 | 2023-05-19 |
 | [checkers](https://github.com/google/checkers) | None | Python | 17 | Apache License 2.0 | 2015-10-13 | 2026-07-21 | 2019-12-06 |
 | [strabo](https://github.com/google/strabo) | None | Elixir | 60 | Apache License 2.0 | 2015-10-13 | 2026-07-21 | 2015-11-29 |
 | [vim-searchindex](https://github.com/google/vim-searchindex) | vim-searchindex: display number of search matches & index of a current match | Vim script | 365 | Apache License 2.0 | 2015-10-13 | 2026-10-22 | 2019-09-26 |
@@ -3853,7 +3853,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [image-compression](https://github.com/google/image-compression) | None | C++ | 76 | Apache License 2.0 | 2015-11-13 | 2026-10-27 | 2019-10-03 |
 | [python-subprocess32](https://github.com/google/python-subprocess32) | A backport of the Python 3 subprocess module for use on Python 2. | Python | 172 | Other | 2015-11-13 | 2026-10-30 | 2020-06-16 |
 | [closure-compiler-npm](https://github.com/google/closure-compiler-npm) | Package for managing and documenting closure-compiler for use via npm | JavaScript | 332 | Apache License 2.0 | 2015-11-16 | 2026-11-19 | 2025-09-18 |
-| [s2geometry](https://github.com/google/s2geometry) | Computational geometry and spatial indexing on the sphere | C++ | 2759 | Apache License 2.0 | 2015-11-16 | 2026-12-22 | 2026-12-22 |
+| [s2geometry](https://github.com/google/s2geometry) | Computational geometry and spatial indexing on the sphere | C++ | 2760 | Apache License 2.0 | 2015-11-16 | 2026-12-26 | 2026-12-22 |
 | [chartjs.dart](https://github.com/google/chartjs.dart) | ARCHIVED/UNMAINTAINED Dart API for Chart.js | Dart | 142 | Other | 2015-11-16 | 2026-09-05 | 2022-11-29 |
 | [flatui](https://github.com/google/flatui) | Efficient Immediate Mode UI for Games | C++ | 649 | Apache License 2.0 | 2015-11-18 | 2026-12-16 | 2019-05-11 |
 | [fplbase](https://github.com/google/fplbase) | Cross platform low level rendering and I/O library | C++ | 197 | Apache License 2.0 | 2015-11-18 | 2026-10-27 | 2022-09-26 |
@@ -3913,7 +3913,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [tarpc](https://github.com/google/tarpc) | An RPC framework for Rust with a focus on ease of use. | Rust | 3774 | MIT License | 2016-02-11 | 2026-12-24 | 2026-08-12 |
 | [offline-content-packager](https://github.com/google/offline-content-packager) | **This is not an official Google product.** - Nkata is the Nigerian Igbo word for "basket". This is a content packaging tool, a configurable script that takes inputed media such as text and video, creates HTML shell pages around them, and bundles them into a navigable web-like experience with an index for use in an education setting without an Internet connection. Output (.zips, ISOs) can be burned onto external storage for loading onto unconnected machines.  | None | 35 | Apache License 2.0 | 2016-02-11 | 2026-07-21 | 2016-02-26 |
 | [kythe-cloud9](https://github.com/google/kythe-cloud9) | A kythe plugin for cloud9 IDE. | JavaScript | 7 | Apache License 2.0 | 2016-02-11 | 2026-07-21 | 2016-02-12 |
-| [uuid](https://github.com/google/uuid) | Go package for UUIDs based on RFC 4122 and DCE 1.1: Authentication and Security Services. | Go | 6168 | BSD 3-Clause "New" or "Revised" License | 2016-02-12 | 2026-12-25 | 2024-11-14 |
+| [uuid](https://github.com/google/uuid) | Go package for UUIDs based on RFC 4122 and DCE 1.1: Authentication and Security Services. | Go | 6169 | BSD 3-Clause "New" or "Revised" License | 2016-02-12 | 2026-12-26 | 2024-11-14 |
 | [hops](https://github.com/google/hops) | Automatically exported from code.google.com/p/hops | C++ | 11 | Apache License 2.0 | 2016-02-17 | 2026-07-21 | 2016-02-17 |
 | [highwayhash](https://github.com/google/highwayhash) | Fast strong hash functions: SipHash/HighwayHash | C++ | 1602 | Apache License 2.0 | 2016-02-17 | 2026-12-14 | 2024-04-18 |
 | [AppUpdateTrackerLib](https://github.com/google/AppUpdateTrackerLib) | None | Java | 7 | Apache License 2.0 | 2016-02-18 | 2026-07-21 | 2016-10-03 |
@@ -3930,10 +3930,10 @@ Statistics Date: 2026-12-25 15:33:23
 | [access-bridge-explorer](https://github.com/google/access-bridge-explorer) | Explore accessibility tree of Java Access Bridge enabled applications | C# | 130 | Apache License 2.0 | 2016-02-29 | 2026-09-02 | 2016-06-27 |
 | [vim-codereview](https://github.com/google/vim-codereview) | None | Vim script | 74 | Apache License 2.0 | 2016-02-29 | 2026-07-25 | 2019-08-14 |
 | [marzipano](https://github.com/google/marzipano) | A 360° media viewer for the modern web. | JavaScript | 2255 | Apache License 2.0 | 2016-02-29 | 2026-12-24 | 2023-10-08 |
-| [nomulus](https://github.com/google/nomulus) | Top-level domain name registry service on Google Cloud Platform | Java | 1823 | Apache License 2.0 | 2016-02-29 | 2026-12-20 | 2026-12-25 |
+| [nomulus](https://github.com/google/nomulus) | Top-level domain name registry service on Google Cloud Platform | Java | 1823 | Apache License 2.0 | 2016-02-29 | 2026-12-20 | 2026-12-26 |
 | [macops-MOMenu](https://github.com/google/macops-MOMenu) | MOMenu is a statusbar item with a plug-in architecture. | Objective-C | 46 | Apache License 2.0 | 2016-02-29 | 2026-07-21 | 2016-10-12 |
 | [googet](https://github.com/google/googet) | GooGet package manager | Go | 102 | Apache License 2.0 | 2016-03-01 | 2026-12-06 | 2026-12-17 |
-| [boringssl](https://github.com/google/boringssl) | Mirror of BoringSSL | C++ | 2330 | Apache License 2.0 | 2016-03-05 | 2026-12-24 | 2026-12-23 |
+| [boringssl](https://github.com/google/boringssl) | Mirror of BoringSSL | C++ | 2331 | Apache License 2.0 | 2016-03-05 | 2026-12-26 | 2026-12-25 |
 | [arc-xcode-test-engine](https://github.com/google/arc-xcode-test-engine) | An Xcode test engine for use with Phabricator's arc command line tool. | PHP | 33 | Apache License 2.0 | 2016-03-14 | 2026-07-21 | 2017-09-18 |
 | [agata](https://github.com/google/agata) | A simple UI layer for visualizing Google Analytics v4 hits on Android apps | JavaScript | 14 | Apache License 2.0 | 2016-03-18 | 2026-07-21 | 2017-04-02 |
 | [openssl-tests](https://github.com/google/openssl-tests) | Running BoringSSL tests against OpenSSL | Makefile | 14 | Apache License 2.0 | 2016-03-18 | 2026-07-21 | 2021-06-03 |
@@ -3974,7 +3974,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [merge_pyi](https://github.com/google/merge_pyi) | None | Python | 15 | Other | 2016-05-25 | 2026-07-21 | 2016-07-06 |
 | [clerk](https://github.com/google/clerk) | Clerk is an open-source IPFIX generator using https://github.com/google/testimony for packet sniffing | C++ | 40 | Apache License 2.0 | 2016-05-25 | 2026-07-21 | 2018-05-03 |
 | [transliteration](https://github.com/google/transliteration) | Transliteration data and models | None | 56 | Apache License 2.0 | 2016-05-26 | 2026-07-21 | 2016-11-19 |
-| [neuroglancer](https://github.com/google/neuroglancer) | WebGL-based viewer for volumetric data | TypeScript | 1603 | Apache License 2.0 | 2016-05-27 | 2026-12-24 | 2026-12-21 |
+| [neuroglancer](https://github.com/google/neuroglancer) | WebGL-based viewer for volumetric data | TypeScript | 1604 | Apache License 2.0 | 2016-05-27 | 2026-12-26 | 2026-12-21 |
 | [google-empty-test-module](https://github.com/google/google-empty-test-module) | None | None | 3 | - | 2016-05-27 | 2026-07-21 | 2016-05-27 |
 | [dynamex-proto](https://github.com/google/dynamex-proto) | None | Protocol Buffer | 7 | Apache License 2.0 | 2016-05-31 | 2026-07-21 | 2016-08-31 |
 | [bluesky-watchface](https://github.com/google/bluesky-watchface) | None | C | 11 | Apache License 2.0 | 2016-06-01 | 2026-07-21 | 2016-07-24 |
@@ -3996,7 +3996,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [closure-compiler-js](https://github.com/google/closure-compiler-js) | Package for the JS version of closure-compiler for use via NPM | JavaScript | 1826 | Apache License 2.0 | 2016-07-15 | 2026-12-24 | 2020-07-27 |
 | [idris-protobuf](https://github.com/google/idris-protobuf) | A partial implementation of Protocol Buffers in Idris | Idris | 32 | Apache License 2.0 | 2016-07-15 | 2026-07-21 | 2017-08-12 |
 | [slowfs](https://github.com/google/slowfs) | A FUSE filesystem written in Go to simulate physical media for testing purposes | Go | 57 | Apache License 2.0 | 2016-07-20 | 2026-07-21 | 2016-07-20 |
-| [oss-fuzz](https://github.com/google/oss-fuzz) | OSS-Fuzz - continuous fuzzing for open source software. | Shell | 13052 | Apache License 2.0 | 2016-07-20 | 2026-12-25 | 2026-12-25 |
+| [oss-fuzz](https://github.com/google/oss-fuzz) | OSS-Fuzz - continuous fuzzing for open source software. | Shell | 13054 | Apache License 2.0 | 2016-07-20 | 2026-12-26 | 2026-12-26 |
 | [certificate-transparency-java](https://github.com/google/certificate-transparency-java) | Auditing for TLS certificates, Java code. | Java | 42 | Apache License 2.0 | 2016-07-21 | 2026-07-21 | 2020-01-20 |
 | [civics_cdf_validator](https://github.com/google/civics_cdf_validator) | None | Python | 41 | - | 2016-07-28 | 2026-11-10 | 2026-12-10 |
 | [unimorph](https://github.com/google/unimorph) | None | HTML | 20 | Other | 2016-07-29 | 2026-07-21 | 2017-06-29 |
@@ -4038,12 +4038,12 @@ Statistics Date: 2026-12-25 15:33:23
 | [fpc](https://github.com/google/fpc) | FPC calculates information to be used in fixed-point integer calculations | C | 29 | Apache License 2.0 | 2016-10-10 | 2026-07-21 | 2017-02-02 |
 | [periph](https://github.com/google/periph) | Older version of periph, see new version at https://github.com/periph | Go | 1727 | Apache License 2.0 | 2016-10-13 | 2026-12-14 | 2022-05-29 |
 | [csp-evaluator](https://github.com/google/csp-evaluator) | None | TypeScript | 408 | Apache License 2.0 | 2016-10-14 | 2026-12-02 | 2026-05-26 |
-| [bbr](https://github.com/google/bbr) | None | None | 5974 | Apache License 2.0 | 2016-10-14 | 2026-12-25 | 2026-09-16 |
+| [bbr](https://github.com/google/bbr) | None | None | 5975 | Apache License 2.0 | 2016-10-14 | 2026-12-25 | 2026-09-16 |
 | [bgu](https://github.com/google/bgu) | None | C++ | 155 | Apache License 2.0 | 2016-10-17 | 2026-07-21 | 2020-09-11 |
 | [geovelo](https://github.com/google/geovelo) | None | JavaScript | 43 | Apache License 2.0 | 2016-10-18 | 2026-07-21 | 2016-10-18 |
 | [beautiful-audio-editor](https://github.com/google/beautiful-audio-editor) | An experimental audio editor that runs on JavaScript and the Web Audio API. | JavaScript | 92 | Apache License 2.0 | 2016-10-20 | 2026-12-11 | 2022-10-20 |
 | [netstack](https://github.com/google/netstack) | IPv4 and IPv6 userland network stack | Go | 3109 | Apache License 2.0 | 2016-10-20 | 2026-12-15 | 2019-12-10 |
-| [guetzli](https://github.com/google/guetzli) | Perceptual JPEG encoder | C++ | 12874 | Apache License 2.0 | 2016-10-21 | 2026-12-23 | 2023-04-22 |
+| [guetzli](https://github.com/google/guetzli) | Perceptual JPEG encoder | C++ | 12873 | Apache License 2.0 | 2016-10-21 | 2026-12-26 | 2023-04-22 |
 | [request-test](https://github.com/google/request-test) | None | Python | 6 | Apache License 2.0 | 2016-10-24 | 2026-07-21 | 2017-03-05 |
 | [macops-MOLFCMClient](https://github.com/google/macops-MOLFCMClient) | None | Objective-C | 13 | Other | 2016-10-27 | 2026-07-21 | 2018-09-05 |
 | [everythingisconnected](https://github.com/google/everythingisconnected) | A Wikidata puzzle game | JavaScript | 19 | Apache License 2.0 | 2016-10-28 | 2026-07-21 | 2016-11-05 |
@@ -4072,7 +4072,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [smilesparser](https://github.com/google/smilesparser) | None | Python | 15 | Apache License 2.0 | 2016-12-01 | 2026-07-21 | 2016-12-01 |
 | [CodeCity](https://github.com/google/CodeCity) | Google's Code City is a social programming environment. It offers a comic book inspired virtual world where programmers can write code collaboratively. | JavaScript | 199 | Apache License 2.0 | 2016-12-04 | 2026-12-15 | 2025-11-26 |
 | [fest](https://github.com/google/fest) | None | None | 10 | Apache License 2.0 | 2016-12-05 | 2026-07-21 | 2018-03-14 |
-| [draco](https://github.com/google/draco) | Draco is a library for compressing and decompressing 3D geometric meshes and point clouds. It is intended to improve the storage and transmission of 3D graphics. | C++ | 7599 | Apache License 2.0 | 2016-12-05 | 2026-12-24 | 2026-12-02 |
+| [draco](https://github.com/google/draco) | Draco is a library for compressing and decompressing 3D geometric meshes and point clouds. It is intended to improve the storage and transmission of 3D graphics. | C++ | 7602 | Apache License 2.0 | 2016-12-05 | 2026-12-26 | 2026-12-02 |
 | [pblog](https://github.com/google/pblog) | Pblog is a small, low overhead, structured logging library | C | 29 | Other | 2016-12-08 | 2026-07-21 | 2017-11-17 |
 | [mcafp](https://github.com/google/mcafp) | None | Python | 39 | Apache License 2.0 | 2016-12-09 | 2026-07-21 | 2016-12-19 |
 | [conscrypt](https://github.com/google/conscrypt) | Conscrypt is a Java Security Provider that implements parts of the Java Cryptography Extension and Java Secure Socket Extension. | Java | 1420 | Apache License 2.0 | 2016-12-12 | 2026-12-23 | 2026-11-24 |
@@ -4109,10 +4109,10 @@ Statistics Date: 2026-12-25 15:33:23
 | [tie](https://github.com/google/tie) | None | JavaScript | 361 | Apache License 2.0 | 2017-02-09 | 2026-09-02 | 2021-01-22 |
 | [arithmancer](https://github.com/google/arithmancer) | Logarithmic Market Scoring Rule Prediction Market | Python | 64 | Apache License 2.0 | 2017-02-13 | 2026-12-07 | 2021-06-24 |
 | [gapid](https://github.com/google/gapid) | Graphics API Debugger | Go | 2238 | Apache License 2.0 | 2017-02-14 | 2026-12-09 | 2024-05-08 |
-| [mug](https://github.com/google/mug) | A small Java 8 library (string manipulation, BiStream, Structured Concurrency, SQL Templates) | Java | 539 | Apache License 2.0 | 2017-02-14 | 2026-12-21 | 2026-12-24 |
+| [mug](https://github.com/google/mug) | A small Java 8 library (string manipulation, BiStream, Structured Concurrency, SQL Templates) | Java | 539 | Apache License 2.0 | 2017-02-14 | 2026-12-21 | 2026-12-25 |
 | [dropzone-polyfill](https://github.com/google/dropzone-polyfill) | Polyfill for the removed HTML5 dropzone attribute | HTML | 5 | Apache License 2.0 | 2017-02-17 | 2026-07-21 | 2017-02-17 |
 | [ot-crdt-papers](https://github.com/google/ot-crdt-papers) | None | JavaScript | 250 | Apache License 2.0 | 2017-02-17 | 2026-07-21 | 2017-02-17 |
-| [python-fire](https://github.com/google/python-fire) | Python Fire is a library for automatically generating command line interfaces (CLIs) from absolutely any Python object. | Python | 28239 | Other | 2017-02-21 | 2026-12-24 | 2026-07-01 |
+| [python-fire](https://github.com/google/python-fire) | Python Fire is a library for automatically generating command line interfaces (CLIs) from absolutely any Python object. | Python | 28238 | Other | 2017-02-21 | 2026-12-26 | 2026-07-01 |
 | [mechahamster](https://github.com/google/mechahamster) | Mecha Hamster is a game where you roll through customizable environments that you can share with your friends. | C# | 512 | Apache License 2.0 | 2017-02-22 | 2026-12-21 | 2021-11-30 |
 | [xmpmeta](https://github.com/google/xmpmeta) | None | C++ | 19 | Apache License 2.0 | 2017-02-24 | 2026-07-21 | 2017-04-18 |
 | [tflow2](https://github.com/google/tflow2) | This software is currently maintained at https://github.com/taktv6/tflow2 | Go | 38 | Apache License 2.0 | 2017-02-24 | 2026-07-21 | 2020-05-05 |
@@ -4121,7 +4121,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [seq2seq](https://github.com/google/seq2seq) | A general-purpose encoder-decoder framework for Tensorflow | Python | 5618 | Apache License 2.0 | 2017-03-02 | 2026-12-23 | 2020-10-15 |
 | [eventid-js](https://github.com/google/eventid-js) | Monotonically increasing per machine, globally unique eventids for JavaScript | TypeScript | 79 | Apache License 2.0 | 2017-03-04 | 2026-07-21 | 2024-06-20 |
 | [infra-structured-map](https://github.com/google/infra-structured-map) | None | Java | 8 | Other | 2017-03-05 | 2026-07-21 | 2022-05-20 |
-| [sentencepiece](https://github.com/google/sentencepiece) | Unsupervised text tokenizer for Neural Network-based text generation. | C++ | 12240 | Apache License 2.0 | 2017-03-07 | 2026-12-25 | 2026-12-22 |
+| [sentencepiece](https://github.com/google/sentencepiece) | Unsupervised text tokenizer for Neural Network-based text generation. | C++ | 12240 | Apache License 2.0 | 2017-03-07 | 2026-12-25 | 2026-12-26 |
 | [containerregistry](https://github.com/google/containerregistry) | A set of Python libraries and tools for interacting with a Docker Registry. | Python | 212 | Apache License 2.0 | 2017-03-09 | 2026-08-18 | 2021-02-08 |
 | [brotli-wheels](https://github.com/google/brotli-wheels) | Brotli wheels | None | 11 | MIT License | 2017-03-09 | 2026-10-22 | 2026-10-22 |
 | [OctoPrint-LEDStripControl](https://github.com/google/OctoPrint-LEDStripControl) | OctoPrint plugin that intercepts M150 GCode commands and controls local GPIOs connected to LEDs. | Python | 66 | Apache License 2.0 | 2017-03-10 | 2026-07-21 | 2020-01-28 |
@@ -4155,7 +4155,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [ndash](https://github.com/google/ndash) | None | C++ | 39 | Apache License 2.0 | 2017-04-19 | 2026-07-21 | 2017-10-13 |
 | [capture-thread](https://github.com/google/capture-thread) | Lock-free framework for loggers, tracers, and mockers in multithreaded C++ programs. | C++ | 96 | Apache License 2.0 | 2017-04-19 | 2026-07-21 | 2017-11-21 |
 | [aiyprojects-raspbian](https://github.com/google/aiyprojects-raspbian) |  API libraries, samples, and system images for AIY Projects (Voice Kit and Vision Kit) | Python | 1657 | Apache License 2.0 | 2017-04-20 | 2026-12-16 | 2021-12-06 |
-| [tamperchrome](https://github.com/google/tamperchrome) | Tamper Dev is an extension that allows you to intercept and edit HTTP/HTTPS requests and responses as they happen without the need of a proxy. Works across all operating systems (including Chrome OS). | TypeScript | 4231 | Apache License 2.0 | 2017-04-20 | 2026-12-24 | 2026-02-26 |
+| [tamperchrome](https://github.com/google/tamperchrome) | Tamper Dev is an extension that allows you to intercept and edit HTTP/HTTPS requests and responses as they happen without the need of a proxy. Works across all operating systems (including Chrome OS). | TypeScript | 4230 | Apache License 2.0 | 2017-04-20 | 2026-12-25 | 2026-02-26 |
 | [security-research-pocs](https://github.com/google/security-research-pocs) | Proof-of-concept codes created as part of security research done by Google Security Team. | C++ | 1877 | Apache License 2.0 | 2017-04-21 | 2026-12-16 | 2021-03-12 |
 | [myelin-acorn-electron-hardware](https://github.com/google/myelin-acorn-electron-hardware) | Phillip Pearson's retro hardware projects for the Acorn Electron | Python | 60 | Apache License 2.0 | 2017-04-21 | 2026-11-24 | 2026-05-08 |
 | [effcee](https://github.com/google/effcee) | Effcee is a C++ library for stateful pattern matching of strings, inspired by LLVM's FileCheck | C++ | 106 | Apache License 2.0 | 2017-04-21 | 2026-12-02 | 2026-12-15 |
@@ -4165,11 +4165,11 @@ Statistics Date: 2026-12-25 15:33:23
 | [synthesizer-io](https://github.com/google/synthesizer-io) | None | Rust | 36 | Apache License 2.0 | 2017-04-27 | 2026-07-21 | 2024-06-11 |
 | [helm-broker](https://github.com/google/helm-broker) | None | Go | 32 | Apache License 2.0 | 2017-04-27 | 2026-07-21 | 2017-10-16 |
 | [automation-inspector](https://github.com/google/automation-inspector) | None | JavaScript | 29 | Apache License 2.0 | 2017-05-01 | 2026-07-21 | 2019-11-01 |
-| [kmsan](https://github.com/google/kmsan) | KernelMemorySanitizer, a detector of uses of uninitialized memory in the Linux kernel | C | 416 | Other | 2017-05-02 | 2026-11-30 | 2026-03-05 |
+| [kmsan](https://github.com/google/kmsan) | KernelMemorySanitizer, a detector of uses of uninitialized memory in the Linux kernel | C | 415 | Other | 2017-05-02 | 2026-12-26 | 2026-03-05 |
 | [chatbase-node](https://github.com/google/chatbase-node) | Quickly integrate your Node.js chatbot with Chatbase Analytics | JavaScript | 79 | Apache License 2.0 | 2017-05-04 | 2026-07-21 | 2020-02-24 |
 | [gousb](https://github.com/google/gousb) | gousb provides low-level interface for accessing USB devices | Go | 937 | Apache License 2.0 | 2017-05-05 | 2026-12-07 | 2026-10-29 |
 | [eslint-closure](https://github.com/google/eslint-closure) | ESLint Plugin and Config for the Google JavaScript Style Guide | JavaScript | 33 | Apache License 2.0 | 2017-05-05 | 2026-07-21 | 2024-06-11 |
-| [certificate-transparency-go](https://github.com/google/certificate-transparency-go) | Auditing for TLS certificates (Go code) | Go | 1224 | Other | 2017-05-08 | 2026-12-22 | 2026-12-08 |
+| [certificate-transparency-go](https://github.com/google/certificate-transparency-go) | Auditing for TLS certificates (Go code) | Go | 1225 | Other | 2017-05-08 | 2026-12-26 | 2026-12-08 |
 | [chkstream](https://github.com/google/chkstream) | Checked exception support in Java 8 streams via decorator. | Python | 19 | GNU General Public License v2.0 | 2017-05-08 | 2026-09-01 | 2017-05-09 |
 | [crclib.dart](https://github.com/google/crclib.dart) | None | Dart | 22 | Apache License 2.0 | 2017-05-08 | 2026-07-21 | 2021-12-09 |
 | [jsinterop-generator](https://github.com/google/jsinterop-generator) | Generates Java annotated with JsInterop from JavaScript extern sources | Java | 85 | Apache License 2.0 | 2017-05-12 | 2026-11-12 | 2026-12-16 |
@@ -4216,7 +4216,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [tcp_killer](https://github.com/google/tcp_killer) | Shuts down a TCP connection on Linux or macOS. Local and remote endpoint arguments can be copied from the output of 'netstat -lanW'. | Python | 217 | Apache License 2.0 | 2017-06-29 | 2026-07-21 | 2020-10-08 |
 | [bamboo-soy](https://github.com/google/bamboo-soy) | An intellij plugin supporting Closure Template language (Soy) | Java | 47 | Apache License 2.0 | 2017-07-05 | 2026-12-05 | 2023-11-28 |
 | [fscryptctl](https://github.com/google/fscryptctl) | Small C tool for Linux filesystem encryption | C | 149 | Apache License 2.0 | 2017-07-05 | 2026-12-17 | 2025-11-04 |
-| [go-cmp](https://github.com/google/go-cmp) | Package for comparing Go values in tests | Go | 4683 | BSD 3-Clause "New" or "Revised" License | 2017-07-07 | 2026-12-25 | 2026-11-13 |
+| [go-cmp](https://github.com/google/go-cmp) | Package for comparing Go values in tests | Go | 4682 | BSD 3-Clause "New" or "Revised" License | 2017-07-07 | 2026-12-26 | 2026-11-13 |
 | [nanopb-podspec](https://github.com/google/nanopb-podspec) | Manage CocoaPods nanopb distribution | Ruby | 7 | Other | 2017-07-07 | 2026-07-21 | 2026-03-04 |
 | [pubkeystore](https://github.com/google/pubkeystore) | SSH Pubkey Registry | Go | 23 | Apache License 2.0 | 2017-07-08 | 2026-07-21 | 2017-07-08 |
 | [testrunner-rosemary](https://github.com/google/testrunner-rosemary) | None | Java | 3 | Apache License 2.0 | 2017-07-10 | 2026-07-21 | 2017-07-13 |
@@ -4283,7 +4283,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [gnxi](https://github.com/google/gnxi) | gNXI Tools - gRPC Network Management/Operations Interface Tools | Python | 288 | Apache License 2.0 | 2017-09-26 | 2026-11-19 | 2026-08-25 |
 | [restor](https://github.com/google/restor) | Restor is a user-friendly application to (mass) image macOS computers from a single source | Objective-C | 223 | Apache License 2.0 | 2017-09-27 | 2026-12-22 | 2020-01-31 |
 | [macops-MOLXPCConnection](https://github.com/google/macops-MOLXPCConnection) | An NSXPCConnection wrapper that does signature validation | Objective-C | 27 | Other | 2017-09-27 | 2026-12-03 | 2024-04-08 |
-| [gsocguides](https://github.com/google/gsocguides) | Google Summer of Code Mentor and Student Guides | CSS | 547 | Other | 2017-09-27 | 2026-12-25 | 2026-12-09 |
+| [gsocguides](https://github.com/google/gsocguides) | Google Summer of Code Mentor and Student Guides | CSS | 548 | Other | 2017-09-27 | 2026-12-26 | 2026-12-09 |
 | [VRD](https://github.com/google/VRD) | None | Python | 6 | Apache License 2.0 | 2017-09-29 | 2026-07-21 | 2017-10-13 |
 | [tmppy](https://github.com/google/tmppy) | TMPPy is a subset of Python that can be compiled to C++ meta-functions using the py2tmp compiler. | Python | 33 | Apache License 2.0 | 2017-10-01 | 2026-07-22 | 2022-05-08 |
 | [skylark](https://github.com/google/skylark) | Skylark in Go: the Skylark configuration language, implemented in Go [MOVED to go.starlark.net] | Go | 1181 | BSD 3-Clause "New" or "Revised" License | 2017-10-02 | 2026-11-19 | 2019-03-12 |
@@ -4316,10 +4316,10 @@ Statistics Date: 2026-12-25 15:33:23
 | [hana-bq-beam-connector](https://github.com/google/hana-bq-beam-connector) | An Apache Beam pipeline used to sync data from SAP Hana to Google BigQuery. | None | 6 | Other | 2017-11-07 | 2026-07-21 | 2021-06-24 |
 | [self-published-geo](https://github.com/google/self-published-geo) | None | Python | 14 | Creative Commons Attribution 4.0 International | 2017-11-08 | 2026-07-21 | 2020-08-11 |
 | [easy-grid](https://github.com/google/easy-grid) | easy-grid is a React component factory that provides a declarative layout mechanism for utilizing CSS grid layouts. | JavaScript | 37 | Apache License 2.0 | 2017-11-08 | 2026-07-21 | 2019-03-04 |
-| [ffn](https://github.com/google/ffn) | Flood-Filling Networks for instance segmentation in 3d volumes. | Python | 365 | Apache License 2.0 | 2017-11-10 | 2026-12-25 | 2026-12-09 |
+| [ffn](https://github.com/google/ffn) | Flood-Filling Networks for instance segmentation in 3d volumes. | Python | 366 | Apache License 2.0 | 2017-11-10 | 2026-12-26 | 2026-12-09 |
 | [jsinterop-base](https://github.com/google/jsinterop-base) | Utilities for GWT and J2CL to interact with JavaScript beyond JsInterop | Java | 75 | Apache License 2.0 | 2017-11-10 | 2026-12-15 | 2026-12-04 |
 | [pinotify](https://github.com/google/pinotify) | None | Java | 6 | Apache License 2.0 | 2017-11-12 | 2026-07-21 | 2018-01-15 |
-| [wuffs](https://github.com/google/wuffs) | Wrangling Untrusted File Formats Safely | C | 4930 | Other | 2017-11-13 | 2026-12-25 | 2026-12-23 |
+| [wuffs](https://github.com/google/wuffs) | Wrangling Untrusted File Formats Safely | C | 4932 | Other | 2017-11-13 | 2026-12-26 | 2026-12-23 |
 | [har-sanitizer](https://github.com/google/har-sanitizer) | None | Python | 75 | Apache License 2.0 | 2017-11-13 | 2026-07-21 | 2024-05-20 |
 | [swift](https://github.com/google/swift) | The Swift Programming Language | None | 830 | - | 2017-11-13 | 2026-11-12 | 2020-12-30 |
 | [swift-clang](https://github.com/google/swift-clang) | None | C++ | 8 | - | 2017-11-13 | 2026-07-21 | 2019-10-27 |
@@ -4339,12 +4339,12 @@ Statistics Date: 2026-12-25 15:33:23
 | [dana](https://github.com/google/dana) | Test/benchmark regression and comparison system with dashboard | JavaScript | 120 | Apache License 2.0 | 2017-11-18 | 2026-12-19 | 2024-06-19 |
 | [crunchy](https://github.com/google/crunchy) | CrunchyCrypt - Safe and Simple Cryptography | C++ | 125 | Apache License 2.0 | 2017-11-21 | 2026-12-15 | 2019-08-25 |
 | [fleetspeak](https://github.com/google/fleetspeak) | None | Go | 157 | Apache License 2.0 | 2017-11-21 | 2026-12-22 | 2026-12-14 |
-| [deepvariant](https://github.com/google/deepvariant) | DeepVariant is an analysis pipeline that uses a deep neural network to call genetic variants from next-generation DNA sequencing data. | Python | 3864 | BSD 3-Clause "New" or "Revised" License | 2017-11-23 | 2026-12-24 | 2026-12-02 |
+| [deepvariant](https://github.com/google/deepvariant) | DeepVariant is an analysis pipeline that uses a deep neural network to call genetic variants from next-generation DNA sequencing data. | Python | 3863 | BSD 3-Clause "New" or "Revised" License | 2017-11-23 | 2026-12-25 | 2026-12-02 |
 | [pbvi](https://github.com/google/pbvi) | None | Python | 8 | Apache License 2.0 | 2017-11-23 | 2026-07-21 | 2017-11-23 |
 | [pyaedj](https://github.com/google/pyaedj) | None | Python | 9 | Apache License 2.0 | 2017-11-27 | 2026-07-21 | 2021-11-16 |
 | [pasta](https://github.com/google/pasta) | Library to refactor python code through AST manipulation. | Python | 360 | Apache License 2.0 | 2017-11-28 | 2026-12-06 | 2025-03-26 |
 | [idaidle](https://github.com/google/idaidle) | A plugin for the commercial IDA Pro disassembler that warns users if they leave their instance idling for too long. | C++ | 30 | Apache License 2.0 | 2017-11-30 | 2026-07-21 | 2026-07-17 |
-| [clasp](https://github.com/google/clasp) | 🔗 Command Line Apps Script Projects | TypeScript | 5949 | Apache License 2.0 | 2017-12-05 | 2026-12-25 | 2026-12-17 |
+| [clasp](https://github.com/google/clasp) | 🔗 Command Line Apps Script Projects | TypeScript | 5952 | Apache License 2.0 | 2017-12-05 | 2026-12-26 | 2026-12-17 |
 | [stumblybot](https://github.com/google/stumblybot) | Simple robot that executes voice commands through Google Assistant. | Python | 25 | Apache License 2.0 | 2017-12-05 | 2026-07-30 | 2017-12-16 |
 | [web-activities](https://github.com/google/web-activities) | None | JavaScript | 51 | Apache License 2.0 | 2017-12-05 | 2026-07-21 | 2019-05-14 |
 | [unigem-objective-c](https://github.com/google/unigem-objective-c) | Unicode Gems, a Mac app, an iOS app, and an iOS keyboard for letter-like unicode. | Objective-C | 25 | Apache License 2.0 | 2017-12-05 | 2026-07-21 | 2017-12-21 |
@@ -4444,11 +4444,11 @@ Statistics Date: 2026-12-25 15:33:23
 | [sshkey-audit](https://github.com/google/sshkey-audit) | Automate SSH key management | Go | 69 | Apache License 2.0 | 2018-03-13 | 2026-09-13 | 2022-10-26 |
 | [python-lakeside](https://github.com/google/python-lakeside) | None | Python | 47 | Apache License 2.0 | 2018-03-13 | 2026-07-21 | 2020-12-19 |
 | [desugar_jdk_libs](https://github.com/google/desugar_jdk_libs) | None | Java | 407 | GNU General Public License v2.0 | 2018-03-13 | 2026-12-10 | 2026-12-16 |
-| [go-containerregistry](https://github.com/google/go-containerregistry) | Go library and CLIs for working with container registries | Go | 4195 | Apache License 2.0 | 2018-03-14 | 2026-12-25 | 2026-12-23 |
+| [go-containerregistry](https://github.com/google/go-containerregistry) | Go library and CLIs for working with container registries | Go | 4198 | Apache License 2.0 | 2018-03-14 | 2026-12-25 | 2026-12-23 |
 | [cartoonset](https://github.com/google/cartoonset) | Code for the Cartoon Set webpage.  | HTML | 15 | Apache License 2.0 | 2018-03-20 | 2026-07-21 | 2020-05-21 |
 | [quickshift](https://github.com/google/quickshift) | A clustering algorithm that first finds the high-density regions (cluster-cores) of the data and then clusters the remaining points by hill-climbing. Such seedings act as more stable and expressive cluster-cores than the singleton modes found by popular algorithm such as mean shift. (https://arxiv.org/abs/1805.07909) | C++ | 71 | Apache License 2.0 | 2018-03-20 | 2026-07-21 | 2018-08-02 |
 | [GTXiLib](https://github.com/google/GTXiLib) | Google Toolbox for Accessibility for iOS | Objective-C | 235 | Apache License 2.0 | 2018-03-20 | 2026-11-19 | 2024-04-11 |
-| [go-cloud](https://github.com/google/go-cloud) | The Go Cloud Development Kit (Go CDK): A library and tools for open cloud development in Go. | Go | 9939 | Apache License 2.0 | 2018-03-21 | 2026-12-25 | 2026-12-24 |
+| [go-cloud](https://github.com/google/go-cloud) | The Go Cloud Development Kit (Go CDK): A library and tools for open cloud development in Go. | Go | 9939 | Apache License 2.0 | 2018-03-21 | 2026-12-25 | 2026-12-26 |
 | [emoji-scavenger-hunt](https://github.com/google/emoji-scavenger-hunt) | Emoji Scavenger Hunt is an experiment that leverages the power of neural networks and your phone’s camera to identify the real world versions of the emojis we use every day. | TypeScript | 810 | Apache License 2.0 | 2018-03-22 | 2026-11-28 | 2025-02-28 |
 | [vae-seq](https://github.com/google/vae-seq) | Variational Auto-Encoders in a Sequential Setting. | Python | 178 | Apache License 2.0 | 2018-03-23 | 2026-07-21 | 2018-03-23 |
 | [nucleus](https://github.com/google/nucleus) | Python and C++ code for reading and writing genomics data. | C++ | 802 | Other | 2018-03-26 | 2026-12-19 | 2021-12-09 |
@@ -4475,13 +4475,13 @@ Statistics Date: 2026-12-25 15:33:23
 | [aperture_supervision](https://github.com/google/aperture_supervision) | None | Python | 33 | Apache License 2.0 | 2018-04-25 | 2026-07-21 | 2018-04-25 |
 | [maddpg-replication](https://github.com/google/maddpg-replication) | None | Jupyter Notebook | 31 | Apache License 2.0 | 2018-04-26 | 2026-11-22 | 2018-06-25 |
 | [jwt_verify_lib](https://github.com/google/jwt_verify_lib) | Provide c++ library to verify JWT tokens | C++ | 46 | Apache License 2.0 | 2018-04-26 | 2026-07-21 | 2024-05-14 |
-| [google-ctf](https://github.com/google/google-ctf) | Google CTF | Python | 5071 | Apache License 2.0 | 2018-04-27 | 2026-12-25 | 2026-12-24 |
+| [google-ctf](https://github.com/google/google-ctf) | Google CTF | Python | 5071 | Apache License 2.0 | 2018-04-27 | 2026-12-26 | 2026-12-24 |
 | [pikov](https://github.com/google/pikov) | Tool to create and edit Pikov pixel art Markov chain animations. | Jupyter Notebook | 18 | Apache License 2.0 | 2018-04-27 | 2026-07-21 | 2021-06-30 |
 | [minions](https://github.com/google/minions) | Distributed filesystem scanner | Go | 130 | Apache License 2.0 | 2018-04-30 | 2026-07-28 | 2018-09-25 |
 | [galogen](https://github.com/google/galogen) | OpenGL Loader Generator | C++ | 50 | Apache License 2.0 | 2018-04-30 | 2026-12-11 | 2020-02-27 |
 | [statechart](https://github.com/google/statechart) | C++ StateChart Library | C++ | 121 | Apache License 2.0 | 2018-05-01 | 2026-09-27 | 2019-12-10 |
 | [cabal2bazel](https://github.com/google/cabal2bazel) | Haskell Bazel rules and cabal2bazel import tool. | Starlark | 43 | Apache License 2.0 | 2018-05-03 | 2026-07-21 | 2021-04-16 |
-| [bundletool](https://github.com/google/bundletool) | Bundletool is a command-line tool to manipulate Android App Bundles | Java | 4061 | Apache License 2.0 | 2018-05-04 | 2026-12-21 | 2025-12-15 |
+| [bundletool](https://github.com/google/bundletool) | Bundletool is a command-line tool to manipulate Android App Bundles | Java | 4062 | Apache License 2.0 | 2018-05-04 | 2026-12-25 | 2025-12-15 |
 | [badwolf-drivers](https://github.com/google/badwolf-drivers) | None | Go | 22 | Apache License 2.0 | 2018-05-05 | 2026-07-21 | 2025-05-12 |
 | [android-management-api-samples](https://github.com/google/android-management-api-samples) | None | Jupyter Notebook | 38 | Apache License 2.0 | 2018-05-07 | 2026-09-05 | 2026-08-11 |
 | [rally](https://github.com/google/rally) | None | Java | 38 | Apache License 2.0 | 2018-05-09 | 2026-07-21 | 2018-05-09 |
@@ -4504,14 +4504,14 @@ Statistics Date: 2026-12-25 15:33:23
 | [alertmanager-irc-relay](https://github.com/google/alertmanager-irc-relay) | Send Prometheus Alerts to IRC using Webhooks | Go | 60 | Apache License 2.0 | 2018-06-06 | 2026-12-09 | 2024-01-23 |
 | [quark](https://github.com/google/quark) | None | C | 10 | Apache License 2.0 | 2018-06-06 | 2026-07-21 | 2019-02-19 |
 | [fastboot-mobile](https://github.com/google/fastboot-mobile) | Android library for sending fastboot commands from an Android device to a device running fastboot. | Kotlin | 83 | Apache License 2.0 | 2018-06-08 | 2026-10-02 | 2018-06-08 |
-| [gif-for-cli](https://github.com/google/gif-for-cli) | None | Python | 2940 | Apache License 2.0 | 2018-06-14 | 2026-12-24 | 2023-08-05 |
+| [gif-for-cli](https://github.com/google/gif-for-cli) | None | Python | 2939 | Apache License 2.0 | 2018-06-14 | 2026-12-25 | 2023-08-05 |
 | [jws](https://github.com/google/jws) | JSON Web Signature (JWS) | Python | 62 | Apache License 2.0 | 2018-06-15 | 2026-07-21 | 2020-09-30 |
 | [dynamic-form](https://github.com/google/dynamic-form) | None | TypeScript | 29 | Apache License 2.0 | 2018-06-19 | 2026-08-13 | 2024-07-22 |
 | [gitprotocolio](https://github.com/google/gitprotocolio) | A Git protocol parser written in Go. | Go | 398 | Apache License 2.0 | 2018-06-19 | 2026-12-19 | 2021-07-04 |
 | [node-armor](https://github.com/google/node-armor) | None | None | 4 | - | 2018-06-20 | 2026-07-21 | 2018-06-20 |
 | [asr-recipes](https://github.com/google/asr-recipes) | None | Shell | 17 | Apache License 2.0 | 2018-06-22 | 2026-07-21 | 2018-07-29 |
 | [cssi-labs](https://github.com/google/cssi-labs) | None | HTML | 33 | Apache License 2.0 | 2018-06-23 | 2026-07-21 | 2021-07-27 |
-| [play-services-plugins](https://github.com/google/play-services-plugins) | Plugins to help with using Google Play services SDK. | Kotlin | 527 | Apache License 2.0 | 2018-06-27 | 2026-12-23 | 2026-12-15 |
+| [play-services-plugins](https://github.com/google/play-services-plugins) | Plugins to help with using Google Play services SDK. | Kotlin | 526 | Apache License 2.0 | 2018-06-27 | 2026-12-26 | 2026-12-15 |
 | [pybadges](https://github.com/google/pybadges) | A Python library for creating Github-style badges | Python | 491 | Apache License 2.0 | 2018-06-27 | 2026-11-19 | 2024-06-06 |
 | [gin-config](https://github.com/google/gin-config) | Gin provides a lightweight configuration framework for Python | Python | 2161 | Apache License 2.0 | 2018-06-27 | 2026-12-16 | 2026-12-10 |
 | [weighted-dict](https://github.com/google/weighted-dict) | None | Python | 19 | Apache License 2.0 | 2018-06-28 | 2026-07-21 | 2020-05-25 |
@@ -4537,7 +4537,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [0x0g-2018-badge](https://github.com/google/0x0g-2018-badge) | None | C | 19 | Apache License 2.0 | 2018-07-31 | 2026-07-21 | 2018-07-31 |
 | [payjs](https://github.com/google/payjs) | None | JavaScript | 7 | Apache License 2.0 | 2018-08-01 | 2026-09-22 | 2025-07-18 |
 | [adiantum](https://github.com/google/adiantum) | Adiantum and HPolyC specification and test vectors | C | 486 | MIT License | 2018-08-02 | 2026-12-12 | 2024-03-19 |
-| [filament](https://github.com/google/filament) | Filament is a real-time physically based rendering engine for Android, iOS, Windows, Linux, macOS, WebGPU, and WebGL2 | C++ | 20948 | Apache License 2.0 | 2018-08-03 | 2026-12-25 | 2026-12-23 |
+| [filament](https://github.com/google/filament) | Filament is a real-time physically based rendering engine for Android, iOS, Windows, Linux, macOS, WebGPU, and WebGL2 | C++ | 20954 | Apache License 2.0 | 2018-08-03 | 2026-12-26 | 2026-12-23 |
 | [graph-gen](https://github.com/google/graph-gen) | None | Python | 5 | Apache License 2.0 | 2018-08-03 | 2026-07-21 | 2019-10-23 |
 | [patrick](https://github.com/google/patrick) | Parameterized testing in R is kind of cool! | R | 146 | Apache License 2.0 | 2018-08-06 | 2026-10-31 | 2025-12-03 |
 | [node-dependency-analysis](https://github.com/google/node-dependency-analysis) | None | TypeScript | 17 | Apache License 2.0 | 2018-08-08 | 2026-07-21 | 2018-12-05 |
@@ -4575,7 +4575,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [python-temescal](https://github.com/google/python-temescal) | Python control for LG speaker systems | Python | 27 | Apache License 2.0 | 2018-10-15 | 2026-07-21 | 2023-03-23 |
 | [vscode-bigquery](https://github.com/google/vscode-bigquery) | A Visual Studio Code plugin for running BigQuery queries. | TypeScript | 150 | Apache License 2.0 | 2018-10-16 | 2026-12-04 | 2023-07-08 |
 | [copper](https://github.com/google/copper) | Copper is a module aimed at providing low-level hardware abstraction layers (HAL) as Python modules. | Python | 16 | Apache License 2.0 | 2018-10-16 | 2026-07-21 | 2019-08-19 |
-| [model-viewer](https://github.com/google/model-viewer) | Easily display interactive 3D models on the web and in AR!  | TypeScript | 8471 | Apache License 2.0 | 2018-10-18 | 2026-12-25 | 2026-12-23 |
+| [model-viewer](https://github.com/google/model-viewer) | Easily display interactive 3D models on the web and in AR!  | TypeScript | 8475 | Apache License 2.0 | 2018-10-18 | 2026-12-26 | 2026-12-23 |
 | [uis-rnn](https://github.com/google/uis-rnn) | This is the library for the Unbounded Interleaved-State Recurrent Neural Network (UIS-RNN) algorithm, corresponding to the paper Fully Supervised Speaker Diarization. | Python | 1587 | Apache License 2.0 | 2018-10-23 | 2026-12-02 | 2024-09-25 |
 | [starlark-go](https://github.com/google/starlark-go) | Starlark in Go: the Starlark configuration language, implemented in Go | Go | 2814 | BSD 3-Clause "New" or "Revised" License | 2018-10-23 | 2026-12-24 | 2026-12-21 |
 | [GiftStick](https://github.com/google/GiftStick) | 1-Click push forensics evidence to the cloud | Python | 142 | Apache License 2.0 | 2018-10-23 | 2026-12-05 | 2026-03-18 |
@@ -4620,7 +4620,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [dspl](https://github.com/google/dspl) | Schema and utilities for Google Dataset Publishing Language | Python | 62 | BSD 3-Clause "New" or "Revised" License | 2018-12-20 | 2026-10-27 | 2021-03-23 |
 | [cloud-function-edit-drive-permissions](https://github.com/google/cloud-function-edit-drive-permissions) | This sample Cloud Function code is designed to remove permissions from a Drive file where the file is visible across the entire domain. The Function is triggered against a Pub/Sub payload that contains Drive document metadata and sharing events that would prompt the Function to execute. | Python | 15 | Apache License 2.0 | 2018-12-31 | 2026-07-21 | 2019-10-10 |
 | [web-hv](https://github.com/google/web-hv) | A web based tool for inspecting UI of an in-development android app | JavaScript | 49 | Apache License 2.0 | 2019-01-02 | 2026-07-21 | 2026-11-13 |
-| [ink](https://github.com/google/ink) | Google Ink | C++ | 116 | Apache License 2.0 | 2019-01-02 | 2026-12-25 | 2026-12-25 |
+| [ink](https://github.com/google/ink) | Google Ink | C++ | 116 | Apache License 2.0 | 2019-01-02 | 2026-12-25 | 2026-12-26 |
 | [tachometer](https://github.com/google/tachometer) | Statistically rigorous benchmark runner for the web | TypeScript | 729 | BSD 3-Clause "New" or "Revised" License | 2019-01-15 | 2026-12-14 | 2025-07-03 |
 | [hangouts-chat-bot-cloud-function-nodejs-example](https://github.com/google/hangouts-chat-bot-cloud-function-nodejs-example) | Example of a Hangouts Chat Bot on Google Cloud Functions | JavaScript | 16 | Apache License 2.0 | 2019-01-15 | 2026-07-21 | 2019-01-16 |
 | [supl-client](https://github.com/google/supl-client) | None | Java | 76 | Apache License 2.0 | 2019-01-15 | 2026-07-21 | 2024-09-19 |
@@ -4650,7 +4650,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [codeu-starter-project](https://github.com/google/codeu-starter-project) | None | Java | 12 | Apache License 2.0 | 2019-02-08 | 2026-07-21 | 2022-09-01 |
 | [typedoc-neo-theme](https://github.com/google/typedoc-neo-theme) | None | HTML | 86 | Apache License 2.0 | 2019-02-12 | 2026-07-21 | 2023-07-12 |
 | [orismologer](https://github.com/google/orismologer) | Orismologer is a network telemetry translation framework written in Go | Go | 11 | Apache License 2.0 | 2019-02-13 | 2026-07-21 | 2019-02-13 |
-| [devx-tools](https://github.com/google/devx-tools) | Tools at Google for mobile development and testing | Go | 73 | Apache License 2.0 | 2019-02-13 | 2026-11-06 | 2024-04-02 |
+| [devx-tools](https://github.com/google/devx-tools) | Tools at Google for mobile development and testing | Go | 74 | Apache License 2.0 | 2019-02-13 | 2026-12-25 | 2024-04-02 |
 | [roman-word-bubbling](https://github.com/google/roman-word-bubbling) | None | CSS | 6 | Apache License 2.0 | 2019-02-13 | 2026-07-21 | 2020-10-27 |
 | [nodejs-container-image-builder](https://github.com/google/nodejs-container-image-builder) | a container registry client and image builder with support for protocol version 2 and no docker dependency | TypeScript | 74 | Apache License 2.0 | 2019-02-13 | 2026-07-21 | 2024-07-15 |
 | [flutter-provide](https://github.com/google/flutter-provide) | A simple framework for state management in Flutter. | Dart | 799 | BSD 3-Clause "New" or "Revised" License | 2019-02-14 | 2026-12-22 | 2021-06-24 |
@@ -4734,7 +4734,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [blockly-experimental](https://github.com/google/blockly-experimental) | None | JavaScript | 8 | Apache License 2.0 | 2019-07-03 | 2026-07-21 | 2020-01-30 |
 | [driblet](https://github.com/google/driblet) | None | Python | 19 | Apache License 2.0 | 2019-07-09 | 2026-07-21 | 2023-05-22 |
 | [ghc-source-gen](https://github.com/google/ghc-source-gen) | Library for generating Haskell source files and code fragments. | Haskell | 99 | BSD 3-Clause "New" or "Revised" License | 2019-07-09 | 2026-12-21 | 2026-11-18 |
-| [brain-tokyo-workshop](https://github.com/google/brain-tokyo-workshop) | 🧠🗼 | Jupyter Notebook | 1283 | Apache License 2.0 | 2019-07-10 | 2026-12-24 | 2024-07-09 |
+| [brain-tokyo-workshop](https://github.com/google/brain-tokyo-workshop) | 🧠🗼 | Jupyter Notebook | 1282 | Apache License 2.0 | 2019-07-10 | 2026-12-26 | 2024-07-09 |
 | [common-sk](https://github.com/google/common-sk) | This is the common set of JS libraries used by Skia Infrastructure. | TypeScript | 10 | Apache License 2.0 | 2019-07-10 | 2026-07-21 | 2023-04-28 |
 | [struct2tensor](https://github.com/google/struct2tensor) | struct2tensor is a library for parsing and manipulating structured data inside of tensorflow. | Python | 36 | Apache License 2.0 | 2019-07-10 | 2026-08-14 | 2026-12-18 |
 | [brandometer](https://github.com/google/brandometer) | None | Python | 10 | Apache License 2.0 | 2019-07-11 | 2026-07-21 | 2024-05-06 |
@@ -4743,7 +4743,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [bulkan](https://github.com/google/bulkan) | None | TypeScript | 7 | Other | 2019-07-18 | 2026-07-21 | 2024-06-27 |
 | [usd_from_gltf](https://github.com/google/usd_from_gltf) | None | C++ | 573 | Apache License 2.0 | 2019-07-19 | 2026-10-25 | 2023-04-03 |
 | [tweakr](https://github.com/google/tweakr) | A Library for Remote Debugging, Autogenerating Settings/Preference UIs, and Wizard-of-Ozing | JavaScript | 27 | Apache License 2.0 | 2019-07-23 | 2026-07-21 | 2024-06-17 |
-| [tf-quant-finance](https://github.com/google/tf-quant-finance) | High-performance TensorFlow library for quantitative finance. | Python | 5716 | Apache License 2.0 | 2019-07-24 | 2026-12-25 | 2026-12-21 |
+| [tf-quant-finance](https://github.com/google/tf-quant-finance) | High-performance TensorFlow library for quantitative finance. | Python | 5717 | Apache License 2.0 | 2019-07-24 | 2026-12-26 | 2026-12-21 |
 | [schedviz](https://github.com/google/schedviz) | A tool for gathering and visualizing kernel scheduling traces on Linux machines | Go | 531 | Apache License 2.0 | 2019-07-24 | 2026-12-15 | 2024-06-11 |
 | [jse4conf](https://github.com/google/jse4conf) | None | Java | 6 | Apache License 2.0 | 2019-07-24 | 2026-07-24 | 2025-05-22 |
 | [AFL](https://github.com/google/AFL) | american fuzzy lop - a security-oriented fuzzer | C | 4203 | Apache License 2.0 | 2019-07-25 | 2026-12-13 | 2021-07-05 |
@@ -4762,7 +4762,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [fusion-tables-drive-export](https://github.com/google/fusion-tables-drive-export) | None | TypeScript | 7 | Apache License 2.0 | 2019-08-07 | 2026-07-21 | 2024-06-17 |
 | [edward2](https://github.com/google/edward2) | A simple probabilistic programming language. | Jupyter Notebook | 719 | Apache License 2.0 | 2019-08-07 | 2026-12-22 | 2026-12-10 |
 | [intellij-protocol-buffer-editor](https://github.com/google/intellij-protocol-buffer-editor) | Protocol Buffers support for IntelliJ | Java | 19 | Apache License 2.0 | 2019-08-08 | 2026-07-21 | 2019-08-14 |
-| [live-transcribe-speech-engine](https://github.com/google/live-transcribe-speech-engine) | Live Transcribe is an Android application that provides real-time captioning for people who are deaf or hard of hearing. This repository contains the Android client libraries for communicating with Google's Cloud Speech API that are used in Live Transcribe. | Java | 1503 | Apache License 2.0 | 2019-08-08 | 2026-11-28 | 2022-07-20 |
+| [live-transcribe-speech-engine](https://github.com/google/live-transcribe-speech-engine) | Live Transcribe is an Android application that provides real-time captioning for people who are deaf or hard of hearing. This repository contains the Android client libraries for communicating with Google's Cloud Speech API that are used in Live Transcribe. | Java | 1502 | Apache License 2.0 | 2019-08-08 | 2026-12-25 | 2022-07-20 |
 | [grpc-kapt](https://github.com/google/grpc-kapt) | Annotation driven gRPC clients & servers in Kotlin | Kotlin | 26 | Apache License 2.0 | 2019-08-08 | 2026-07-21 | 2019-08-09 |
 | [lintush](https://github.com/google/lintush) | Interactive CLI for conventional commit messages 🦄 | JavaScript | 62 | Apache License 2.0 | 2019-08-13 | 2026-11-07 | 2024-11-18 |
 | [wikiloop-explorer](https://github.com/google/wikiloop-explorer) | None | Vue | 7 | Apache License 2.0 | 2019-08-14 | 2026-12-11 | 2024-07-15 |
@@ -4777,7 +4777,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [creative-screenshots](https://github.com/google/creative-screenshots) | None | TypeScript | 17 | Apache License 2.0 | 2019-08-21 | 2026-07-21 | 2024-06-18 |
 | [boundedwait](https://github.com/google/boundedwait) | None | Go | 7 | Apache License 2.0 | 2019-08-21 | 2026-07-21 | 2019-09-03 |
 | [rust-async-coap](https://github.com/google/rust-async-coap) | A flexible, asynchronous library for using and serving CoAP resources in Rust. | Rust | 47 | Apache License 2.0 | 2019-08-21 | 2026-07-21 | 2022-01-16 |
-| [tcmalloc](https://github.com/google/tcmalloc) | None | C++ | 5432 | Apache License 2.0 | 2019-08-23 | 2026-12-23 | 2026-12-25 |
+| [tcmalloc](https://github.com/google/tcmalloc) | None | C++ | 5433 | Apache License 2.0 | 2019-08-23 | 2026-12-25 | 2026-12-26 |
 | [night-sight](https://github.com/google/night-sight) | This is a github to host the webpage for: Handheld Mobile Photography in Very Low Light | None | 85 | Apache License 2.0 | 2019-08-23 | 2026-07-21 | 2020-03-02 |
 | [tcli](https://github.com/google/tcli) | None | Python | 9 | Apache License 2.0 | 2019-08-26 | 2026-11-10 | 2026-11-10 |
 | [webpackager](https://github.com/google/webpackager) | None | Go | 76 | Apache License 2.0 | 2019-08-26 | 2026-11-20 | 2024-12-11 |
@@ -4792,21 +4792,21 @@ Statistics Date: 2026-12-25 15:33:23
 | [go-cmdtest](https://github.com/google/go-cmdtest) | This package simplifies testing of command-line interfaces. | Go | 180 | Apache License 2.0 | 2019-09-03 | 2026-11-06 | 2023-09-18 |
 | [marl](https://github.com/google/marl) | A hybrid thread / fiber task scheduler written in C++ 11 | C++ | 2002 | Apache License 2.0 | 2019-09-03 | 2026-12-15 | 2026-04-27 |
 | [differential-privacy](https://github.com/google/differential-privacy) | Google's differential privacy libraries. | Go | 3386 | Apache License 2.0 | 2019-09-04 | 2026-12-22 | 2026-12-23 |
-| [eng-practices](https://github.com/google/eng-practices) | Google's Engineering Practices documentation | None | 23266 | Other | 2019-09-04 | 2026-12-24 | 2024-09-19 |
+| [eng-practices](https://github.com/google/eng-practices) | Google's Engineering Practices documentation | None | 23265 | Other | 2019-09-04 | 2026-12-26 | 2024-09-19 |
 | [flutter_minimal_store](https://github.com/google/flutter_minimal_store) | None | Dart | 23 | Apache License 2.0 | 2019-09-05 | 2026-07-21 | 2022-11-01 |
-| [highway](https://github.com/google/highway) | Performance-portable, length-agnostic SIMD with runtime dispatch | C++ | 6060 | Other | 2019-09-06 | 2026-12-25 | 2026-12-25 |
+| [highway](https://github.com/google/highway) | Performance-portable, length-agnostic SIMD with runtime dispatch | C++ | 6061 | Other | 2019-09-06 | 2026-12-26 | 2026-12-25 |
 | [llvm-propeller](https://github.com/google/llvm-propeller) | PROPELLER: Profile Guided Optimizing Large Scale LLVM-based Relinker | C++ | 564 | Apache License 2.0 | 2019-09-09 | 2026-12-22 | 2026-12-21 |
 | [oculi](https://github.com/google/oculi) | A Google Cloud-based pipeline for tagging image and video ads based on their content, enabling advanced creative analysis. | Jupyter Notebook | 63 | Apache License 2.0 | 2019-09-09 | 2026-07-21 | 2024-06-17 |
 | [scaaml](https://github.com/google/scaaml) | SCAAML: Side Channel Attacks Assisted with Machine Learning | Python | 209 | Apache License 2.0 | 2019-09-09 | 2026-12-17 | 2026-12-23 |
 | [poseshield-tfjs](https://github.com/google/poseshield-tfjs) | None | Vue | 13 | Apache License 2.0 | 2019-09-09 | 2026-12-11 | 2024-07-15 |
-| [XNNPACK](https://github.com/google/XNNPACK) | High-efficiency floating-point neural network inference operators for mobile, server, and Web | C | 2551 | Other | 2019-09-13 | 2026-12-25 | 2026-12-24 |
+| [XNNPACK](https://github.com/google/XNNPACK) | High-efficiency floating-point neural network inference operators for mobile, server, and Web | C | 2551 | Other | 2019-09-13 | 2026-12-25 | 2026-12-26 |
 | [jsinterop-annotations](https://github.com/google/jsinterop-annotations) | JsInterop java annotations for J2CL and GWT | Java | 25 | Apache License 2.0 | 2019-09-18 | 2026-11-02 | 2026-12-04 |
 | [walk](https://github.com/google/walk) | Plan 9 style utilities to replace find(1) | C | 78 | Apache License 2.0 | 2019-09-19 | 2026-07-21 | 2020-08-14 |
 | [transperf](https://github.com/google/transperf) | a tool for testing transport protocol performance over emulated network scenarios | Python | 211 | Apache License 2.0 | 2019-09-19 | 2026-08-20 | 2021-05-22 |
 | [webrisk](https://github.com/google/webrisk) | None | Go | 91 | Apache License 2.0 | 2019-10-01 | 2026-12-07 | 2026-12-11 |
 | [splice](https://github.com/google/splice) | Splice enables Microsoft Active Directory domain joins from any network. | Go | 70 | Apache License 2.0 | 2019-10-02 | 2026-11-12 | 2026-11-16 |
 | [nginx-sxg-module](https://github.com/google/nginx-sxg-module) | NGINX SXG module | C | 84 | Apache License 2.0 | 2019-10-03 | 2026-07-21 | 2021-11-03 |
-| [trax](https://github.com/google/trax) | Trax — Deep Learning with Clear Code and Speed | Python | 8298 | Apache License 2.0 | 2019-10-05 | 2026-12-18 | 2025-09-26 |
+| [trax](https://github.com/google/trax) | Trax — Deep Learning with Clear Code and Speed | Python | 8297 | Apache License 2.0 | 2019-10-05 | 2026-12-26 | 2025-09-26 |
 | [gfbuild-SPIRV-Tools](https://github.com/google/gfbuild-SPIRV-Tools) | A set of scripts for building SPIRV-Tools for the GraphicsFuzz project | Shell | 11 | Apache License 2.0 | 2019-10-08 | 2026-07-21 | 2022-04-20 |
 | [AndroidForegroundCompat](https://github.com/google/AndroidForegroundCompat) | Backported view foreground support for Android 5.0+ | Java | 64 | Apache License 2.0 | 2019-10-12 | 2026-07-21 | 2022-04-29 |
 | [llvm-premerge-checks](https://github.com/google/llvm-premerge-checks) | CI system for premerge-testing in LLVM project | Python | 43 | Apache License 2.0 | 2019-10-14 | 2026-07-21 | 2025-06-05 |
@@ -4853,10 +4853,10 @@ Statistics Date: 2026-12-25 15:33:23
 | [memcpy-gemm](https://github.com/google/memcpy-gemm) | None | C++ | 16 | Apache License 2.0 | 2019-12-05 | 2026-07-21 | 2023-03-23 |
 | [visqol](https://github.com/google/visqol) | Perceptual Quality Estimator for speech and audio | Python | 945 | Apache License 2.0 | 2019-12-06 | 2026-12-25 | 2026-12-15 |
 | [multi-task-architecture-search](https://github.com/google/multi-task-architecture-search) | None | Python | 12 | Apache License 2.0 | 2019-12-09 | 2026-07-21 | 2019-12-10 |
-| [perfetto](https://github.com/google/perfetto) | Production-grade client-side tracing, profiling, and analysis for complex software systems. | C++ | 7000 | Apache License 2.0 | 2019-12-10 | 2026-12-25 | 2026-12-25 |
+| [perfetto](https://github.com/google/perfetto) | Production-grade client-side tracing, profiling, and analysis for complex software systems. | C++ | 7001 | Apache License 2.0 | 2019-12-10 | 2026-12-25 | 2026-12-26 |
 | [eidos-audition](https://github.com/google/eidos-audition) | Collection of auditory models. | C++ | 35 | GNU General Public License v3.0 | 2019-12-12 | 2026-11-28 | 2024-02-04 |
 | [gpu-runtime](https://github.com/google/gpu-runtime) | None | C++ | 18 | Apache License 2.0 | 2019-12-17 | 2026-07-21 | 2019-12-18 |
-| [OpenSK](https://github.com/google/OpenSK) | OpenSK is an open-source implementation for security keys written in Rust that supports both FIDO U2F and FIDO2 standards. | Rust | 3513 | Apache License 2.0 | 2019-12-17 | 2026-12-24 | 2026-12-22 |
+| [OpenSK](https://github.com/google/OpenSK) | OpenSK is an open-source implementation for security keys written in Rust that supports both FIDO U2F and FIDO2 standards. | Rust | 3514 | Apache License 2.0 | 2019-12-17 | 2026-12-26 | 2026-12-22 |
 | [lifetime_value](https://github.com/google/lifetime_value) | None | Jupyter Notebook | 378 | Apache License 2.0 | 2019-12-17 | 2026-12-07 | 2024-08-08 |
 | [it-cert-automation](https://github.com/google/it-cert-automation) | Code shown in the videos for the Google IT Automation with Python Professional Certificate | Python | 18 | Apache License 2.0 | 2019-12-17 | 2026-07-21 | 2020-10-01 |
 | [it-cert-automation-practice](https://github.com/google/it-cert-automation-practice) | Google IT Automation with Python Professional Certificate - Practice files | Python | 1049 | Apache License 2.0 | 2019-12-17 | 2026-12-21 | 2024-08-21 |
@@ -4883,7 +4883,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [argh](https://github.com/google/argh) | Rust derive-based argument parsing optimized for code size | Rust | 1969 | BSD 3-Clause "New" or "Revised" License | 2020-01-30 | 2026-12-22 | 2026-05-27 |
 | [pwlfit](https://github.com/google/pwlfit) | None | Jupyter Notebook | 42 | Apache License 2.0 | 2020-01-31 | 2026-12-15 | 2026-12-10 |
 | [sqlcommenter](https://github.com/google/sqlcommenter) | None | PHP | 630 | Apache License 2.0 | 2020-01-31 | 2026-12-05 | 2025-03-26 |
-| [fuzzbench](https://github.com/google/fuzzbench) | FuzzBench - Fuzzer benchmarking as a service. | Python | 1217 | Apache License 2.0 | 2020-02-04 | 2026-12-24 | 2026-12-04 |
+| [fuzzbench](https://github.com/google/fuzzbench) | FuzzBench - Fuzzer benchmarking as a service. | Python | 1218 | Apache License 2.0 | 2020-02-04 | 2026-12-25 | 2026-12-04 |
 | [cloud-forensics-utils](https://github.com/google/cloud-forensics-utils) | Python library to carry out DFIR analysis on the Cloud | Python | 512 | Apache License 2.0 | 2020-02-04 | 2026-11-26 | 2026-12-11 |
 | [cel-policy-templates-go](https://github.com/google/cel-policy-templates-go) | Fast, templated, policy evaluation for networking, access, and admission control | Go | 74 | Apache License 2.0 | 2020-02-04 | 2026-12-03 | 2024-03-13 |
 | [dv360-api](https://github.com/google/dv360-api) | None | JavaScript | 37 | Apache License 2.0 | 2020-02-10 | 2026-12-14 | 2021-06-11 |
@@ -4996,7 +4996,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [step197-2020](https://github.com/google/step197-2020) | None | Java | 4 | Apache License 2.0 | 2020-06-19 | 2026-07-21 | 2024-03-26 |
 | [standard-payments](https://github.com/google/standard-payments) | None | None | 5 | Other | 2020-06-19 | 2026-07-21 | 2022-01-04 |
 | [lexical-masks](https://github.com/google/lexical-masks) | None | Python | 8 | Apache License 2.0 | 2020-06-19 | 2026-07-21 | 2021-09-20 |
-| [cabbie](https://github.com/google/cabbie) | A client side tool for managing the installation of Microsoft Windows updates on a device. | Go | 106 | Apache License 2.0 | 2020-06-22 | 2026-12-20 | 2026-12-19 |
+| [cabbie](https://github.com/google/cabbie) | A client side tool for managing the installation of Microsoft Windows updates on a device. | Go | 107 | Apache License 2.0 | 2020-06-22 | 2026-12-25 | 2026-12-19 |
 | [project-OCEAN](https://github.com/google/project-OCEAN) | Project OCEAN is an open science collaboration focused on understanding the open source ecosystems creating datasets that enable research and forming a clear understanding of the state of open source communities. | Python | 55 | Apache License 2.0 | 2020-06-23 | 2026-07-21 | 2025-03-12 |
 | [accname](https://github.com/google/accname) | None | TypeScript | 33 | Other | 2020-06-24 | 2026-07-21 | 2024-06-19 |
 | [dqm](https://github.com/google/dqm) | A simple platform dedicated to data quality issues detection, especially in the context of online advertising. | Python | 25 | Apache License 2.0 | 2020-06-24 | 2026-09-07 | 2024-06-18 |
@@ -5074,7 +5074,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [libprio-cc](https://github.com/google/libprio-cc) | None | C++ | 9 | Apache License 2.0 | 2020-09-18 | 2026-07-21 | 2020-11-10 |
 | [llvm-project](https://github.com/google/llvm-project) | The LLVM Project is a collection of modular and reusable compiler and toolchain technologies. Note: the repository does not accept github pull requests at this moment. Please submit your patches at http://reviews.llvm.org. | None | 8 | - | 2020-09-18 | 2026-07-21 | 2020-09-18 |
 | [aistreams](https://github.com/google/aistreams) | None | C++ | 6 | Apache License 2.0 | 2020-09-22 | 2026-07-21 | 2021-01-07 |
-| [ksp](https://github.com/google/ksp) | Kotlin Symbol Processing API | Kotlin | 3482 | Apache License 2.0 | 2020-09-22 | 2026-12-25 | 2026-12-22 |
+| [ksp](https://github.com/google/ksp) | Kotlin Symbol Processing API | Kotlin | 3484 | Apache License 2.0 | 2020-09-22 | 2026-12-25 | 2026-12-22 |
 | [mimosa](https://github.com/google/mimosa) | Multiple input multiple output switch (MIMOSA) hardware. | C++ | 25 | Apache License 2.0 | 2020-09-22 | 2026-07-21 | 2021-09-20 |
 | [slo-generator](https://github.com/google/slo-generator) | SLO Generator computes SLIs, SLOs, Error Budgets and Burn Rates from supported backends, then exports an SLO report to supported targets. | Python | 570 | Apache License 2.0 | 2020-09-25 | 2026-12-09 | 2026-08-12 |
 | [outrigger](https://github.com/google/outrigger) | None | JavaScript | 4 | Apache License 2.0 | 2020-09-29 | 2026-07-21 | 2023-11-29 |
@@ -5136,8 +5136,8 @@ Statistics Date: 2026-12-25 15:33:23
 | [retiming](https://github.com/google/retiming) | Code for "Layered Neural Rendering for Retiming People in Video." | Python | 177 | Apache License 2.0 | 2021-01-06 | 2026-08-20 | 2021-01-07 |
 | [binja-hexagon](https://github.com/google/binja-hexagon) | None | Python | 118 | GNU General Public License v2.0 | 2021-01-06 | 2026-08-16 | 2024-02-29 |
 | [season-of-docs](https://github.com/google/season-of-docs) | Supporting materials for Google's Season of Docs program | None | 573 | Creative Commons Attribution 4.0 International | 2021-01-07 | 2026-11-19 | 2024-11-14 |
-| [osv.dev](https://github.com/google/osv.dev) | Open source vulnerability DB and triage service. | Go | 3170 | Apache License 2.0 | 2021-01-08 | 2026-12-24 | 2026-12-23 |
-| [spirv-tutor](https://github.com/google/spirv-tutor) | None | Shell | 82 | Apache License 2.0 | 2021-01-08 | 2026-10-12 | 2022-09-09 |
+| [osv.dev](https://github.com/google/osv.dev) | Open source vulnerability DB and triage service. | Go | 3173 | Apache License 2.0 | 2021-01-08 | 2026-12-26 | 2026-12-23 |
+| [spirv-tutor](https://github.com/google/spirv-tutor) | None | Shell | 83 | Apache License 2.0 | 2021-01-08 | 2026-12-26 | 2022-09-09 |
 | [aistplusplus_dataset](https://github.com/google/aistplusplus_dataset) | AIST++ Dataset Webpage: https://google.github.io/aistplusplus_dataset | JavaScript | 22 | - | 2021-01-08 | 2026-11-12 | 2026-04-08 |
 | [aistplusplus_api](https://github.com/google/aistplusplus_api) | API to support AIST++ Dataset: https://google.github.io/aistplusplus_dataset | Python | 392 | Apache License 2.0 | 2021-01-13 | 2026-12-22 | 2023-04-10 |
 | [GoogleUtilities](https://github.com/google/GoogleUtilities) | None | Objective-C | 136 | Apache License 2.0 | 2021-01-13 | 2026-12-21 | 2026-12-23 |
@@ -5154,7 +5154,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [nerfies](https://github.com/google/nerfies) | This is the code for Deformable Neural Radiance Fields, a.k.a. Nerfies. | Python | 1974 | Apache License 2.0 | 2021-01-21 | 2026-12-15 | 2024-04-22 |
 | [secrets-gradle-plugin](https://github.com/google/secrets-gradle-plugin) | A Gradle plugin for providing your secrets to your Android project. | Kotlin | 1282 | Apache License 2.0 | 2021-01-26 | 2026-12-16 | 2026-12-16 |
 | [image-supplemental-feed-creator](https://github.com/google/image-supplemental-feed-creator) | None | Python | 3 | Apache License 2.0 | 2021-01-27 | 2026-07-21 | 2021-02-01 |
-| [monster-mash](https://github.com/google/monster-mash) | None | C++ | 1334 | Apache License 2.0 | 2021-01-28 | 2026-12-19 | 2026-12-10 |
+| [monster-mash](https://github.com/google/monster-mash) | None | C++ | 1335 | Apache License 2.0 | 2021-01-28 | 2026-12-26 | 2026-12-10 |
 | [GCP-deployment-scripts-for-PI-Core](https://github.com/google/GCP-deployment-scripts-for-PI-Core) | None | PowerShell | 8 | Apache License 2.0 | 2021-02-01 | 2026-07-21 | 2022-08-12 |
 | [fuchsiaware](https://github.com/google/fuchsiaware) | None | TypeScript | 17 | Apache License 2.0 | 2021-02-01 | 2026-07-21 | 2023-06-22 |
 | [chrometracing](https://github.com/google/chrometracing) | libraries for various programming languages that make it easy to generate per-process trace files that can be loaded into chrome://tracing | Go | 45 | Apache License 2.0 | 2021-02-04 | 2026-07-21 | 2022-06-29 |
@@ -5181,7 +5181,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [megalista](https://github.com/google/megalista) | First Party data integration solution built for marketing teams to enable audience and conversion onboarding into Google Marketing products (Google Ads, Campaign Manager, Google Analytics). | Python | 144 | Apache License 2.0 | 2021-03-09 | 2026-07-21 | 2025-01-02 |
 | [CFU-Playground](https://github.com/google/CFU-Playground) | Want a faster ML processor? Do it yourself! -- A framework for playing with custom opcodes to accelerate TensorFlow Lite for Microcontrollers (TFLM).    . . . . .   Online tutorial: https://google.github.io/CFU-Playground/   For reference docs, see the link below. | Verilog | 575 | Apache License 2.0 | 2021-03-09 | 2026-12-24 | 2026-02-26 |
 | [k8s-digester](https://github.com/google/k8s-digester) | Add digests to container and init container images in Kubernetes pod and pod template specs. Use either as a mutating admission webhook, or as a client-side KRM function with kpt or kustomize. | Go | 163 | Apache License 2.0 | 2021-03-09 | 2026-12-01 | 2026-02-25 |
-| [mediapy](https://github.com/google/mediapy) | This Python library makes it easy to display images and videos in a notebook. | Jupyter Notebook | 454 | Apache License 2.0 | 2021-03-11 | 2026-12-23 | 2026-12-13 |
+| [mediapy](https://github.com/google/mediapy) | This Python library makes it easy to display images and videos in a notebook. | Jupyter Notebook | 454 | Apache License 2.0 | 2021-03-11 | 2026-12-25 | 2026-12-13 |
 | [skywater-pdk-actions](https://github.com/google/skywater-pdk-actions) | GitHub Actions for usage with Google's 130nm manufacturable PDK for SkyWater Technology found @ https://github.com/google/skywater-pdk | Python | 16 | Apache License 2.0 | 2021-03-12 | 2026-07-21 | 2021-06-03 |
 | [hubvantage](https://github.com/google/hubvantage) | None | JavaScript | 6 | Apache License 2.0 | 2021-03-15 | 2026-07-21 | 2021-03-16 |
 | [http_pattern_matcher](https://github.com/google/http_pattern_matcher) | None | C++ | 6 | Apache License 2.0 | 2021-03-15 | 2026-07-21 | 2021-03-17 |
@@ -5189,9 +5189,9 @@ Statistics Date: 2026-12-25 15:33:23
 | [sge-monorepo](https://github.com/google/sge-monorepo) | Open source of the build infrastructure used by Stadia Games & Entertainment | Go | 76 | Apache License 2.0 | 2021-03-18 | 2026-07-21 | 2021-03-21 |
 | [distributed_point_functions](https://github.com/google/distributed_point_functions) | An Implementation of Incremental Distributed Point Functions in C++ | C++ | 86 | Apache License 2.0 | 2021-03-18 | 2026-12-10 | 2026-12-11 |
 | [lecam-gan](https://github.com/google/lecam-gan) | Regularizing Generative Adversarial Networks under Limited Data (CVPR 2021) | Jupyter Notebook | 166 | Apache License 2.0 | 2021-03-19 | 2026-07-21 | 2024-05-20 |
-| [lyra](https://github.com/google/lyra) | A Very Low-Bitrate Codec for Speech Compression | C++ | 3989 | Apache License 2.0 | 2021-03-19 | 2026-12-25 | 2024-08-20 |
+| [lyra](https://github.com/google/lyra) | A Very Low-Bitrate Codec for Speech Compression | C++ | 3990 | Apache License 2.0 | 2021-03-19 | 2026-12-26 | 2024-08-20 |
 | [jax-cfd](https://github.com/google/jax-cfd) | Computational Fluid Dynamics in JAX | Jupyter Notebook | 978 | Apache License 2.0 | 2021-03-22 | 2026-12-12 | 2026-10-25 |
-| [oss-fuzz-vulns](https://github.com/google/oss-fuzz-vulns) | OSS-Fuzz vulnerabilities for OSV. | Python | 197 | Creative Commons Attribution 4.0 International | 2021-03-23 | 2026-12-19 | 2026-12-25 |
+| [oss-fuzz-vulns](https://github.com/google/oss-fuzz-vulns) | OSS-Fuzz vulnerabilities for OSV. | Python | 197 | Creative Commons Attribution 4.0 International | 2021-03-23 | 2026-12-19 | 2026-12-26 |
 | [security-annotation-tools](https://github.com/google/security-annotation-tools) | None | Kotlin | 7 | Apache License 2.0 | 2021-03-23 | 2026-07-21 | 2022-03-23 |
 | [merror](https://github.com/google/merror) | MError is a library for error handling in C++ without exceptions. It requires C++17 and only works for gcc or clang compilers. | C++ | 7 | Apache License 2.0 | 2021-03-23 | 2026-08-20 | 2021-04-01 |
 | [GoogleSignIn-iOS](https://github.com/google/GoogleSignIn-iOS) | Enables iOS and macOS apps to sign in with Google. | Objective-C | 766 | Apache License 2.0 | 2021-03-24 | 2026-12-21 | 2026-12-18 |
@@ -5228,7 +5228,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [JacquardSDKiOS](https://github.com/google/JacquardSDKiOS) | Jacquard™ by Google weaves new digital experiences into the things you love, wear, and use every day to give you the power to do more and be more. Jacquard SDK is a way to connect Jacquard interactions within your apps. Create an app and bring it to life with gestures, lights and haptics through the Jacquard SDK. | Swift | 25 | Apache License 2.0 | 2021-05-03 | 2026-07-21 | 2023-03-27 |
 | [JacquardSDKAndroid](https://github.com/google/JacquardSDKAndroid) | Jacquard™ by Google weaves new digital experiences into the things you love, wear, and use every day to give you the power to do more and be more. Jacquard SDK is a way to connect Jacquard interactions within your apps. Create an app and bring it to life with gestures, lights and haptics through the Jacquard SDK. | Java | 24 | Apache License 2.0 | 2021-05-03 | 2026-07-21 | 2023-03-23 |
 | [polymorphicDSL](https://github.com/google/polymorphicDSL) | None | Java | 17 | Apache License 2.0 | 2021-05-04 | 2026-10-21 | 2026-10-21 |
-| [zx](https://github.com/google/zx) | A tool for writing better scripts | JavaScript | 45903 | Apache License 2.0 | 2021-05-05 | 2026-12-25 | 2026-12-11 |
+| [zx](https://github.com/google/zx) | A tool for writing better scripts | JavaScript | 45900 | Apache License 2.0 | 2021-05-05 | 2026-12-26 | 2026-12-11 |
 | [ehr-predictions](https://github.com/google/ehr-predictions) | None | Python | 110 | Apache License 2.0 | 2021-05-05 | 2026-11-28 | 2021-08-18 |
 | [fully-homomorphic-encryption](https://github.com/google/fully-homomorphic-encryption) | Homomorphic Encryption demos | Starlark | 3794 | Apache License 2.0 | 2021-05-05 | 2026-12-24 | 2026-12-01 |
 | [modernstorage](https://github.com/google/modernstorage) | ModernStorage is a group of libraries that provide an abstraction layer over storage on Android to simplify its interactions | Kotlin | 1219 | Apache License 2.0 | 2021-05-06 | 2026-12-16 | 2023-06-27 |
@@ -5255,7 +5255,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [maldoca](https://github.com/google/maldoca) | Malicious Microsoft Office document analyzer | C++ | 68 | Apache License 2.0 | 2021-05-26 | 2026-08-11 | 2023-12-20 |
 | [dv360-spend-monitoring-tool](https://github.com/google/dv360-spend-monitoring-tool) | None | JavaScript | 6 | Apache License 2.0 | 2021-05-31 | 2026-07-21 | 2024-05-23 |
 | [BEGIN-dataset](https://github.com/google/BEGIN-dataset) | A benchmark dataset for evaluating dialog system and natural language generation metrics. | None | 39 | Other | 2021-06-01 | 2026-07-21 | 2022-06-13 |
-| [brax](https://github.com/google/brax) | Massively parallel rigidbody physics simulation on accelerator hardware. | Jupyter Notebook | 3290 | Apache License 2.0 | 2021-06-02 | 2026-12-24 | 2026-12-21 |
+| [brax](https://github.com/google/brax) | Massively parallel rigidbody physics simulation on accelerator hardware. | Jupyter Notebook | 3291 | Apache License 2.0 | 2021-06-02 | 2026-12-26 | 2026-12-21 |
 | [prediction_framework](https://github.com/google/prediction_framework) | None | Python | 42 | Apache License 2.0 | 2021-06-03 | 2026-07-21 | 2021-07-29 |
 | [cronet.dart](https://github.com/google/cronet.dart) | This package binds to Cronet's native API to expose them in Dart. | Dart | 120 | BSD 3-Clause "New" or "Revised" License | 2021-06-07 | 2026-11-25 | 2023-08-04 |
 | [ga-serverless-streaming](https://github.com/google/ga-serverless-streaming) | None | Python | 14 | Apache License 2.0 | 2021-06-07 | 2026-07-21 | 2021-11-17 |
@@ -5343,7 +5343,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [actions-on-google-template-sdk](https://github.com/google/actions-on-google-template-sdk) | None | None | 14 | Apache License 2.0 | 2021-10-06 | 2026-07-21 | 2021-10-07 |
 | [conversion-audit](https://github.com/google/conversion-audit) | None | TypeScript | 5 | Apache License 2.0 | 2021-10-07 | 2026-07-21 | 2024-06-19 |
 | [android-auto-companion-android](https://github.com/google/android-auto-companion-android) | None | Kotlin | 30 | Apache License 2.0 | 2021-10-08 | 2026-12-14 | 2026-09-14 |
-| [private-compute-services](https://github.com/google/private-compute-services) | None | Kotlin | 948 | Apache License 2.0 | 2021-10-15 | 2026-12-25 | 2026-11-11 |
+| [private-compute-services](https://github.com/google/private-compute-services) | None | Kotlin | 949 | Apache License 2.0 | 2021-10-15 | 2026-12-26 | 2026-11-11 |
 | [balloon-learning-environment](https://github.com/google/balloon-learning-environment) | The Balloon Learning Environment - flying stratospheric balloons with deep reinforcement learning. | Python | 132 | Apache License 2.0 | 2021-10-18 | 2026-07-21 | 2024-07-09 |
 | [ChromeBrowserEnterprise](https://github.com/google/ChromeBrowserEnterprise) | Google Chrome Browser Enterprise APIs | JavaScript | 83 | Apache License 2.0 | 2021-10-19 | 2026-12-02 | 2026-12-11 |
 | [private-retrieval](https://github.com/google/private-retrieval) | None | Java | 55 | Apache License 2.0 | 2021-10-19 | 2026-12-23 | 2021-10-19 |
@@ -5354,13 +5354,13 @@ Statistics Date: 2026-12-25 15:33:23
 | [hctr2](https://github.com/google/hctr2) | HCTR2 specification and test vectors | C | 45 | MIT License | 2021-10-26 | 2026-09-14 | 2025-02-17 |
 | [container-explorer](https://github.com/google/container-explorer) | None | Go | 110 | Apache License 2.0 | 2021-11-01 | 2026-10-26 | 2026-12-16 |
 | [flaxformer](https://github.com/google/flaxformer) | None | Python | 372 | Apache License 2.0 | 2021-11-01 | 2026-12-03 | 2024-04-12 |
-| [rune](https://github.com/google/rune) | Rune is a programming language developed to test ideas for improving security and efficiency. | C | 1952 | Apache License 2.0 | 2021-11-02 | 2026-12-18 | 2026-07-13 |
+| [rune](https://github.com/google/rune) | Rune is a programming language developed to test ideas for improving security and efficiency. | C | 1953 | Apache License 2.0 | 2021-11-02 | 2026-12-25 | 2026-07-13 |
 | [videotts](https://github.com/google/videotts) | None | JavaScript | 3 | Apache License 2.0 | 2021-11-02 | 2026-07-21 | 2021-11-08 |
 | [aarch64-esr-decoder](https://github.com/google/aarch64-esr-decoder) | A utility for decoding aarch64 ESR register values. | Rust | 122 | Apache License 2.0 | 2021-11-04 | 2026-12-09 | 2026-12-23 |
 | [learned_optimization](https://github.com/google/learned_optimization) | None | Python | 819 | Apache License 2.0 | 2021-11-05 | 2026-12-22 | 2026-12-21 |
 | [rust-scudo](https://github.com/google/rust-scudo) | None | Rust | 68 | Apache License 2.0 | 2021-11-09 | 2026-11-09 | 2025-09-04 |
 | [localtoast](https://github.com/google/localtoast) | None | Go | 118 | Apache License 2.0 | 2021-11-11 | 2026-12-09 | 2026-12-17 |
-| [budoux](https://github.com/google/budoux) | None | Python | 1822 | Apache License 2.0 | 2021-11-18 | 2026-12-25 | 2026-12-25 |
+| [budoux](https://github.com/google/budoux) | None | Python | 1827 | Apache License 2.0 | 2021-11-18 | 2026-12-26 | 2026-12-25 |
 | [mount-zip](https://github.com/google/mount-zip) | FUSE file system for ZIP archives | C++ | 243 | GNU General Public License v3.0 | 2021-11-19 | 2026-12-24 | 2026-09-20 |
 | [weather-tools](https://github.com/google/weather-tools) | Tools to make weather data accessible and useful. | Python | 255 | Apache License 2.0 | 2021-11-22 | 2026-12-02 | 2026-12-15 |
 | [ghost-dataplane](https://github.com/google/ghost-dataplane) | None | C++ | 9 | Apache License 2.0 | 2021-11-29 | 2026-07-21 | 2021-11-29 |
@@ -5382,20 +5382,20 @@ Statistics Date: 2026-12-25 15:33:23
 | [bulk_fhir_tools](https://github.com/google/bulk_fhir_tools) | Examples, libraries, and tools for working with bulk FHIR data. | Go | 68 | Apache License 2.0 | 2021-12-21 | 2026-10-19 | 2024-12-11 |
 | [wireit](https://github.com/google/wireit) | Wireit upgrades your npm/pnpm/yarn scripts to make them smarter and more efficient. | TypeScript | 6439 | Apache License 2.0 | 2021-12-22 | 2026-12-19 | 2026-12-22 |
 | [secret-manager-with-sendgrid](https://github.com/google/secret-manager-with-sendgrid) | None | Python | 10 | Apache License 2.0 | 2021-12-23 | 2026-07-21 | 2022-01-06 |
-| [log4jscanner](https://github.com/google/log4jscanner) | A log4j vulnerability filesystem scanner and Go package for analyzing JAR files. | Go | 1557 | Apache License 2.0 | 2021-12-28 | 2026-12-08 | 2022-06-30 |
+| [log4jscanner](https://github.com/google/log4jscanner) | A log4j vulnerability filesystem scanner and Go package for analyzing JAR files. | Go | 1556 | Apache License 2.0 | 2021-12-28 | 2026-12-26 | 2022-06-30 |
 | [IdleWakeups](https://github.com/google/IdleWakeups) | None | C# | 10 | Apache License 2.0 | 2022-01-03 | 2026-07-21 | 2022-02-03 |
 | [dtraceStacksToPprof](https://github.com/google/dtraceStacksToPprof) | None | Go | 6 | Apache License 2.0 | 2022-01-04 | 2026-07-21 | 2022-01-18 |
 | [golden-path-for-app-delivery](https://github.com/google/golden-path-for-app-delivery) | None | Go | 17 | Apache License 2.0 | 2022-01-05 | 2026-07-21 | 2024-04-24 |
 | [silifuzz](https://github.com/google/silifuzz) | None | C++ | 421 | Apache License 2.0 | 2022-01-05 | 2026-12-10 | 2026-12-24 |
 | [rainbow](https://github.com/google/rainbow) | None | C++ | 6 | Apache License 2.0 | 2022-01-11 | 2026-07-21 | 2022-01-11 |
-| [budoux-extension](https://github.com/google/budoux-extension) | Chrome extension that applies phrase-based line breaking and visible phrase boundaries to the current page. | TypeScript | 22 | Apache License 2.0 | 2022-01-12 | 2026-12-05 | 2026-12-25 |
+| [budoux-extension](https://github.com/google/budoux-extension) | Chrome extension that applies phrase-based line breaking and visible phrase boundaries to the current page. | TypeScript | 22 | Apache License 2.0 | 2022-01-12 | 2026-12-05 | 2026-12-26 |
 | [decoder-benchmarks-for-rust](https://github.com/google/decoder-benchmarks-for-rust) | None | Rust | 5 | Apache License 2.0 | 2022-01-12 | 2026-07-21 | 2022-10-10 |
 | [mobile-data-download](https://github.com/google/mobile-data-download) | A standalone Android library for downloading and managing files on device. | Java | 28 | Apache License 2.0 | 2022-01-12 | 2026-11-13 | 2023-09-29 |
 | [greasy](https://github.com/google/greasy) | A set of aliases and functions for quick Git work | Shell | 6 | Apache License 2.0 | 2022-01-13 | 2026-07-21 | 2023-02-15 |
 | [rax](https://github.com/google/rax) | Rax is a Learning-to-Rank library written in JAX. | Python | 343 | Apache License 2.0 | 2022-01-13 | 2026-12-16 | 2026-12-21 |
 | [cwisstable](https://github.com/google/cwisstable) | Single-header C11 port of https://abseil.io SwissTable | C++ | 181 | Apache License 2.0 | 2022-01-15 | 2026-10-26 | 2022-05-16 |
 | [budget-protector](https://github.com/google/budget-protector) | None | JavaScript | 5 | Apache License 2.0 | 2022-01-20 | 2026-07-21 | 2022-05-24 |
-| [horologist](https://github.com/google/horologist) | Horologist is a group of libraries that aim to supplement Wear OS developers with features that are commonly required by developers but not yet available. | Kotlin | 708 | Apache License 2.0 | 2022-01-24 | 2026-12-22 | 2026-12-24 |
+| [horologist](https://github.com/google/horologist) | Horologist is a group of libraries that aim to supplement Wear OS developers with features that are commonly required by developers but not yet available. | Kotlin | 708 | Apache License 2.0 | 2022-01-24 | 2026-12-22 | 2026-12-26 |
 | [sxg-validator](https://github.com/google/sxg-validator) | None | JavaScript | 4 | Apache License 2.0 | 2022-01-24 | 2026-07-21 | 2026-03-03 |
 | [cloud-android-orchestration](https://github.com/google/cloud-android-orchestration) | None | Go | 76 | Apache License 2.0 | 2022-01-25 | 2026-12-17 | 2026-12-02 |
 | [multispecies-whale-detection](https://github.com/google/multispecies-whale-detection) | None | Python | 8 | Apache License 2.0 | 2022-01-27 | 2026-07-21 | 2023-10-05 |
@@ -5412,14 +5412,14 @@ Statistics Date: 2026-12-25 15:33:23
 | [ad_language_monitor](https://github.com/google/ad_language_monitor) | None | JavaScript | 5 | Apache License 2.0 | 2022-02-11 | 2026-07-21 | 2024-08-29 |
 | [earthengine-jupyter](https://github.com/google/earthengine-jupyter) | Tools for working with the Earth Engine from a Jupyter development environment | Jupyter Notebook | 81 | Apache License 2.0 | 2022-02-15 | 2026-12-18 | 2023-04-10 |
 | [splitbrain](https://github.com/google/splitbrain) | A research system to automate splitting PRs into smaller PRs. | Python | 22 | Apache License 2.0 | 2022-02-16 | 2026-07-21 | 2023-08-31 |
-| [vizier](https://github.com/google/vizier) | Python-based research interface for blackbox and hyperparameter optimization, based on the internal Google Vizier Service. | Python | 1686 | Apache License 2.0 | 2022-02-16 | 2026-12-21 | 2026-12-21 |
+| [vizier](https://github.com/google/vizier) | Python-based research interface for blackbox and hyperparameter optimization, based on the internal Google Vizier Service. | Python | 1685 | Apache License 2.0 | 2022-02-16 | 2026-12-26 | 2026-12-21 |
 | [longt5](https://github.com/google/longt5) | None | None | 2 | - | 2022-02-17 | 2026-07-21 | 2022-02-17 |
 | [.allstar](https://github.com/google/.allstar) | None | None | 8 | Apache License 2.0 | 2022-02-17 | 2026-07-21 | 2023-04-13 |
 | [java-time-client](https://github.com/google/java-time-client) | None | Java | 17 | Apache License 2.0 | 2022-02-22 | 2026-11-10 | 2026-11-10 |
 | [psp](https://github.com/google/psp) | None | C | 286 | Apache License 2.0 | 2022-02-26 | 2026-09-14 | 2024-05-26 |
 | [randomized-graphics-shaders](https://github.com/google/randomized-graphics-shaders) | None | GLSL | 7 | Apache License 2.0 | 2022-02-27 | 2026-07-21 | 2022-10-27 |
 | [serde_json_lenient](https://github.com/google/serde_json_lenient) | None | Rust | 28 | Apache License 2.0 | 2022-02-28 | 2026-12-04 | 2024-12-28 |
-| [crubit](https://github.com/google/crubit) | A bidirectional bindings generator for C++ and Rust. | C++ | 1173 | Other | 2022-03-02 | 2026-12-23 | 2026-12-25 |
+| [crubit](https://github.com/google/crubit) | A bidirectional bindings generator for C++ and Rust. | C++ | 1173 | Other | 2022-03-02 | 2026-12-23 | 2026-12-26 |
 | [pixelate](https://github.com/google/pixelate) | Create amazing pixel art murals. 🐸 | TypeScript | 55 | Apache License 2.0 | 2022-03-07 | 2026-09-05 | 2024-06-19 |
 | [recursive-version-control-system](https://github.com/google/recursive-version-control-system) | This repository is no longer maintained. Any future development would happen here: https://github.com/ojarjur/recursive-version-control-system | Go | 32 | Apache License 2.0 | 2022-03-08 | 2026-10-08 | 2024-12-18 |
 | [consent-based-conversion-adjustments](https://github.com/google/consent-based-conversion-adjustments) | Code to statistically up-weight conversion values of consenting customers to feed up to 100% of the factual conversion values back into Google Ads. | Python | 27 | Apache License 2.0 | 2022-03-08 | 2026-07-21 | 2026-01-12 |
@@ -5433,7 +5433,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [java-run](https://github.com/google/java-run) | None | Java | 5 | Apache License 2.0 | 2022-03-16 | 2026-07-21 | 2022-03-16 |
 | [fleetbench](https://github.com/google/fleetbench) | Benchmarking suite for Google workloads | C++ | 151 | Apache License 2.0 | 2022-03-17 | 2026-12-02 | 2026-12-11 |
 | [responsible-innovation](https://github.com/google/responsible-innovation) | None | Jupyter Notebook | 9 | Apache License 2.0 | 2022-03-17 | 2026-07-21 | 2022-03-29 |
-| [dwh-migration-tools](https://github.com/google/dwh-migration-tools) | None | Java | 61 | Apache License 2.0 | 2022-03-18 | 2026-11-23 | 2026-12-23 |
+| [dwh-migration-tools](https://github.com/google/dwh-migration-tools) | None | Java | 61 | Apache License 2.0 | 2022-03-18 | 2026-12-26 | 2026-12-23 |
 | [tweakr-codelab](https://github.com/google/tweakr-codelab) | None | Kotlin | 1 | Apache License 2.0 | 2022-03-22 | 2026-07-21 | 2022-03-31 |
 | [brain_autorl](https://github.com/google/brain_autorl) | None | Python | 56 | Apache License 2.0 | 2022-03-22 | 2026-07-21 | 2023-09-28 |
 | [attention-center](https://github.com/google/attention-center) | None | Python | 125 | Apache License 2.0 | 2022-03-24 | 2026-11-18 | 2022-12-01 |
@@ -5451,9 +5451,9 @@ Statistics Date: 2026-12-25 15:33:23
 | [safe-active-record](https://github.com/google/safe-active-record) | Security middleware to defend against SQL injection in Active Record. | Ruby | 18 | Apache License 2.0 | 2022-04-04 | 2026-10-07 | 2025-08-04 |
 | [devops-governance](https://github.com/google/devops-governance) | A CI/CD Approach & Framework for infrastructure that can be used in governance heavy organizations and is intended to give the developers as much autonomy as possible to do their work following DevOps & GitOps principles. | None | 84 | Apache License 2.0 | 2022-04-07 | 2026-11-18 | 2024-09-03 |
 | [array_record](https://github.com/google/array_record) | None | C++ | 151 | Apache License 2.0 | 2022-04-08 | 2026-12-22 | 2026-12-25 |
-| [liblc3](https://github.com/google/liblc3) | None | C | 265 | Apache License 2.0 | 2022-04-11 | 2026-12-23 | 2026-10-23 |
+| [liblc3](https://github.com/google/liblc3) | None | C | 266 | Apache License 2.0 | 2022-04-11 | 2026-12-26 | 2026-10-23 |
 | [travel-impact-model](https://github.com/google/travel-impact-model) | Emission estimation model for flights | None | 199 | Creative Commons Attribution 4.0 International | 2022-04-13 | 2026-12-07 | 2026-12-09 |
-| [device-infra](https://github.com/google/device-infra) | None | Java | 95 | Apache License 2.0 | 2022-04-15 | 2026-12-25 | 2026-12-25 |
+| [device-infra](https://github.com/google/device-infra) | None | Java | 95 | Apache License 2.0 | 2022-04-15 | 2026-12-25 | 2026-12-26 |
 | [iap-compute-engine-demo](https://github.com/google/iap-compute-engine-demo) | None | HCL | 12 | Apache License 2.0 | 2022-04-17 | 2026-07-21 | 2023-06-03 |
 | [grizzly](https://github.com/google/grizzly) | End-to-end DataOps platform deployed by Terraform. | Python | 69 | Apache License 2.0 | 2022-04-18 | 2026-07-21 | 2025-03-22 |
 | [quota-monitoring-solution](https://github.com/google/quota-monitoring-solution) | None | Python | 53 | Apache License 2.0 | 2022-04-20 | 2026-12-20 | 2026-12-20 |
@@ -5472,7 +5472,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [gke-cloud-dns-tls](https://github.com/google/gke-cloud-dns-tls) | Helping you integrating GKE with Cloud DNS and (optionally) exposing workloads using TLS. | Python | 14 | Apache License 2.0 | 2022-05-11 | 2026-07-21 | 2023-04-05 |
 | [snaplayout-for-xmonad](https://github.com/google/snaplayout-for-xmonad) | None | Haskell | 6 | Apache License 2.0 | 2022-05-11 | 2026-07-21 | 2025-01-20 |
 | [pyglove](https://github.com/google/pyglove) | Manipulating Python Programs | Python | 726 | Apache License 2.0 | 2022-05-12 | 2026-12-16 | 2026-12-11 |
-| [bumble](https://github.com/google/bumble) | None | Python | 609 | Apache License 2.0 | 2022-05-16 | 2026-12-24 | 2026-12-22 |
+| [bumble](https://github.com/google/bumble) | None | Python | 610 | Apache License 2.0 | 2022-05-16 | 2026-12-26 | 2026-12-22 |
 | [centipede](https://github.com/google/centipede) | None | None | 253 | - | 2022-05-18 | 2026-11-15 | 2023-05-16 |
 | [sgtm-ga4-to-bigquery](https://github.com/google/sgtm-ga4-to-bigquery) | None | Smarty | 27 | Apache License 2.0 | 2022-05-18 | 2026-07-21 | 2023-12-14 |
 | [cad_campaign_anomaly_detector](https://github.com/google/cad_campaign_anomaly_detector) | None | JavaScript | 11 | Apache License 2.0 | 2022-05-25 | 2026-07-21 | 2026-07-17 |
@@ -5482,7 +5482,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [xplat](https://github.com/google/xplat) | None | Java | 26 | Other | 2022-06-03 | 2026-12-13 | 2026-12-18 |
 | [vsf-time-series](https://github.com/google/vsf-time-series) | None | Python | 31 | MIT License | 2022-06-03 | 2026-07-21 | 2024-06-17 |
 | [moodle-on-gcp](https://github.com/google/moodle-on-gcp) | None | Shell | 75 | Apache License 2.0 | 2022-06-03 | 2026-12-13 | 2026-12-14 |
-| [earthengine-catalog](https://github.com/google/earthengine-catalog) | Earth Engine Public Data Catalog in STAC form | Jsonnet | 150 | Apache License 2.0 | 2022-06-06 | 2026-12-18 | 2026-12-24 |
+| [earthengine-catalog](https://github.com/google/earthengine-catalog) | Earth Engine Public Data Catalog in STAC form | Jsonnet | 150 | Apache License 2.0 | 2022-06-06 | 2026-12-18 | 2026-12-25 |
 | [draft-todo-chariton-dns-account-01](https://github.com/google/draft-todo-chariton-dns-account-01) | None | Dockerfile | 3 | Apache License 2.0 | 2022-06-07 | 2026-07-21 | 2023-03-03 |
 | [kepler](https://github.com/google/kepler) | None | Python | 40 | Apache License 2.0 | 2022-06-08 | 2026-07-21 | 2023-08-14 |
 | [flutter_async_storage](https://github.com/google/flutter_async_storage) | None | Dart | 15 | Apache License 2.0 | 2022-06-09 | 2026-07-21 | 2022-10-20 |
@@ -5530,10 +5530,10 @@ Statistics Date: 2026-12-25 15:33:23
 | [cross-device-sdk](https://github.com/google/cross-device-sdk) | The Cross device SDK allows developers to build rich multi-device experiences with a simple and intuitive set of APIs | Kotlin | 104 | Apache License 2.0 | 2022-07-29 | 2026-08-15 | 2022-08-25 |
 | [project-euphonia-audiotool](https://github.com/google/project-euphonia-audiotool) | None | TypeScript | 30 | - | 2022-08-01 | 2026-12-07 | 2024-06-23 |
 | [grain](https://github.com/google/grain) | Library for reading and processing ML training data. | Python | 822 | Apache License 2.0 | 2022-08-05 | 2026-12-21 | 2026-12-24 |
-| [allstar-config](https://github.com/google/allstar-config) | None | None | 48 | Apache License 2.0 | 2022-08-05 | 2026-12-18 | 2023-08-02 |
+| [allstar-config](https://github.com/google/allstar-config) | None | None | 49 | Apache License 2.0 | 2022-08-05 | 2026-12-25 | 2023-08-02 |
 | [sqlcommenter-laravel-php](https://github.com/google/sqlcommenter-laravel-php) | None | PHP | 7 | Apache License 2.0 | 2022-08-09 | 2026-10-15 | 2023-10-27 |
 | [flutter-sw-rend](https://github.com/google/flutter-sw-rend) | None | C++ | 10 | Apache License 2.0 | 2022-08-09 | 2026-07-21 | 2023-06-22 |
-| [yamlfmt](https://github.com/google/yamlfmt) | An extensible command line tool or library to format yaml files. | Go | 1858 | Apache License 2.0 | 2022-08-10 | 2026-12-19 | 2026-10-13 |
+| [yamlfmt](https://github.com/google/yamlfmt) | An extensible command line tool or library to format yaml files. | Go | 1860 | Apache License 2.0 | 2022-08-10 | 2026-12-26 | 2026-10-13 |
 | [fuzztest](https://github.com/google/fuzztest) | None | C++ | 1089 | Other | 2022-08-10 | 2026-12-25 | 2026-12-23 |
 | [setfilters](https://github.com/google/setfilters) | None | Java | 11 | Apache License 2.0 | 2022-08-10 | 2026-07-21 | 2024-07-09 |
 | [rtb_creative_filtering_report](https://github.com/google/rtb_creative_filtering_report) | None | TypeScript | 4 | Apache License 2.0 | 2022-08-15 | 2026-07-21 | 2023-04-10 |
@@ -5591,8 +5591,8 @@ Statistics Date: 2026-12-25 15:33:23
 | [flutter-stream-extensions](https://github.com/google/flutter-stream-extensions) | None | Dart | 18 | Apache License 2.0 | 2022-11-02 | 2026-07-21 | 2023-05-10 |
 | [cdc-file-transfer](https://github.com/google/cdc-file-transfer) | Tools for synching and streaming files from Windows to Linux | C++ | 3388 | Apache License 2.0 | 2022-11-03 | 2026-12-12 | 2024-09-03 |
 | [private-compute-libraries](https://github.com/google/private-compute-libraries) | Contains libraries for use in making provably-private applications. | Kotlin | 43 | Apache License 2.0 | 2022-11-12 | 2026-11-04 | 2026-12-17 |
-| [osv-scanner](https://github.com/google/osv-scanner) | Vulnerability scanner written in Go which uses the data provided by https://osv.dev | Go | 11874 | Apache License 2.0 | 2022-11-14 | 2026-12-25 | 2026-12-23 |
-| [forma](https://github.com/google/forma) | An efficient vector-graphics renderer | Rust | 2704 | Apache License 2.0 | 2022-11-17 | 2026-12-25 | 2023-05-16 |
+| [osv-scanner](https://github.com/google/osv-scanner) | Vulnerability scanner written in Go which uses the data provided by https://osv.dev | Go | 11881 | Apache License 2.0 | 2022-11-14 | 2026-12-26 | 2026-12-23 |
+| [forma](https://github.com/google/forma) | An efficient vector-graphics renderer | Rust | 2705 | Apache License 2.0 | 2022-11-17 | 2026-12-26 | 2023-05-16 |
 | [pica](https://github.com/google/pica) | Ultra-Wideband (UWB) and FiRa UCI spatial simulator in Rust | Rust | 61 | Apache License 2.0 | 2022-11-18 | 2026-12-25 | 2026-12-25 |
 | [autobound](https://github.com/google/autobound) | AutoBound automatically computes upper and lower bounds on functions. | Python | 367 | Apache License 2.0 | 2022-11-23 | 2026-12-01 | 2025-10-24 |
 | [minimalloc](https://github.com/google/minimalloc) | A lightweight memory allocator for hardware-accelerated machine learning | C++ | 202 | Apache License 2.0 | 2022-11-23 | 2026-12-23 | 2026-12-02 |
@@ -5605,12 +5605,12 @@ Statistics Date: 2026-12-25 15:33:23
 | [workflow-graph](https://github.com/google/workflow-graph) | None | TypeScript | 174 | Apache License 2.0 | 2022-12-07 | 2026-12-23 | 2026-12-24 |
 | [image_mix](https://github.com/google/image_mix) | None | Python | 15 | Apache License 2.0 | 2022-12-08 | 2026-11-06 | 2025-03-24 |
 | [visionai](https://github.com/google/visionai) | None | Python | 48 | BSD 3-Clause "New" or "Revised" License | 2022-12-08 | 2026-07-21 | 2024-03-15 |
-| [smali](https://github.com/google/smali) | None | Java | 415 | Other | 2022-12-09 | 2026-12-23 | 2026-12-18 |
+| [smali](https://github.com/google/smali) | None | Java | 416 | Other | 2022-12-09 | 2026-12-26 | 2026-12-18 |
 | [best](https://github.com/google/best) | Bam Error Stats Tool (best): analysis of error types in aligned reads. | Rust | 142 | MIT License | 2022-12-09 | 2026-07-21 | 2025-02-14 |
 | [belief-localization](https://github.com/google/belief-localization) | This repository includes code for the paper "Does Localization Inform Editing? Surprising Differences in Where Knowledge Is Stored vs. Can Be Injected in Language Models." | None | 62 | Apache License 2.0 | 2022-12-19 | 2026-07-21 | 2023-05-09 |
 | [saka](https://github.com/google/saka) | None | Python | 6 | Apache License 2.0 | 2022-12-20 | 2026-07-21 | 2022-12-28 |
 | [fsl-gaming](https://github.com/google/fsl-gaming) | Fantasy Sports League game with Cloud Spanner as backend. | JavaScript | 25 | Apache License 2.0 | 2022-12-20 | 2026-11-06 | 2025-07-09 |
-| [comprehensive-rust](https://github.com/google/comprehensive-rust) | This is the Rust course used by the Android team at Google. It provides you the material to quickly teach Rust. | Rust | 33780 | Apache License 2.0 | 2022-12-21 | 2026-12-25 | 2026-12-21 |
+| [comprehensive-rust](https://github.com/google/comprehensive-rust) | This is the Rust course used by the Android team at Google. It provides you the material to quickly teach Rust. | Rust | 33785 | Apache License 2.0 | 2022-12-21 | 2026-12-26 | 2026-12-21 |
 | [metamath.js](https://github.com/google/metamath.js) | A metamath parser, verifier and renderer in JS | JavaScript | 14 | Apache License 2.0 | 2022-12-21 | 2026-07-21 | 2023-10-13 |
 | [vertex-ai-benchmarker](https://github.com/google/vertex-ai-benchmarker) | None | Java | 10 | Apache License 2.0 | 2022-12-22 | 2026-07-21 | 2023-03-23 |
 | [looker-studio-dashboard-cloner](https://github.com/google/looker-studio-dashboard-cloner) | None | TypeScript | 37 | Apache License 2.0 | 2022-12-27 | 2026-12-20 | 2024-07-02 |
@@ -5657,7 +5657,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [abseil-cpp-binary](https://github.com/google/abseil-cpp-binary) | Binary distribution of the Abseil library. | Swift | 24 | Apache License 2.0 | 2023-02-25 | 2026-12-08 | 2026-09-18 |
 | [traceviz](https://github.com/google/traceviz) | None | TypeScript | 5 | Apache License 2.0 | 2023-02-25 | 2026-07-21 | 2025-12-04 |
 | [x-edr-pointcloud-segmentation](https://github.com/google/x-edr-pointcloud-segmentation) | None | C++ | 3 | Apache License 2.0 | 2023-02-28 | 2026-07-21 | 2023-11-22 |
-| [deps.dev](https://github.com/google/deps.dev) | Resources for the deps.dev API | Go | 474 | Apache License 2.0 | 2023-02-28 | 2026-12-24 | 2026-12-15 |
+| [deps.dev](https://github.com/google/deps.dev) | Resources for the deps.dev API | Go | 475 | Apache License 2.0 | 2023-02-28 | 2026-12-25 | 2026-12-15 |
 | [grpc-binary](https://github.com/google/grpc-binary) | Binary distribution of the gRPC library. | Swift | 14 | Apache License 2.0 | 2023-02-28 | 2026-10-08 | 2026-09-18 |
 | [dreambooth](https://github.com/google/dreambooth) | None | None | 1026 | Creative Commons Attribution 4.0 International | 2023-03-01 | 2026-12-21 | 2023-03-06 |
 | [omnimatte-sp](https://github.com/google/omnimatte-sp) | None | Python | 10 | Apache License 2.0 | 2023-03-01 | 2026-12-18 | 2026-03-27 |
@@ -5683,7 +5683,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [polynomial-practice](https://github.com/google/polynomial-practice) | None | HTML | 5 | Apache License 2.0 | 2023-03-20 | 2026-07-21 | 2023-03-20 |
 | [app-metadata-encoder](https://github.com/google/app-metadata-encoder) | None | Java | 6 | Apache License 2.0 | 2023-03-20 | 2026-08-16 | 2023-06-22 |
 | [archat](https://github.com/google/archat) | ARChat Chrome Extension for CHI 2023 Papers (Visual Captions, Text Stability) | TypeScript | 97 | Apache License 2.0 | 2023-03-20 | 2026-07-29 | 2026-07-06 |
-| [buzzer](https://github.com/google/buzzer) | None | Go | 477 | Apache License 2.0 | 2023-03-21 | 2026-12-21 | 2025-10-27 |
+| [buzzer](https://github.com/google/buzzer) | None | Go | 478 | Apache License 2.0 | 2023-03-21 | 2026-12-26 | 2025-10-27 |
 | [custom-bidding-script-builder](https://github.com/google/custom-bidding-script-builder) | None | JavaScript | 10 | Apache License 2.0 | 2023-03-21 | 2026-09-15 | 2023-09-13 |
 | [mdbook-i18n-helpers](https://github.com/google/mdbook-i18n-helpers) | Translation support for mdbook. The plugins here give you a structured way to maintain a translated book. | Rust | 230 | Apache License 2.0 | 2023-03-21 | 2026-12-13 | 2026-12-21 |
 | [sgtm-event-data-filter](https://github.com/google/sgtm-event-data-filter) | An easy to use pre-GA4 event data pattern matching filter for Server-side Google Tag Manager. | Smarty | 25 | Apache License 2.0 | 2023-03-21 | 2026-07-21 | 2023-09-18 |
@@ -5709,7 +5709,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [heir](https://github.com/google/heir) | The compiler for homomorphic encryption | MLIR | 965 | Apache License 2.0 | 2023-04-17 | 2026-12-23 | 2026-12-25 |
 | [anonymous-counting-tokens](https://github.com/google/anonymous-counting-tokens) | None | C++ | 21 | Apache License 2.0 | 2023-04-18 | 2026-08-16 | 2023-09-25 |
 | [model-verifier-in-kotlin](https://github.com/google/model-verifier-in-kotlin) | None | Kotlin | 6 | Apache License 2.0 | 2023-04-19 | 2026-07-21 | 2023-08-19 |
-| [pdl](https://github.com/google/pdl) | None | C++ | 93 | Apache License 2.0 | 2023-04-19 | 2026-12-24 | 2026-12-24 |
+| [pdl](https://github.com/google/pdl) | None | C++ | 93 | Apache License 2.0 | 2023-04-19 | 2026-12-24 | 2026-12-26 |
 | [chat-enhanced](https://github.com/google/chat-enhanced) | None | JavaScript | 9 | Apache License 2.0 | 2023-04-21 | 2026-07-21 | 2023-04-21 |
 | [lut3d_utils](https://github.com/google/lut3d_utils) | None | Python | 11 | Apache License 2.0 | 2023-04-21 | 2026-07-21 | 2024-08-15 |
 | [dynibar](https://github.com/google/dynibar) | Implementation of DynIBaR Neural Dynamic Image-Based Rendering (CVPR 2023) | Python | 816 | Apache License 2.0 | 2023-04-25 | 2026-08-24 | 2023-10-09 |
@@ -5779,7 +5779,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [sound-checker](https://github.com/google/sound-checker) | None | Kotlin | 22 | Apache License 2.0 | 2023-08-16 | 2026-07-21 | 2026-01-13 |
 | [storybench](https://github.com/google/storybench) | None | Python | 56 | Apache License 2.0 | 2023-08-17 | 2026-12-14 | 2023-10-16 |
 | [hi-lassie](https://github.com/google/hi-lassie) | None | Python | 26 | Apache License 2.0 | 2023-08-21 | 2026-07-21 | 2024-05-21 |
-| [magika](https://github.com/google/magika) | Fast and accurate AI powered file content types detection  | Rust | 19081 | Apache License 2.0 | 2023-08-22 | 2026-12-25 | 2026-12-15 |
+| [magika](https://github.com/google/magika) | Fast and accurate AI powered file content types detection  | Rust | 19109 | Apache License 2.0 | 2023-08-22 | 2026-12-26 | 2026-12-15 |
 | [Xee](https://github.com/google/Xee) | An Xarray extension for Google Earth Engine | Python | 388 | Apache License 2.0 | 2023-08-23 | 2026-12-13 | 2026-12-23 |
 | [uem_poc](https://github.com/google/uem_poc) | None | TypeScript | 3 | Apache License 2.0 | 2023-08-23 | 2026-07-21 | 2025-02-22 |
 | [kube-startup-cpu-boost](https://github.com/google/kube-startup-cpu-boost) | Kube Startup CPU Boost is a controller that increases CPU resource requests and limits during Kubernetes workload startup time | Go | 676 | Apache License 2.0 | 2023-08-24 | 2026-12-16 | 2026-12-25 |
@@ -5799,7 +5799,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [usm-voice-transcriber](https://github.com/google/usm-voice-transcriber) | None | None | 1 | - | 2023-09-27 | 2026-07-21 | 2023-09-27 |
 | [werm](https://github.com/google/werm) | Tab-friendly terminal multiplexer via Chrome | C | 60 | BSD 3-Clause "New" or "Revised" License | 2023-09-27 | 2026-07-21 | 2024-11-15 |
 | [evolve-forms](https://github.com/google/evolve-forms) | A forms engine for Salesforce which allows record pages to be much more dynamic than is possible with out of the box features | Apex | 180 | Apache License 2.0 | 2023-10-02 | 2026-10-25 | 2026-02-25 |
-| [dawn](https://github.com/google/dawn) | Native WebGPU implementation. Mirror of https://dawn.googlesource.com/dawn. File bugs here: https://crbug.com/dawn/new | C++ | 1258 | Other | 2023-10-04 | 2026-12-24 | 2026-12-25 |
+| [dawn](https://github.com/google/dawn) | Native WebGPU implementation. Mirror of https://dawn.googlesource.com/dawn. File bugs here: https://crbug.com/dawn/new | C++ | 1258 | Other | 2023-10-04 | 2026-12-24 | 2026-12-26 |
 | [snowflake-to-bq-data-transfer-tool](https://github.com/google/snowflake-to-bq-data-transfer-tool) | None | Java | 4 | Apache License 2.0 | 2023-10-07 | 2026-07-21 | 2025-03-15 |
 | [mobly-windows](https://github.com/google/mobly-windows) | Mobly Windows controller module for using Python code to operate Windows devices in Mobly tests. | Python | 4 | Apache License 2.0 | 2023-10-10 | 2026-07-21 | 2024-02-28 |
 | [cairn](https://github.com/google/cairn) | None | C++ | 7 | Apache License 2.0 | 2023-10-10 | 2026-10-27 | 2025-05-19 |
@@ -5824,7 +5824,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [watchface](https://github.com/google/watchface) | None | Kotlin | 76 | Apache License 2.0 | 2023-12-02 | 2026-12-24 | 2026-12-24 |
 | [generative-ai-go](https://github.com/google/generative-ai-go) | Go SDK for Google Generative AI | Go | 859 | Apache License 2.0 | 2023-12-04 | 2026-12-11 | 2025-08-08 |
 | [deeppolisher](https://github.com/google/deeppolisher) | Transformer-based sequence correction method for genome assembly polishing | Jupyter Notebook | 112 | BSD 3-Clause "New" or "Revised" License | 2023-12-11 | 2026-12-08 | 2025-03-11 |
-| [bughunters](https://github.com/google/bughunters) | None | None | 356 | Apache License 2.0 | 2023-12-13 | 2026-12-25 | 2026-12-19 |
+| [bughunters](https://github.com/google/bughunters) | None | None | 356 | Apache License 2.0 | 2023-12-13 | 2026-12-25 | 2026-12-26 |
 | [bayesnf](https://github.com/google/bayesnf) | Bayesian Neural Field models for prediction in large-scale spatiotemporal datasets | Python | 153 | Apache License 2.0 | 2023-12-13 | 2026-10-16 | 2024-09-12 |
 | [space](https://github.com/google/space) | Unified storage framework for the entire machine learning lifecycle | Python | 157 | Apache License 2.0 | 2023-12-15 | 2026-10-26 | 2024-03-03 |
 | [ml-metrics](https://github.com/google/ml-metrics) | None | Python | 26 | Apache License 2.0 | 2023-12-18 | 2026-11-03 | 2026-12-10 |
@@ -5842,7 +5842,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [pcie_lmt](https://github.com/google/pcie_lmt) | None | Go | 15 | Apache License 2.0 | 2024-02-01 | 2026-12-17 | 2026-12-25 |
 | [closure-net](https://github.com/google/closure-net) | None | None | 4 | Apache License 2.0 | 2024-02-02 | 2026-08-06 | 2026-08-06 |
 | [page-alloc-bench](https://github.com/google/page-alloc-bench) | None | Go | 4 | GNU General Public License v2.0 | 2024-02-09 | 2026-07-21 | 2025-03-22 |
-| [gemma.cpp](https://github.com/google/gemma.cpp) | lightweight, standalone C++ inference engine for Google's Gemma models. | C++ | 7119 | Apache License 2.0 | 2024-02-13 | 2026-12-25 | 2026-12-23 |
+| [gemma.cpp](https://github.com/google/gemma.cpp) | lightweight, standalone C++ inference engine for Google's Gemma models. | C++ | 7120 | Apache License 2.0 | 2024-02-13 | 2026-12-26 | 2026-12-23 |
 | [gdb_gcore_point](https://github.com/google/gdb_gcore_point) | A GDB script that introduces a special type of breakpoint that automatically generates core files when hit. | Python | 2 | Apache License 2.0 | 2024-02-15 | 2026-07-21 | 2025-02-28 |
 | [omaha-client](https://github.com/google/omaha-client) | None | Rust | 11 | Apache License 2.0 | 2024-02-16 | 2026-12-18 | 2026-12-19 |
 | [xr-objects](https://github.com/google/xr-objects) | XR-Objects is an open-source prototype that anchors contextual interactions onto analog objects to not only convey information but also to initiate digital actions, such as querying LLMs for details or executing tasks. Creating an early form of Augmented Object Intelligence. | C# | 190 | Other | 2024-02-17 | 2026-12-22 | 2025-03-08 |
@@ -5860,7 +5860,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [ctrdac](https://github.com/google/ctrdac) | None | Go | 13 | Apache License 2.0 | 2024-03-14 | 2026-10-19 | 2025-01-30 |
 | [acjs](https://github.com/google/acjs) | None | Go | 10 | Apache License 2.0 | 2024-03-14 | 2026-10-19 | 2024-12-19 |
 | [taxinomia](https://github.com/google/taxinomia) | None | Go | 5 | Apache License 2.0 | 2024-03-14 | 2026-10-09 | 2026-12-22 |
-| [zimtohrli](https://github.com/google/zimtohrli) | None | Jupyter Notebook | 235 | Apache License 2.0 | 2024-03-15 | 2026-12-09 | 2026-10-23 |
+| [zimtohrli](https://github.com/google/zimtohrli) | None | Jupyter Notebook | 236 | Apache License 2.0 | 2024-03-15 | 2026-12-26 | 2026-10-23 |
 | [hintless_pir](https://github.com/google/hintless_pir) | None | C++ | 24 | Apache License 2.0 | 2024-03-19 | 2026-09-03 | 2026-07-23 |
 | [dmabuf_importer_helper](https://github.com/google/dmabuf_importer_helper) | None | C | 2 | GNU General Public License v2.0 | 2024-03-20 | 2026-07-21 | 2026-04-02 |
 | [osv-scanner-v1](https://github.com/google/osv-scanner-v1) | Documentation for OSV-Scanner V1. Check out http://github.com/google/osv-scanner for the latest version of OSV-Scanner. | Go | 5 | Apache License 2.0 | 2024-03-22 | 2026-08-06 | 2026-12-17 |
@@ -5879,7 +5879,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [docci](https://github.com/google/docci) | None | HTML | 3 | - | 2024-04-30 | 2026-07-21 | 2024-11-02 |
 | [mobly-wifi](https://github.com/google/mobly-wifi) | None | Python | 8 | Apache License 2.0 | 2024-05-03 | 2026-11-06 | 2026-12-07 |
 | [LogicLM](https://github.com/google/LogicLM) | Natural language OLAP engine and analytics system. | HTML | 37 | Apache License 2.0 | 2024-05-03 | 2026-07-21 | 2025-03-26 |
-| [jsir](https://github.com/google/jsir) | Beyond ASTs: A compiler infrastructure for understanding and transforming JavaScript | C++ | 707 | Apache License 2.0 | 2024-05-04 | 2026-12-23 | 2026-12-24 |
+| [jsir](https://github.com/google/jsir) | Beyond ASTs: A compiler infrastructure for understanding and transforming JavaScript | C++ | 707 | Apache License 2.0 | 2024-05-04 | 2026-12-23 | 2026-12-26 |
 | [koladata](https://github.com/google/koladata) | None | C++ | 37 | Apache License 2.0 | 2024-05-07 | 2026-12-15 | 2026-12-24 |
 | [sequence-layers](https://github.com/google/sequence-layers) | A neural network layer API and library for sequence modeling, designed for easy creation of sequence models that can be executed layerwise (training) and stepwise (sampling). | Python | 72 | Apache License 2.0 | 2024-05-07 | 2026-12-13 | 2026-12-03 |
 | [proto-splitter](https://github.com/google/proto-splitter) | None | C++ | 1 | Apache License 2.0 | 2024-05-07 | 2026-08-19 | 2025-06-17 |
@@ -5890,7 +5890,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [task-oriented-queries](https://github.com/google/task-oriented-queries) | Task-oriented queries (e.g., one-shot queries to play videos, order food, or call a taxi) are crucial for assessing the quality of virtual assistants, chatbots, and other large language model (LLM)-based services. | None | 6 | Creative Commons Attribution 4.0 International | 2024-05-13 | 2026-12-20 | 2024-06-23 |
 | [safety-web](https://github.com/google/safety-web) | None | TypeScript | 33 | Apache License 2.0 | 2024-05-15 | 2026-11-16 | 2026-12-07 |
 | [moriarty](https://github.com/google/moriarty) | None | C++ | 6 | Apache License 2.0 | 2024-05-20 | 2026-07-21 | 2024-09-26 |
-| [oss-rebuild](https://github.com/google/oss-rebuild) | Securing open-source package ecosystems by originating, validating, and augmenting build attestations. | Go | 727 | Apache License 2.0 | 2024-05-22 | 2026-12-24 | 2026-12-24 |
+| [oss-rebuild](https://github.com/google/oss-rebuild) | Securing open-source package ecosystems by originating, validating, and augmenting build attestations. | Go | 727 | Apache License 2.0 | 2024-05-22 | 2026-12-24 | 2026-12-26 |
 | [rbrotli-enc](https://github.com/google/rbrotli-enc) | None | Rust | 20 | Apache License 2.0 | 2024-05-23 | 2026-11-05 | 2026-12-13 |
 | [gwpsan](https://github.com/google/gwpsan) | GWPSan: Sampling-Based Sanitizer Framework | C++ | 338 | Apache License 2.0 | 2024-05-28 | 2026-12-12 | 2026-12-24 |
 | [jpegli](https://github.com/google/jpegli) | None | C++ | 445 | BSD 3-Clause "New" or "Revised" License | 2024-05-29 | 2026-12-21 | 2026-11-18 |
@@ -5928,11 +5928,11 @@ Statistics Date: 2026-12-25 15:33:23
 | [RB-Modulation](https://github.com/google/RB-Modulation) | Official code for "RB-Modulation: Training-Free Personalization of Diffusion Models using Stochastic Optimal Control" | Jupyter Notebook | 399 | Apache License 2.0 | 2024-08-24 | 2026-12-16 | 2025-03-19 |
 | [sedpack](https://github.com/google/sedpack) | Sedpack - Scalable and efficient data packing | Python | 40 | Apache License 2.0 | 2024-08-27 | 2026-12-16 | 2026-12-16 |
 | [go-eventlog](https://github.com/google/go-eventlog) | Go packages providing ways to parse, replay, and extract information from various attestation-related event logs | Go | 27 | Apache License 2.0 | 2024-08-27 | 2026-12-09 | 2026-12-09 |
-| [dotprompt](https://github.com/google/dotprompt) | Executable GenAI prompt templates | Dart | 585 | Apache License 2.0 | 2024-08-27 | 2026-12-25 | 2026-11-18 |
+| [dotprompt](https://github.com/google/dotprompt) | Executable GenAI prompt templates | Dart | 586 | Apache License 2.0 | 2024-08-27 | 2026-12-26 | 2026-11-18 |
 | [gutil](https://github.com/google/gutil) | Google utility functions library | C++ | 13 | Apache License 2.0 | 2024-08-29 | 2026-12-13 | 2026-12-11 |
 | [ads_oneshop](https://github.com/google/ads_oneshop) | None | Python | 29 | Apache License 2.0 | 2024-09-02 | 2026-12-08 | 2026-12-18 |
 | [price_visibility_booster](https://github.com/google/price_visibility_booster) | None | JavaScript | 2 | Apache License 2.0 | 2024-09-02 | 2026-07-21 | 2024-09-03 |
-| [cameratrapai](https://github.com/google/cameratrapai) | AI models trained by Google to classify species in images from motion-triggered wildlife cameras. | Python | 602 | Apache License 2.0 | 2024-09-06 | 2026-12-23 | 2026-12-25 |
+| [cameratrapai](https://github.com/google/cameratrapai) | AI models trained by Google to classify species in images from motion-triggered wildlife cameras. | Python | 602 | Apache License 2.0 | 2024-09-06 | 2026-12-23 | 2026-12-26 |
 | [open-sztp](https://github.com/google/open-sztp) | An open-source implementation of a RFC 8572 sZTP server for touchlessly bootstrapping network devices. | Go | 15 | Apache License 2.0 | 2024-09-09 | 2026-11-12 | 2026-11-11 |
 | [webdriver-shadow-dom](https://github.com/google/webdriver-shadow-dom) | None | Kotlin | 2 | Apache License 2.0 | 2024-09-11 | 2026-07-21 | 2024-09-17 |
 | [search-in-apps](https://github.com/google/search-in-apps) | None | Swift | 3 | Apache License 2.0 | 2024-09-12 | 2026-07-21 | 2025-03-28 |
@@ -5954,7 +5954,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [ionosphere](https://github.com/google/ionosphere) | None | Jupyter Notebook | 3 | Apache License 2.0 | 2024-11-14 | 2026-07-21 | 2024-11-14 |
 | [alu-api](https://github.com/google/alu-api) | None | Jupyter Notebook | 4 | - | 2024-11-15 | 2026-09-12 | 2025-02-14 |
 | [dranet](https://github.com/google/dranet) | DRANET is a Kubernetes Network Driver that uses Dynamic Resource Allocation (DRA) to deliver high-performance networking for demanding applications in Kubernetes. | Go | 159 | Apache License 2.0 | 2024-11-15 | 2026-11-09 | 2025-12-09 |
-| [chromium-policy-vulnfeed](https://github.com/google/chromium-policy-vulnfeed) | None | Go | 14 | Apache License 2.0 | 2024-11-15 | 2026-11-12 | 2026-12-25 |
+| [chromium-policy-vulnfeed](https://github.com/google/chromium-policy-vulnfeed) | None | Go | 14 | Apache License 2.0 | 2024-11-15 | 2026-11-12 | 2026-12-26 |
 | [flow-lens](https://github.com/google/flow-lens) | A powerful tool that transforms Salesforce Flow XML files into visual UML diagrams using PlantUML, Graphviz, or Mermaid. Visualize flow structure, highlight changes between versions with Git diff integration, and automatically post diagrams as comments on GitHub pull requests. | TypeScript | 84 | Apache License 2.0 | 2024-11-15 | 2026-12-12 | 2026-11-19 |
 | [jaxloop](https://github.com/google/jaxloop) | None | Jupyter Notebook | 21 | Apache License 2.0 | 2024-11-15 | 2026-10-05 | 2026-11-30 |
 | [osdemo](https://github.com/google/osdemo) | An example of combining various libraries for aarch64 OS development in Rust. | Rust | 24 | Other | 2024-11-18 | 2026-12-22 | 2026-12-22 |
@@ -5971,7 +5971,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [soql-tool](https://github.com/google/soql-tool) | A lightweight tool that allows for permitted users to execute SOQL queries and REST endpoints directly within their Salesforce application | Apex | 1 | Apache License 2.0 | 2025-01-03 | 2026-07-21 | 2025-12-04 |
 | [practical-inverse-rendering-of-textured-and-translucent-appearance](https://github.com/google/practical-inverse-rendering-of-textured-and-translucent-appearance) | SIGGRAPH 2025 "Practical Inverse Rendering Of Textured And Translucent Appearance" | Python | 127 | Apache License 2.0 | 2025-01-10 | 2026-12-25 | 2026-07-21 |
 | [s2a-proto](https://github.com/google/s2a-proto) | None | None | 0 | Apache License 2.0 | 2025-01-13 | 2026-07-21 | 2025-09-29 |
-| [pebble](https://github.com/google/pebble) | This is the latest version of the internal repository from Pebble Technology providing the software to run on Pebble watches. Proprietary source code has been removed from this repository and it will not compile as-is. This is for information only. | C | 4955 | Apache License 2.0 | 2025-01-21 | 2026-12-23 | 2025-02-25 |
+| [pebble](https://github.com/google/pebble) | This is the latest version of the internal repository from Pebble Technology providing the software to run on Pebble watches. Proprietary source code has been removed from this repository and it will not compile as-is. This is for information only. | C | 4956 | Apache License 2.0 | 2025-01-21 | 2026-12-26 | 2025-02-25 |
 | [ARC-GEN](https://github.com/google/ARC-GEN) | A Mimetic Procedural Benchmark Generator for the Abstraction and Reasoning Corpus | Python | 59 | Apache License 2.0 | 2025-01-22 | 2026-12-04 | 2026-04-18 |
 | [mobly-cros](https://github.com/google/mobly-cros) | None | Python | 2 | Apache License 2.0 | 2025-01-28 | 2026-07-21 | 2025-04-17 |
 | [ever](https://github.com/google/ever) | None | Jupyter Notebook | 17 | Apache License 2.0 | 2025-01-29 | 2026-07-21 | 2025-11-28 |
@@ -6003,11 +6003,11 @@ Statistics Date: 2026-12-25 15:33:23
 | [test-server](https://github.com/google/test-server) | A lightweight record-replay reverse proxy for testing | Go | 23 | Apache License 2.0 | 2025-03-20 | 2026-09-09 | 2026-07-24 |
 | [ippusb](https://github.com/google/ippusb) | None | Rust | 5 | BSD 3-Clause "New" or "Revised" License | 2025-03-21 | 2026-07-27 | 2026-12-23 |
 | [rago](https://github.com/google/rago) | None | Python | 31 | Apache License 2.0 | 2025-03-24 | 2026-08-25 | 2025-06-22 |
-| [adk-python](https://github.com/google/adk-python) | An open-source, code-first Python toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control. | Python | 22821 | Apache License 2.0 | 2025-04-01 | 2026-12-25 | 2026-12-24 |
-| [adk-docs](https://github.com/google/adk-docs) | An open-source, code-first toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control. | Shell | 1571 | Apache License 2.0 | 2025-04-01 | 2026-12-25 | 2026-12-23 |
-| [adk-recipes](https://github.com/google/adk-recipes) | A collection of agent recipes, reference patterns, and vertical plugins built with Agent Development Kit (ADK) | Python | 10825 | Apache License 2.0 | 2025-04-01 | 2026-12-25 | 2026-12-23 |
+| [adk-python](https://github.com/google/adk-python) | An open-source, code-first Python toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control. | Python | 22839 | Apache License 2.0 | 2025-04-01 | 2026-12-26 | 2026-12-24 |
+| [adk-docs](https://github.com/google/adk-docs) | An open-source, code-first toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control. | Shell | 1572 | Apache License 2.0 | 2025-04-01 | 2026-12-25 | 2026-12-23 |
+| [adk-recipes](https://github.com/google/adk-recipes) | A collection of agent recipes, reference patterns, and vertical plugins built with Agent Development Kit (ADK) | Python | 10828 | Apache License 2.0 | 2025-04-01 | 2026-12-26 | 2026-12-23 |
 | [mcp-security](https://github.com/google/mcp-security) | None | Python | 557 | Apache License 2.0 | 2025-04-02 | 2026-12-23 | 2026-12-15 |
-| [tunix](https://github.com/google/tunix) | A Lightweight LLM Post-Training Library | Python | 2558 | Apache License 2.0 | 2025-04-02 | 2026-12-25 | 2026-12-25 |
+| [tunix](https://github.com/google/tunix) | A Lightweight LLM Post-Training Library | Python | 2561 | Apache License 2.0 | 2025-04-02 | 2026-12-26 | 2026-12-26 |
 | [jax-datetime](https://github.com/google/jax-datetime) | JAX compatible datetime and timedelta types | Python | 14 | Apache License 2.0 | 2025-04-03 | 2026-08-12 | 2026-07-08 |
 | [sec-gemini](https://github.com/google/sec-gemini) | Sec-Gemini  is a cutting-edge AI model designed to enhance cybersecurity capabilities and empower defenders in the ongoing battle against cyber threats. | Jupyter Notebook | 679 | Apache License 2.0 | 2025-04-05 | 2026-12-23 | 2026-11-17 |
 | [obr](https://github.com/google/obr) | None | C++ | 40 | Other | 2025-04-08 | 2026-12-01 | 2026-11-25 |
@@ -6016,9 +6016,9 @@ Statistics Date: 2026-12-25 15:33:23
 | [pts-bot](https://github.com/google/pts-bot) | None | Rust | 6 | Apache License 2.0 | 2025-04-16 | 2026-07-21 | 2025-06-12 |
 | [bt-navi-tests](https://github.com/google/bt-navi-tests) | None | Python | 7 | Apache License 2.0 | 2025-04-17 | 2026-10-12 | 2026-10-12 |
 | [p4-infra](https://github.com/google/p4-infra) | P4 infra utility library | C++ | 8 | Apache License 2.0 | 2025-04-30 | 2026-11-11 | 2026-12-18 |
-| [adk-java](https://github.com/google/adk-java) | An open-source, code-first Java toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control. | Java | 1836 | Apache License 2.0 | 2025-05-05 | 2026-12-25 | 2026-12-24 |
-| [adk-go](https://github.com/google/adk-go) | An open-source, code-first Go toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control. | Go | 9124 | Apache License 2.0 | 2025-05-05 | 2026-12-25 | 2026-12-25 |
-| [adk-web](https://github.com/google/adk-web) | One visual workspace across your agent fleet and lifecycle to build, evaluate, deploy, and monitor ADK agents on Google Cloud. | TypeScript | 1092 | Apache License 2.0 | 2025-05-05 | 2026-12-25 | 2026-12-21 |
+| [adk-java](https://github.com/google/adk-java) | An open-source, code-first Java toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control. | Java | 1836 | Apache License 2.0 | 2025-05-05 | 2026-12-25 | 2026-12-26 |
+| [adk-go](https://github.com/google/adk-go) | An open-source, code-first Go toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control. | Go | 9132 | Apache License 2.0 | 2025-05-05 | 2026-12-26 | 2026-12-26 |
+| [adk-web](https://github.com/google/adk-web) | One visual workspace across your agent fleet and lifecycle to build, evaluate, deploy, and monitor ADK agents on Google Cloud. | TypeScript | 1093 | Apache License 2.0 | 2025-05-05 | 2026-12-26 | 2026-12-21 |
 | [gfxstream](https://github.com/google/gfxstream) | None | C++ | 74 | Apache License 2.0 | 2025-05-07 | 2026-12-22 | 2026-12-24 |
 | [Stereoscopic-Video-Generation-via-Denoising-Frame-Matrix](https://github.com/google/Stereoscopic-Video-Generation-via-Denoising-Frame-Matrix) | None | Python | 11 | Apache License 2.0 | 2025-05-13 | 2026-07-21 | 2025-05-13 |
 | [unblocking-detail-caption](https://github.com/google/unblocking-detail-caption) | None | HTML | 1 | Apache License 2.0 | 2025-05-23 | 2026-08-18 | 2025-06-16 |
@@ -6040,17 +6040,17 @@ Statistics Date: 2026-12-25 15:33:23
 | [smc-hello-world](https://github.com/google/smc-hello-world) | None | C | 2 | Apache License 2.0 | 2025-07-02 | 2026-09-23 | 2025-07-21 |
 | [rde-tester](https://github.com/google/rde-tester) | None | C++ | 1 | Apache License 2.0 | 2025-07-02 | 2026-09-14 | 2025-07-10 |
 | [facade](https://github.com/google/facade) | None | Python | 171 | Apache License 2.0 | 2025-07-02 | 2026-12-18 | 2026-03-31 |
-| [langextract](https://github.com/google/langextract) | A Python library for extracting structured information from unstructured text using LLMs with precise source grounding and interactive visualization. | Python | 39782 | Apache License 2.0 | 2025-07-08 | 2026-12-25 | 2026-12-23 |
-| [casimir](https://github.com/google/casimir) | None | Rust | 5 | Apache License 2.0 | 2025-07-17 | 2026-12-18 | 2026-12-23 |
+| [langextract](https://github.com/google/langextract) | A Python library for extracting structured information from unstructured text using LLMs with precise source grounding and interactive visualization. | Python | 39788 | Apache License 2.0 | 2025-07-08 | 2026-12-26 | 2026-12-23 |
+| [casimir](https://github.com/google/casimir) | None | Rust | 6 | Apache License 2.0 | 2025-07-17 | 2026-12-26 | 2026-12-23 |
 | [saif-data](https://github.com/google/saif-data) | None | None | 8 | Apache License 2.0 | 2025-07-28 | 2026-10-28 | 2025-08-25 |
 | [howtodiv](https://github.com/google/howtodiv) | None | Python | 10 | Apache License 2.0 | 2025-07-29 | 2026-10-21 | 2025-08-19 |
 | [iwa-vscode-extension](https://github.com/google/iwa-vscode-extension) | None | TypeScript | 3 | Apache License 2.0 | 2025-07-30 | 2026-11-21 | 2025-12-02 |
 | [distributed_graph_flow](https://github.com/google/distributed_graph_flow) | A Python library to develop and deploy Graph Neural Network models. | Python | 36 | Apache License 2.0 | 2025-08-04 | 2026-12-22 | 2026-12-22 |
-| [jsonschema-go](https://github.com/google/jsonschema-go) | The Go library for JSON Schema. An official Google project providing a comprehensive toolkit for validation, reflection, and schema construction. | Go | 496 | MIT License | 2025-08-05 | 2026-12-25 | 2026-12-23 |
+| [jsonschema-go](https://github.com/google/jsonschema-go) | The Go library for JSON Schema. An official Google project providing a comprehensive toolkit for validation, reflection, and schema construction. | Go | 497 | MIT License | 2025-08-05 | 2026-12-26 | 2026-12-25 |
 | [sso-offloading](https://github.com/google/sso-offloading) | Offloading Single Sign-On (SSO) authentication flows from Isolated Web Apps and Chrome Apps to a dedicated Chrome Extension helper. | TypeScript | 6 | Apache License 2.0 | 2025-08-12 | 2026-12-20 | 2026-04-06 |
 | [nccl-plugin-gpudirect-tcpxo](https://github.com/google/nccl-plugin-gpudirect-tcpxo) | IPU accelerated offload for NVIDIA NCCL workloads | C++ | 10 | BSD 3-Clause "New" or "Revised" License | 2025-08-13 | 2026-11-16 | 2026-09-18 |
 | [graph-renderer](https://github.com/google/graph-renderer) | A high-performance Lit-based graph renderer used in Google Gemini Enterprise. Published to npm as @google/graph-renderer. | TypeScript | 10 | Apache License 2.0 | 2025-08-13 | 2026-11-16 | 2026-06-01 |
-| [adk-js](https://github.com/google/adk-js) | An open-source, code-first Typescript toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control. | TypeScript | 1577 | Apache License 2.0 | 2025-08-14 | 2026-12-25 | 2026-12-19 |
+| [adk-js](https://github.com/google/adk-js) | An open-source, code-first Typescript toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control. | TypeScript | 1578 | Apache License 2.0 | 2025-08-14 | 2026-12-26 | 2026-12-19 |
 | [adk-python-community](https://github.com/google/adk-python-community) | Community repo for adk-python | Python | 192 | Apache License 2.0 | 2025-08-14 | 2026-12-25 | 2026-11-23 |
 | [skcms](https://github.com/google/skcms) | None | None | 5 | BSD 3-Clause "New" or "Revised" License | 2025-08-14 | 2026-10-26 | 2025-10-21 |
 | [synopsys-dw-uart](https://github.com/google/synopsys-dw-uart) | A Rust driver crate for the Synopsys DesignWare DW_apb UART. | Rust | 4 | Other | 2025-08-20 | 2026-10-17 | 2026-12-21 |
@@ -6059,9 +6059,9 @@ Statistics Date: 2026-12-25 15:33:23
 | [secure-aggregation](https://github.com/google/secure-aggregation) | None | Rust | 24 | Apache License 2.0 | 2025-09-19 | 2026-11-05 | 2026-12-24 |
 | [ritm](https://github.com/google/ritm) | A reference implementation for enabling hypervisor policy enforcement on Android devices. | Rust | 18 | Other | 2025-09-19 | 2026-11-05 | 2026-12-15 |
 | [dotguides](https://github.com/google/dotguides) | None | TypeScript | 72 | Apache License 2.0 | 2025-09-19 | 2026-12-08 | 2026-12-14 |
-| [xrblocks](https://github.com/google/xrblocks) | XR Blocks is a lightweight WebXR + AI library for rapidly prototyping advanced AI + XR experiences. | TypeScript | 551 | Apache License 2.0 | 2025-09-25 | 2026-12-24 | 2026-12-24 |
+| [xrblocks](https://github.com/google/xrblocks) | XR Blocks is a lightweight WebXR + AI library for rapidly prototyping advanced AI + XR experiences. | TypeScript | 551 | Apache License 2.0 | 2025-09-25 | 2026-12-24 | 2026-12-25 |
 | [llm-sidebar-with-context](https://github.com/google/llm-sidebar-with-context) | None | TypeScript | 38 | Apache License 2.0 | 2025-09-26 | 2026-12-15 | 2026-10-27 |
-| [capsem](https://github.com/google/capsem) | None | Rust | 201 | Apache License 2.0 | 2025-09-26 | 2026-12-25 | 2026-12-25 |
+| [capsem](https://github.com/google/capsem) | None | Rust | 203 | Apache License 2.0 | 2025-09-26 | 2026-12-26 | 2026-12-26 |
 | [torchax](https://github.com/google/torchax) | torchax is a PyTorch frontend for JAX. It gives JAX the ability to author JAX programs using familiar PyTorch syntax. It also provides JAX-Pytorch interoperability, meaning, one can mix JAX & Pytorch syntax together when authoring ML programs, and run it in every hardware JAX can run. | Python | 253 | Apache License 2.0 | 2025-10-03 | 2026-12-23 | 2026-10-22 |
 | [droidcct-paper-artifact](https://github.com/google/droidcct-paper-artifact) | None | Java | 0 | Apache License 2.0 | 2025-10-13 | 2026-12-17 | 2025-10-15 |
 | [adk-conformance](https://github.com/google/adk-conformance) | None | Python | 4 | Apache License 2.0 | 2025-10-13 | 2026-07-21 | 2026-02-27 |
@@ -6075,7 +6075,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [gurl](https://github.com/google/gurl) | None | C++ | 0 | BSD 3-Clause "New" or "Revised" License | 2025-11-18 | 2026-07-21 | 2025-11-20 |
 | [dtoolkit](https://github.com/google/dtoolkit) | A Rust library for parsing and manipulating Flattened Device Tree (FDT) blobs. | Rust | 27 | Other | 2025-11-21 | 2026-12-23 | 2026-12-23 |
 | [saferpickle](https://github.com/google/saferpickle) | None | Python | 29 | Apache License 2.0 | 2025-12-04 | 2026-12-02 | 2026-12-22 |
-| [mcp](https://github.com/google/mcp) | Google 💚 MCP | None | 4804 | Apache License 2.0 | 2025-12-05 | 2026-12-25 | 2026-12-19 |
+| [mcp](https://github.com/google/mcp) | Google 💚 MCP | None | 4804 | Apache License 2.0 | 2025-12-05 | 2026-12-26 | 2026-12-19 |
 | [nanobind_abseil](https://github.com/google/nanobind_abseil) | None | C++ | 2 | Apache License 2.0 | 2025-12-18 | 2026-07-21 | 2026-04-14 |
 | [sublime-text-android-syntax](https://github.com/google/sublime-text-android-syntax) | Sublime Text syntax highlighting for Android Open Source Project (AOSP) files. | None | 1 | Apache License 2.0 | 2025-12-19 | 2026-11-03 | 2026-02-10 |
 | [chromiumide](https://github.com/google/chromiumide) | Chromium(OS) Development in Visual Studio Code | TypeScript | 7 | BSD 3-Clause "New" or "Revised" License | 2025-12-26 | 2026-09-18 | 2026-03-07 |
@@ -6100,16 +6100,16 @@ Statistics Date: 2026-12-25 15:33:23
 | [prism](https://github.com/google/prism) | None | JavaScript | 2 | Apache License 2.0 | 2026-03-13 | 2026-09-20 | 2026-03-22 |
 | [helpseeking](https://github.com/google/helpseeking) | None | Python | 1 | Apache License 2.0 | 2026-03-13 | 2026-09-11 | 2026-11-18 |
 | [restory](https://github.com/google/restory) | None | C# | 0 | Apache License 2.0 | 2026-03-20 | 2026-07-21 | 2026-03-20 |
-| [GNM](https://github.com/google/GNM) | An open ecosystem of parametric human models and perception stacks, starting with GNM Head. | Python | 9729 | Apache License 2.0 | 2026-03-23 | 2026-12-25 | 2026-12-21 |
+| [GNM](https://github.com/google/GNM) | An open ecosystem of parametric human models and perception stacks, starting with GNM Head. | Python | 10065 | Apache License 2.0 | 2026-03-23 | 2026-12-26 | 2026-12-21 |
 | [agent-shell-tools](https://github.com/google/agent-shell-tools) | None | Go | 19 | Apache License 2.0 | 2026-03-23 | 2026-12-15 | 2026-06-08 |
 | [toolchains_chromium](https://github.com/google/toolchains_chromium) | None | Starlark | 1 | Apache License 2.0 | 2026-03-23 | 2026-10-06 | 2026-10-06 |
-| [ax](https://github.com/google/ax) | Agent Executor (AX) is Google's open agentic orchestration runtime | Go | 15417 | Apache License 2.0 | 2026-03-30 | 2026-12-25 | 2026-12-22 |
+| [ax](https://github.com/google/ax) | Agent Executor (AX) is Google's open agentic orchestration runtime | Go | 15420 | Apache License 2.0 | 2026-03-30 | 2026-12-26 | 2026-12-22 |
 | [include-first](https://github.com/google/include-first) | None | Rust | 3 | Other | 2026-03-31 | 2026-07-21 | 2026-06-23 |
-| [skills](https://github.com/google/skills) | Agent Skills for Google products and technologies | Python | 27640 | Apache License 2.0 | 2026-03-31 | 2026-12-25 | 2026-12-24 |
+| [skills](https://github.com/google/skills) | Agent Skills for Google products and technologies | Python | 27700 | Apache License 2.0 | 2026-03-31 | 2026-12-26 | 2026-12-24 |
 | [chrome-enterprise-premium-mcp](https://github.com/google/chrome-enterprise-premium-mcp) | Reference implementation for a Chrome Enterprise Premium MCP server | JavaScript | 13 | Apache License 2.0 | 2026-03-31 | 2026-11-14 | 2026-09-08 |
 | [meridian-geox](https://github.com/google/meridian-geox) | None | Python | 52 | Apache License 2.0 | 2026-04-02 | 2026-12-21 | 2026-12-17 |
 | [krdma-unit-test](https://github.com/google/krdma-unit-test) | None | None | 1 | - | 2026-04-07 | 2026-07-21 | 2026-04-07 |
-| [agents-cli](https://github.com/google/agents-cli) | The CLI and skills that turn any coding assistant into an expert at creating, evaluating, and deploying AI agents on Google Cloud. | Python | 6644 | Apache License 2.0 | 2026-04-08 | 2026-12-25 | 2026-12-23 |
+| [agents-cli](https://github.com/google/agents-cli) | The CLI and skills that turn any coding assistant into an expert at creating, evaluating, and deploying AI agents on Google Cloud. | Python | 6646 | Apache License 2.0 | 2026-04-08 | 2026-12-26 | 2026-12-23 |
 | [ninja-to-soong](https://github.com/google/ninja-to-soong) | Generate Soong files from Ninja | Rust | 7 | Apache License 2.0 | 2026-04-09 | 2026-11-27 | 2026-12-09 |
 | [android-chrono-tz](https://github.com/google/android-chrono-tz) | None | Rust | 2 | Other | 2026-04-09 | 2026-07-21 | 2026-08-13 |
 | [maze-maker](https://github.com/google/maze-maker) | None | Swift | 0 | Apache License 2.0 | 2026-04-10 | 2026-07-21 | 2026-04-10 |
@@ -6117,7 +6117,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [cc4d](https://github.com/google/cc4d) | None | None | 1 | - | 2026-04-14 | 2026-07-21 | 2026-04-14 |
 | [go-testgen](https://github.com/google/go-testgen) | None | Go | 4 | Apache License 2.0 | 2026-04-14 | 2026-12-09 | 2026-04-22 |
 | [frankenstein](https://github.com/google/frankenstein) | None | Dart | 2 | Apache License 2.0 | 2026-04-16 | 2026-09-20 | 2026-04-22 |
-| [agentmesh](https://github.com/google/agentmesh) | Agent Mesh | Go | 1995 | Apache License 2.0 | 2026-04-21 | 2026-12-25 | 2026-12-25 |
+| [agentmesh](https://github.com/google/agentmesh) | Agent Mesh | Go | 1997 | Apache License 2.0 | 2026-04-21 | 2026-12-26 | 2026-12-26 |
 | [androidxr-unreal-vendor-plugin](https://github.com/google/androidxr-unreal-vendor-plugin) | None | None | 2 | - | 2026-04-23 | 2026-07-21 | 2026-04-23 |
 | [go-nvattest-tools](https://github.com/google/go-nvattest-tools) | None | Go | 4 | Apache License 2.0 | 2026-04-28 | 2026-12-16 | 2026-12-18 |
 | [prompt-encryption-sdk](https://github.com/google/prompt-encryption-sdk) | None | Python | 24 | Apache License 2.0 | 2026-04-30 | 2026-12-19 | 2026-12-22 |
@@ -6127,7 +6127,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [tpu-sync](https://github.com/google/tpu-sync) | None | C++ | 208 | Apache License 2.0 | 2026-05-09 | 2026-12-22 | 2026-12-23 |
 | [adk-kotlin](https://github.com/google/adk-kotlin) | None | Kotlin | 348 | Apache License 2.0 | 2026-05-12 | 2026-12-24 | 2026-12-23 |
 | [android-telecq](https://github.com/google/android-telecq) | None | Python | 2 | - | 2026-05-12 | 2026-08-02 | 2026-06-02 |
-| [xmc](https://github.com/google/xmc) | None | Go | 66 | Apache License 2.0 | 2026-05-14 | 2026-12-16 | 2026-12-25 |
+| [xmc](https://github.com/google/xmc) | None | Go | 67 | Apache License 2.0 | 2026-05-14 | 2026-12-25 | 2026-12-26 |
 | [esmeralda](https://github.com/google/esmeralda) | Open-source blueprint for a governed multi-agent platform on Google Cloud: ADK and A2A agents on Agent Runtime, private MCP tool servers, Agent Gateway, Agent Identity and Agent Registry, optional Model Armor, Apigee token quotas, and per-team chargeback. Terraform/Terragrunt, plus an esmeralda CLI and MCP server. | Python | 45 | Apache License 2.0 | 2026-05-15 | 2026-12-20 | 2026-12-25 |
 | [vulkan-shader-profiler](https://github.com/google/vulkan-shader-profiler) | Perfetto-based profiler for Vulkan shader | C++ | 1 | Apache License 2.0 | 2026-05-15 | 2026-09-14 | 2026-09-14 |
 | [opencl-kernel-profiler](https://github.com/google/opencl-kernel-profiler) | Perfetto-based profiler for OpenCL kernel | C++ | 4 | Apache License 2.0 | 2026-05-15 | 2026-12-24 | 2026-12-18 |
@@ -6143,9 +6143,9 @@ Statistics Date: 2026-12-25 15:33:23
 | [hdmitsuba](https://github.com/google/hdmitsuba) | USD Hydra delegate for Mitsuba 3 | C++ | 95 | Apache License 2.0 | 2026-06-07 | 2026-12-25 | 2026-12-24 |
 | [multi-cast](https://github.com/google/multi-cast) | None | Python | 3 | Apache License 2.0 | 2026-06-08 | 2026-07-21 | 2026-06-23 |
 | [mtg-ad](https://github.com/google/mtg-ad) | Code release for NeurIPS 2026 paper "Mind The Gap (MTG-AD): Dataset and Fine-grained Evaluation for End-to-End Inline Audio Descriptions". | Python | 2 | Apache License 2.0 | 2026-06-11 | 2026-11-07 | 2026-10-31 |
-| [mantis](https://github.com/google/mantis) | A modular, stack-agnostic toolkit for AI coding agents to autonomously find, reproduce, and patch vulnerabilities. | Python | 3032 | Apache License 2.0 | 2026-06-15 | 2026-12-25 | 2026-12-25 |
+| [mantis](https://github.com/google/mantis) | A modular, stack-agnostic toolkit for AI coding agents to autonomously find, reproduce, and patch vulnerabilities. | Python | 3032 | Apache License 2.0 | 2026-06-15 | 2026-12-25 | 2026-12-26 |
 | [bgpr](https://github.com/google/bgpr) | None | TLA | 1 | Apache License 2.0 | 2026-06-19 | 2026-07-21 | 2026-06-19 |
-| [cybernetic-agent-governance-engine](https://github.com/google/cybernetic-agent-governance-engine) | None | Python | 77 | Apache License 2.0 | 2026-07-06 | 2026-12-25 | 2026-12-24 |
+| [cybernetic-agent-governance-engine](https://github.com/google/cybernetic-agent-governance-engine) | None | Python | 77 | Apache License 2.0 | 2026-07-06 | 2026-12-25 | 2026-12-26 |
 | [giflib-rs](https://github.com/google/giflib-rs) | None | Rust | 38 | MIT License | 2026-07-06 | 2026-12-22 | 2026-12-21 |
 | [safer_cffi](https://github.com/google/safer_cffi) | None | Rust | 11 | Other | 2026-07-07 | 2026-12-22 | 2026-12-21 |
 | [makerspace-pcb2cnc](https://github.com/google/makerspace-pcb2cnc) | None | Python | 0 | Apache License 2.0 | 2026-07-09 | 2026-09-22 | 2026-09-22 |
@@ -6154,12 +6154,12 @@ Statistics Date: 2026-12-25 15:33:23
 | [contrails-dispatch](https://github.com/google/contrails-dispatch) | None | HCL | 0 | Apache License 2.0 | 2026-07-22 | 2026-09-24 | 2026-09-24 |
 | [rust-skills](https://github.com/google/rust-skills) | None | Python | 155 | Apache License 2.0 | 2026-07-29 | 2026-12-25 | 2026-12-22 |
 | [skills_lint.dart](https://github.com/google/skills_lint.dart) | None | Dart | 8 | Other | 2026-08-04 | 2026-12-19 | 2026-12-16 |
-| [ginger](https://github.com/google/ginger) | None | C++ | 27 | Apache License 2.0 | 2026-08-04 | 2026-12-21 | 2026-12-04 |
+| [ginger](https://github.com/google/ginger) | None | C++ | 28 | Apache License 2.0 | 2026-08-04 | 2026-12-26 | 2026-12-04 |
 | [adjuice](https://github.com/google/adjuice) | None | Python | 4 | Apache License 2.0 | 2026-08-06 | 2026-12-04 | 2026-08-26 |
 | [thinkit](https://github.com/google/thinkit) | None | C++ | 0 | Apache License 2.0 | 2026-08-10 | 2026-10-13 | 2026-12-07 |
 | [InsPIRe](https://github.com/google/InsPIRe) | None | C++ | 4 | Apache License 2.0 | 2026-08-11 | 2026-12-08 | 2026-09-08 |
 | [rustshift](https://github.com/google/rustshift) | None | None | 22 | Apache License 2.0 | 2026-08-13 | 2026-12-15 | 2026-08-24 |
-| [artemis](https://github.com/google/artemis) | ARTEMIS turns natural-language instructions into reliable Android automation. It automates end-to-end workflows, captures logs, and integrates seamlessly with AI coding assistants such as Antigravity, Codex, and Claude Code.  It also achieves 99%+ success rate on AndroidWorld Benchmark. | Python | 19615 | Apache License 2.0 | 2026-08-13 | 2026-12-25 | 2026-10-01 |
+| [artemis](https://github.com/google/artemis) | ARTEMIS turns natural-language instructions into reliable Android automation. It automates end-to-end workflows, captures logs, and integrates seamlessly with AI coding assistants such as Antigravity, Codex, and Claude Code.  It also achieves 99%+ success rate on AndroidWorld Benchmark. | Python | 19709 | Apache License 2.0 | 2026-08-13 | 2026-12-26 | 2026-10-01 |
 | [android-location-request-reasons](https://github.com/google/android-location-request-reasons) | None | Jupyter Notebook | 0 | Apache License 2.0 | 2026-08-19 | 2026-09-18 | 2026-09-01 |
 | [flint-vision-engine](https://github.com/google/flint-vision-engine) | None | Python | 5 | Apache License 2.0 | 2026-08-21 | 2026-12-09 | 2026-10-02 |
 | [peregrine](https://github.com/google/peregrine) | None | C++ | 8 | Apache License 2.0 | 2026-08-26 | 2026-12-18 | 2026-12-24 |
@@ -6168,16 +6168,16 @@ Statistics Date: 2026-12-25 15:33:23
 | [bluetooth-cs-algorithm](https://github.com/google/bluetooth-cs-algorithm) | None | C++ | 3 | Apache License 2.0 | 2026-08-31 | 2026-12-25 | 2026-09-08 |
 | [viral-bench](https://github.com/google/viral-bench) | None | Python | 4 | Apache License 2.0 | 2026-09-02 | 2026-09-18 | 2026-09-18 |
 | [cel-go](https://github.com/google/cel-go) | None | Go | 11 | Apache License 2.0 | 2026-09-03 | 2026-12-17 | 2026-09-10 |
-| [skill-reach](https://github.com/google/skill-reach) | An evaluation suite for AI agent skill triggering and collision detection | Python | 38 | Apache License 2.0 | 2026-09-04 | 2026-12-25 | 2026-12-20 |
+| [skill-reach](https://github.com/google/skill-reach) | An evaluation suite for AI agent skill triggering and collision detection | Python | 38 | Apache License 2.0 | 2026-09-04 | 2026-12-25 | 2026-12-25 |
 | [go-lru](https://github.com/google/go-lru) | High-performance, zero-dependency Go LRU cache library with flat map, radix tree, and arena-backed engines plus memory-pressure eviction. | Go | 10 | Apache License 2.0 | 2026-09-07 | 2026-11-02 | 2026-12-16 |
 | [eclipsa-studio](https://github.com/google/eclipsa-studio) | None | Dart | 10 | Apache License 2.0 | 2026-09-08 | 2026-12-08 | 2026-12-08 |
-| [elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) | Open-source plugin for designing and reviewing software with agents | Python | 28254 | Apache License 2.0 | 2026-09-13 | 2026-12-25 | 2026-12-22 |
+| [elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) | Open-source plugin for designing and reviewing software with agents | Python | 28338 | Apache License 2.0 | 2026-09-13 | 2026-12-26 | 2026-12-22 |
 | [icicle-uboot](https://github.com/google/icicle-uboot) | None | C | 0 | - | 2026-09-15 | 2026-09-16 | 2026-12-22 |
 | [icicle-kernel](https://github.com/google/icicle-kernel) | None | C | 0 | Other | 2026-09-15 | 2026-09-16 | 2026-09-16 |
 | [icicle-buildroot](https://github.com/google/icicle-buildroot) | None | Makefile | 0 | Other | 2026-09-15 | 2026-09-16 | 2026-09-16 |
 | [dev-env-troubleshoot](https://github.com/google/dev-env-troubleshoot) | None | Python | 13 | Apache License 2.0 | 2026-09-16 | 2026-12-13 | 2026-12-17 |
 | [family-tree](https://github.com/google/family-tree) | None | JavaScript | 8 | Apache License 2.0 | 2026-09-22 | 2026-12-12 | 2026-12-07 |
-| [lightflow](https://github.com/google/lightflow) | Local-first DAG workflow compiler and execution engine for Python with human-in-the-loop checkpoints for AI agents. | Python | 41 | Apache License 2.0 | 2026-09-23 | 2026-12-25 | 2026-12-23 |
+| [lightflow](https://github.com/google/lightflow) | Local-first DAG workflow compiler and execution engine for Python with human-in-the-loop checkpoints for AI agents. | Python | 41 | Apache License 2.0 | 2026-09-23 | 2026-12-25 | 2026-12-26 |
 | [oneiromancy](https://github.com/google/oneiromancy) | None | TypeScript | 2 | Apache License 2.0 | 2026-09-25 | 2026-12-17 | 2026-12-11 |
 | [scientific_dart](https://github.com/google/scientific_dart) | High-performance scientific computing, N-dimensional arrays, BLAS/LAPACK, and FFT for Dart and Flutter | Jupyter Notebook | 4 | Apache License 2.0 | 2026-09-28 | 2026-11-24 | 2026-12-09 |
 | [simd_tokens](https://github.com/google/simd_tokens) | None | Rust | 2 | Other | 2026-09-28 | 2026-11-05 | 2026-12-13 |
@@ -6189,7 +6189,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [rtt-positioning-tool](https://github.com/google/rtt-positioning-tool) | None | JavaScript | 1 | Apache License 2.0 | 2026-10-01 | 2026-10-10 | 2026-10-10 |
 | [xontrib-tmux](https://github.com/google/xontrib-tmux) | None | Python | 2 | Apache License 2.0 | 2026-10-01 | 2026-11-21 | 2026-11-24 |
 | [libmotionphoto](https://github.com/google/libmotionphoto) | libmotionphoto is a C++ and Java/Android library for parsing, validating, extracting, and building Motion Photos. | C++ | 1 | Apache License 2.0 | 2026-10-02 | 2026-10-14 | 2026-12-17 |
-| [three-live](https://github.com/google/three-live) | Sandboxed Three.js for AI, mobile, and CAD: MCP tools, parametric domain kits, and on-device native compilation to Filament, RealityKit, GLB, and USDZ. | TypeScript | 654 | Apache License 2.0 | 2026-10-02 | 2026-12-25 | 2026-12-25 |
+| [three-live](https://github.com/google/three-live) | Sandboxed Three.js for AI, mobile, and CAD: MCP tools, parametric domain kits, and on-device native compilation to Filament, RealityKit, GLB, and USDZ. | TypeScript | 655 | Apache License 2.0 | 2026-10-02 | 2026-12-25 | 2026-12-26 |
 | [agent-security-cli](https://github.com/google/agent-security-cli) | None | Python | 8 | Apache License 2.0 | 2026-10-06 | 2026-12-20 | 2026-10-20 |
 | [secure-cua](https://github.com/google/secure-cua) | None | Python | 0 | Apache License 2.0 | 2026-10-07 | 2026-11-06 | 2026-10-14 |
 | [birdview](https://github.com/google/birdview) | Archived: development has moved to github.com/Sajmani/birdview | Go | 1 | Apache License 2.0 | 2026-10-09 | 2026-11-19 | 2026-11-19 |
@@ -6205,7 +6205,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [bazel517](https://github.com/google/bazel517) | None | Python | 1 | Apache License 2.0 | 2026-10-22 | 2026-11-20 | 2026-11-24 |
 | [sdd-egm](https://github.com/google/sdd-egm) | None | Python | 5 | Apache License 2.0 | 2026-10-23 | 2026-12-14 | 2026-12-23 |
 | [subako-nlp](https://github.com/google/subako-nlp) | Subako NLP: Assorted C++ libraries for natural language processing. | C++ | 6 | Apache License 2.0 | 2026-10-23 | 2026-12-24 | 2026-12-22 |
-| [mecari](https://github.com/google/mecari) | Japanese pronunciation and pitch-accent predictor | C++ | 515 | Apache License 2.0 | 2026-10-23 | 2026-12-25 | 2026-12-23 |
+| [mecari](https://github.com/google/mecari) | Japanese pronunciation and pitch-accent predictor | C++ | 516 | Apache License 2.0 | 2026-10-23 | 2026-12-26 | 2026-12-23 |
 | [tenji](https://github.com/google/tenji) | Japanese Text-to-Braille converter | C++ | 27 | Apache License 2.0 | 2026-10-23 | 2026-12-24 | 2026-12-23 |
 | [threshold-signing](https://github.com/google/threshold-signing) | None | None | 1 | - | 2026-10-26 | 2026-10-26 | 2026-10-26 |
 | [ml-workload-debugging-wiki](https://github.com/google/ml-workload-debugging-wiki) | None | Python | 21 | Other | 2026-10-26 | 2026-11-16 | 2026-12-14 |
@@ -6217,21 +6217,21 @@ Statistics Date: 2026-12-25 15:33:23
 | [dictit](https://github.com/google/dictit) | None | JavaScript | 0 | Apache License 2.0 | 2026-11-06 | 2026-12-17 | 2026-11-09 |
 | [agents-cli-extensions](https://github.com/google/agents-cli-extensions) | None | Python | 15 | Apache License 2.0 | 2026-11-10 | 2026-12-24 | 2026-12-23 |
 | [oxidizer](https://github.com/google/oxidizer) | None | Rust | 3 | Apache License 2.0 | 2026-11-11 | 2026-12-24 | 2026-12-20 |
-| [aetherux](https://github.com/google/aetherux) | Verify, repair, and embed AI-generated UI natively — without emulators or WebViews. Rust MCP & capability sandbox for Compose, SwiftUI, React, Flutter, and A2UI. | Rust | 17 | Apache License 2.0 | 2026-11-12 | 2026-12-25 | 2026-12-25 |
+| [aetherux](https://github.com/google/aetherux) | Verify, repair, and embed AI-generated UI natively — without emulators or WebViews. Rust MCP & capability sandbox for Compose, SwiftUI, React, Flutter, and A2UI. | Rust | 18 | Apache License 2.0 | 2026-11-12 | 2026-12-26 | 2026-12-26 |
 | [directional-spiral-sequences](https://github.com/google/directional-spiral-sequences) | None | C++ | 1 | Apache License 2.0 | 2026-11-13 | 2026-12-13 | 2026-12-14 |
 | [root_lts_cm](https://github.com/google/root_lts_cm) | None | Racket | 3 | Apache License 2.0 | 2026-11-15 | 2026-12-09 | 2026-12-18 |
-| [clover](https://github.com/google/clover) | Clover: Extensible MLIR Op Constraints | Python | 1 | Apache License 2.0 | 2026-11-16 | 2026-12-09 | 2026-12-16 |
+| [clover](https://github.com/google/clover) | Clover: Extensible MLIR Op Constraints | Python | 1 | Apache License 2.0 | 2026-11-16 | 2026-12-09 | 2026-12-25 |
 | [fractal-rewrite-tools](https://github.com/google/fractal-rewrite-tools) | None | Python | 0 | Apache License 2.0 | 2026-11-17 | 2026-12-04 | 2026-12-15 |
 | [confused-deputy-ctf](https://github.com/google/confused-deputy-ctf) | None | HTML | 12 | Apache License 2.0 | 2026-11-17 | 2026-12-25 | 2026-11-17 |
 | [lean-virtio](https://github.com/google/lean-virtio) | An Executable Formal Specification of VIRTIO 1.4 in Lean 4 | Lean | 30 | Apache License 2.0 | 2026-11-18 | 2026-12-19 | 2026-12-25 |
-| [chasm](https://github.com/google/chasm) | Declarative finite state machine spec and framework for Expect-like automation of network devices, serial consoles, and interactive CLIs, providing transport-agnostic execution, data injection and harvesting, full history, error handling, and more. | Go | 39 | Apache License 2.0 | 2026-11-18 | 2026-12-25 | 2026-12-23 |
+| [chasm](https://github.com/google/chasm) | Declarative finite state machine spec and framework for Expect-like automation of network devices, serial consoles, and interactive CLIs, providing transport-agnostic execution, data injection and harvesting, full history, error handling, and more. | Go | 40 | Apache License 2.0 | 2026-11-18 | 2026-12-25 | 2026-12-23 |
 | [hueman](https://github.com/google/hueman) | Skin tones generator | Python | 11 | Apache License 2.0 | 2026-11-19 | 2026-12-11 | 2026-12-03 |
 | [bis-applayer-audio-metadata-auth-nrf5340](https://github.com/google/bis-applayer-audio-metadata-auth-nrf5340) | None | C | 0 | Apache License 2.0 | 2026-11-19 | 2026-12-17 | 2026-12-20 |
 | [rtl-coverage-closure](https://github.com/google/rtl-coverage-closure) | None | Python | 0 | Apache License 2.0 | 2026-11-19 | 2026-12-04 | 2026-12-04 |
 | [palette](https://github.com/google/palette) | Palette: Scalable and accurate private vector search using PIR and product quantization. | Python | 1 | Apache License 2.0 | 2026-11-20 | 2026-12-20 | 2026-12-07 |
 | [credentio](https://github.com/google/credentio) | C++ libraries to support validation and generation of C2PA Content Credentials (https://c2pa.org/) | C++ | 3 | Apache License 2.0 | 2026-11-20 | 2026-12-14 | 2026-12-21 |
 | [synthetic-respondent-eval](https://github.com/google/synthetic-respondent-eval) | None | Python | 0 | Apache License 2.0 | 2026-11-23 | 2026-12-10 | 2026-11-27 |
-| [anneal](https://github.com/google/anneal) | Formal verification for Rust programs in Lean 4 | Lean | 4865 | Apache License 2.0 | 2026-11-24 | 2026-12-25 | 2026-12-22 |
+| [anneal](https://github.com/google/anneal) | Formal verification for Rust programs in Lean 4 | Lean | 4878 | Apache License 2.0 | 2026-11-24 | 2026-12-26 | 2026-12-22 |
 | [uk-us-tax-assessment-skills](https://github.com/google/uk-us-tax-assessment-skills) | Deterministic calculators and agent skills for UK HMRC Self Assessment and US-UK cross-border expat tax analysis. | Python | 3 | Apache License 2.0 | 2026-11-25 | 2026-12-24 | 2026-12-22 |
 | [spindle](https://github.com/google/spindle) | A fast rust+wasm genome browser | JavaScript | 135 | Apache License 2.0 | 2026-11-26 | 2026-12-22 | 2026-12-21 |
 | [mineral-discovery](https://github.com/google/mineral-discovery) | None | Python | 5 | Apache License 2.0 | 2026-11-30 | 2026-12-18 | 2026-12-17 |
@@ -6245,28 +6245,28 @@ Statistics Date: 2026-12-25 15:33:23
 | [opensfi-reference](https://github.com/google/opensfi-reference) | None | C | 0 | Other | 2026-12-09 | 2026-12-17 | 2026-12-22 |
 | [armorjson](https://github.com/google/armorjson) | None | Rust | 3 | Other | 2026-12-10 | 2026-12-24 | 2026-12-18 |
 | [vqcc-compilers](https://github.com/google/vqcc-compilers) | None | Python | 0 | Apache License 2.0 | 2026-12-11 | 2026-12-17 | 2026-12-16 |
-| [vrooom](https://github.com/google/vrooom) | None | Rust | 616 | Apache License 2.0 | 2026-12-12 | 2026-12-25 | 2026-12-25 |
+| [vrooom](https://github.com/google/vrooom) | None | Rust | 757 | Apache License 2.0 | 2026-12-12 | 2026-12-26 | 2026-12-26 |
 | [ambient-quality-agent](https://github.com/google/ambient-quality-agent) | None | None | 0 | - | 2026-12-16 | 2026-12-16 | 2026-12-16 |
 | [bughunters-report-check](https://github.com/google/bughunters-report-check) | None | Python | 0 | Apache License 2.0 | 2026-12-17 | 2026-12-18 | 2026-12-18 |
 | [tpm2-spec](https://github.com/google/tpm2-spec) | None | None | 0 | Apache License 2.0 | 2026-12-17 | 2026-12-18 | 2026-12-17 |
 | [knowledge-graph](https://github.com/google/knowledge-graph) | None | None | 0 | Apache License 2.0 | 2026-12-17 | 2026-12-18 | 2026-12-17 |
 | [agent-workforce-toolkit](https://github.com/google/agent-workforce-toolkit) | None | None | 0 | - | 2026-12-18 | 2026-12-18 | 2026-12-18 |
-| [mediapipe](https://github.com/google-ai-edge/mediapipe) | Cross-platform, customizable ML solutions for live and streaming media. | C++ | 38328 | Apache License 2.0 | 2019-06-13 | 2026-12-25 | 2026-12-25 |
-| [mediapipe-samples](https://github.com/google-ai-edge/mediapipe-samples) | None | Jupyter Notebook | 2934 | Apache License 2.0 | 2022-10-21 | 2026-12-25 | 2026-12-25 |
-| [model-explorer](https://github.com/google-ai-edge/model-explorer) | A modern model graph visualizer and debugger | JavaScript | 1617 | Apache License 2.0 | 2024-01-05 | 2026-12-24 | 2026-12-14 |
+| [mediapipe](https://github.com/google-ai-edge/mediapipe) | Cross-platform, customizable ML solutions for live and streaming media. | C++ | 38338 | Apache License 2.0 | 2019-06-13 | 2026-12-26 | 2026-12-25 |
+| [mediapipe-samples](https://github.com/google-ai-edge/mediapipe-samples) | None | Jupyter Notebook | 2935 | Apache License 2.0 | 2022-10-21 | 2026-12-26 | 2026-12-26 |
+| [model-explorer](https://github.com/google-ai-edge/model-explorer) | A modern model graph visualizer and debugger | JavaScript | 1618 | Apache License 2.0 | 2024-01-05 | 2026-12-25 | 2026-12-14 |
 | [models-samples](https://github.com/google-ai-edge/models-samples) | None | Jupyter Notebook | 29 | Apache License 2.0 | 2024-05-01 | 2026-12-16 | 2025-01-22 |
 | [ai-edge-quantizer](https://github.com/google-ai-edge/ai-edge-quantizer) | Deprecated: now LiteRT Quantizer | Python | 216 | Apache License 2.0 | 2024-05-06 | 2026-11-13 | 2026-11-02 |
 | [litert-torch](https://github.com/google-ai-edge/litert-torch) | Support PyTorch model conversion with LiteRT. | Python | 1125 | Apache License 2.0 | 2024-05-13 | 2026-12-25 | 2026-12-23 |
-| [litert-samples](https://github.com/google-ai-edge/litert-samples) | LiteRT and LiteRT-LM sample apps, model recipes, agent skills and utilities. | Python | 529 | Apache License 2.0 | 2024-05-14 | 2026-12-25 | 2026-12-24 |
-| [LiteRT](https://github.com/google-ai-edge/LiteRT) | LiteRT, successor to TensorFlow Lite. is Google's On-device framework for high-performance ML & GenAI deployment on edge platforms, via efficient conversion, runtime, and optimization | C++ | 3779 | Apache License 2.0 | 2024-09-04 | 2026-12-25 | 2026-12-25 |
-| [gallery](https://github.com/google-ai-edge/gallery) | A gallery that showcases on-device ML/GenAI use cases and allows people to try and use models locally. | Kotlin | 25890 | Apache License 2.0 | 2025-03-31 | 2026-12-25 | 2026-12-23 |
-| [LiteRT-LM](https://github.com/google-ai-edge/LiteRT-LM) | LiteRT-LM is Google's production-ready, high-performance, open-source inference framework for deploying Large Language Models on edge devices. | C++ | 7266 | Apache License 2.0 | 2025-04-14 | 2026-12-25 | 2026-12-25 |
-| [flutter_litert](https://github.com/google-ai-edge/flutter_litert) | LiteRT (formerly TensorFlow Lite) Flutter plugin. Drop-in on-device ML inference with bundled native libraries for all platforms. | Dart | 24 | Apache License 2.0 | 2026-02-11 | 2026-12-23 | 2026-12-23 |
-| [mediapipe-samples-web](https://github.com/google-ai-edge/mediapipe-samples-web) | A collection of examples for the MediaPipe Task APIs that can run fully inside your browser. | TypeScript | 128 | Apache License 2.0 | 2026-03-30 | 2026-12-25 | 2026-12-25 |
+| [litert-samples](https://github.com/google-ai-edge/litert-samples) | LiteRT and LiteRT-LM sample apps, model recipes, agent skills and utilities. | Python | 530 | Apache License 2.0 | 2024-05-14 | 2026-12-25 | 2026-12-24 |
+| [LiteRT](https://github.com/google-ai-edge/LiteRT) | LiteRT, successor to TensorFlow Lite. is Google's On-device framework for high-performance ML & GenAI deployment on edge platforms, via efficient conversion, runtime, and optimization | C++ | 3785 | Apache License 2.0 | 2024-09-04 | 2026-12-26 | 2026-12-26 |
+| [gallery](https://github.com/google-ai-edge/gallery) | A gallery that showcases on-device ML/GenAI use cases and allows people to try and use models locally. | Kotlin | 25901 | Apache License 2.0 | 2025-03-31 | 2026-12-26 | 2026-12-23 |
+| [LiteRT-LM](https://github.com/google-ai-edge/LiteRT-LM) | LiteRT-LM is Google's production-ready, high-performance, open-source inference framework for deploying Large Language Models on edge devices. | C++ | 7276 | Apache License 2.0 | 2025-04-14 | 2026-12-26 | 2026-12-26 |
+| [flutter_litert](https://github.com/google-ai-edge/flutter_litert) | LiteRT (formerly TensorFlow Lite) Flutter plugin. Drop-in on-device ML inference with bundled native libraries for all platforms. | Dart | 25 | Apache License 2.0 | 2026-02-11 | 2026-12-25 | 2026-12-26 |
+| [mediapipe-samples-web](https://github.com/google-ai-edge/mediapipe-samples-web) | A collection of examples for the MediaPipe Task APIs that can run fully inside your browser. | TypeScript | 128 | Apache License 2.0 | 2026-03-30 | 2026-12-25 | 2026-12-26 |
 | [google-ai-edge.github.io](https://github.com/google-ai-edge/google-ai-edge.github.io) | A curated list of resources to use Google AI Edge software. | None | 12 | - | 2026-03-30 | 2026-11-03 | 2026-03-30 |
 | [LiteRT-CLI](https://github.com/google-ai-edge/LiteRT-CLI) | A convenient CLI to streamline LiteRT related development workflows, including converting, quantizing, compiling, managing, running, benchmarking and visualizing LiteRT (TFLite) models on various hardwares (CPU / GPU / NPU) across platforms (desktop, mobile or cloud). | Python | 56 | Apache License 2.0 | 2026-05-06 | 2026-12-18 | 2026-12-23 |
 | [eval](https://github.com/google-ai-edge/eval) | None | Python | 13 | Apache License 2.0 | 2026-05-13 | 2026-11-20 | 2026-12-23 |
-| [ml-drift](https://github.com/google-ai-edge/ml-drift) | GPU-Accelerated AI/ML Inference | C++ | 278 | Apache License 2.0 | 2026-05-14 | 2026-12-25 | 2026-12-23 |
+| [ml-drift](https://github.com/google-ai-edge/ml-drift) | GPU-Accelerated AI/ML Inference | C++ | 279 | Apache License 2.0 | 2026-05-14 | 2026-12-25 | 2026-12-23 |
 | [LiteRT-Swift](https://github.com/google-ai-edge/LiteRT-Swift) | None | Swift | 2 | Apache License 2.0 | 2026-10-14 | 2026-11-14 | 2026-12-17 |
 | [WebARonTango](https://github.com/google-ar/WebARonTango) | A proposal to provide Augmented Reality (AR) capabilities to the web in the form of a prototype on top of WebVR built in Chromium. | C++ | 387 | Apache License 2.0 | 2017-01-10 | 2026-12-11 | 2019-05-02 |
 | [arcore-android-sdk](https://github.com/google-ar/arcore-android-sdk) | ARCore SDK for Android Studio | C++ | 5262 | Other | 2017-08-21 | 2026-12-24 | 2026-12-08 |
@@ -6330,7 +6330,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [coralmicro-rt1176-sdk](https://github.com/google-coral/coralmicro-rt1176-sdk) | None | C | 3 | Other | 2022-10-12 | 2026-04-19 | 2022-10-21 |
 | [coralmicro-out-of-tree-sample](https://github.com/google-coral/coralmicro-out-of-tree-sample) | None | C++ | 3 | Apache License 2.0 | 2022-10-12 | 2024-08-24 | 2022-11-23 |
 | [.allstar](https://github.com/google-coral/.allstar) | None | None | 0 | - | 2022-10-26 | 2025-02-26 | 2022-12-22 |
-| [coralnpu](https://github.com/google-coral/coralnpu) | A machine learning accelerator core designed for energy-efficient AI at the edge. | Emacs Lisp | 2783 | Apache License 2.0 | 2025-10-02 | 2026-12-25 | 2026-12-18 |
+| [coralnpu](https://github.com/google-coral/coralnpu) | A machine learning accelerator core designed for energy-efficient AI at the edge. | Emacs Lisp | 2784 | Apache License 2.0 | 2025-10-02 | 2026-12-26 | 2026-12-18 |
 | [coralnpu-mpact](https://github.com/google-coral/coralnpu-mpact) | CoralNPU behavior simulator based on MPACT-Sim | C++ | 39 | Apache License 2.0 | 2025-10-21 | 2026-12-23 | 2026-12-22 |
 | [coralnpu-compiler](https://github.com/google-coral/coralnpu-compiler) | An IREE compiler plugin for Coral NPU | MLIR | 36 | Apache License 2.0 | 2026-07-14 | 2026-12-22 | 2026-12-23 |
 | [lua-pprint](https://github.com/google-deepmind/lua-pprint) | A pretty print library for torch and lua. | Lua | 18 | MIT License | 2013-03-19 | 2026-06-11 | 2016-01-07 |
@@ -6351,7 +6351,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [luastyle](https://github.com/google-deepmind/luastyle) | Style guide for Lua code. | None | 4 | - | 2015-12-01 | 2026-06-11 | 2015-12-01 |
 | [unsup-queries-data](https://github.com/google-deepmind/unsup-queries-data) | Unsupervised Data Generated for GeoQuery and SAIL Datasets | None | 47 | GNU General Public License v2.0 | 2016-11-05 | 2026-07-09 | 2016-11-05 |
 | [card2code](https://github.com/google-deepmind/card2code) | A code generation dataset for generating the code that implements Hearthstone and Magic The Gathering card effects. | None | 247 | Other | 2016-11-10 | 2026-10-27 | 2017-12-08 |
-| [lab](https://github.com/google-deepmind/lab) | A customisable 3D platform for agent-based AI research | C | 7394 | Other | 2016-11-30 | 2026-12-21 | 2023-01-04 |
+| [lab](https://github.com/google-deepmind/lab) | A customisable 3D platform for agent-based AI research | C | 7393 | Other | 2016-11-30 | 2026-12-26 | 2023-01-04 |
 | [learning-to-learn](https://github.com/google-deepmind/learning-to-learn) | Learning to Learn in TensorFlow | Python | 4067 | Apache License 2.0 | 2016-12-06 | 2026-12-18 | 2021-06-29 |
 | [spaceship_dataset](https://github.com/google-deepmind/spaceship_dataset) | Dataset for the spaceship task from "Metacontrol for Adaptive Imagination-Based Optimization" | None | 57 | Apache License 2.0 | 2017-02-23 | 2026-06-11 | 2017-03-23 |
 | [dnc](https://github.com/google-deepmind/dnc) | A TensorFlow implementation of the Differentiable Neural Computer. | Python | 2536 | Apache License 2.0 | 2017-03-28 | 2026-12-16 | 2021-07-23 |
@@ -6366,7 +6366,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [pycolab](https://github.com/google-deepmind/pycolab) | A highly-customisable gridworld game engine with some batteries included. Make your own gridworld games to test reinforcement learning agents! | Python | 665 | Apache License 2.0 | 2017-11-14 | 2026-12-07 | 2019-09-06 |
 | [objecthash-proto](https://github.com/google-deepmind/objecthash-proto) | ObjectHash for protocol buffers | Go | 89 | Apache License 2.0 | 2017-12-20 | 2025-09-22 | 2020-07-01 |
 | [narrativeqa](https://github.com/google-deepmind/narrativeqa) | This repository contains the NarrativeQA dataset. It includes the list of documents with Wikipedia summaries, links to full stories, and questions and answers. | Shell | 522 | Apache License 2.0 | 2017-12-20 | 2026-11-19 | 2020-04-15 |
-| [dm_control](https://github.com/google-deepmind/dm_control) | Google DeepMind's software stack for physics-based simulation and Reinforcement Learning environments, using MuJoCo. | Python | 4769 | Apache License 2.0 | 2017-12-29 | 2026-12-25 | 2026-12-16 |
+| [dm_control](https://github.com/google-deepmind/dm_control) | Google DeepMind's software stack for physics-based simulation and Reinforcement Learning environments, using MuJoCo. | Python | 4767 | Apache License 2.0 | 2017-12-29 | 2026-12-26 | 2026-12-16 |
 | [logical-entailment-dataset](https://github.com/google-deepmind/logical-entailment-dataset) | This repository contains an entailment dataset for propositional logic, and code for generating that dataset. It also contains code for parsing the dataset in python. | Haskell | 70 | Apache License 2.0 | 2018-02-16 | 2026-06-11 | 2018-04-16 |
 | [gqn-datasets](https://github.com/google-deepmind/gqn-datasets) | Datasets used to train Generative Query Networks (GQNs) in the ‘Neural Scene Representation and Rendering’ paper. | Python | 273 | Apache License 2.0 | 2018-03-12 | 2026-12-11 | 2022-02-27 |
 | [loopix-messaging](https://github.com/google-deepmind/loopix-messaging) | Anonymous messaging using mix networks | Go | 45 | Apache License 2.0 | 2018-04-25 | 2026-09-14 | 2019-11-05 |
@@ -6388,7 +6388,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [streetlearn](https://github.com/google-deepmind/streetlearn) | A C++/Python implementation of the StreetLearn environment based on images from Street View, as well as a TensorFlow implementation of goal-driven navigation agents solving the task published in “Learning to Navigate in Cities Without a Map”, NeurIPS 2018 | C++ | 326 | Apache License 2.0 | 2018-12-12 | 2026-12-11 | 2020-07-21 |
 | [lamb](https://github.com/google-deepmind/lamb) | LAnguage Modelling Benchmarks | Python | 139 | Apache License 2.0 | 2018-12-14 | 2026-12-18 | 2020-04-23 |
 | [3d-shapes](https://github.com/google-deepmind/3d-shapes) | This repository contains the 3D shapes dataset, used in Kim, Hyunjik and Mnih, Andriy. "Disentangling by Factorising." In Proceedings of the 35th International Conference on Machine Learning (ICML). 2018. to assess the disentanglement properties of unsupervised learning methods. | Jupyter Notebook | 161 | Apache License 2.0 | 2019-01-14 | 2026-12-11 | 2024-03-17 |
-| [deepmind-research](https://github.com/google-deepmind/deepmind-research) | This repository contains implementations and illustrative code to accompany DeepMind publications | Jupyter Notebook | 15396 | Apache License 2.0 | 2019-01-15 | 2026-12-25 | 2026-06-17 |
+| [deepmind-research](https://github.com/google-deepmind/deepmind-research) | This repository contains implementations and illustrative code to accompany DeepMind publications | Jupyter Notebook | 15400 | Apache License 2.0 | 2019-01-15 | 2026-12-26 | 2026-06-17 |
 | [grid-cells](https://github.com/google-deepmind/grid-cells) | Implementation of the supervised learning experiments in Vector-based navigation using grid-like representations in artificial agents, as published at https://www.nature.com/articles/s41586-018-0102-6 | Python | 269 | Apache License 2.0 | 2019-01-15 | 2026-11-05 | 2020-10-12 |
 | [hanabi-learning-environment](https://github.com/google-deepmind/hanabi-learning-environment) | hanabi_learning_environment is a research platform for Hanabi experiments. | Python | 667 | Apache License 2.0 | 2019-01-31 | 2026-12-20 | 2023-02-14 |
 | [leo](https://github.com/google-deepmind/leo) | Implementation of Meta-Learning with Latent Embedding Optimization | Python | 312 | Apache License 2.0 | 2019-03-06 | 2026-10-20 | 2019-04-30 |
@@ -6397,7 +6397,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [Temporal-3D-Pose-Kinetics](https://github.com/google-deepmind/Temporal-3D-Pose-Kinetics) | Exploiting temporal context for 3D human pose estimation in the wild: 3D poses for the Kinetics dataset | Python | 223 | Apache License 2.0 | 2019-04-29 | 2026-12-11 | 2024-08-30 |
 | [wasserstein_fairness](https://github.com/google-deepmind/wasserstein_fairness) | An implementation of Wasserstein Fair Classification, a conference paper submitted to UAI 2019. | Python | 23 | Apache License 2.0 | 2019-07-01 | 2025-06-06 | 2020-01-26 |
 | [dm_env](https://github.com/google-deepmind/dm_env) | A Python interface for reinforcement learning environments | Python | 414 | Apache License 2.0 | 2019-07-08 | 2026-12-20 | 2026-11-24 |
-| [open_spiel](https://github.com/google-deepmind/open_spiel) | OpenSpiel is a collection of environments and algorithms for research in general reinforcement learning and search/planning in games. | Python | 5685 | Apache License 2.0 | 2019-07-22 | 2026-12-24 | 2026-12-17 |
+| [open_spiel](https://github.com/google-deepmind/open_spiel) | OpenSpiel is a collection of environments and algorithms for research in general reinforcement learning and search/planning in games. | Python | 5686 | Apache License 2.0 | 2019-07-22 | 2026-12-26 | 2026-12-17 |
 | [mc_gradients](https://github.com/google-deepmind/mc_gradients) | None | Jupyter Notebook | 175 | Apache License 2.0 | 2019-07-22 | 2026-07-06 | 2024-07-30 |
 | [bsuite](https://github.com/google-deepmind/bsuite) | bsuite is a collection of carefully-designed experiments that investigate core capabilities of a reinforcement learning (RL) agent | Python | 1569 | Apache License 2.0 | 2019-08-02 | 2026-12-17 | 2026-12-21 |
 | [spriteworld](https://github.com/google-deepmind/spriteworld) | Spriteworld: a flexible, configurable python-based reinforcement learning environment | Python | 373 | Apache License 2.0 | 2019-08-13 | 2026-12-22 | 2020-06-01 |
@@ -6415,12 +6415,12 @@ Statistics Date: 2026-12-25 15:33:23
 | [rlax](https://github.com/google-deepmind/rlax) | None | Python | 1455 | Apache License 2.0 | 2020-02-18 | 2026-12-22 | 2026-12-15 |
 | [dm_hard_eight](https://github.com/google-deepmind/dm_hard_eight) | None | Python | 85 | Apache License 2.0 | 2020-04-23 | 2026-04-13 | 2020-11-19 |
 | [reverb](https://github.com/google-deepmind/reverb) | Reverb is an efficient and easy-to-use data storage and transport system designed for machine learning research | C++ | 800 | Apache License 2.0 | 2020-05-01 | 2026-12-24 | 2026-12-22 |
-| [acme](https://github.com/google-deepmind/acme) | A library of reinforcement learning components and agents | Python | 4118 | Apache License 2.0 | 2020-05-01 | 2026-12-24 | 2026-12-11 |
+| [acme](https://github.com/google-deepmind/acme) | A library of reinforcement learning components and agents | Python | 4118 | Apache License 2.0 | 2020-05-01 | 2026-12-26 | 2026-12-11 |
 | [dm_construction](https://github.com/google-deepmind/dm_construction) | None | Python | 28 | Apache License 2.0 | 2020-06-05 | 2026-06-11 | 2021-01-11 |
 | [optax](https://github.com/google-deepmind/optax) | Optax is a gradient processing and optimization library for JAX. | Python | 2392 | Apache License 2.0 | 2020-06-12 | 2026-12-22 | 2026-12-23 |
-| [chex](https://github.com/google-deepmind/chex) | None | Python | 961 | Apache License 2.0 | 2020-08-06 | 2026-12-20 | 2026-10-07 |
+| [chex](https://github.com/google-deepmind/chex) | None | Python | 962 | Apache License 2.0 | 2020-08-06 | 2026-12-25 | 2026-10-07 |
 | [dqn_zoo](https://github.com/google-deepmind/dqn_zoo) | DQN Zoo is a collection of reference implementations of reinforcement learning agents developed at DeepMind based on the Deep Q-Network (DQN) agent. | Python | 513 | Apache License 2.0 | 2020-09-22 | 2026-12-15 | 2026-07-20 |
-| [ferminet](https://github.com/google-deepmind/ferminet) | An implementation of the Fermionic Neural Network for ab-initio electronic structure calculations | Python | 861 | Apache License 2.0 | 2020-10-06 | 2026-12-15 | 2026-10-15 |
+| [ferminet](https://github.com/google-deepmind/ferminet) | An implementation of the Fermionic Neural Network for ab-initio electronic structure calculations | Python | 862 | Apache License 2.0 | 2020-10-06 | 2026-12-26 | 2026-10-15 |
 | [jax_verify](https://github.com/google-deepmind/jax_verify) | Neural network verification in JAX | Python | 143 | Apache License 2.0 | 2020-10-19 | 2026-12-15 | 2023-08-18 |
 | [jaxline](https://github.com/google-deepmind/jaxline) | None | Python | 163 | Apache License 2.0 | 2020-10-23 | 2026-12-15 | 2023-12-13 |
 | [deepmind.github.io](https://github.com/google-deepmind/deepmind.github.io) | DeepMind redirect to avoid potential subdomain takeover vulnerability | HTML | 5 | - | 2020-11-12 | 2026-12-15 | 2020-11-12 |
@@ -6434,12 +6434,12 @@ Statistics Date: 2026-12-25 15:33:23
 | [launchpad](https://github.com/google-deepmind/launchpad) | None | Python | 332 | Apache License 2.0 | 2021-02-18 | 2026-12-15 | 2023-08-22 |
 | [distrax](https://github.com/google-deepmind/distrax) | None | Python | 663 | Apache License 2.0 | 2021-04-01 | 2026-12-21 | 2026-12-01 |
 | [jmp](https://github.com/google-deepmind/jmp) | JMP is a Mixed Precision library for JAX. | Python | 216 | Apache License 2.0 | 2021-04-12 | 2026-12-20 | 2026-10-05 |
-| [android_env](https://github.com/google-deepmind/android_env) | ML research on Android devices. | Python | 1271 | Apache License 2.0 | 2021-04-21 | 2026-12-22 | 2026-12-25 |
+| [android_env](https://github.com/google-deepmind/android_env) | ML research on Android devices. | Python | 1271 | Apache License 2.0 | 2021-04-21 | 2026-12-22 | 2026-12-26 |
 | [xmanager](https://github.com/google-deepmind/xmanager) | A platform for managing machine learning experiments | Python | 937 | Apache License 2.0 | 2021-04-26 | 2026-12-20 | 2026-12-15 |
 | [cartesian-frames](https://github.com/google-deepmind/cartesian-frames) | A formalisation of Cartesian Frames, a perspective on embedded agency, in the HOL theorem prover. | Standard ML | 22 | Apache License 2.0 | 2021-05-17 | 2026-12-15 | 2021-12-20 |
 | [dmvr](https://github.com/google-deepmind/dmvr) | None | Python | 68 | Apache License 2.0 | 2021-05-20 | 2026-12-15 | 2022-11-03 |
 | [dm_robotics](https://github.com/google-deepmind/dm_robotics) | Libraries, tools and tasks created and used at DeepMind Robotics. | Python | 413 | Apache License 2.0 | 2021-05-28 | 2026-10-20 | 2026-03-20 |
-| [alphafold](https://github.com/google-deepmind/alphafold) | Open source code for AlphaFold 2. | Python | 14994 | Apache License 2.0 | 2021-06-17 | 2026-12-25 | 2026-04-22 |
+| [alphafold](https://github.com/google-deepmind/alphafold) | Open source code for AlphaFold 2. | Python | 14994 | Apache License 2.0 | 2021-06-17 | 2026-12-26 | 2026-04-22 |
 | [enn](https://github.com/google-deepmind/enn) | None | Python | 325 | Apache License 2.0 | 2021-06-28 | 2026-12-15 | 2026-12-22 |
 | [dm_pix](https://github.com/google-deepmind/dm_pix) | PIX is an image processing library in JAX, for JAX. | Python | 454 | Apache License 2.0 | 2021-06-30 | 2026-12-25 | 2026-12-24 |
 | [meltingpot](https://github.com/google-deepmind/meltingpot) | A suite of test scenarios for multi-agent reinforcement learning. | Python | 917 | Apache License 2.0 | 2021-07-16 | 2026-12-15 | 2026-10-13 |
@@ -6448,7 +6448,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [envlogger](https://github.com/google-deepmind/envlogger) | A tool for recording RL trajectories. | Python | 138 | Apache License 2.0 | 2021-07-28 | 2026-12-15 | 2026-12-15 |
 | [annealed_flow_transport](https://github.com/google-deepmind/annealed_flow_transport) | None | Python | 54 | Apache License 2.0 | 2021-08-12 | 2026-12-20 | 2023-02-27 |
 | [clrs](https://github.com/google-deepmind/clrs) | None | Jupyter Notebook | 562 | Apache License 2.0 | 2021-08-26 | 2026-12-21 | 2026-12-21 |
-| [mujoco](https://github.com/google-deepmind/mujoco) | Multi-Joint dynamics with Contact. A general purpose physics simulator. | C++ | 19269 | Apache License 2.0 | 2021-08-27 | 2026-12-25 | 2026-12-23 |
+| [mujoco](https://github.com/google-deepmind/mujoco) | Multi-Joint dynamics with Contact. A general purpose physics simulator. | C++ | 19289 | Apache License 2.0 | 2021-08-27 | 2026-12-26 | 2026-12-23 |
 | [rgb_stacking](https://github.com/google-deepmind/rgb_stacking) | None | Python | 134 | Apache License 2.0 | 2021-10-01 | 2026-12-15 | 2024-07-30 |
 | [discretisation_drift](https://github.com/google-deepmind/discretisation_drift) | None | Jupyter Notebook | 11 | Apache License 2.0 | 2021-10-01 | 2026-09-14 | 2026-07-22 |
 | [neural_testbed](https://github.com/google-deepmind/neural_testbed) | None | Jupyter Notebook | 192 | Apache License 2.0 | 2021-10-04 | 2026-11-11 | 2026-12-22 |
@@ -6472,7 +6472,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [code_contests](https://github.com/google-deepmind/code_contests) | None | C++ | 2200 | Apache License 2.0 | 2022-01-31 | 2026-12-19 | 2023-10-03 |
 | [local_linearity_regularizer](https://github.com/google-deepmind/local_linearity_regularizer) | None | Python | 4 | Apache License 2.0 | 2022-02-14 | 2025-05-07 | 2024-07-30 |
 | [dks](https://github.com/google-deepmind/dks) | Multi-framework implementation of Deep Kernel Shaping and Tailored Activation Transformations, which are methods that modify neural network models (and their initializations) to make them easier to train. | Python | 82 | Apache License 2.0 | 2022-02-25 | 2026-10-14 | 2026-10-14 |
-| [mctx](https://github.com/google-deepmind/mctx) | Monte Carlo tree search in JAX | Python | 2698 | Apache License 2.0 | 2022-03-01 | 2026-12-25 | 2026-12-22 |
+| [mctx](https://github.com/google-deepmind/mctx) | Monte Carlo tree search in JAX | Python | 2699 | Apache License 2.0 | 2022-03-01 | 2026-12-26 | 2026-12-22 |
 | [tf2jax](https://github.com/google-deepmind/tf2jax) | None | Python | 125 | Apache License 2.0 | 2022-03-02 | 2026-12-15 | 2026-12-21 |
 | [physical_concepts](https://github.com/google-deepmind/physical_concepts) | None | Jupyter Notebook | 114 | Apache License 2.0 | 2022-03-09 | 2026-12-15 | 2022-03-09 |
 | [constrained_optidice](https://github.com/google-deepmind/constrained_optidice) | None | Python | 10 | Apache License 2.0 | 2022-03-10 | 2026-12-15 | 2022-09-09 |
@@ -6494,9 +6494,9 @@ Statistics Date: 2026-12-25 15:33:23
 | [agent_debugger](https://github.com/google-deepmind/agent_debugger) | Causal Analysis of Agent Behavior for AI Safety | Python | 22 | Apache License 2.0 | 2022-06-23 | 2026-12-15 | 2023-06-27 |
 | [neural_networks_chomsky_hierarchy](https://github.com/google-deepmind/neural_networks_chomsky_hierarchy) | Neural Networks and the Chomsky Hierarchy | Python | 227 | Apache License 2.0 | 2022-06-23 | 2026-12-15 | 2024-04-12 |
 | [zipfian_environments](https://github.com/google-deepmind/zipfian_environments) | None | Python | 28 | Apache License 2.0 | 2022-07-28 | 2026-12-15 | 2022-07-28 |
-| [alphastar](https://github.com/google-deepmind/alphastar) | None | Python | 606 | Apache License 2.0 | 2022-08-05 | 2026-12-17 | 2022-09-08 |
+| [alphastar](https://github.com/google-deepmind/alphastar) | None | Python | 607 | Apache License 2.0 | 2022-08-05 | 2026-12-26 | 2022-09-08 |
 | [conformal_training](https://github.com/google-deepmind/conformal_training) | This repository contains a Jax implementation of conformal training corresponding to the ICLR'22 paper "learning optimal conformal classifiers". | Python | 130 | Apache License 2.0 | 2022-08-12 | 2026-12-19 | 2022-08-16 |
-| [mujoco_menagerie](https://github.com/google-deepmind/mujoco_menagerie) | A collection of high-quality models for the MuJoCo physics engine, curated by Google DeepMind. | Python | 4697 | Other | 2022-09-05 | 2026-12-25 | 2026-12-22 |
+| [mujoco_menagerie](https://github.com/google-deepmind/mujoco_menagerie) | A collection of high-quality models for the MuJoCo physics engine, curated by Google DeepMind. | Python | 4702 | Other | 2022-09-05 | 2026-12-26 | 2026-12-22 |
 | [s6](https://github.com/google-deepmind/s6) | None | C++ | 151 | - | 2022-09-08 | 2026-06-11 | 2022-09-14 |
 | [alphatensor](https://github.com/google-deepmind/alphatensor) | None | Python | 2875 | Apache License 2.0 | 2022-09-22 | 2026-12-23 | 2024-04-22 |
 | [PGMax](https://github.com/google-deepmind/PGMax) | Loopy belief propagation for factor graphs on discrete variables in JAX | Jupyter Notebook | 165 | Apache License 2.0 | 2022-09-22 | 2026-12-01 | 2024-10-18 |
@@ -6506,13 +6506,13 @@ Statistics Date: 2026-12-25 15:33:23
 | [csuite](https://github.com/google-deepmind/csuite) | None | Python | 49 | Apache License 2.0 | 2022-10-18 | 2026-09-27 | 2026-07-22 |
 | [linac](https://github.com/google-deepmind/linac) | None | Jupyter Notebook | 8 | Apache License 2.0 | 2022-10-20 | 2022-12-03 | 2022-10-20 |
 | [.github](https://github.com/google-deepmind/.github) | None | None | 1 | - | 2022-10-26 | 2022-10-26 | 2022-10-26 |
-| [tapnet](https://github.com/google-deepmind/tapnet) | Tracking Any Point (TAP) | Jupyter Notebook | 2312 | Apache License 2.0 | 2022-11-03 | 2026-12-25 | 2026-11-02 |
+| [tapnet](https://github.com/google-deepmind/tapnet) | Tracking Any Point (TAP) | Jupyter Notebook | 2313 | Apache License 2.0 | 2022-11-03 | 2026-12-25 | 2026-11-02 |
 | [dm_nevis](https://github.com/google-deepmind/dm_nevis) | NEVIS'22: Benchmarking the next generation of never-ending learners | Python | 101 | Apache License 2.0 | 2022-11-07 | 2026-12-03 | 2022-12-13 |
 | [inverse_design](https://github.com/google-deepmind/inverse_design) | None | Python | 29 | Apache License 2.0 | 2022-11-16 | 2026-08-14 | 2026-03-04 |
 | [tracr](https://github.com/google-deepmind/tracr) | None | Python | 573 | Apache License 2.0 | 2022-12-01 | 2026-12-14 | 2024-02-05 |
-| [mujoco_mpc](https://github.com/google-deepmind/mujoco_mpc) | Real-time behaviour synthesis with MuJoCo, using Predictive Control | C++ | 1802 | Apache License 2.0 | 2022-12-01 | 2026-12-23 | 2026-12-23 |
+| [mujoco_mpc](https://github.com/google-deepmind/mujoco_mpc) | Real-time behaviour synthesis with MuJoCo, using Predictive Control | C++ | 1802 | Apache License 2.0 | 2022-12-01 | 2026-12-26 | 2026-12-23 |
 | [compressed_vision](https://github.com/google-deepmind/compressed_vision) | None | Jupyter Notebook | 130 | Apache License 2.0 | 2022-12-06 | 2026-09-24 | 2023-03-20 |
-| [dramatron](https://github.com/google-deepmind/dramatron) | Dramatron uses large language models to generate coherent scripts and screenplays. | Jupyter Notebook | 1160 | Apache License 2.0 | 2022-12-07 | 2026-12-24 | 2024-07-16 |
+| [dramatron](https://github.com/google-deepmind/dramatron) | Dramatron uses large language models to generate coherent scripts and screenplays. | Jupyter Notebook | 1160 | Apache License 2.0 | 2022-12-07 | 2026-12-26 | 2024-07-16 |
 | [digraph_transformer](https://github.com/google-deepmind/digraph_transformer) | None | Python | 121 | Other | 2022-12-14 | 2026-12-07 | 2023-09-13 |
 | [relicv2](https://github.com/google-deepmind/relicv2) | None | Python | 5 | Apache License 2.0 | 2022-12-16 | 2026-10-23 | 2022-12-16 |
 | [gnn_single_rigids](https://github.com/google-deepmind/gnn_single_rigids) | None | Python | 6 | Apache License 2.0 | 2023-01-16 | 2026-06-30 | 2026-03-04 |
@@ -6540,7 +6540,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [alphamissense](https://github.com/google-deepmind/alphamissense) | None | Python | 635 | Apache License 2.0 | 2023-09-13 | 2026-12-22 | 2024-03-13 |
 | [sam_edge](https://github.com/google-deepmind/sam_edge) | None | Python | 22 | Apache License 2.0 | 2023-09-29 | 2026-12-15 | 2026-06-23 |
 | [opro](https://github.com/google-deepmind/opro) | official code for "Large Language Models as Optimizers" | Python | 796 | Apache License 2.0 | 2023-10-02 | 2026-12-21 | 2024-12-04 |
-| [alphageometry](https://github.com/google-deepmind/alphageometry) | None | Python | 4920 | Apache License 2.0 | 2023-10-09 | 2026-12-25 | 2026-01-13 |
+| [alphageometry](https://github.com/google-deepmind/alphageometry) | None | Python | 4921 | Apache License 2.0 | 2023-10-09 | 2026-12-26 | 2026-01-13 |
 | [open_x_embodiment](https://github.com/google-deepmind/open_x_embodiment) | None | Jupyter Notebook | 2123 | Apache License 2.0 | 2023-10-20 | 2026-12-23 | 2026-12-03 |
 | [language_modeling_is_compression](https://github.com/google-deepmind/language_modeling_is_compression) | None | Python | 212 | Apache License 2.0 | 2023-10-26 | 2026-12-20 | 2024-08-28 |
 | [emotions_courtship](https://github.com/google-deepmind/emotions_courtship) | None | Jupyter Notebook | 5 | Apache License 2.0 | 2023-10-26 | 2026-12-15 | 2023-11-16 |
@@ -6548,7 +6548,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [objaverse_annotations](https://github.com/google-deepmind/objaverse_annotations) | None | None | 16 | Apache License 2.0 | 2023-11-01 | 2026-09-14 | 2026-09-02 |
 | [language_to_reward_2023](https://github.com/google-deepmind/language_to_reward_2023) | None | Python | 159 | Apache License 2.0 | 2023-11-02 | 2026-11-30 | 2024-08-19 |
 | [pix2act](https://github.com/google-deepmind/pix2act) | None | Python | 61 | Apache License 2.0 | 2023-11-13 | 2026-12-21 | 2026-09-09 |
-| [concordia](https://github.com/google-deepmind/concordia) | A library for generative social simulation | Python | 2018 | Apache License 2.0 | 2023-11-21 | 2026-12-25 | 2026-12-22 |
+| [concordia](https://github.com/google-deepmind/concordia) | A library for generative social simulation | Python | 2022 | Apache License 2.0 | 2023-11-21 | 2026-12-26 | 2026-12-22 |
 | [funsearch](https://github.com/google-deepmind/funsearch) | None | Jupyter Notebook | 1167 | Apache License 2.0 | 2023-11-23 | 2026-12-25 | 2024-02-05 |
 | [debate](https://github.com/google-deepmind/debate) | Formalizing stochastic doubly-efficient debate | Lean | 120 | Apache License 2.0 | 2023-11-24 | 2026-10-18 | 2024-10-08 |
 | [materials_discovery](https://github.com/google-deepmind/materials_discovery) | None | Jupyter Notebook | 1262 | Apache License 2.0 | 2023-11-28 | 2026-12-23 | 2026-06-23 |
@@ -6582,7 +6582,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [iris](https://github.com/google-deepmind/iris) | None | Python | 27 | Apache License 2.0 | 2024-04-10 | 2026-12-24 | 2026-12-08 |
 | [unlearning_evaluation](https://github.com/google-deepmind/unlearning_evaluation) | None | Python | 20 | Apache License 2.0 | 2024-05-07 | 2026-12-15 | 2026-07-17 |
 | [exedec](https://github.com/google-deepmind/exedec) | None | Python | 18 | Apache License 2.0 | 2024-05-09 | 2026-12-15 | 2024-05-09 |
-| [barkour_robot](https://github.com/google-deepmind/barkour_robot) | Barkour Robot: Agile Quadruped Robots by Google DeepMind | C++ | 393 | Other | 2024-05-10 | 2026-12-25 | 2024-07-15 |
+| [barkour_robot](https://github.com/google-deepmind/barkour_robot) | Barkour Robot: Agile Quadruped Robots by Google DeepMind | C++ | 392 | Other | 2024-05-10 | 2026-12-26 | 2024-07-15 |
 | [nanodo](https://github.com/google-deepmind/nanodo) | None | Python | 311 | Apache License 2.0 | 2024-05-20 | 2026-12-20 | 2024-07-15 |
 | [dolomites](https://github.com/google-deepmind/dolomites) | None | None | 6 | Apache License 2.0 | 2024-05-28 | 2026-12-15 | 2024-05-28 |
 | [dmc_vision_benchmark](https://github.com/google-deepmind/dmc_vision_benchmark) | None | Python | 35 | Apache License 2.0 | 2024-06-03 | 2026-12-24 | 2024-06-21 |
@@ -6611,7 +6611,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [evergreen-spec](https://github.com/google-deepmind/evergreen-spec) | None | None | 15 | Apache License 2.0 | 2024-10-09 | 2025-11-16 | 2024-11-13 |
 | [alta](https://github.com/google-deepmind/alta) | None | Python | 35 | Apache License 2.0 | 2024-10-10 | 2026-12-11 | 2025-09-22 |
 | [acs-benchmark](https://github.com/google-deepmind/acs-benchmark) | None | None | 5 | Creative Commons Attribution 4.0 International | 2024-10-14 | 2026-05-06 | 2024-10-14 |
-| [alphagenome](https://github.com/google-deepmind/alphagenome) | This API provides programmatic access to the AlphaGenome model developed by Google DeepMind. | Python | 2286 | Apache License 2.0 | 2024-10-16 | 2026-12-21 | 2026-12-04 |
+| [alphagenome](https://github.com/google-deepmind/alphagenome) | This API provides programmatic access to the AlphaGenome model developed by Google DeepMind. | Python | 2285 | Apache License 2.0 | 2024-10-16 | 2026-12-25 | 2026-12-04 |
 | [counterfactual_fairness_evaluation_dataset](https://github.com/google-deepmind/counterfactual_fairness_evaluation_dataset) | None | None | 5 | Apache License 2.0 | 2024-10-16 | 2026-06-23 | 2024-10-16 |
 | [synthid-text](https://github.com/google-deepmind/synthid-text) | None | Python | 1284 | Apache License 2.0 | 2024-10-23 | 2026-12-23 | 2026-12-12 |
 | [jeo](https://github.com/google-deepmind/jeo) | Jeo: Jax model training lib for Earth Observation | Python | 179 | Apache License 2.0 | 2024-10-26 | 2026-12-12 | 2026-11-19 |
@@ -6619,11 +6619,11 @@ Statistics Date: 2026-12-25 15:33:23
 | [tell_me_a_story](https://github.com/google-deepmind/tell_me_a_story) | None | None | 55 | Apache License 2.0 | 2024-10-29 | 2026-12-23 | 2024-11-22 |
 | [webquest](https://github.com/google-deepmind/webquest) | None | None | 9 | Apache License 2.0 | 2024-10-29 | 2026-10-26 | 2024-11-06 |
 | [wikidomains](https://github.com/google-deepmind/wikidomains) | None | None | 8 | Creative Commons Attribution Share Alike 4.0 International | 2024-11-04 | 2026-12-22 | 2024-11-04 |
-| [alphafold3](https://github.com/google-deepmind/alphafold3) | AlphaFold 3 inference pipeline. | Python | 8917 | Apache License 2.0 | 2024-11-11 | 2026-12-25 | 2026-12-21 |
+| [alphafold3](https://github.com/google-deepmind/alphafold3) | AlphaFold 3 inference pipeline. | Python | 8920 | Apache License 2.0 | 2024-11-11 | 2026-12-26 | 2026-12-21 |
 | [what_type_of_inference_is_planning](https://github.com/google-deepmind/what_type_of_inference_is_planning) | None | Python | 3 | Apache License 2.0 | 2024-11-19 | 2025-06-20 | 2024-12-07 |
 | [sketch_to_layout](https://github.com/google-deepmind/sketch_to_layout) | None | Jupyter Notebook | 9 | Apache License 2.0 | 2024-11-19 | 2026-04-28 | 2024-11-20 |
 | [hybrid_rnns_reward_learning](https://github.com/google-deepmind/hybrid_rnns_reward_learning) | None | Jupyter Notebook | 23 | Apache License 2.0 | 2024-11-21 | 2026-11-13 | 2026-11-10 |
-| [mujoco_playground](https://github.com/google-deepmind/mujoco_playground) | An open-source library for sim and real robot demos curated by the MuJoCo team. | Python | 2434 | Apache License 2.0 | 2024-12-03 | 2026-12-25 | 2026-12-23 |
+| [mujoco_playground](https://github.com/google-deepmind/mujoco_playground) | An open-source library for sim and real robot demos curated by the MuJoCo team. | Python | 2437 | Apache License 2.0 | 2024-12-03 | 2026-12-26 | 2026-12-23 |
 | [utm](https://github.com/google-deepmind/utm) | None | Python | 3 | Apache License 2.0 | 2024-12-03 | 2025-04-03 | 2024-12-03 |
 | [llms_can_learn_rules](https://github.com/google-deepmind/llms_can_learn_rules) | None | Python | 67 | Apache License 2.0 | 2024-12-06 | 2026-12-08 | 2024-12-06 |
 | [lm_act](https://github.com/google-deepmind/lm_act) | LMAct: A Benchmark for In-Context Imitation Learning with Long Multimodal Demonstrations | Python | 30 | Apache License 2.0 | 2024-12-06 | 2026-07-24 | 2025-05-21 |
@@ -6650,7 +6650,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [wyd-benchmark](https://github.com/google-deepmind/wyd-benchmark) | None | None | 30 | Apache License 2.0 | 2025-03-03 | 2026-11-24 | 2025-03-03 |
 | [tips](https://github.com/google-deepmind/tips) | TIPSv2 (CVPR'26) and TIPS (ICLR'25) | Jupyter Notebook | 651 | Apache License 2.0 | 2025-03-03 | 2026-12-18 | 2026-08-31 |
 | [simply](https://github.com/google-deepmind/simply) | Minimal and scalable research codebase in JAX, designed for rapid iteration on frontier research in LLM and other autoregressive models. | Python | 597 | Apache License 2.0 | 2025-03-13 | 2026-12-21 | 2026-12-23 |
-| [mujoco_warp](https://github.com/google-deepmind/mujoco_warp) | GPU-optimized version of the MuJoCo physics simulator, designed for NVIDIA hardware. | Python | 1743 | Apache License 2.0 | 2025-03-17 | 2026-12-25 | 2026-12-23 |
+| [mujoco_warp](https://github.com/google-deepmind/mujoco_warp) | GPU-optimized version of the MuJoCo physics simulator, designed for NVIDIA hardware. | Python | 1745 | Apache License 2.0 | 2025-03-17 | 2026-12-26 | 2026-12-23 |
 | [latent-multi-hop-reasoning](https://github.com/google-deepmind/latent-multi-hop-reasoning) | [ACL 2024] Do Large Language Models Latently Perform Multi-Hop Reasoning? | Python | 94 | Apache License 2.0 | 2025-03-18 | 2026-12-07 | 2025-03-18 |
 | [mona](https://github.com/google-deepmind/mona) | None | Python | 8 | Apache License 2.0 | 2025-03-20 | 2026-09-17 | 2026-04-14 |
 | [actionengine](https://github.com/google-deepmind/actionengine) | A toolkit for building multimodal, streaming APIs and UIs | C++ | 80 | Apache License 2.0 | 2025-04-02 | 2026-09-08 | 2026-03-02 |
@@ -6661,7 +6661,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [forest_typology](https://github.com/google-deepmind/forest_typology) | Datasets to protect Earth's forests and biodiversity | Jupyter Notebook | 121 | Apache License 2.0 | 2025-05-02 | 2026-12-06 | 2026-12-24 |
 | [anthro-benchmark](https://github.com/google-deepmind/anthro-benchmark) | None | Python | 15 | Apache License 2.0 | 2025-05-06 | 2026-11-12 | 2025-11-17 |
 | [alphageometry2](https://github.com/google-deepmind/alphageometry2) | AlphaGeometry2 symbolic engine (DDAR) with examples | Python | 114 | Apache License 2.0 | 2025-05-07 | 2026-12-23 | 2026-01-07 |
-| [formal-conjectures](https://github.com/google-deepmind/formal-conjectures) | A collection of formalized statements of conjectures in Lean. | Lean | 1573 | Apache License 2.0 | 2025-05-12 | 2026-12-25 | 2026-12-25 |
+| [formal-conjectures](https://github.com/google-deepmind/formal-conjectures) | A collection of formalized statements of conjectures in Lean. | Lean | 1575 | Apache License 2.0 | 2025-05-12 | 2026-12-26 | 2026-12-26 |
 | [alphaevolve_results](https://github.com/google-deepmind/alphaevolve_results) | None | Jupyter Notebook | 312 | Apache License 2.0 | 2025-05-13 | 2026-12-09 | 2026-01-05 |
 | [thunnini](https://github.com/google-deepmind/thunnini) | Experimentation library for comparing fine-tuners for neural sequential predictors. | Python | 9 | Apache License 2.0 | 2025-05-22 | 2026-10-19 | 2025-10-17 |
 | [batch-isolation-checker](https://github.com/google-deepmind/batch-isolation-checker) | None | Python | 4 | Apache License 2.0 | 2025-05-23 | 2026-06-30 | 2026-03-20 |
@@ -6672,11 +6672,11 @@ Statistics Date: 2026-12-25 15:33:23
 | [action_piece](https://github.com/google-deepmind/action_piece) | None | Python | 71 | Apache License 2.0 | 2025-06-06 | 2026-11-28 | 2026-07-02 |
 | [regress-lm](https://github.com/google-deepmind/regress-lm) | Library for sequence-to-sequence numeric prediction, applicable to any tokenizable input, and allows pretraining and fine-tuning over multiple tasks. | Python | 374 | Apache License 2.0 | 2025-06-09 | 2026-12-20 | 2026-12-08 |
 | [covariate_shifted_llp](https://github.com/google-deepmind/covariate_shifted_llp) | Code accompanying UAI'25 paper titled "Learning from Label Proportions and Covariate-shifted Instances" | Python | 2 | Apache License 2.0 | 2025-06-12 | 2026-08-15 | 2025-06-12 |
-| [aloha_sim](https://github.com/google-deepmind/aloha_sim) | A collection of tabletop tasks in Mujoco | Python | 330 | Other | 2025-06-14 | 2026-12-23 | 2026-12-08 |
+| [aloha_sim](https://github.com/google-deepmind/aloha_sim) | A collection of tabletop tasks in Mujoco | Python | 329 | Other | 2025-06-14 | 2026-12-26 | 2026-12-08 |
 | [gemini-robotics-sdk](https://github.com/google-deepmind/gemini-robotics-sdk) | None | Python | 642 | Apache License 2.0 | 2025-06-18 | 2026-12-23 | 2026-12-02 |
 | [xarray_jax](https://github.com/google-deepmind/xarray_jax) | None | Python | 53 | Apache License 2.0 | 2025-06-19 | 2026-10-12 | 2026-06-08 |
 | [mir_uai25](https://github.com/google-deepmind/mir_uai25) | None | Python | 5 | Apache License 2.0 | 2025-06-20 | 2026-07-21 | 2025-11-04 |
-| [representations4d](https://github.com/google-deepmind/representations4d) | Foundation models for 4D spatial and temporal vision tasks. | Jupyter Notebook | 452 | Apache License 2.0 | 2025-06-23 | 2026-12-23 | 2026-12-01 |
+| [representations4d](https://github.com/google-deepmind/representations4d) | Foundation models for 4D spatial and temporal vision tasks. | Jupyter Notebook | 453 | Apache License 2.0 | 2025-06-23 | 2026-12-26 | 2026-12-01 |
 | [fractal_acl25](https://github.com/google-deepmind/fractal_acl25) | None | Python | 2 | Apache License 2.0 | 2025-06-26 | 2026-08-31 | 2025-06-26 |
 | [wtos_agglabels_uai25](https://github.com/google-deepmind/wtos_agglabels_uai25) | None | Python | 2 | Apache License 2.0 | 2025-06-26 | 2026-08-31 | 2025-06-26 |
 | [agg_data_uai25](https://github.com/google-deepmind/agg_data_uai25) | None | Python | 2 | Apache License 2.0 | 2025-06-30 | 2026-09-02 | 2025-06-30 |
@@ -6685,7 +6685,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [scivid](https://github.com/google-deepmind/scivid) | None | Python | 18 | Apache License 2.0 | 2025-07-04 | 2026-07-21 | 2026-03-02 |
 | [ai-foundations](https://github.com/google-deepmind/ai-foundations) | None | Jupyter Notebook | 350 | Apache License 2.0 | 2025-07-11 | 2026-12-23 | 2026-10-21 |
 | [predictingthepast](https://github.com/google-deepmind/predictingthepast) | None | Python | 224 | Apache License 2.0 | 2025-07-22 | 2026-12-15 | 2026-12-22 |
-| [disco_rl](https://github.com/google-deepmind/disco_rl) | Accompanying code for "Discovering State-of-the-art Reinforcement Algorithms" Nature publication | Python | 758 | Apache License 2.0 | 2025-07-24 | 2026-12-15 | 2025-12-02 |
+| [disco_rl](https://github.com/google-deepmind/disco_rl) | Accompanying code for "Discovering State-of-the-art Reinforcement Algorithms" Nature publication | Python | 757 | Apache License 2.0 | 2025-07-24 | 2026-12-26 | 2025-12-02 |
 | [game_arena](https://github.com/google-deepmind/game_arena) | None | Python | 119 | Apache License 2.0 | 2025-07-29 | 2026-12-22 | 2026-02-02 |
 | [miniF2F](https://github.com/google-deepmind/miniF2F) | A fork of openai/miniF2F adapted to Lean 4, with corrections to formalizations and informal descriptions. for human readers. | Lean | 16 | Apache License 2.0 | 2025-08-01 | 2026-12-14 | 2026-04-23 |
 | [formal-imo](https://github.com/google-deepmind/formal-imo) | Lean formalizations of IMO problem statements | Lean | 39 | Apache License 2.0 | 2025-08-01 | 2026-12-13 | 2026-04-23 |
@@ -6704,7 +6704,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [romo](https://github.com/google-deepmind/romo) | None | Python | 43 | Apache License 2.0 | 2025-09-25 | 2026-12-05 | 2025-09-25 |
 | [polarix](https://github.com/google-deepmind/polarix) | None | Python | 7 | Apache License 2.0 | 2025-10-03 | 2026-06-30 | 2026-02-02 |
 | [rem](https://github.com/google-deepmind/rem) | None | Python | 9 | GNU General Public License v3.0 | 2025-10-20 | 2026-06-30 | 2026-02-04 |
-| [qtqp](https://github.com/google-deepmind/qtqp) | None | Python | 39 | Apache License 2.0 | 2025-10-23 | 2026-11-02 | 2026-10-29 |
+| [qtqp](https://github.com/google-deepmind/qtqp) | None | Python | 39 | Apache License 2.0 | 2025-10-23 | 2026-11-02 | 2026-12-25 |
 | [superhuman](https://github.com/google-deepmind/superhuman) | None | Lean | 859 | Apache License 2.0 | 2025-10-29 | 2026-12-24 | 2026-12-12 |
 | [alphaevolve_repository_of_problems](https://github.com/google-deepmind/alphaevolve_repository_of_problems) | None | Jupyter Notebook | 246 | Apache License 2.0 | 2025-11-03 | 2026-12-09 | 2026-07-11 |
 | [alphagenome_research](https://github.com/google-deepmind/alphagenome_research) | Research code accompanying AlphaGenome  | Python | 945 | Apache License 2.0 | 2025-12-17 | 2026-12-25 | 2026-12-09 |
@@ -6723,14 +6723,14 @@ Statistics Date: 2026-12-25 15:33:23
 | [platonic_rep_video](https://github.com/google-deepmind/platonic_rep_video) | None | Python | 9 | Apache License 2.0 | 2026-04-22 | 2026-09-26 | 2026-04-22 |
 | [tecci](https://github.com/google-deepmind/tecci) | None | JavaScript | 4 | Creative Commons Attribution 4.0 International | 2026-05-05 | 2026-12-24 | 2026-06-02 |
 | [alphaproof-nexus-results](https://github.com/google-deepmind/alphaproof-nexus-results) | Lean math proofs generated by AlphaProof Nexus and accompanying natural language prose proofs. | Lean | 341 | Apache License 2.0 | 2026-05-13 | 2026-12-16 | 2026-07-21 |
-| [science-skills](https://github.com/google-deepmind/science-skills) | GDM Science Skills to speed up agentic scientific workflows with better grounding and higher token efficiency. Integrate insights from AlphaGenome, AFDB, UniProt and 30+ other databases and tools. | Python | 3896 | Apache License 2.0 | 2026-05-13 | 2026-12-25 | 2026-11-10 |
+| [science-skills](https://github.com/google-deepmind/science-skills) | GDM Science Skills to speed up agentic scientific workflows with better grounding and higher token efficiency. Integrate insights from AlphaGenome, AFDB, UniProt and 30+ other databases and tools. | Python | 3900 | Apache License 2.0 | 2026-05-13 | 2026-12-26 | 2026-11-10 |
 | [nested](https://github.com/google-deepmind/nested) | A Python library for easy access and manipulation of nested data structures. | Python | 0 | Apache License 2.0 | 2026-05-18 | 2026-06-30 | 2026-05-19 |
 | [seeing_without_pixels](https://github.com/google-deepmind/seeing_without_pixels) | None | Python | 17 | Apache License 2.0 | 2026-06-03 | 2026-11-17 | 2026-07-17 |
 | [unpic](https://github.com/google-deepmind/unpic) | Implementation of unPIC from "How to Spin an Object: First, Get the Shape Right", a CVPRW 2026 paper. | Python | 1 | Apache License 2.0 | 2026-06-04 | 2026-10-23 | 2026-06-04 |
 | [1h-videoqa](https://github.com/google-deepmind/1h-videoqa) | None | None | 1 | Apache License 2.0 | 2026-06-15 | 2026-09-05 | 2026-06-16 |
 | [gr3en](https://github.com/google-deepmind/gr3en) | None | Python | 6 | Apache License 2.0 | 2026-07-01 | 2026-12-21 | 2026-07-17 |
 | [datadiver](https://github.com/google-deepmind/datadiver) | None | Python | 3 | Apache License 2.0 | 2026-07-23 | 2026-12-08 | 2026-12-02 |
-| [amplio](https://github.com/google-deepmind/amplio) | Amplio: A Lightweight Agent Harness for Robust and Long-Horizon Runs | Go | 115 | Apache License 2.0 | 2026-07-23 | 2026-12-23 | 2026-12-17 |
+| [amplio](https://github.com/google-deepmind/amplio) | Amplio: A Lightweight Agent Harness for Robust and Long-Horizon Runs | Go | 115 | Apache License 2.0 | 2026-07-23 | 2026-12-23 | 2026-12-26 |
 | [reaf-sim](https://github.com/google-deepmind/reaf-sim) | Native MuJoCo environment authoring library built for robots. | Python | 38 | Apache License 2.0 | 2026-07-28 | 2026-12-23 | 2026-12-23 |
 | [phasecoder](https://github.com/google-deepmind/phasecoder) | PhaseCoder: Microphone Geometry-Agnostic Spatial Audio Understanding for Multimodal LLMs | Python | 32 | Apache License 2.0 | 2026-08-05 | 2026-12-22 | 2026-08-05 |
 | [padic-ml](https://github.com/google-deepmind/padic-ml) | JAX library for accelerated, continuous optimization of p-adic models | Python | 10 | Apache License 2.0 | 2026-08-13 | 2026-12-21 | 2026-12-23 |
@@ -6744,21 +6744,21 @@ Statistics Date: 2026-12-25 15:33:23
 | [motion-forecasting](https://github.com/google-deepmind/motion-forecasting) | None | Python | 3 | Other | 2026-10-07 | 2026-11-28 | 2026-10-08 |
 | [cryptids](https://github.com/google-deepmind/cryptids) | Some Cryptids and Lean proofs | Lean | 88 | Apache License 2.0 | 2026-10-09 | 2026-12-23 | 2026-12-14 |
 | [polite-http](https://github.com/google-deepmind/polite-http) | None | Python | 0 | Apache License 2.0 | 2026-10-19 | 2026-12-07 | 2026-12-10 |
-| [detectorscope](https://github.com/google-deepmind/detectorscope) | Build AI text detectors whose decisions are mechanistically grounded and human-auditable (EMNLP 2026) | Python | 505 | Apache License 2.0 | 2026-10-24 | 2026-12-24 | 2026-10-24 |
-| [code-verification](https://github.com/google-deepmind/code-verification) | Verifying Signal's security at the machine-code level | Lean | 375 | Other | 2026-10-26 | 2026-12-24 | 2026-12-23 |
+| [detectorscope](https://github.com/google-deepmind/detectorscope) | Build AI text detectors whose decisions are mechanistically grounded and human-auditable (EMNLP 2026) | Python | 504 | Apache License 2.0 | 2026-10-24 | 2026-12-26 | 2026-10-24 |
+| [code-verification](https://github.com/google-deepmind/code-verification) | Verifying Signal's security at the machine-code level | Lean | 377 | Other | 2026-10-26 | 2026-12-26 | 2026-12-23 |
 | [hope](https://github.com/google-deepmind/hope) | Hilbert Operator for Progressive Encoding (HOPE), and Dispersed Elastic Fine-Tuning (DEFT). | Python | 32 | Apache License 2.0 | 2026-10-27 | 2026-12-23 | 2026-10-27 |
-| [gbench](https://github.com/google-deepmind/gbench) | Evaluation, serving performance, and release-readiness benchmark harness for Gemma and open-weights LLMs. | Python | 359 | Apache License 2.0 | 2026-10-30 | 2026-12-25 | 2026-12-25 |
+| [gbench](https://github.com/google-deepmind/gbench) | Evaluation, serving performance, and release-readiness benchmark harness for Gemma and open-weights LLMs. | Python | 359 | Apache License 2.0 | 2026-10-30 | 2026-12-25 | 2026-12-26 |
 | [alphaevolve](https://github.com/google-deepmind/alphaevolve) | None | Jupyter Notebook | 143 | Apache License 2.0 | 2026-11-04 | 2026-12-25 | 2026-11-11 |
 | [pluralistic_agents](https://github.com/google-deepmind/pluralistic_agents) | None | Python | 0 | Apache License 2.0 | 2026-11-04 | 2026-11-04 | 2026-11-04 |
 | [xyeval](https://github.com/google-deepmind/xyeval) | None | None | 1 | Apache License 2.0 | 2026-11-09 | 2026-12-09 | 2026-11-09 |
 | [psyre](https://github.com/google-deepmind/psyre) | None | Python | 5 | Apache License 2.0 | 2026-11-12 | 2026-12-16 | 2026-12-24 |
 | [origami-design](https://github.com/google-deepmind/origami-design) | None | Python | 28 | Apache License 2.0 | 2026-11-12 | 2026-12-20 | 2026-12-08 |
 | [habitats](https://github.com/google-deepmind/habitats) | Open-ended evolution of executable agent objectives—discovering diverse tasks, evals, rubrics, and rewards via decoupled LLM planning and cross-evaluation. | Python | 7 | Apache License 2.0 | 2026-11-12 | 2026-12-22 | 2026-12-21 |
-| [formal-quantum-computation](https://github.com/google-deepmind/formal-quantum-computation) | A Lean 4 library for formally specifying and verifying quantum programs, grounded in quantum Hoare logic with classical variables. | Lean | 179 | Apache License 2.0 | 2026-11-14 | 2026-12-24 | 2026-11-23 |
+| [formal-quantum-computation](https://github.com/google-deepmind/formal-quantum-computation) | A Lean 4 library for formally specifying and verifying quantum programs, grounded in quantum Hoare logic with classical variables. | Lean | 180 | Apache License 2.0 | 2026-11-14 | 2026-12-26 | 2026-11-23 |
 | [MultiVerse](https://github.com/google-deepmind/MultiVerse) | MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses | Python | 50 | Apache License 2.0 | 2026-11-15 | 2026-12-24 | 2026-12-23 |
 | [efficient_evals](https://github.com/google-deepmind/efficient_evals) | None | Jupyter Notebook | 2 | Apache License 2.0 | 2026-11-16 | 2026-12-09 | 2026-11-16 |
 | [disco](https://github.com/google-deepmind/disco) | None | Python | 1 | Apache License 2.0 | 2026-11-16 | 2026-11-24 | 2026-12-02 |
-| [robotics-antigravity-plugin](https://github.com/google-deepmind/robotics-antigravity-plugin) | GDM Robotics Skills for agentic robotics workflows across simulation and real robots. | Python | 629 | Apache License 2.0 | 2026-11-16 | 2026-12-25 | 2026-12-18 |
+| [robotics-antigravity-plugin](https://github.com/google-deepmind/robotics-antigravity-plugin) | GDM Robotics Skills for agentic robotics workflows across simulation and real robots. | Python | 633 | Apache License 2.0 | 2026-11-16 | 2026-12-26 | 2026-12-18 |
 | [extract_frag_trees](https://github.com/google-deepmind/extract_frag_trees) | None | Java | 1 | GNU Affero General Public License v3.0 | 2026-11-21 | 2026-11-24 | 2026-11-21 |
 | [arrow](https://github.com/google-deepmind/arrow) | None | JavaScript | 2 | Apache License 2.0 | 2026-11-27 | 2026-12-08 | 2026-12-02 |
 | [seese3](https://github.com/google-deepmind/seese3) | Official implementation of "SeeSE3: Emergence of 3D Space in Vision Features" (NeurIPS 2026) | Python | 8 | Apache License 2.0 | 2026-11-30 | 2026-12-22 | 2026-11-30 |
@@ -6804,10 +6804,10 @@ Statistics Date: 2026-12-25 15:33:23
 | [formal-papers-2024](https://github.com/google-deepmind/formal-papers-2024) | Standalone Lean 4 formalizations of mathematical and computer science works from 2024, built on PaperLib | Lean | 19 | Apache License 2.0 | 2026-12-02 | 2026-12-25 | 2026-12-20 |
 | [formal-papers-2025](https://github.com/google-deepmind/formal-papers-2025) | Standalone Lean 4 formalizations of mathematical and computer science works from 2025, built on PaperLib | Lean | 13 | Apache License 2.0 | 2026-12-02 | 2026-12-25 | 2026-12-24 |
 | [formal-papers-2026](https://github.com/google-deepmind/formal-papers-2026) | Standalone Lean 4 formalizations of mathematical and computer science works from 2026, built on PaperLib | Lean | 55 | Apache License 2.0 | 2026-12-02 | 2026-12-25 | 2026-12-23 |
-| [formal-papers](https://github.com/google-deepmind/formal-papers) | Open collection of machine-checked mathematical and computer science formalizations in Lean 4 | Lean | 1706 | Apache License 2.0 | 2026-12-04 | 2026-12-25 | 2026-12-24 |
+| [formal-papers](https://github.com/google-deepmind/formal-papers) | Open collection of machine-checked mathematical and computer science formalizations in Lean 4 | Lean | 1710 | Apache License 2.0 | 2026-12-04 | 2026-12-26 | 2026-12-25 |
 | [liveav_bench](https://github.com/google-deepmind/liveav_bench) | None | Python | 10 | Apache License 2.0 | 2026-12-15 | 2026-12-23 | 2026-12-16 |
 | [formal-papers-2027](https://github.com/google-deepmind/formal-papers-2027) | Standalone Lean 4 formalizations of mathematical and computer science works from 2027, built on PaperLib | None | 1 | Apache License 2.0 | 2026-12-18 | 2026-12-25 | 2026-12-18 |
-| [advanced-android-testing](https://github.com/google-developer-training/advanced-android-testing) | Android Testing Codelab | Kotlin | 1015 | Apache License 2.0 | 2015-10-16 | 2026-12-17 | 2024-12-11 |
+| [advanced-android-testing](https://github.com/google-developer-training/advanced-android-testing) | Android Testing Codelab | Kotlin | 1016 | Apache License 2.0 | 2015-10-16 | 2026-12-25 | 2024-12-11 |
 | [pwa-training-labs](https://github.com/google-developer-training/pwa-training-labs) | Open-source training labs for building Progressive Web Apps | HTML | 586 | Apache License 2.0 | 2016-09-22 | 2026-12-08 | 2026-06-10 |
 | [android-fundamentals](https://github.com/google-developer-training/android-fundamentals) | None | Java | 659 | Other | 2016-12-01 | 2026-12-08 | 2023-07-24 |
 | [android-fundamentals-starter-apps](https://github.com/google-developer-training/android-fundamentals-starter-apps) | None | Java | 93 | Other | 2016-12-01 | 2026-12-17 | 2020-12-11 |
@@ -6844,10 +6844,10 @@ Statistics Date: 2026-12-25 15:33:23
 | [android-basics-kotlin-cupcake-app](https://github.com/google-developer-training/android-basics-kotlin-cupcake-app) | None | Kotlin | 104 | Apache License 2.0 | 2020-12-11 | 2026-11-04 | 2023-06-06 |
 | [android-basics-kotlin-unscramble-app](https://github.com/google-developer-training/android-basics-kotlin-unscramble-app) | None | Kotlin | 90 | Apache License 2.0 | 2020-12-11 | 2026-07-13 | 2023-09-30 |
 | [android-basics-kotlin-dessert-clicker-app](https://github.com/google-developer-training/android-basics-kotlin-dessert-clicker-app) | None | Kotlin | 31 | Apache License 2.0 | 2020-12-11 | 2024-03-12 | 2023-02-09 |
-| [android-basics-kotlin-words-app](https://github.com/google-developer-training/android-basics-kotlin-words-app) | None | Kotlin | 161 | Apache License 2.0 | 2020-12-11 | 2026-10-17 | 2023-05-10 |
-| [android-basics-kotlin-mars-photos-app](https://github.com/google-developer-training/android-basics-kotlin-mars-photos-app) | None | Kotlin | 89 | Apache License 2.0 | 2021-03-18 | 2026-02-18 | 2022-11-16 |
+| [android-basics-kotlin-words-app](https://github.com/google-developer-training/android-basics-kotlin-words-app) | None | Kotlin | 162 | Apache License 2.0 | 2020-12-11 | 2026-12-26 | 2023-05-10 |
+| [android-basics-kotlin-mars-photos-app](https://github.com/google-developer-training/android-basics-kotlin-mars-photos-app) | None | Kotlin | 90 | Apache License 2.0 | 2021-03-18 | 2026-12-26 | 2022-11-16 |
 | [android-demos](https://github.com/google-developer-training/android-demos) | None | Kotlin | 76 | Apache License 2.0 | 2021-04-06 | 2026-09-03 | 2022-09-19 |
-| [android-basics-kotlin-inventory-app](https://github.com/google-developer-training/android-basics-kotlin-inventory-app) | App demonstrates how to use Room to save, read, update, and delete inventory items in a SQLite database.  | Kotlin | 132 | Apache License 2.0 | 2021-06-09 | 2026-11-19 | 2023-04-02 |
+| [android-basics-kotlin-inventory-app](https://github.com/google-developer-training/android-basics-kotlin-inventory-app) | App demonstrates how to use Room to save, read, update, and delete inventory items in a SQLite database.  | Kotlin | 133 | Apache License 2.0 | 2021-06-09 | 2026-12-26 | 2023-04-02 |
 | [android-basics-kotlin-sql-basics-app](https://github.com/google-developer-training/android-basics-kotlin-sql-basics-app) | Fundamentals of relational databases and practice running SQL queries with Database Inspector in Android Studio. | Kotlin | 94 | Apache License 2.0 | 2021-06-09 | 2026-10-05 | 2026-12-18 |
 | [android-basics-kotlin-bus-schedule-app](https://github.com/google-developer-training/android-basics-kotlin-bus-schedule-app) | Learn to work with databases on Android using the Room persistence library. | Kotlin | 103 | Apache License 2.0 | 2021-06-10 | 2026-06-02 | 2023-10-28 |
 | [android-basics-kotlin-lemonade-app](https://github.com/google-developer-training/android-basics-kotlin-lemonade-app) | None | Kotlin | 93 | Apache License 2.0 | 2021-07-12 | 2026-09-03 | 2023-02-17 |
@@ -6860,7 +6860,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [basic-android-compose-training-assets](https://github.com/google-developer-training/basic-android-compose-training-assets) | None | None | 13 | Apache License 2.0 | 2022-02-24 | 2026-08-22 | 2022-04-26 |
 | [basic-android-kotlin-compose-birthday-card-app](https://github.com/google-developer-training/basic-android-kotlin-compose-birthday-card-app) | None | Kotlin | 201 | Apache License 2.0 | 2022-02-24 | 2026-12-24 | 2026-11-27 |
 | [basic-android-kotlin-compose-training-practice-problems](https://github.com/google-developer-training/basic-android-kotlin-compose-training-practice-problems) | None | Kotlin | 129 | Apache License 2.0 | 2022-04-13 | 2026-09-16 | 2024-12-05 |
-| [basic-android-kotlin-compose-training-dice-roller](https://github.com/google-developer-training/basic-android-kotlin-compose-training-dice-roller) | None | Kotlin | 89 | Apache License 2.0 | 2022-04-21 | 2026-12-11 | 2026-12-19 |
+| [basic-android-kotlin-compose-training-dice-roller](https://github.com/google-developer-training/basic-android-kotlin-compose-training-dice-roller) | None | Kotlin | 88 | Apache License 2.0 | 2022-04-21 | 2026-12-25 | 2026-12-19 |
 | [basic-android-kotlin-compose-training-tip-calculator](https://github.com/google-developer-training/basic-android-kotlin-compose-training-tip-calculator) | None | Kotlin | 85 | Apache License 2.0 | 2022-04-21 | 2026-12-16 | 2026-11-27 |
 | [basic-android-kotlin-compose-training-lemonade](https://github.com/google-developer-training/basic-android-kotlin-compose-training-lemonade) | None | Kotlin | 65 | Apache License 2.0 | 2022-05-02 | 2026-08-18 | 2026-12-19 |
 | [basic-android-kotlin-compose-training-affirmations](https://github.com/google-developer-training/basic-android-kotlin-compose-training-affirmations) | None | Kotlin | 96 | Apache License 2.0 | 2022-06-13 | 2026-12-21 | 2026-12-20 |
@@ -6876,7 +6876,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [basic-android-kotlin-compose-training-lunch-tray](https://github.com/google-developer-training/basic-android-kotlin-compose-training-lunch-tray) | None | Kotlin | 57 | Apache License 2.0 | 2022-08-25 | 2026-12-22 | 2026-12-18 |
 | [basic-android-java-tip-calculator](https://github.com/google-developer-training/basic-android-java-tip-calculator) | None | Java | 3 | Apache License 2.0 | 2022-09-08 | 2025-03-25 | 2022-09-09 |
 | [basic-android-java-affirmations](https://github.com/google-developer-training/basic-android-java-affirmations) | None | Java | 1 | Apache License 2.0 | 2022-09-08 | 2023-11-13 | 2022-09-09 |
-| [basic-android-kotlin-compose-training-mars-photos](https://github.com/google-developer-training/basic-android-kotlin-compose-training-mars-photos) | Solution code for Android Basics in Kotlin course | Kotlin | 106 | Apache License 2.0 | 2022-09-21 | 2026-12-23 | 2026-12-18 |
+| [basic-android-kotlin-compose-training-mars-photos](https://github.com/google-developer-training/basic-android-kotlin-compose-training-mars-photos) | Solution code for Android Basics in Kotlin course | Kotlin | 107 | Apache License 2.0 | 2022-09-21 | 2026-12-26 | 2026-12-18 |
 | [basic-android-kotlin-compose-training-sports](https://github.com/google-developer-training/basic-android-kotlin-compose-training-sports) | None | Kotlin | 48 | Apache License 2.0 | 2022-09-21 | 2026-12-23 | 2026-12-18 |
 | [basic-android-kotlin-compose-training-race-tracker](https://github.com/google-developer-training/basic-android-kotlin-compose-training-race-tracker) | None | Kotlin | 42 | Apache License 2.0 | 2022-10-05 | 2026-12-23 | 2026-11-28 |
 | [.allstar](https://github.com/google-developer-training/.allstar) | None | None | 0 | - | 2022-10-26 | 2024-02-08 | 2022-12-06 |
@@ -6893,12 +6893,12 @@ Statistics Date: 2026-12-25 15:33:23
 | [basic-android-kotlin-compose-training-juice-tracker](https://github.com/google-developer-training/basic-android-kotlin-compose-training-juice-tracker) | None | Kotlin | 35 | Apache License 2.0 | 2023-01-26 | 2026-12-23 | 2026-12-18 |
 | [web-fundamentals-security-codelab](https://github.com/google-developer-training/web-fundamentals-security-codelab) | None | JavaScript | 4 | Apache License 2.0 | 2023-01-26 | 2026-03-13 | 2026-03-29 |
 | [deprecated-generative-ai-swift](https://github.com/google-gemini/deprecated-generative-ai-swift) | This SDK is now deprecated, use the unified Firebase SDK. | None | 1071 | - | 2023-04-25 | 2026-11-19 | 2026-05-15 |
-| [deprecated-generative-ai-python](https://github.com/google-gemini/deprecated-generative-ai-python) | This SDK is now deprecated, use the new unified Google GenAI SDK.  | Python | 2333 | Apache License 2.0 | 2023-05-03 | 2026-12-24 | 2025-12-16 |
+| [deprecated-generative-ai-python](https://github.com/google-gemini/deprecated-generative-ai-python) | This SDK is now deprecated, use the new unified Google GenAI SDK.  | Python | 2332 | Apache License 2.0 | 2023-05-03 | 2026-12-26 | 2025-12-16 |
 | [deprecated-generative-ai-android](https://github.com/google-gemini/deprecated-generative-ai-android) | This SDK is now deprecated, use the unified Firebase SDK. | Kotlin | 863 | Apache License 2.0 | 2023-12-04 | 2026-12-05 | 2025-06-11 |
 | [deprecated-generative-ai-js](https://github.com/google-gemini/deprecated-generative-ai-js) | This SDK is now deprecated, use the new unified Google GenAI SDK. | TypeScript | 1235 | Apache License 2.0 | 2023-12-04 | 2026-11-27 | 2025-12-02 |
 | [deprecated-generative-ai-dart](https://github.com/google-gemini/deprecated-generative-ai-dart) | This SDK is now deprecated, use the unified Firebase SDK. | Dart | 602 | Apache License 2.0 | 2023-12-11 | 2026-12-09 | 2025-06-05 |
 | [.github](https://github.com/google-gemini/.github) | None | None | 10 | - | 2024-03-01 | 2026-10-18 | 2024-06-12 |
-| [cookbook](https://github.com/google-gemini/cookbook) | Examples and guides for using the Gemini API | Jupyter Notebook | 18320 | Apache License 2.0 | 2024-03-13 | 2026-12-25 | 2026-12-25 |
+| [cookbook](https://github.com/google-gemini/cookbook) | Examples and guides for using the Gemini API | Jupyter Notebook | 18326 | Apache License 2.0 | 2024-03-13 | 2026-12-26 | 2026-12-25 |
 | [workshops](https://github.com/google-gemini/workshops) | None | Jupyter Notebook | 237 | Apache License 2.0 | 2024-04-09 | 2026-11-27 | 2026-11-06 |
 | [.allstar](https://github.com/google-gemini/.allstar) | None | None | 7 | - | 2024-04-18 | 2026-06-30 | 2024-04-18 |
 | [angular-database-schema-sample](https://github.com/google-gemini/angular-database-schema-sample) | None | TypeScript | 32 | Apache License 2.0 | 2024-04-30 | 2026-09-15 | 2026-01-23 |
@@ -6914,35 +6914,35 @@ Statistics Date: 2026-12-25 15:33:23
 | [angular-language-learning-sample](https://github.com/google-gemini/angular-language-learning-sample) | None | TypeScript | 37 | Apache License 2.0 | 2024-05-09 | 2026-09-18 | 2026-06-20 |
 | [example-chat-app](https://github.com/google-gemini/example-chat-app) | Get up and running with the Gemini API using Node.js and Python | JavaScript | 206 | Apache License 2.0 | 2024-09-04 | 2026-11-29 | 2026-06-22 |
 | [proxy-to-gemini](https://github.com/google-gemini/proxy-to-gemini) | A proxy sidecar to access Gemini models via OpenAI and Ollama APIs | Go | 202 | Apache License 2.0 | 2024-09-06 | 2026-11-19 | 2026-09-02 |
-| [gemini-api-quickstart](https://github.com/google-gemini/gemini-api-quickstart) | Get up and running with the Gemini API in under 5 minutes (with Python) | CSS | 495 | Apache License 2.0 | 2024-09-06 | 2026-12-25 | 2026-05-20 |
+| [gemini-api-quickstart](https://github.com/google-gemini/gemini-api-quickstart) | Get up and running with the Gemini API in under 5 minutes (with Python) | CSS | 493 | Apache License 2.0 | 2024-09-06 | 2026-12-26 | 2026-05-20 |
 | [live-api-web-console](https://github.com/google-gemini/live-api-web-console) | A react-based starter app for using the Live API over websockets with Gemini | TypeScript | 2587 | Apache License 2.0 | 2024-12-09 | 2026-12-25 | 2026-06-21 |
 | [starter-applets](https://github.com/google-gemini/starter-applets) | Google AI Studio Starter Apps | TypeScript | 1366 | Apache License 2.0 | 2024-12-09 | 2026-12-21 | 2026-07-03 |
 | [api-examples](https://github.com/google-gemini/api-examples) | Example code for the Gemini API | Go | 148 | Apache License 2.0 | 2025-02-21 | 2026-12-25 | 2026-12-16 |
 | [gemini-image-editing-nextjs-quickstart](https://github.com/google-gemini/gemini-image-editing-nextjs-quickstart) | Get started with native image generation and editing using Gemini 2.0 and Next.js | TypeScript | 544 | Apache License 2.0 | 2025-03-16 | 2026-12-01 | 2026-11-06 |
 | [aistudio-showcase](https://github.com/google-gemini/aistudio-showcase) | None | TypeScript | 52 | Apache License 2.0 | 2025-04-09 | 2026-10-27 | 2026-03-23 |
-| [gemini-cli](https://github.com/google-gemini/gemini-cli) | An open-source AI agent that brings the power of Gemini directly into your terminal. | TypeScript | 110261 | Apache License 2.0 | 2025-04-17 | 2026-12-25 | 2026-12-24 |
-| [genai-processors](https://github.com/google-gemini/genai-processors) | GenAI Processors is a lightweight Python library that enables efficient, parallel content processing. | Python | 2143 | Apache License 2.0 | 2025-04-29 | 2026-12-25 | 2026-12-07 |
+| [gemini-cli](https://github.com/google-gemini/gemini-cli) | An open-source AI agent that brings the power of Gemini directly into your terminal. | TypeScript | 110284 | Apache License 2.0 | 2025-04-17 | 2026-12-26 | 2026-12-24 |
+| [genai-processors](https://github.com/google-gemini/genai-processors) | GenAI Processors is a lightweight Python library that enables efficient, parallel content processing. | Python | 2144 | Apache License 2.0 | 2025-04-29 | 2026-12-26 | 2026-12-07 |
 | [computer-use-preview](https://github.com/google-gemini/computer-use-preview) | None | Python | 3363 | Apache License 2.0 | 2025-05-06 | 2026-12-25 | 2026-07-28 |
-| [gemini-fullstack-langgraph-quickstart](https://github.com/google-gemini/gemini-fullstack-langgraph-quickstart) | Get started with building Fullstack Agents using Gemini 2.5 and LangGraph | Jupyter Notebook | 18446 | Apache License 2.0 | 2025-05-22 | 2026-12-25 | 2026-06-14 |
+| [gemini-fullstack-langgraph-quickstart](https://github.com/google-gemini/gemini-fullstack-langgraph-quickstart) | Get started with building Fullstack Agents using Gemini 2.5 and LangGraph | Jupyter Notebook | 18447 | Apache License 2.0 | 2025-05-22 | 2026-12-26 | 2026-06-14 |
 | [crewai-quickstart](https://github.com/google-gemini/crewai-quickstart) | None | Python | 66 | Apache License 2.0 | 2025-06-16 | 2026-09-25 | 2025-08-19 |
 | [gemini-cli-action](https://github.com/google-gemini/gemini-cli-action) | None | JavaScript | 246 | Apache License 2.0 | 2025-06-27 | 2026-11-19 | 2025-08-06 |
-| [aistudio-repository-template](https://github.com/google-gemini/aistudio-repository-template) | This is a repository to be used when creating a repository template. | None | 490 | - | 2025-08-06 | 2026-12-24 | 2025-08-12 |
+| [aistudio-repository-template](https://github.com/google-gemini/aistudio-repository-template) | This is a repository to be used when creating a repository template. | None | 491 | - | 2025-08-06 | 2026-12-26 | 2025-08-12 |
 | [veo-3-nano-banana-gemini-api-quickstart](https://github.com/google-gemini/veo-3-nano-banana-gemini-api-quickstart) | Veo 3 & Nano Banana Gemini API Quickstart | TypeScript | 340 | Apache License 2.0 | 2025-08-15 | 2026-12-23 | 2026-11-06 |
 | [nano-banana-hackathon-kit](https://github.com/google-gemini/nano-banana-hackathon-kit) | 🍌 The official starter kit for the Nano Banana Hackathon. Clone this repo to get building fast! | Jupyter Notebook | 1037 | Apache License 2.0 | 2025-09-04 | 2026-12-22 | 2025-09-08 |
 | [robotics-samples](https://github.com/google-gemini/robotics-samples) | None | Jupyter Notebook | 131 | Apache License 2.0 | 2025-10-21 | 2026-12-22 | 2026-10-24 |
 | [robotics-pointing-sample](https://github.com/google-gemini/robotics-pointing-sample) | None | Python | 18 | Apache License 2.0 | 2025-11-17 | 2026-09-18 | 2026-02-12 |
-| [gemini-skills](https://github.com/google-gemini/gemini-skills) | Skills for the Gemini API, SDK and model/agent interactions | Python | 8154 | Apache License 2.0 | 2026-02-06 | 2026-12-25 | 2026-12-18 |
+| [gemini-skills](https://github.com/google-gemini/gemini-skills) | Skills for the Gemini API, SDK and model/agent interactions | Python | 8269 | Apache License 2.0 | 2026-02-06 | 2026-12-26 | 2026-12-18 |
 | [gemini-live-api-examples](https://github.com/google-gemini/gemini-live-api-examples) | Gemini Live provides multimodal realtime agent capabilities. Build voice agents that can process vision and text in realtime. | JavaScript | 628 | - | 2026-02-14 | 2026-12-25 | 2026-12-25 |
 | [gemma-cookbook](https://github.com/google-gemini/gemma-cookbook) | This repository is deprecated and no longer maintained.  For the latest Gemma examples and tutorials, please visit the following link. | Jupyter Notebook | 41 | Apache License 2.0 | 2026-04-20 | 2026-11-09 | 2026-05-11 |
-| [gemini-api-cli](https://github.com/google-gemini/gemini-api-cli) | An (experimental) CLI for the Gemini API | Go | 5771 | Apache License 2.0 | 2026-04-29 | 2026-12-25 | 2026-12-23 |
-| [gemini-managed-agents-templates](https://github.com/google-gemini/gemini-managed-agents-templates) | This repository contains a collection of templates for building and deploying Gemini Managed Agents using the Gemini API.  | Python | 125 | Apache License 2.0 | 2026-05-06 | 2026-12-25 | 2026-10-19 |
+| [gemini-api-cli](https://github.com/google-gemini/gemini-api-cli) | An (experimental) CLI for the Gemini API | Go | 5838 | Apache License 2.0 | 2026-04-29 | 2026-12-26 | 2026-12-23 |
+| [gemini-managed-agents-templates](https://github.com/google-gemini/gemini-managed-agents-templates) | This repository contains a collection of templates for building and deploying Gemini Managed Agents using the Gemini API.  | Python | 127 | Apache License 2.0 | 2026-05-06 | 2026-12-26 | 2026-10-19 |
 | [gemini-live-translate-livekit](https://github.com/google-gemini/gemini-live-translate-livekit) | Real-time broadcast translation powered by the Gemini Live API and LiveKit. | TypeScript | 72 | Apache License 2.0 | 2026-05-13 | 2026-12-22 | 2026-12-24 |
-| [gemini-android-computer-use-quickstart](https://github.com/google-gemini/gemini-android-computer-use-quickstart) | None | Python | 95 | Apache License 2.0 | 2026-06-25 | 2026-12-23 | 2026-11-23 |
+| [gemini-android-computer-use-quickstart](https://github.com/google-gemini/gemini-android-computer-use-quickstart) | None | Python | 94 | Apache License 2.0 | 2026-06-25 | 2026-12-26 | 2026-11-23 |
 | [glanceboard](https://github.com/google-gemini/glanceboard) | None | Python | 220 | Apache License 2.0 | 2026-07-23 | 2026-12-24 | 2026-10-24 |
 | [jot-gemini-transcribe-macOS](https://github.com/google-gemini/jot-gemini-transcribe-macOS) | Gemini 3.5 Transcribe demo. Hold a key. Speak. It types. Smart dictation for macOS. | Swift | 563 | Apache License 2.0 | 2026-08-19 | 2026-12-21 | 2026-08-27 |
 | [hermes-gemini-api-plugin](https://github.com/google-gemini/hermes-gemini-api-plugin) | None | Python | 13 | Apache License 2.0 | 2026-10-02 | 2026-12-23 | 2026-11-25 |
 | [gemini-4-demo-vanilla-3D](https://github.com/google-gemini/gemini-4-demo-vanilla-3D) | None | Python | 30 | Apache License 2.0 | 2026-10-12 | 2026-12-24 | 2026-10-13 |
-| [demolab](https://github.com/google-gemini/demolab) | Skills, prompts, and scripts used to build and reproduce Gemini model demos | JavaScript | 9930 | Apache License 2.0 | 2026-10-20 | 2026-12-25 | 2026-12-24 |
+| [demolab](https://github.com/google-gemini/demolab) | Skills, prompts, and scripts used to build and reproduce Gemini model demos | JavaScript | 10590 | Apache License 2.0 | 2026-10-20 | 2026-12-26 | 2026-12-24 |
 | [gemini-managed-agents-workshop](https://github.com/google-gemini/gemini-managed-agents-workshop) | AIE Code Summit 40-min Hands-On Workshop: Build a GitHub PR Reviewer with Gemini Managed Agents, Skills, Credentials API, and Remote MCP | HTML | 17 | Apache License 2.0 | 2026-11-09 | 2026-12-19 | 2026-11-11 |
 | [setup-gcloud](https://github.com/google-github-actions/setup-gcloud) | A GitHub Action for installing and configuring the gcloud CLI. | TypeScript | 1922 | Apache License 2.0 | 2019-11-05 | 2026-12-25 | 2026-04-07 |
 | [deploy-appengine](https://github.com/google-github-actions/deploy-appengine) | A GitHub Action that deploys source code to Google App Engine. | TypeScript | 279 | - | 2020-10-31 | 2026-12-08 | 2026-01-01 |
@@ -6952,7 +6952,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [get-secretmanager-secrets](https://github.com/google-github-actions/get-secretmanager-secrets) | A GitHub Action for accessing secrets from Google Secret Manager and making them available as outputs. | TypeScript | 198 | Apache License 2.0 | 2020-10-31 | 2026-12-19 | 2026-09-02 |
 | [deploy-cloud-functions](https://github.com/google-github-actions/deploy-cloud-functions) | A GitHub Action that deploys source code to Google Cloud Functions. | TypeScript | 340 | Apache License 2.0 | 2020-10-31 | 2026-11-22 | 2025-11-15 |
 | [.github](https://github.com/google-github-actions/.github) | Default files for google-github-actions | JavaScript | 13 | - | 2021-02-12 | 2026-12-05 | 2026-04-17 |
-| [setup-cloud-sdk](https://github.com/google-github-actions/setup-cloud-sdk) | An NPM package for installing and configuring the Google Cloud SDK in GitHub Actions. | TypeScript | 17 | Apache License 2.0 | 2021-06-03 | 2026-11-29 | 2026-12-25 |
+| [setup-cloud-sdk](https://github.com/google-github-actions/setup-cloud-sdk) | An NPM package for installing and configuring the Google Cloud SDK in GitHub Actions. | TypeScript | 17 | Apache License 2.0 | 2021-06-03 | 2026-11-29 | 2026-12-26 |
 | [auth](https://github.com/google-github-actions/auth) | A GitHub Action for authenticating to Google Cloud. | TypeScript | 1429 | Apache License 2.0 | 2021-09-16 | 2026-12-24 | 2026-12-18 |
 | [ssh-compute](https://github.com/google-github-actions/ssh-compute) | A GitHub Action to SSH into a Google Compute Engine instance. | TypeScript | 70 | Apache License 2.0 | 2021-09-17 | 2026-12-10 | 2025-09-03 |
 | [github-runner-token-proxy](https://github.com/google-github-actions/github-runner-token-proxy) | Generate registration tokens for GitHub self-hosted runners without disclosing a privileged credential to the caller. | Go | 8 | Apache License 2.0 | 2021-09-28 | 2026-06-30 | 2024-01-21 |
@@ -6968,7 +6968,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [release-please-action](https://github.com/google-github-actions/release-please-action) | Archived version of release-please | TypeScript | 15 | Apache License 2.0 | 2024-05-13 | 2026-10-13 | 2024-05-14 |
 | [test-action](https://github.com/google-github-actions/test-action) | This action is for testing an issue only. | JavaScript | 15 | Apache License 2.0 | 2024-09-05 | 2026-12-10 | 2024-09-09 |
 | [run-gemini-cli](https://github.com/google-github-actions/run-gemini-cli) | A GitHub Action invoking the Gemini CLI. | TypeScript | 2172 | Apache License 2.0 | 2025-07-11 | 2026-12-23 | 2026-12-18 |
-| [smart-home-nodejs](https://github.com/google-home/smart-home-nodejs) | A sample of the Smart Home device control APIs in Actions on Google | TypeScript | 909 | Apache License 2.0 | 2017-05-17 | 2026-12-07 | 2026-06-20 |
+| [smart-home-nodejs](https://github.com/google-home/smart-home-nodejs) | A sample of the Smart Home device control APIs in Actions on Google | TypeScript | 907 | Apache License 2.0 | 2017-05-17 | 2026-12-26 | 2026-06-20 |
 | [smarthome-washer](https://github.com/google-home/smarthome-washer) | This project contains the source for the Smart Home Washer codelab, which demonstrates how to integrate a smart home device with the Google Assistant using a Firebase backend. | JavaScript | 44 | Apache License 2.0 | 2018-05-07 | 2026-12-08 | 2026-12-09 |
 | [smart-home-error-reporting](https://github.com/google-home/smart-home-error-reporting) | None | HTML | 4 | Apache License 2.0 | 2019-05-07 | 2026-04-02 | 2026-06-24 |
 | [smart-home-frontend](https://github.com/google-home/smart-home-frontend) | None | JavaScript | 28 | Apache License 2.0 | 2019-05-07 | 2026-04-02 | 2026-06-21 |
@@ -6995,7 +6995,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [prefetchalyzer](https://github.com/google-marketing-solutions/prefetchalyzer) | Identify impactful pre-fetch and pre-cache opportunities across web pages in user flow by analyzing HAR logs | Vue | 14 | Apache License 2.0 | 2020-10-28 | 2026-12-09 | 2025-02-18 |
 | [cm360-audience-manager](https://github.com/google-marketing-solutions/cm360-audience-manager) | Google Apps Script code for managing Campaign Manager 360 Audience Lists in bulk and at scale. | TypeScript | 15 | Apache License 2.0 | 2021-02-08 | 2026-12-18 | 2026-05-23 |
 | [centimani](https://github.com/google-marketing-solutions/centimani) | None | Python | 8 | Apache License 2.0 | 2021-06-03 | 2026-03-31 | 2026-02-20 |
-| [google-analytics-utilities](https://github.com/google-marketing-solutions/google-analytics-utilities) | None | JavaScript | 256 | Apache License 2.0 | 2021-07-23 | 2026-12-05 | 2026-11-24 |
+| [google-analytics-utilities](https://github.com/google-marketing-solutions/google-analytics-utilities) | None | JavaScript | 257 | Apache License 2.0 | 2021-07-23 | 2026-12-26 | 2026-11-24 |
 | [replicate_mango](https://github.com/google-marketing-solutions/replicate_mango) | Assortment Analytics with Google - Optimize your product assortment with the help of Google’s Merchant Center. | None | 14 | Apache License 2.0 | 2021-09-15 | 2026-12-18 | 2021-09-17 |
 | [if-this-then-ad](https://github.com/google-marketing-solutions/if-this-then-ad) | ☀️ A game changer in rule-based marketing. Run marketing campaigns based on real world events. | TypeScript | 120 | Apache License 2.0 | 2021-11-23 | 2026-11-20 | 2026-12-11 |
 | [compass](https://github.com/google-marketing-solutions/compass) | None | Jupyter Notebook | 36 | Apache License 2.0 | 2021-12-08 | 2026-07-21 | 2026-06-18 |
@@ -7025,7 +7025,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [sgtm-autodeployer](https://github.com/google-marketing-solutions/sgtm-autodeployer) | None | HCL | 21 | Apache License 2.0 | 2023-05-05 | 2026-11-27 | 2025-03-07 |
 | [feedgen](https://github.com/google-marketing-solutions/feedgen) | Optimise Shopping feeds with Generative AI | TypeScript | 273 | Apache License 2.0 | 2023-05-16 | 2026-12-24 | 2026-11-16 |
 | [gps-phoebe](https://github.com/google-marketing-solutions/gps-phoebe) | None | Smarty | 48 | Apache License 2.0 | 2023-05-18 | 2026-11-19 | 2026-05-22 |
-| [web-performance-lab](https://github.com/google-marketing-solutions/web-performance-lab) | None | HTML | 24 | Apache License 2.0 | 2023-05-22 | 2026-11-16 | 2026-12-21 |
+| [web-performance-lab](https://github.com/google-marketing-solutions/web-performance-lab) | None | HTML | 24 | Apache License 2.0 | 2023-05-22 | 2026-11-16 | 2026-12-25 |
 | [web-vitals-gtm-template](https://github.com/google-marketing-solutions/web-vitals-gtm-template) | None | Smarty | 42 | Apache License 2.0 | 2023-07-07 | 2026-12-21 | 2025-07-25 |
 | [creative-mango](https://github.com/google-marketing-solutions/creative-mango) | None | Python | 3 | Apache License 2.0 | 2023-07-10 | 2025-10-25 | 2024-08-08 |
 | [fractional_uplift](https://github.com/google-marketing-solutions/fractional_uplift) | A flexible python package for cost-aware uplift modelling. | Python | 42 | Apache License 2.0 | 2023-07-12 | 2026-12-08 | 2026-01-12 |
@@ -7130,7 +7130,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [social-pulse](https://github.com/google-marketing-solutions/social-pulse) | None | Python | 4 | Apache License 2.0 | 2026-03-12 | 2026-12-10 | 2026-12-09 |
 | [banana_milkshake](https://github.com/google-marketing-solutions/banana_milkshake) | None | TypeScript | 1 | Apache License 2.0 | 2026-03-16 | 2026-09-08 | 2026-09-08 |
 | [google_ads_adk](https://github.com/google-marketing-solutions/google_ads_adk) | Google Ads ADK Toolset enables Large Language Models (LLMs) to interact seamlessly with the Google Ads API. | Python | 3 | Apache License 2.0 | 2026-04-03 | 2026-10-14 | 2026-07-07 |
-| [scene-machine](https://github.com/google-marketing-solutions/scene-machine) | Turn ideas into ad videos | Python | 52 | Apache License 2.0 | 2026-04-10 | 2026-12-17 | 2026-12-23 |
+| [scene-machine](https://github.com/google-marketing-solutions/scene-machine) | Turn ideas into ad videos | Python | 53 | Apache License 2.0 | 2026-04-10 | 2026-12-25 | 2026-12-23 |
 | [BulkAiBCD](https://github.com/google-marketing-solutions/BulkAiBCD) | None | Java | 2 | Apache License 2.0 | 2026-04-14 | 2026-10-14 | 2026-12-10 |
 | [demand-led-growth](https://github.com/google-marketing-solutions/demand-led-growth) | None | Shell | 5 | Apache License 2.0 | 2026-06-24 | 2026-12-24 | 2026-11-25 |
 | [smart_engine](https://github.com/google-marketing-solutions/smart_engine) | None | None | 0 | Apache License 2.0 | 2026-07-13 | 2026-07-30 | 2026-07-30 |
@@ -7165,20 +7165,20 @@ Statistics Date: 2026-12-25 15:33:23
 | [automated-web-testing-puppeteer](https://github.com/google-pay/automated-web-testing-puppeteer) | Automated Google Pay testing with Puppeteer | JavaScript | 2 | - | 2024-06-21 | 2026-08-22 | 2026-07-01 |
 | [online-quickstart-web](https://github.com/google-pay/online-quickstart-web) | Checkout page playground with a Google Pay integration | JavaScript | 1 | Apache License 2.0 | 2025-01-10 | 2026-03-17 | 2025-01-10 |
 | [batch-ppo](https://github.com/google-research/batch-ppo) | Efficient Batched Reinforcement Learning in TensorFlow | Python | 980 | Apache License 2.0 | 2017-09-08 | 2026-12-07 | 2019-01-11 |
-| [google-research](https://github.com/google-research/google-research) | Google Research | Jupyter Notebook | 39917 | Apache License 2.0 | 2018-10-04 | 2026-12-25 | 2026-12-21 |
+| [google-research](https://github.com/google-research/google-research) | Google Research | Jupyter Notebook | 39927 | Apache License 2.0 | 2018-10-04 | 2026-12-26 | 2026-12-21 |
 | [language](https://github.com/google-research/language) | Shared repository for open-sourced projects from the Google AI Language team. | Python | 1829 | Apache License 2.0 | 2018-10-16 | 2026-12-23 | 2026-06-10 |
 | [data-driven-advection](https://github.com/google-research/data-driven-advection) | None | Jupyter Notebook | 196 | Apache License 2.0 | 2018-10-23 | 2026-10-23 | 2021-05-10 |
-| [bert](https://github.com/google-research/bert) | TensorFlow code and pre-trained models for BERT | Python | 39993 | Apache License 2.0 | 2018-10-25 | 2026-12-25 | 2024-07-23 |
+| [bert](https://github.com/google-research/bert) | TensorFlow code and pre-trained models for BERT | Python | 39992 | Apache License 2.0 | 2018-10-25 | 2026-12-26 | 2024-07-23 |
 | [policy-learning-landscape](https://github.com/google-research/policy-learning-landscape) | Explore the optimization landscape for direct policy learning reinforcement learning. | Jupyter Notebook | 52 | Apache License 2.0 | 2018-10-30 | 2026-08-08 | 2019-01-16 |
 | [lottery-ticket-hypothesis](https://github.com/google-research/lottery-ticket-hypothesis) | A reimplementation of "The Lottery Ticket Hypothesis" (Frankle and Carbin) on MNIST. | Python | 729 | Apache License 2.0 | 2018-11-02 | 2026-11-21 | 2020-07-27 |
 | [autoconj](https://github.com/google-research/autoconj) | Recognizing and exploiting conjugacy without a domain-specific language | Python | 36 | Apache License 2.0 | 2018-12-01 | 2024-01-04 | 2019-12-01 |
 | [exoplanet-ml](https://github.com/google-research/exoplanet-ml) | Machine learning models and utilities for exoplanet science. | Python | 326 | Apache License 2.0 | 2018-12-04 | 2026-12-22 | 2022-06-07 |
 | [nasbench](https://github.com/google-research/nasbench) | NASBench: A Neural Architecture Search Dataset and Benchmark | Python | 720 | Apache License 2.0 | 2018-12-21 | 2026-12-22 | 2023-05-01 |
-| [arxiv-latex-cleaner](https://github.com/google-research/arxiv-latex-cleaner) | arXiv LaTeX Cleaner: Easily clean the LaTeX code of your paper to submit to arXiv | Python | 7213 | Apache License 2.0 | 2019-01-08 | 2026-12-25 | 2026-12-19 |
+| [arxiv-latex-cleaner](https://github.com/google-research/arxiv-latex-cleaner) | arXiv LaTeX Cleaner: Easily clean the LaTeX code of your paper to submit to arXiv | Python | 7212 | Apache License 2.0 | 2019-01-08 | 2026-12-25 | 2026-12-19 |
 | [tensorflow_constrained_optimization](https://github.com/google-research/tensorflow_constrained_optimization) | None | Python | 311 | Other | 2019-01-24 | 2026-12-16 | 2021-07-09 |
 | [disentanglement_lib](https://github.com/google-research/disentanglement_lib) | disentanglement_lib is an open-source library for research on learning disentangled representations. | Python | 1425 | Apache License 2.0 | 2019-02-09 | 2026-12-06 | 2021-05-16 |
 | [computation-thru-dynamics](https://github.com/google-research/computation-thru-dynamics) | Understanding computation in artificial and biological recurrent networks through the lens of dynamical systems. | Jupyter Notebook | 393 | Apache License 2.0 | 2019-02-12 | 2026-10-27 | 2021-05-28 |
-| [planet](https://github.com/google-research/planet) | Learning Latent Dynamics for Planning from Pixels | Python | 1262 | Apache License 2.0 | 2019-02-13 | 2026-12-13 | 2023-03-24 |
+| [planet](https://github.com/google-research/planet) | Learning Latent Dynamics for Planning from Pixels | Python | 1261 | Apache License 2.0 | 2019-02-13 | 2026-12-26 | 2023-03-24 |
 | [episodic-curiosity](https://github.com/google-research/episodic-curiosity) | Tensorflow/Keras code and trained models for Episodic Curiosity Through Reachability | Jupyter Notebook | 206 | Apache License 2.0 | 2019-02-21 | 2026-12-06 | 2020-10-02 |
 | [meta-dataset](https://github.com/google-research/meta-dataset) | A dataset of datasets for learning to learn from few examples | Jupyter Notebook | 804 | Apache License 2.0 | 2019-03-05 | 2026-12-22 | 2024-05-24 |
 | [morph-net](https://github.com/google-research/morph-net) | Fast & Simple Resource-Constrained Learning of Deep Network Structure | Python | 1043 | Apache License 2.0 | 2019-03-12 | 2026-12-16 | 2026-12-10 |
@@ -7188,7 +7188,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [mixmatch](https://github.com/google-research/mixmatch) | None | Python | 1134 | Apache License 2.0 | 2019-05-15 | 2026-12-21 | 2023-03-24 |
 | [turkish-morphology](https://github.com/google-research/turkish-morphology) | A two-level morphological analyzer for Turkish. | Python | 186 | Apache License 2.0 | 2019-05-20 | 2026-07-25 | 2022-03-15 |
 | [adapter-bert](https://github.com/google-research/adapter-bert) | None | Python | 502 | Apache License 2.0 | 2019-05-21 | 2026-12-02 | 2023-10-25 |
-| [football](https://github.com/google-research/football) | Check out the new game server: | Python | 3672 | Apache License 2.0 | 2019-06-03 | 2026-12-22 | 2025-06-17 |
+| [football](https://github.com/google-research/football) | Check out the new game server: | Python | 3671 | Apache License 2.0 | 2019-06-03 | 2026-12-26 | 2025-06-17 |
 | [mnist-c](https://github.com/google-research/mnist-c) | None | Jupyter Notebook | 72 | Apache License 2.0 | 2019-06-03 | 2026-05-03 | 2019-06-07 |
 | [clevr_robot_env](https://github.com/google-research/clevr_robot_env) | CLEVR-Robot: a reinforcement learning environment combining vision, language and control. | Python | 136 | Apache License 2.0 | 2019-06-17 | 2026-12-03 | 2024-08-04 |
 | [uda](https://github.com/google-research/uda) | Unsupervised Data Augmentation (UDA) | Python | 2205 | Apache License 2.0 | 2019-06-19 | 2026-12-18 | 2021-08-28 |
@@ -7217,7 +7217,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [pddm](https://github.com/google-research/pddm) | None | Python | 113 | Apache License 2.0 | 2019-12-13 | 2026-10-20 | 2020-01-12 |
 | [remixmatch](https://github.com/google-research/remixmatch) | None | Python | 131 | Apache License 2.0 | 2020-01-10 | 2026-09-08 | 2022-11-21 |
 | [fixmatch](https://github.com/google-research/fixmatch) | A simple method to perform semi-supervised learning with limited data. | Python | 1217 | Apache License 2.0 | 2020-01-21 | 2026-12-12 | 2024-07-30 |
-| [self-organising-systems](https://github.com/google-research/self-organising-systems) | None | Jupyter Notebook | 483 | Apache License 2.0 | 2020-02-04 | 2026-12-22 | 2026-01-09 |
+| [self-organising-systems](https://github.com/google-research/self-organising-systems) | None | Jupyter Notebook | 484 | Apache License 2.0 | 2020-02-04 | 2026-12-25 | 2026-01-09 |
 | [noisystudent](https://github.com/google-research/noisystudent) | Code for Noisy Student Training. https://arxiv.org/abs/1911.04252 | Python | 759 | Apache License 2.0 | 2020-02-14 | 2026-11-19 | 2021-03-21 |
 | [searcho](https://github.com/google-research/searcho) | None | None | 4 | - | 2020-02-20 | 2026-04-19 | 2020-02-20 |
 | [mma](https://github.com/google-research/mma) | None | Python | 14 | Apache License 2.0 | 2020-02-21 | 2025-02-22 | 2023-03-24 |
@@ -7244,7 +7244,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [agent-based-epidemic-sim](https://github.com/google-research/agent-based-epidemic-sim) | None | Jupyter Notebook | 65 | Apache License 2.0 | 2020-06-27 | 2026-12-03 | 2026-12-11 |
 | [torchsde](https://github.com/google-research/torchsde) | Differentiable SDE solvers with GPU support and efficient sensitivity analysis.  | Python | 1725 | Apache License 2.0 | 2020-07-06 | 2026-12-16 | 2024-12-30 |
 | [kubric](https://github.com/google-research/kubric) | A data generation pipeline for creating semi-realistic synthetic multi-object videos with rich annotations such as instance segmentation masks, depth maps, and optical flow. | Jupyter Notebook | 2872 | Apache License 2.0 | 2020-07-22 | 2026-12-25 | 2026-05-21 |
-| [sputnik](https://github.com/google-research/sputnik) | A library of GPU kernels for sparse matrix operations. | C++ | 289 | Apache License 2.0 | 2020-07-23 | 2026-06-29 | 2020-11-24 |
+| [sputnik](https://github.com/google-research/sputnik) | A library of GPU kernels for sparse matrix operations. | C++ | 288 | Apache License 2.0 | 2020-07-23 | 2026-12-26 | 2020-11-24 |
 | [reverse-engineering-neural-networks](https://github.com/google-research/reverse-engineering-neural-networks) | A collection of tools for reverse engineering neural networks. | Jupyter Notebook | 171 | Apache License 2.0 | 2020-07-23 | 2026-11-12 | 2023-09-20 |
 | [keyboard_oracle](https://github.com/google-research/keyboard_oracle) | A dynamic 'keyboard' made using Flutter. The keyboard uses what the user has already typed to predict what is most likely to come next and displays these predictions as buttons. | Dart | 11 | Apache License 2.0 | 2020-08-03 | 2026-04-21 | 2020-09-11 |
 | [dice_rl](https://github.com/google-research/dice_rl) | None | Python | 114 | Apache License 2.0 | 2020-08-05 | 2026-12-03 | 2026-07-30 |
@@ -7265,7 +7265,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [social_cascades](https://github.com/google-research/social_cascades) | None | Python | 16 | Apache License 2.0 | 2020-10-07 | 2026-12-03 | 2026-07-02 |
 | [math-opt-benchmark](https://github.com/google-research/math-opt-benchmark) | None | C++ | 8 | Apache License 2.0 | 2020-10-08 | 2026-12-03 | 2026-10-12 |
 | [pisac](https://github.com/google-research/pisac) | Tensorflow 2 source code for the PI-SAC agent from "Predictive Information Accelerates Learning in RL" (NeurIPS 2020) | Python | 45 | Apache License 2.0 | 2020-10-13 | 2026-04-19 | 2023-06-08 |
-| [vision_transformer](https://github.com/google-research/vision_transformer) | None | Jupyter Notebook | 12801 | Apache License 2.0 | 2020-10-21 | 2026-12-25 | 2026-10-01 |
+| [vision_transformer](https://github.com/google-research/vision_transformer) | None | Jupyter Notebook | 12800 | Apache License 2.0 | 2020-10-21 | 2026-12-25 | 2026-10-01 |
 | [tf-opt](https://github.com/google-research/tf-opt) | None | C++ | 43 | Apache License 2.0 | 2020-10-22 | 2026-12-03 | 2026-09-08 |
 | [multilingual-t5](https://github.com/google-research/multilingual-t5) | None | Python | 1290 | Apache License 2.0 | 2020-10-22 | 2026-12-24 | 2022-12-15 |
 | [noisy-fewshot-learning](https://github.com/google-research/noisy-fewshot-learning) | None | Python | 22 | Apache License 2.0 | 2020-10-29 | 2026-07-13 | 2020-10-29 |
@@ -7281,7 +7281,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [sam](https://github.com/google-research/sam) | None | Python | 644 | Apache License 2.0 | 2020-12-04 | 2026-12-04 | 2026-07-24 |
 | [bigbird](https://github.com/google-research/bigbird) | Transformers for Longer Sequences | Python | 632 | Apache License 2.0 | 2020-12-08 | 2026-08-06 | 2022-09-01 |
 | [world_models](https://github.com/google-research/world_models) | None | Python | 128 | Apache License 2.0 | 2020-12-08 | 2026-10-20 | 2023-08-09 |
-| [ravens](https://github.com/google-research/ravens) | Train robotic agents to learn pick and place with deep learning for vision-based manipulation in PyBullet. Transporter Nets, CoRL 2020. | Python | 627 | Apache License 2.0 | 2020-12-14 | 2026-12-02 | 2024-07-30 |
+| [ravens](https://github.com/google-research/ravens) | Train robotic agents to learn pick and place with deep learning for vision-based manipulation in PyBullet. Transporter Nets, CoRL 2020. | Python | 626 | Apache License 2.0 | 2020-12-14 | 2026-12-26 | 2024-07-30 |
 | [perceptual-quality](https://github.com/google-research/perceptual-quality) | Perceptual quality metrics for TensorFlow | Python | 42 | Other | 2020-12-17 | 2026-09-08 | 2022-10-07 |
 | [recsim_ng](https://github.com/google-research/recsim_ng) | RecSim NG: Toward Principled Uncertainty Modeling for Recommender Ecosystems | Jupyter Notebook | 126 | Apache License 2.0 | 2021-01-12 | 2026-11-30 | 2022-04-26 |
 | [ott](https://github.com/google-research/ott) | None | Python | 215 | Apache License 2.0 | 2021-01-18 | 2026-12-03 | 2022-01-31 |
@@ -7428,12 +7428,12 @@ Statistics Date: 2026-12-25 15:33:23
 | [robotics_transformer](https://github.com/google-research/robotics_transformer) | None | Python | 1741 | Apache License 2.0 | 2022-12-05 | 2026-12-09 | 2024-01-31 |
 | [masksketch](https://github.com/google-research/masksketch) | None | Python | 57 | Apache License 2.0 | 2022-12-14 | 2026-12-03 | 2024-07-30 |
 | [unified_functional_hashing](https://github.com/google-research/unified_functional_hashing) | None | Python | 11 | Apache License 2.0 | 2022-12-16 | 2025-07-27 | 2023-02-13 |
-| [tuning_playbook](https://github.com/google-research/tuning_playbook) | A playbook for systematically maximizing the performance of deep learning models. | None | 30534 | Other | 2023-01-18 | 2026-12-24 | 2024-06-18 |
+| [tuning_playbook](https://github.com/google-research/tuning_playbook) | A playbook for systematically maximizing the performance of deep learning models. | None | 30536 | Other | 2023-01-18 | 2026-12-25 | 2024-06-18 |
 | [trc](https://github.com/google-research/trc) | None | None | 13 | Apache License 2.0 | 2023-01-27 | 2026-05-17 | 2023-01-27 |
 | [noise2music](https://github.com/google-research/noise2music) | None | TeX | 55 | Apache License 2.0 | 2023-02-08 | 2026-12-03 | 2024-12-11 |
 | [r_u_sure](https://github.com/google-research/r_u_sure) | Code accompanying the paper "R-U-SURE? Uncertainty-Aware Code Suggestions By Maximizing Utility Across Random User Intents" | Jupyter Notebook | 24 | Apache License 2.0 | 2023-02-10 | 2026-12-03 | 2026-10-23 |
 | [gp-source-inference](https://github.com/google-research/gp-source-inference) | None | Python | 3 | Apache License 2.0 | 2023-02-13 | 2026-04-19 | 2023-03-08 |
-| [swirl-dynamics](https://github.com/google-research/swirl-dynamics) | Swirl-Dynamics is a python repository that provides implementations of models, benchmarks and utilities for dynamical systems. | Jupyter Notebook | 117 | Other | 2023-02-15 | 2026-12-19 | 2026-12-23 |
+| [swirl-dynamics](https://github.com/google-research/swirl-dynamics) | Swirl-Dynamics is a python repository that provides implementations of models, benchmarks and utilities for dynamical systems. | Jupyter Notebook | 117 | Other | 2023-02-15 | 2026-12-19 | 2026-12-26 |
 | [arcade-nl2code](https://github.com/google-research/arcade-nl2code) | None | Python | 55 | Apache License 2.0 | 2023-02-17 | 2026-07-21 | 2023-08-25 |
 | [weatherbench2](https://github.com/google-research/weatherbench2) | A benchmark for the next generation of data-driven global weather models. | Python | 655 | Apache License 2.0 | 2023-02-24 | 2026-12-18 | 2026-11-17 |
 | [medical-research-foundations](https://github.com/google-research/medical-research-foundations) | None | None | 3 | - | 2023-03-02 | 2024-05-07 | 2023-03-02 |
@@ -7470,9 +7470,9 @@ Statistics Date: 2026-12-25 15:33:23
 | [crosslingual-knowledge-barriers](https://github.com/google-research/crosslingual-knowledge-barriers) | Code for the paper "Crosslingual Capabilities and Knowledge Barriers in Multilingual Large Language Models". | Python | 12 | Apache License 2.0 | 2024-04-04 | 2026-04-19 | 2024-06-25 |
 | [spade_anomaly_detection](https://github.com/google-research/spade_anomaly_detection) | Semi-supervised anomaly detection method | Python | 57 | Apache License 2.0 | 2024-04-08 | 2026-12-03 | 2026-10-12 |
 | [lanistr](https://github.com/google-research/lanistr) | None | Python | 77 | Other | 2024-04-25 | 2026-12-03 | 2026-09-01 |
-| [timesfm](https://github.com/google-research/timesfm) | TimesFM (Time Series Foundation Model) is a pretrained time-series foundation model developed by Google Research for time-series forecasting. | Python | 36654 | Apache License 2.0 | 2024-04-29 | 2026-12-25 | 2026-12-17 |
+| [timesfm](https://github.com/google-research/timesfm) | TimesFM (Time Series Foundation Model) is a pretrained time-series foundation model developed by Google Research for time-series forecasting. | Python | 36681 | Apache License 2.0 | 2024-04-29 | 2026-12-26 | 2026-12-17 |
 | [omniglue](https://github.com/google-research/omniglue) | Code release for CVPR'24 submission 'OmniGlue' | Python | 712 | Apache License 2.0 | 2024-05-07 | 2026-12-07 | 2024-08-12 |
-| [android_world](https://github.com/google-research/android_world) | AndroidWorld is an environment and benchmark for autonomous agents | Python | 1059 | Apache License 2.0 | 2024-05-13 | 2026-12-25 | 2026-11-10 |
+| [android_world](https://github.com/google-research/android_world) | AndroidWorld is an environment and benchmark for autonomous agents | Python | 1062 | Apache License 2.0 | 2024-05-13 | 2026-12-26 | 2026-11-10 |
 | [firebench](https://github.com/google-research/firebench) | None | Jupyter Notebook | 50 | Apache License 2.0 | 2024-05-31 | 2026-06-05 | 2024-08-15 |
 | [talk-like-a-graph](https://github.com/google-research/talk-like-a-graph) | None | Jupyter Notebook | 172 | Apache License 2.0 | 2024-07-10 | 2026-12-03 | 2024-08-25 |
 | [ingestables](https://github.com/google-research/ingestables) | None | Python | 14 | Apache License 2.0 | 2024-07-30 | 2026-12-03 | 2026-12-03 |
@@ -7482,10 +7482,10 @@ Statistics Date: 2026-12-25 15:33:23
 | [swirl-c](https://github.com/google-research/swirl-c) | None | Python | 2 | Apache License 2.0 | 2024-08-23 | 2026-12-03 | 2024-08-27 |
 | [silc](https://github.com/google-research/silc) | [ECCV 2024] Official Release of SILC: Improving vision language pretraining with self-distillation | None | 47 | Apache License 2.0 | 2024-09-18 | 2026-12-03 | 2024-10-03 |
 | [Splat-SLAM](https://github.com/google-research/Splat-SLAM) | Splat-SLAM: Globally Optimized RGB-only SLAM with 3D Gaussians | Python | 364 | Apache License 2.0 | 2024-09-19 | 2026-11-25 | 2025-01-05 |
-| [inksight](https://github.com/google-research/inksight) | None | Jupyter Notebook | 1032 | Apache License 2.0 | 2024-10-23 | 2026-12-21 | 2026-10-24 |
+| [inksight](https://github.com/google-research/inksight) | None | Jupyter Notebook | 1033 | Apache License 2.0 | 2024-10-23 | 2026-12-25 | 2026-10-24 |
 | [population-dynamics](https://github.com/google-research/population-dynamics) | PDFM Embeddings: location-based vectors for geo-spatial analysis. | Jupyter Notebook | 443 | Apache License 2.0 | 2024-11-14 | 2026-12-24 | 2025-11-13 |
 | [perch-hoplite](https://github.com/google-research/perch-hoplite) | Tooling for agile modeling on large machine perception embedding databases. | Python | 136 | Apache License 2.0 | 2024-11-19 | 2026-12-18 | 2026-12-22 |
-| [weatherbenchX](https://github.com/google-research/weatherbenchX) | A modular framework for evaluating weather forecasts | Python | 292 | Apache License 2.0 | 2024-11-29 | 2026-12-24 | 2026-12-18 |
+| [weatherbenchX](https://github.com/google-research/weatherbenchX) | A modular framework for evaluating weather forecasts | Python | 294 | Apache License 2.0 | 2024-11-29 | 2026-12-26 | 2026-12-18 |
 | [protoscribe](https://github.com/google-research/protoscribe) | None | Python | 7 | Apache License 2.0 | 2024-12-04 | 2026-07-20 | 2025-07-17 |
 | [troyvis](https://github.com/google-research/troyvis) | None | Python | 25 | Apache License 2.0 | 2025-01-28 | 2026-12-03 | 2026-07-22 |
 | [zapbench](https://github.com/google-research/zapbench) | The Zebrafish Activity Prediction Benchmark measures progress on the problem of predicting cellular-resolution neural activity throughout an entire vertebrate brain. | Python | 79 | Apache License 2.0 | 2025-01-29 | 2026-12-03 | 2026-10-05 |
@@ -7494,21 +7494,21 @@ Statistics Date: 2026-12-25 15:33:23
 | [camel-prompt-injection](https://github.com/google-research/camel-prompt-injection) | Code for the paper "Defeating Prompt Injections by Design" | Jupyter Notebook | 454 | Apache License 2.0 | 2025-05-13 | 2026-12-24 | 2025-06-20 |
 | [mseb](https://github.com/google-research/mseb) | None | Python | 78 | Apache License 2.0 | 2025-05-13 | 2026-12-13 | 2026-12-24 |
 | [era](https://github.com/google-research/era) | Code associated with the paper An AI system to help scientists write expert-level empirical software | Jupyter Notebook | 382 | Apache License 2.0 | 2025-09-09 | 2026-12-24 | 2026-10-13 |
-| [flood-forecasting](https://github.com/google-research/flood-forecasting) | None | Python | 380 | Apache License 2.0 | 2025-09-29 | 2026-12-24 | 2026-12-25 |
+| [flood-forecasting](https://github.com/google-research/flood-forecasting) | None | Python | 380 | Apache License 2.0 | 2025-09-29 | 2026-12-24 | 2026-12-26 |
 | [generalized-pde-emulator](https://github.com/google-research/generalized-pde-emulator) | None | Jupyter Notebook | 5 | Apache License 2.0 | 2025-10-14 | 2026-12-03 | 2025-11-13 |
 | [tnco](https://github.com/google-research/tnco) | TNCO is a heuristic tool that optimizes tensor network contraction paths. | Python | 40 | Apache License 2.0 | 2025-10-20 | 2026-12-18 | 2026-10-08 |
 | [MapTrace](https://github.com/google-research/MapTrace) | None | Python | 53 | Apache License 2.0 | 2025-11-13 | 2026-12-03 | 2026-02-20 |
 | [openfst](https://github.com/google-research/openfst) | Finite-state Transducer (FST) Library. | C++ | 77 | Apache License 2.0 | 2025-12-11 | 2026-12-16 | 2026-12-04 |
 | [honeyval](https://github.com/google-research/honeyval) | None | Python | 18 | Apache License 2.0 | 2025-12-17 | 2026-12-15 | 2026-05-29 |
 | [scaling-geoloc](https://github.com/google-research/scaling-geoloc) | None | Python | 25 | Apache License 2.0 | 2026-01-05 | 2026-11-24 | 2026-07-30 |
-| [papervizagent](https://github.com/google-research/papervizagent) | None | Python | 640 | Apache License 2.0 | 2026-02-11 | 2026-12-25 | 2026-02-27 |
+| [papervizagent](https://github.com/google-research/papervizagent) | None | Python | 723 | Apache License 2.0 | 2026-02-11 | 2026-12-26 | 2026-02-27 |
 | [remote-sensing](https://github.com/google-research/remote-sensing) | A code repository for Google Earth AI Remote Sensing models | Python | 41 | Apache License 2.0 | 2026-02-24 | 2026-12-21 | 2026-12-03 |
-| [reasoning-bank](https://github.com/google-research/reasoning-bank) | None | Python | 666 | Apache License 2.0 | 2026-02-26 | 2026-12-24 | 2026-08-05 |
+| [reasoning-bank](https://github.com/google-research/reasoning-bank) | None | Python | 667 | Apache License 2.0 | 2026-02-26 | 2026-12-26 | 2026-08-05 |
 | [nodesyn](https://github.com/google-research/nodesyn) | None | None | 7 | - | 2026-03-10 | 2026-12-03 | 2026-11-02 |
 | [m2svid](https://github.com/google-research/m2svid) |  This is the official code release for “M2SVid: End-to-End Inpainting and Refinement for Monocular-to-Stereo Video Conversion”. 3DV 2026 | Python | 42 | Apache License 2.0 | 2026-03-16 | 2026-12-22 | 2026-03-20 |
 | [agentic-visualization](https://github.com/google-research/agentic-visualization) | CoDA is a multi-agent framework that turns natural language queries into publication-quality visualizations.  | Python | 44 | Apache License 2.0 | 2026-03-20 | 2026-12-23 | 2026-03-20 |
 | [diffusion-score-smoothing](https://github.com/google-research/diffusion-score-smoothing) | None | Jupyter Notebook | 36 | Apache License 2.0 | 2026-04-08 | 2026-08-25 | 2026-05-15 |
-| [paper-orchestra](https://github.com/google-research/paper-orchestra) | PaperOrchestra is a multi-agent framework for automated AI research paper writing. | Python | 8319 | Apache License 2.0 | 2026-05-01 | 2026-12-25 | 2026-12-21 |
+| [paper-orchestra](https://github.com/google-research/paper-orchestra) | PaperOrchestra is a multi-agent framework for automated AI research paper writing. | Python | 8358 | Apache License 2.0 | 2026-05-01 | 2026-12-26 | 2026-12-21 |
 | [symmetric-chain-decomposition](https://github.com/google-research/symmetric-chain-decomposition) | None | Python | 0 | Apache License 2.0 | 2026-05-16 | 2026-06-14 | 2026-06-14 |
 | [gowu](https://github.com/google-research/gowu) | None | Python | 1 | Apache License 2.0 | 2026-05-18 | 2026-06-15 | 2026-06-14 |
 | [t2j-bench](https://github.com/google-research/t2j-bench) | T2J-Bench: A benchmark testing whether coding agents can migrate real PyTorch training and inference repositories to native JAX/Flax. | Python | 15 | Apache License 2.0 | 2026-05-19 | 2026-12-22 | 2026-12-22 |
@@ -7527,9 +7527,9 @@ Statistics Date: 2026-12-25 15:33:23
 | [rrsi](https://github.com/google-research/rrsi) | None | Python | 1914 | Apache License 2.0 | 2026-09-16 | 2026-12-25 | 2026-12-17 |
 | [CLASHarness](https://github.com/google-research/CLASHarness) | None | Python | 16 | Apache License 2.0 | 2026-09-16 | 2026-12-16 | 2026-10-15 |
 | [veriharness](https://github.com/google-research/veriharness) | None | Python | 97 | Apache License 2.0 | 2026-09-23 | 2026-12-25 | 2026-10-02 |
-| [dream-rsi](https://github.com/google-research/dream-rsi) | The code for DREAM-RSI: Recursive Self-Improvement Through Evolving Worlds (ICLR2027). | Python | 135 | Apache License 2.0 | 2026-10-06 | 2026-12-23 | 2026-12-21 |
-| [harness2](https://github.com/google-research/harness2) | None | Python | 33323 | Apache License 2.0 | 2026-10-06 | 2026-12-25 | 2026-11-02 |
-| [geospatial-reasoning-benchmarks](https://github.com/google-research/geospatial-reasoning-benchmarks) | None | Python | 35 | Apache License 2.0 | 2026-10-08 | 2026-12-14 | 2026-10-12 |
+| [dream-rsi](https://github.com/google-research/dream-rsi) | The code for DREAM-RSI: Recursive Self-Improvement Through Evolving Worlds (ICLR2027). | Python | 137 | Apache License 2.0 | 2026-10-06 | 2026-12-26 | 2026-12-21 |
+| [harness2](https://github.com/google-research/harness2) | None | Python | 33466 | Apache License 2.0 | 2026-10-06 | 2026-12-26 | 2026-11-02 |
+| [geospatial-reasoning-benchmarks](https://github.com/google-research/geospatial-reasoning-benchmarks) | None | Python | 36 | Apache License 2.0 | 2026-10-08 | 2026-12-25 | 2026-10-12 |
 | [ple](https://github.com/google-research/ple) | Physical-Engineering’s Last Exam | Python | 214 | Apache License 2.0 | 2026-10-09 | 2026-12-25 | 2026-12-22 |
 | [codegen-classroom](https://github.com/google-research/codegen-classroom) | None | Python | 14 | Apache License 2.0 | 2026-10-12 | 2026-12-15 | 2026-12-16 |
 | [deep-sea](https://github.com/google-research/deep-sea) | None | Python | 9 | Apache License 2.0 | 2026-10-19 | 2026-12-18 | 2026-10-31 |
@@ -7608,7 +7608,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [NewsQuizQA](https://github.com/google-research-datasets/NewsQuizQA) | NewsQuizQA is a quiz-style question-answer dataset used for generating quiz questions about the news | None | 35 | - | 2021-02-09 | 2026-04-19 | 2021-02-19 |
 | [WebRED](https://github.com/google-research-datasets/WebRED) | WebRED is a large and diverse manually annotated dataset for extracting relationships from a variety of text found on the World Wide Web. | None | 22 | - | 2021-02-12 | 2026-04-19 | 2021-03-11 |
 | [mlg_evaldata](https://github.com/google-research-datasets/mlg_evaldata) | None | None | 6 | - | 2021-02-17 | 2025-08-13 | 2021-02-17 |
-| [wit](https://github.com/google-research-datasets/wit) | WIT (Wikipedia-based Image Text) Dataset is a large multimodal multilingual dataset comprising 37M+ image-text sets with 11M+ unique images across 100+ languages. | None | 1114 | Other | 2021-02-24 | 2026-12-24 | 2024-09-27 |
+| [wit](https://github.com/google-research-datasets/wit) | WIT (Wikipedia-based Image Text) Dataset is a large multimodal multilingual dataset comprising 37M+ image-text sets with 11M+ unique images across 100+ languages. | None | 1115 | Other | 2021-02-24 | 2026-12-25 | 2024-09-27 |
 | [conceptual-12m](https://github.com/google-research-datasets/conceptual-12m) | Conceptual 12M is a dataset containing (image-URL, caption) pairs collected for vision-and-language pre-training. | None | 425 | Other | 2021-03-03 | 2026-11-25 | 2025-07-14 |
 | [Nutrition5k](https://github.com/google-research-datasets/Nutrition5k) | Detailed visual + nutritional data for over 5,000 plates of food. | Python | 424 | - | 2021-03-23 | 2026-12-13 | 2021-06-23 |
 | [2.5vrd](https://github.com/google-research-datasets/2.5vrd) | This dataset contains about 110k images annotated with the depth and occlusion relationships between arbitrary objects. It enables research on the 2.5D Visual Relationship Detection (2.5VRD) introduced in https://arxiv.org/abs/2104.12727. | None | 16 | - | 2021-04-23 | 2026-04-19 | 2021-04-28 |
@@ -7734,8 +7734,8 @@ Statistics Date: 2026-12-25 15:33:23
 | [googleads-java-lib](https://github.com/googleads/googleads-java-lib) | Google Ad Manager SOAP API Client Library for Java | Java | 235 | Apache License 2.0 | 2013-11-12 | 2026-12-09 | 2026-11-03 |
 | [googleads-perl-lib](https://github.com/googleads/googleads-perl-lib) | AdWords API Perl Client Library | Perl | 7 | Apache License 2.0 | 2013-11-12 | 2026-02-13 | 2022-03-09 |
 | [googleads-mobile-ios-examples](https://github.com/googleads/googleads-mobile-ios-examples) | googleads-mobile-ios | Objective-C | 1057 | Apache License 2.0 | 2013-12-04 | 2026-12-14 | 2026-12-21 |
-| [googleads-mobile-android-examples](https://github.com/googleads/googleads-mobile-android-examples) | googleads-mobile-android | Java | 1883 | Apache License 2.0 | 2013-12-04 | 2026-12-24 | 2026-12-19 |
-| [googleads-mobile-unity](https://github.com/googleads/googleads-mobile-unity) | Official Unity Plugin for the Google Mobile Ads SDK | C# | 1563 | Apache License 2.0 | 2013-12-04 | 2026-12-20 | 2026-12-24 |
+| [googleads-mobile-android-examples](https://github.com/googleads/googleads-mobile-android-examples) | googleads-mobile-android | Java | 1884 | Apache License 2.0 | 2013-12-04 | 2026-12-26 | 2026-12-19 |
+| [googleads-mobile-unity](https://github.com/googleads/googleads-mobile-unity) | Official Unity Plugin for the Google Mobile Ads SDK | C# | 1564 | Apache License 2.0 | 2013-12-04 | 2026-12-25 | 2026-12-24 |
 | [google-media-framework-ios](https://github.com/googleads/google-media-framework-ios) | The Google Media Framework (GMF) is a lightweight media player designed to make video playback and integration with the Google IMA SDK on iOS easier. | Objective-C | 74 | Apache License 2.0 | 2013-12-06 | 2026-09-01 | 2022-02-08 |
 | [googleads-ima-html5](https://github.com/googleads/googleads-ima-html5) | Samples for the HTML5 IMA SDK. | JavaScript | 282 | Apache License 2.0 | 2013-12-20 | 2026-12-24 | 2026-06-16 |
 | [googleads-php-lib](https://github.com/googleads/googleads-php-lib) | Google Ad Manager SOAP API Client Library for PHP | PHP | 670 | Apache License 2.0 | 2013-12-20 | 2026-12-09 | 2026-08-24 |
@@ -7835,7 +7835,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [googleads-mobile-ios-mediation-unity](https://github.com/googleads/googleads-mobile-ios-mediation-unity) | None | Swift | 0 | Apache License 2.0 | 2025-07-10 | 2026-10-06 | 2026-11-25 |
 | [googleads-mobile-ios-mediation-verve](https://github.com/googleads/googleads-mobile-ios-mediation-verve) | None | Swift | 0 | Apache License 2.0 | 2025-07-10 | 2026-10-13 | 2026-12-17 |
 | [googleads-mobile-ios-mediation-bidmachine](https://github.com/googleads/googleads-mobile-ios-mediation-bidmachine) | None | Swift | 0 | Apache License 2.0 | 2025-07-10 | 2026-10-13 | 2026-12-22 |
-| [google-ads-mcp](https://github.com/googleads/google-ads-mcp) | None | Python | 1347 | Apache License 2.0 | 2025-10-03 | 2026-12-25 | 2026-12-18 |
+| [google-ads-mcp](https://github.com/googleads/google-ads-mcp) | None | Python | 1348 | Apache License 2.0 | 2025-10-03 | 2026-12-26 | 2026-12-18 |
 | [google-ads-api-developer-assistant](https://github.com/googleads/google-ads-api-developer-assistant) | None | Python | 107 | Apache License 2.0 | 2025-11-05 | 2026-12-16 | 2026-12-21 |
 | [gma-next-gen-sdk-android-examples](https://github.com/googleads/gma-next-gen-sdk-android-examples) | Samples for the GMA Next-Gen SDK | Java | 37 | Apache License 2.0 | 2025-11-11 | 2026-12-14 | 2026-12-15 |
 | [webview-ads-3rd-party-cookie-checker](https://github.com/googleads/webview-ads-3rd-party-cookie-checker) | None | HTML | 0 | Apache License 2.0 | 2025-11-24 | 2025-11-24 | 2025-11-24 |
@@ -7883,7 +7883,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [.allstar](https://github.com/googleanalytics/.allstar) | None | None | 1 | - | 2022-10-26 | 2024-02-08 | 2022-12-06 |
 | [.github](https://github.com/googleanalytics/.github) | None | None | 2 | - | 2022-10-26 | 2025-12-18 | 2022-10-26 |
 | [nodejs-mp](https://github.com/googleanalytics/nodejs-mp) | None | None | 0 | - | 2023-02-22 | 2025-07-31 | 2024-05-29 |
-| [google-analytics-mcp](https://github.com/googleanalytics/google-analytics-mcp) | MCP server for Google Analytics. Lets AI assistants like Gemini and Claude query Google Analytics reports, realtime data, and account/property info via the Admin and Data APIs. Runs locally (stdio) or as a multi-tenant HTTP server with OAuth. | Python | 4053 | Apache License 2.0 | 2025-07-16 | 2026-12-25 | 2026-12-21 |
+| [google-analytics-mcp](https://github.com/googleanalytics/google-analytics-mcp) | MCP server for Google Analytics. Lets AI assistants like Gemini and Claude query Google Analytics reports, realtime data, and account/property info via the Admin and Data APIs. Runs locally (stdio) or as a multi-tenant HTTP server with OAuth. | Python | 4056 | Apache License 2.0 | 2025-07-16 | 2026-12-26 | 2026-12-21 |
 | [signet](https://github.com/googleapis/signet) | Signet is an OAuth 1.0 / OAuth 2.0 implementation. | Ruby | 386 | Apache License 2.0 | 2012-01-23 | 2026-12-03 | 2026-12-21 |
 | [google-api-ruby-client](https://github.com/googleapis/google-api-ruby-client) | REST client for Google APIs | Ruby | 2898 | Apache License 2.0 | 2012-01-26 | 2026-12-11 | 2026-12-20 |
 | [php-jwt](https://github.com/googleapis/php-jwt) | PHP package for handling JWT tokens | PHP | 9804 | BSD 3-Clause "New" or "Revised" License | 2012-12-31 | 2026-12-25 | 2026-12-16 |
@@ -7891,8 +7891,8 @@ Statistics Date: 2026-12-25 15:33:23
 | [google-cloud-datastore](https://github.com/googleapis/google-cloud-datastore) | Low-level, Protobuf-based Java and Python client libraries for Cloud Datastore. Check out google-cloud-java and google-cloud-python first! | Python | 214 | Apache License 2.0 | 2013-05-14 | 2026-06-13 | 2023-03-22 |
 | [google-api-php-client](https://github.com/googleapis/google-api-php-client) | A PHP client library for accessing Google APIs | PHP | 9811 | Apache License 2.0 | 2013-08-16 | 2026-12-25 | 2026-12-16 |
 | [oauth2client](https://github.com/googleapis/oauth2client) | This is a Python library for accessing resources protected by OAuth 2.0. | Python | 789 | Apache License 2.0 | 2013-11-07 | 2026-12-02 | 2019-11-01 |
-| [google-api-python-client](https://github.com/googleapis/google-api-python-client) | 🐍 The official Python client library for Google's discovery based APIs. | Python | 9002 | Apache License 2.0 | 2014-01-08 | 2026-12-24 | 2026-12-22 |
-| [google-cloud-python](https://github.com/googleapis/google-cloud-python) | Google Cloud Client Libraries for Python | Python | 5430 | Apache License 2.0 | 2014-01-28 | 2026-12-23 | 2026-12-24 |
+| [google-api-python-client](https://github.com/googleapis/google-api-python-client) | 🐍 The official Python client library for Google's discovery based APIs. | Python | 9005 | Apache License 2.0 | 2014-01-08 | 2026-12-26 | 2026-12-22 |
+| [google-cloud-python](https://github.com/googleapis/google-cloud-python) | Google Cloud Client Libraries for Python | Python | 5430 | Apache License 2.0 | 2014-01-28 | 2026-12-23 | 2026-12-26 |
 | [java-bigtable-hbase](https://github.com/googleapis/java-bigtable-hbase) | Java libraries and HBase client extensions for accessing Google Cloud Bigtable | Java | 184 | Apache License 2.0 | 2014-04-04 | 2026-11-02 | 2026-12-03 |
 | [google-cloud-node](https://github.com/googleapis/google-cloud-node) | Google Cloud Client Library for Node.js | TypeScript | 3221 | Apache License 2.0 | 2014-05-06 | 2026-12-23 | 2026-12-24 |
 | [google-cloud-go](https://github.com/googleapis/google-cloud-go) | Google Cloud Client Libraries for Go. | Go | 4559 | Apache License 2.0 | 2014-05-09 | 2026-12-21 | 2026-12-24 |
@@ -7902,18 +7902,18 @@ Statistics Date: 2026-12-25 15:33:23
 | [google-auth-library-ruby](https://github.com/googleapis/google-auth-library-ruby) | Google Auth Library for Ruby | Ruby | 516 | Apache License 2.0 | 2014-10-20 | 2026-12-19 | 2026-12-17 |
 | [google-api-java-client](https://github.com/googleapis/google-api-java-client) | Google APIs Client Library for Java | Java | 1478 | Apache License 2.0 | 2014-10-28 | 2026-12-24 | 2026-12-18 |
 | [google-oauth-java-client](https://github.com/googleapis/google-oauth-java-client) | Google OAuth Client Library for Java | Java | 662 | Apache License 2.0 | 2014-10-28 | 2026-12-16 | 2026-12-10 |
-| [google-cloud-java](https://github.com/googleapis/google-cloud-java) | Google Cloud Client Library for Java | Java | 2111 | Apache License 2.0 | 2014-11-04 | 2026-12-21 | 2026-12-25 |
+| [google-cloud-java](https://github.com/googleapis/google-cloud-java) | Google Cloud Client Library for Java | Java | 2111 | Apache License 2.0 | 2014-11-04 | 2026-12-21 | 2026-12-26 |
 | [google-p12-pem](https://github.com/googleapis/google-p12-pem) | **THIS REPOSITORY AND PACKAGE WILL BE DEPRECATED IN JULY 2024**  Convert Google .p12 keys to .pem keys. | TypeScript | 27 | MIT License | 2014-11-07 | 2026-06-13 | 2024-06-14 |
 | [node-gtoken](https://github.com/googleapis/node-gtoken) | :key: Google Auth Service Account Tokens for Node.js  | TypeScript | 119 | MIT License | 2014-11-07 | 2026-10-07 | 2025-12-10 |
-| [google-api-go-client](https://github.com/googleapis/google-api-go-client) | Auto-generated Google APIs for Go. | Go | 4500 | BSD 3-Clause "New" or "Revised" License | 2014-11-24 | 2026-12-24 | 2026-12-24 |
-| [google-http-java-client](https://github.com/googleapis/google-http-java-client) | Google HTTP Client Library for Java | Java | 1445 | Apache License 2.0 | 2015-01-09 | 2026-12-24 | 2026-12-10 |
+| [google-api-go-client](https://github.com/googleapis/google-api-go-client) | Auto-generated Google APIs for Go. | Go | 4501 | BSD 3-Clause "New" or "Revised" License | 2014-11-24 | 2026-12-26 | 2026-12-24 |
+| [google-http-java-client](https://github.com/googleapis/google-http-java-client) | Google HTTP Client Library for Java | Java | 1445 | Apache License 2.0 | 2015-01-09 | 2026-12-25 | 2026-12-10 |
 | [google-auth-library-nodejs](https://github.com/googleapis/google-auth-library-nodejs) | 🔑 Google Auth Library for Node.js | TypeScript | 1880 | Apache License 2.0 | 2015-02-11 | 2026-12-19 | 2025-11-20 |
-| [google-auth-library-java](https://github.com/googleapis/google-auth-library-java) | Open source Auth client library for Java | Java | 498 | BSD 3-Clause "New" or "Revised" License | 2015-02-12 | 2026-12-21 | 2026-04-20 |
+| [google-auth-library-java](https://github.com/googleapis/google-auth-library-java) | Open source Auth client library for Java | Java | 498 | BSD 3-Clause "New" or "Revised" License | 2015-02-12 | 2026-12-25 | 2026-04-20 |
 | [nodejs-datastore-session](https://github.com/googleapis/nodejs-datastore-session) | **THIS REPOSITORY AND PACKAGE WILL BE DEPRECATED IN JULY 2024**  Session storage for express.js using Google Cloud Datastore | TypeScript | 43 | Apache License 2.0 | 2015-03-18 | 2026-06-13 | 2024-10-04 |
 | [googleapis](https://github.com/googleapis/googleapis) | Public interface definitions of Google APIs. | Starlark | 8880 | Apache License 2.0 | 2015-03-25 | 2026-12-25 | 2026-12-25 |
 | [google-api-dotnet-client](https://github.com/googleapis/google-api-dotnet-client) | Google APIs Client Library for .NET | C# | 1525 | Apache License 2.0 | 2015-04-14 | 2026-12-09 | 2026-12-21 |
 | [cloud-debug-nodejs](https://github.com/googleapis/cloud-debug-nodejs) | Node.js agent for Google Cloud Debugger: investigate your code’s behavior in production | TypeScript | 166 | Apache License 2.0 | 2015-04-27 | 2026-11-02 | 2024-02-01 |
-| [google-cloud-dotnet](https://github.com/googleapis/google-cloud-dotnet) | Google Cloud Client Libraries for .NET | C# | 1098 | Apache License 2.0 | 2015-05-19 | 2026-12-21 | 2026-12-23 |
+| [google-cloud-dotnet](https://github.com/googleapis/google-cloud-dotnet) | Google Cloud Client Libraries for .NET | C# | 1098 | Apache License 2.0 | 2015-05-19 | 2026-12-21 | 2026-12-25 |
 | [retry-request](https://github.com/googleapis/retry-request) | **THIS REPOSITORY AND PACKAGE WILL BE DEPRECATED IN JULY 2024**  Retry a request with built-in exponential backoff. | JavaScript | 68 | MIT License | 2015-07-07 | 2026-06-13 | 2026-02-12 |
 | [nodejs-gce-images](https://github.com/googleapis/nodejs-gce-images) | ***THIS REPOSITORY AND PACKAGE WILL BE DEPRECATED IN JULY 2024** Get a list of globally available Google Compute Engine images | TypeScript | 19 | MIT License | 2015-08-11 | 2026-06-13 | 2024-10-04 |
 | [cloud-trace-nodejs](https://github.com/googleapis/cloud-trace-nodejs) | Node.js agent for Cloud Trace: automatically gather latency data about your application | TypeScript | 281 | Apache License 2.0 | 2015-08-21 | 2026-10-07 | 2025-11-21 |
@@ -7937,7 +7937,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [go-genproto](https://github.com/googleapis/go-genproto) | Generated code for Google Cloud client libraries. | Go | 629 | Apache License 2.0 | 2016-07-14 | 2026-11-30 | 2026-12-21 |
 | [google-cloud-python-happybase](https://github.com/googleapis/google-cloud-python-happybase) | None | Python | 22 | Other | 2016-08-17 | 2026-06-13 | 2025-06-19 |
 | [api-client-staging](https://github.com/googleapis/api-client-staging) | None | PHP | 17 | BSD 3-Clause "New" or "Revised" License | 2016-09-06 | 2026-06-13 | 2021-03-22 |
-| [google-auth-library-python](https://github.com/googleapis/google-auth-library-python) | This library has moved to https://github.com/googleapis/google-cloud-python/tree/main/packages/google-auth | Python | 882 | Apache License 2.0 | 2016-09-26 | 2026-12-13 | 2026-03-06 |
+| [google-auth-library-python](https://github.com/googleapis/google-auth-library-python) | This library has moved to https://github.com/googleapis/google-cloud-python/tree/main/packages/google-auth | Python | 883 | Apache License 2.0 | 2016-09-26 | 2026-12-26 | 2026-03-06 |
 | [api-common-java](https://github.com/googleapis/api-common-java) | This library has moved to https://github.com/googleapis/sdk-platform-java/tree/main/api-common-java. | None | 21 | BSD 3-Clause "New" or "Revised" License | 2016-09-30 | 2026-07-02 | 2023-07-18 |
 | [protoc-java-resource-names-plugin](https://github.com/googleapis/protoc-java-resource-names-plugin) | None | Python | 7 | BSD 3-Clause "New" or "Revised" License | 2016-10-18 | 2026-06-13 | 2021-04-19 |
 | [discovery-artifact-manager](https://github.com/googleapis/discovery-artifact-manager) |  The Discovery Artifact Manager is intended to facilitate testing, publishing, and synchronization of generators and artifacts for client libraries and generated code samples of Google APIs defined by the API Discovery Service. | None | 64 | Apache License 2.0 | 2016-11-03 | 2026-12-04 | 2026-12-23 |
@@ -7992,12 +7992,12 @@ Statistics Date: 2026-12-25 15:33:23
 | [nodejs-video-intelligence](https://github.com/googleapis/nodejs-video-intelligence) | This repository is deprecated. All of its content and history has been moved to googleapis/google-cloud-node. | None | 62 | Apache License 2.0 | 2017-07-26 | 2026-10-02 | 2023-07-13 |
 | [nodejs-vision](https://github.com/googleapis/nodejs-vision) | This repository is deprecated. All of its content and history has been moved to googleapis/google-cloud-node. | None | 498 | Apache License 2.0 | 2017-07-26 | 2026-11-19 | 2023-07-20 |
 | [elixir-google-api](https://github.com/googleapis/elixir-google-api) | Elixir client libraries for accessing Google APIs. | Elixir | 1079 | Apache License 2.0 | 2017-08-25 | 2026-12-18 | 2026-06-30 |
-| [nodejs-spanner](https://github.com/googleapis/nodejs-spanner) | Node.js client for Google Cloud Spanner: the world’s first fully managed relational database service to offer both strong consistency and horizontal scalability. | TypeScript | 155 | Apache License 2.0 | 2017-10-19 | 2026-10-20 | 2026-03-04 |
+| [nodejs-spanner](https://github.com/googleapis/nodejs-spanner) | Node.js client for Google Cloud Spanner: the world’s first fully managed relational database service to offer both strong consistency and horizontal scalability. | TypeScript | 156 | Apache License 2.0 | 2017-10-19 | 2026-12-26 | 2026-03-04 |
 | [nodejs-dialogflow](https://github.com/googleapis/nodejs-dialogflow) | This repository is deprecated. All of its content and history has been moved to googleapis/google-cloud-node. | None | 788 | Apache License 2.0 | 2017-10-23 | 2026-11-24 | 2023-07-20 |
 | [python-dialogflow](https://github.com/googleapis/python-dialogflow) | This library has moved to https://github.com/googleapis/google-cloud-python/tree/main/packages/google-cloud-dialogflow | None | 396 | Apache License 2.0 | 2017-10-24 | 2026-11-19 | 2023-09-21 |
 | [nodejs-cloud-container](https://github.com/googleapis/nodejs-cloud-container) | This repository is deprecated. All of its content and history has been moved to googleapis/google-cloud-node. | None | 40 | Apache License 2.0 | 2017-11-21 | 2026-06-13 | 2023-07-13 |
 | [nodejs-bigquery-data-transfer](https://github.com/googleapis/nodejs-bigquery-data-transfer) | This repository is deprecated. All of its content and history has been moved to googleapis/google-cloud-node. | None | 12 | Apache License 2.0 | 2017-11-22 | 2026-06-13 | 2023-07-20 |
-| [google-cloud-cpp](https://github.com/googleapis/google-cloud-cpp) | C++ Client Libraries for Google Cloud Services | C++ | 663 | Apache License 2.0 | 2017-11-24 | 2026-12-24 | 2026-12-25 |
+| [google-cloud-cpp](https://github.com/googleapis/google-cloud-cpp) | C++ Client Libraries for Google Cloud Services | C++ | 663 | Apache License 2.0 | 2017-11-24 | 2026-12-24 | 2026-12-26 |
 | [nodejs-dataproc](https://github.com/googleapis/nodejs-dataproc) | This repository is deprecated. All of its content and history has been moved to googleapis/google-cloud-node. | None | 14 | Apache License 2.0 | 2017-12-18 | 2026-06-13 | 2023-07-13 |
 | [google-cloud-php-bigtable](https://github.com/googleapis/google-cloud-php-bigtable) | Cloud Bigtable Client for PHP | PHP | 13 | Apache License 2.0 | 2017-12-19 | 2026-12-02 | 2026-12-16 |
 | [google-cloud-php-bigquerydatatransfer](https://github.com/googleapis/google-cloud-php-bigquerydatatransfer) | BigQuery Data Transfer Client for PHP | PHP | 3 | Apache License 2.0 | 2017-12-19 | 2026-12-02 | 2026-10-28 |
@@ -8072,7 +8072,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [google-cloud-php-web-risk](https://github.com/googleapis/google-cloud-php-web-risk) | Google Cloud Web Risk Client for PHP | PHP | 4 | Apache License 2.0 | 2019-04-02 | 2026-12-04 | 2026-10-28 |
 | [nodejs-firestore-session](https://github.com/googleapis/nodejs-firestore-session) | **THIS REPOSITORY AND PACKAGE WILL BE DEPRECATED IN JULY 2024** An express session store backed by Google Cloud Firestore | TypeScript | 41 | Apache License 2.0 | 2019-04-14 | 2026-06-13 | 2024-10-04 |
 | [conformance-tests](https://github.com/googleapis/conformance-tests) | GoogleAPIs client library conformance tests | Go | 19 | Apache License 2.0 | 2019-04-16 | 2026-10-10 | 2026-11-13 |
-| [release-please](https://github.com/googleapis/release-please) | generate release PRs based on the conventionalcommits.org spec | TypeScript | 7915 | Apache License 2.0 | 2019-04-25 | 2026-12-25 | 2026-12-18 |
+| [release-please](https://github.com/googleapis/release-please) | generate release PRs based on the conventionalcommits.org spec | TypeScript | 7917 | Apache License 2.0 | 2019-04-25 | 2026-12-25 | 2026-12-18 |
 | [nodejs-recaptcha-enterprise](https://github.com/googleapis/nodejs-recaptcha-enterprise) | This repository is deprecated. All of its content and history has been moved to googleapis/google-cloud-node. | None | 21 | Apache License 2.0 | 2019-05-01 | 2026-06-13 | 2023-07-13 |
 | [nodejs-web-risk](https://github.com/googleapis/nodejs-web-risk) | This repository is deprecated. All of its content and history has been moved to googleapis/google-cloud-node. | None | 18 | Apache License 2.0 | 2019-05-01 | 2026-06-13 | 2023-07-20 |
 | [nodejs-containeranalysis](https://github.com/googleapis/nodejs-containeranalysis) | This repository is deprecated. All of its content and history has been moved to googleapis/google-cloud-node. | None | 13 | Apache License 2.0 | 2019-05-01 | 2026-06-13 | 2023-07-20 |
@@ -8156,7 +8156,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [python-cloud-core](https://github.com/googleapis/python-cloud-core) | This library has moved to https://github.com/googleapis/google-cloud-python/tree/main/packages/google-cloud-core | None | 34 | Apache License 2.0 | 2019-12-10 | 2026-06-13 | 2026-02-13 |
 | [python-asset](https://github.com/googleapis/python-asset) | This library has moved to https://github.com/googleapis/google-cloud-python/tree/main/packages/google-cloud-asset | None | 34 | Apache License 2.0 | 2019-12-10 | 2026-06-13 | 2023-10-31 |
 | [python-automl](https://github.com/googleapis/python-automl) | This library has moved to https://github.com/googleapis/google-cloud-python/tree/main/packages/google-cloud-automl | None | 87 | Apache License 2.0 | 2019-12-10 | 2026-06-13 | 2023-10-31 |
-| [python-bigquery](https://github.com/googleapis/python-bigquery) | This library has moved to https://github.com/googleapis/google-cloud-python/tree/main/packages/google-cloud-bigquery | Python | 798 | Apache License 2.0 | 2019-12-10 | 2026-12-16 | 2026-03-06 |
+| [python-bigquery](https://github.com/googleapis/python-bigquery) | This library has moved to https://github.com/googleapis/google-cloud-python/tree/main/packages/google-cloud-bigquery | Python | 797 | Apache License 2.0 | 2019-12-10 | 2026-12-26 | 2026-03-06 |
 | [python-bigquery-datatransfer](https://github.com/googleapis/python-bigquery-datatransfer) | This library has moved to https://github.com/googleapis/google-cloud-python/tree/main/packages/google-cloud-bigquery-datatransfer | None | 84 | Apache License 2.0 | 2019-12-10 | 2026-06-13 | 2023-09-29 |
 | [python-bigquery-storage](https://github.com/googleapis/python-bigquery-storage) | This library has moved to https://github.com/googleapis/google-cloud-python/tree/main/packages/google-cloud-bigquery-storage | None | 120 | Apache License 2.0 | 2019-12-10 | 2026-06-13 | 2025-09-12 |
 | [python-bigtable](https://github.com/googleapis/python-bigtable) | This library has moved to https://github.com/googleapis/google-cloud-python/tree/main/packages/google-cloud-bigtable | Python | 75 | Apache License 2.0 | 2019-12-10 | 2026-08-30 | 2026-04-01 |
@@ -8243,7 +8243,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [java-os-config](https://github.com/googleapis/java-os-config) | This library has moved to https://github.com/googleapis/google-cloud-java/tree/main/java-os-config. | None | 2 | Apache License 2.0 | 2020-03-31 | 2026-06-13 | 2023-07-10 |
 | [nodejs-memcache](https://github.com/googleapis/nodejs-memcache) | This repository is deprecated. All of its content and history has been moved to googleapis/google-cloud-node. | None | 16 | Apache License 2.0 | 2020-04-03 | 2026-06-13 | 2023-07-13 |
 | [java-accesscontextmanager](https://github.com/googleapis/java-accesscontextmanager) | This library has moved to https://github.com/googleapis/google-cloud-java/tree/main/java-accesscontextmanager. | None | 2 | Apache License 2.0 | 2020-04-03 | 2026-06-13 | 2023-07-05 |
-| [java-pubsublite](https://github.com/googleapis/java-pubsublite) | None | Java | 42 | Apache License 2.0 | 2020-04-09 | 2026-06-30 | 2026-12-23 |
+| [java-pubsublite](https://github.com/googleapis/java-pubsublite) | None | Java | 42 | Apache License 2.0 | 2020-04-09 | 2026-06-30 | 2026-12-26 |
 | [google-cloud-php-bigquery-storage](https://github.com/googleapis/google-cloud-php-bigquery-storage) | Google BigQuery Storage Client for PHP | PHP | 5 | Apache License 2.0 | 2020-04-15 | 2026-12-02 | 2026-10-28 |
 | [google-cloud-php-data-catalog](https://github.com/googleapis/google-cloud-php-data-catalog) | Google Cloud Data Catalog Client for PHP | PHP | 3 | Apache License 2.0 | 2020-04-15 | 2026-12-03 | 2026-10-28 |
 | [google-cloud-php-memcache](https://github.com/googleapis/google-cloud-php-memcache) | Memorystore for Memcached Client for PHP | PHP | 7 | Apache License 2.0 | 2020-04-15 | 2026-12-03 | 2026-10-28 |
@@ -8258,7 +8258,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [doc-templates](https://github.com/googleapis/doc-templates) | Templates for creating reference documentation | Shell | 20 | Apache License 2.0 | 2020-05-06 | 2026-06-13 | 2022-12-29 |
 | [python-access-context-manager](https://github.com/googleapis/python-access-context-manager) | This library has moved to https://github.com/googleapis/google-cloud-python/tree/main/packages/google-cloud-access-context-manager | None | 11 | Apache License 2.0 | 2020-05-07 | 2026-06-13 | 2025-01-13 |
 | [python-org-policy](https://github.com/googleapis/python-org-policy) | This library has moved to https://github.com/googleapis/google-cloud-python/tree/main/packages/google-cloud-org-policy | None | 10 | Apache License 2.0 | 2020-05-07 | 2026-06-13 | 2025-01-13 |
-| [release-please-action](https://github.com/googleapis/release-please-action) | automated releases based on conventional commits | TypeScript | 2586 | Apache License 2.0 | 2020-05-08 | 2026-12-24 | 2026-12-18 |
+| [release-please-action](https://github.com/googleapis/release-please-action) | automated releases based on conventional commits | TypeScript | 2585 | Apache License 2.0 | 2020-05-08 | 2026-12-25 | 2026-12-18 |
 | [nodejs-os-config](https://github.com/googleapis/nodejs-os-config) | This repository is deprecated. All of its content and history has been moved to googleapis/google-cloud-node. | None | 4 | Apache License 2.0 | 2020-05-08 | 2026-06-13 | 2023-07-13 |
 | [sdk-platform-java](https://github.com/googleapis/sdk-platform-java) | Tooling and shared libraries for Cloud SDK for Java | Java | 98 | Apache License 2.0 | 2020-05-14 | 2026-10-29 | 2026-05-14 |
 | [python-bigquery-connection](https://github.com/googleapis/python-bigquery-connection) | This library has moved to https://github.com/googleapis/google-cloud-python/tree/main/packages/google-cloud-bigquery-connection | None | 28 | Apache License 2.0 | 2020-05-19 | 2026-07-17 | 2023-09-29 |
@@ -8546,7 +8546,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [google-cloud-php-vm-migration](https://github.com/googleapis/google-cloud-php-vm-migration) | Google Cloud Vm Migration Client for PHP | PHP | 2 | Apache License 2.0 | 2021-11-11 | 2026-12-04 | 2026-10-28 |
 | [python-vm-migration](https://github.com/googleapis/python-vm-migration) | This library has moved to https://github.com/googleapis/google-cloud-python/tree/main/packages/google-cloud-vm-migration | None | 1 | Apache License 2.0 | 2021-11-13 | 2026-06-13 | 2023-06-06 |
 | [dotnet-spanner-nhibernate](https://github.com/googleapis/dotnet-spanner-nhibernate) | None | C# | 6 | Apache License 2.0 | 2021-11-17 | 2026-06-13 | 2024-08-20 |
-| [google-cloud-rust](https://github.com/googleapis/google-cloud-rust) | Google Cloud Rust Client Libraries | Rust | 976 | Apache License 2.0 | 2021-11-18 | 2026-12-09 | 2026-12-24 |
+| [google-cloud-rust](https://github.com/googleapis/google-cloud-rust) | Google Cloud Rust Client Libraries | Rust | 977 | Apache License 2.0 | 2021-11-18 | 2026-12-26 | 2026-12-24 |
 | [java-vmmigration](https://github.com/googleapis/java-vmmigration) | This library has moved to https://github.com/googleapis/google-cloud-java/tree/main/java-vmmigration. | None | 1 | Apache License 2.0 | 2021-11-22 | 2026-06-13 | 2023-07-06 |
 | [java-logging-servlet-initializer](https://github.com/googleapis/java-logging-servlet-initializer) | None | Java | 3 | Apache License 2.0 | 2021-11-24 | 2026-06-29 | 2026-06-16 |
 | [nodejs-vmmigration](https://github.com/googleapis/nodejs-vmmigration) | This repository is deprecated. All of its content and history has been moved to googleapis/google-cloud-node. | None | 1 | Apache License 2.0 | 2021-12-01 | 2026-06-13 | 2023-07-13 |
@@ -8676,7 +8676,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [nodejs-agentplatform](https://github.com/googleapis/nodejs-agentplatform) | None | TypeScript | 184 | Apache License 2.0 | 2023-11-17 | 2026-11-28 | 2026-12-21 |
 | [google-cloud-php-telcoautomation](https://github.com/googleapis/google-cloud-php-telcoautomation) | Google Cloud Telco Automation Client for PHP | PHP | 1 | Apache License 2.0 | 2023-11-17 | 2026-12-04 | 2026-10-28 |
 | [google-cloud-php-redis-cluster](https://github.com/googleapis/google-cloud-php-redis-cluster) | Google Cloud Redis Cluster Client for PHP | PHP | 1 | Apache License 2.0 | 2023-11-17 | 2026-12-03 | 2026-10-29 |
-| [java-vertexai](https://github.com/googleapis/java-vertexai) | None | Java | 6 | Apache License 2.0 | 2023-11-27 | 2026-11-12 | 2026-12-16 |
+| [java-vertexai](https://github.com/googleapis/java-vertexai) | None | Java | 6 | Apache License 2.0 | 2023-11-27 | 2026-11-12 | 2026-12-26 |
 | [google-cloud-php-dialogflow-cx](https://github.com/googleapis/google-cloud-php-dialogflow-cx) | Google Cloud Dialogflow Cx Client for PHP | PHP | 1 | Apache License 2.0 | 2023-11-28 | 2026-12-03 | 2026-10-28 |
 | [google-cloud-php-edgenetwork](https://github.com/googleapis/google-cloud-php-edgenetwork) | Google Cloud Edge Network Client for PHP | PHP | 1 | Apache License 2.0 | 2023-11-28 | 2026-12-03 | 2026-10-28 |
 | [google-cloud-php-securesourcemanager](https://github.com/googleapis/google-cloud-php-securesourcemanager) | Google Cloud Secure Source Manager Client for PHP | PHP | 2 | Apache License 2.0 | 2023-11-28 | 2026-12-04 | 2026-12-08 |
@@ -8720,7 +8720,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [php-shopping-merchant-notifications](https://github.com/googleapis/php-shopping-merchant-notifications) | Google Shopping Merchant Notifications Client for PHP | PHP | 1 | Apache License 2.0 | 2024-06-07 | 2026-12-04 | 2026-11-17 |
 | [php-shopping-merchant-lfp](https://github.com/googleapis/php-shopping-merchant-lfp) | Google Shopping Merchant Lfp Client for PHP | PHP | 2 | Apache License 2.0 | 2024-06-07 | 2026-12-04 | 2026-11-17 |
 | [php-maps-routeoptimization](https://github.com/googleapis/php-maps-routeoptimization) | Google Maps Route Optimization Client for PHP | PHP | 1 | Apache License 2.0 | 2024-06-07 | 2026-12-04 | 2026-11-17 |
-| [mcp-toolbox](https://github.com/googleapis/mcp-toolbox) | MCP Toolbox for Databases is an open source MCP server for databases. | Go | 17360 | Apache License 2.0 | 2024-06-07 | 2026-12-25 | 2026-12-25 |
+| [mcp-toolbox](https://github.com/googleapis/mcp-toolbox) | MCP Toolbox for Databases is an open source MCP server for databases. | Go | 17366 | Apache License 2.0 | 2024-06-07 | 2026-12-26 | 2026-12-25 |
 | [google-cloud-php-managedkafka](https://github.com/googleapis/google-cloud-php-managedkafka) | Google Cloud Managed Kafka Client for PHP | PHP | 1 | Apache License 2.0 | 2024-06-11 | 2026-12-03 | 2026-10-28 |
 | [google-cloud-php-privilegedaccessmanager](https://github.com/googleapis/google-cloud-php-privilegedaccessmanager) | Google Cloud Privileged Access Manager Client for PHP | PHP | 2 | Apache License 2.0 | 2024-07-11 | 2026-12-03 | 2026-10-28 |
 | [google-cloud-php-apihub](https://github.com/googleapis/google-cloud-php-apihub) | Google Cloud Api Hub Client for PHP | PHP | 2 | Apache License 2.0 | 2024-08-23 | 2026-12-01 | 2026-12-08 |
@@ -8731,10 +8731,10 @@ Statistics Date: 2026-12-25 15:33:23
 | [llama-index-alloydb-pg-python](https://github.com/googleapis/llama-index-alloydb-pg-python) | None | Python | 7 | Apache License 2.0 | 2024-11-06 | 2026-11-04 | 2026-11-04 |
 | [llama-index-cloud-sql-pg-python](https://github.com/googleapis/llama-index-cloud-sql-pg-python) | None | Python | 9 | Apache License 2.0 | 2024-11-06 | 2026-11-05 | 2026-11-05 |
 | [librarian](https://github.com/googleapis/librarian) | CLI for managing SDK client library configuration, generation and releases | Go | 46 | Apache License 2.0 | 2024-11-22 | 2026-12-21 | 2026-12-23 |
-| [python-genai](https://github.com/googleapis/python-genai) | Google Gen AI Python SDK provides an interface for developers to integrate Google's generative models into their Python applications. | Python | 4165 | Apache License 2.0 | 2024-12-06 | 2026-12-25 | 2026-12-23 |
+| [python-genai](https://github.com/googleapis/python-genai) | Google Gen AI Python SDK provides an interface for developers to integrate Google's generative models into their Python applications. | Python | 4165 | Apache License 2.0 | 2024-12-06 | 2026-12-26 | 2026-12-23 |
 | [go-genai](https://github.com/googleapis/go-genai) | Google Gen AI Go SDK provides an interface for developers to integrate Google's generative models into their Go applications. | Go | 1224 | Apache License 2.0 | 2024-12-06 | 2026-12-25 | 2026-12-23 |
 | [js-genai](https://github.com/googleapis/js-genai) | TypeScript/JavaScript SDK for Gemini and Vertex AI. | TypeScript | 1742 | Apache License 2.0 | 2024-12-06 | 2026-12-24 | 2026-12-23 |
-| [java-genai](https://github.com/googleapis/java-genai) | Google Gen AI Java SDK provides an interface for developers to integrate Google's generative models into their Java applications. | Java | 401 | Apache License 2.0 | 2024-12-06 | 2026-12-13 | 2026-12-23 |
+| [java-genai](https://github.com/googleapis/java-genai) | Google Gen AI Java SDK provides an interface for developers to integrate Google's generative models into their Java applications. | Java | 402 | Apache License 2.0 | 2024-12-06 | 2026-12-25 | 2026-12-23 |
 | [google-cloud-php-memorystore](https://github.com/googleapis/google-cloud-php-memorystore) | Google Cloud Memorystore Client for PHP | PHP | 1 | Apache License 2.0 | 2024-12-12 | 2026-12-03 | 2026-12-03 |
 | [php-shopping-merchant-reviews](https://github.com/googleapis/php-shopping-merchant-reviews) | Google Shopping Merchant Reviews Client for PHP | PHP | 1 | Apache License 2.0 | 2024-12-12 | 2026-12-04 | 2026-11-17 |
 | [mcp-toolbox-sdk-python](https://github.com/googleapis/mcp-toolbox-sdk-python) | Python SDK for interacting with the MCP Toolbox for Databases.  | Python | 194 | Apache License 2.0 | 2024-12-16 | 2026-12-23 | 2026-12-24 |
@@ -9520,7 +9520,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [paper-dropdown-menu](https://github.com/googlearchive/paper-dropdown-menu) | A UI control to choose an option from a drop-down menu, similar to a <select> | HTML | 23 | - | 2014-08-13 | 2023-11-26 | 2016-01-12 |
 | [ios-swift-chat-example](https://github.com/googlearchive/ios-swift-chat-example) | FireChat implemented in Swift! | Objective-C | 654 | - | 2014-08-13 | 2026-10-10 | 2018-08-24 |
 | [core-popup-menu](https://github.com/googlearchive/core-popup-menu) | A popup menu that can be positioned relatively to another element | HTML | 5 | - | 2014-08-14 | 2023-01-28 | 2015-05-08 |
-| [generator-angularfire](https://github.com/googlearchive/generator-angularfire) | Yeoman generator for AngularFire: Angular + Firebase apps | JavaScript | 188 | - | 2014-08-14 | 2026-05-06 | 2018-08-24 |
+| [generator-angularfire](https://github.com/googlearchive/generator-angularfire) | Yeoman generator for AngularFire: Angular + Firebase apps | JavaScript | 187 | - | 2014-08-14 | 2026-12-26 | 2018-08-24 |
 | [ios-drawing](https://github.com/googlearchive/ios-drawing) | None | Objective-C | 32 | MIT License | 2014-08-18 | 2023-04-26 | 2018-08-24 |
 | [more-routing](https://github.com/googlearchive/more-routing) | None | HTML | 141 | - | 2014-08-19 | 2026-11-27 | 2015-11-25 |
 | [login-demo-ios](https://github.com/googlearchive/login-demo-ios) | None | Objective-C | 58 | MIT License | 2014-08-20 | 2026-07-22 | 2018-08-24 |
@@ -9729,7 +9729,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [style-guide](https://github.com/googlearchive/style-guide) | https://www.polymer-project.org/1.0/tools/documentation.html | HTML | 8 | - | 2015-04-16 | 2023-01-28 | 2016-04-11 |
 | [platinum-push-messaging](https://github.com/googlearchive/platinum-push-messaging) | Push Notifications with Polymer | HTML | 24 | - | 2015-04-17 | 2023-01-28 | 2018-01-24 |
 | [ag-data-grid](https://github.com/googlearchive/ag-data-grid) | None | HTML | 0 | - | 2015-04-22 | 2023-01-28 | 2015-05-07 |
-| [code-prettify](https://github.com/googlearchive/code-prettify) | An embeddable script that makes source-code snippets in HTML prettier. | JavaScript | 5741 | Apache License 2.0 | 2015-04-22 | 2026-12-21 | 2020-04-21 |
+| [code-prettify](https://github.com/googlearchive/code-prettify) | An embeddable script that makes source-code snippets in HTML prettier. | JavaScript | 5740 | Apache License 2.0 | 2015-04-22 | 2026-12-26 | 2020-04-21 |
 | [paper-scaffold](https://github.com/googlearchive/paper-scaffold) | A general application layout containing a header, toolbar, menu, title and areas for application content | HTML | 4 | - | 2015-04-26 | 2023-01-28 | 2015-07-15 |
 | [serve-waterfall](https://github.com/googlearchive/serve-waterfall) | None | JavaScript | 0 | BSD 3-Clause "New" or "Revised" License | 2015-04-27 | 2023-01-28 | 2015-05-07 |
 | [iron-signals](https://github.com/googlearchive/iron-signals) | Publish-subscribe functionality | HTML | 14 | - | 2015-04-27 | 2023-01-28 | 2018-01-24 |
@@ -10042,7 +10042,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [deeplink-referrer](https://github.com/googlecodelabs/deeplink-referrer) | Track Deep Link Referrals | Java | 10 | Apache License 2.0 | 2015-11-23 | 2026-11-16 | 2019-11-08 |
 | [cast-game-manager](https://github.com/googlecodelabs/cast-game-manager) | Google Cast Game Manager API Codelab | Java | 7 | Other | 2015-12-01 | 2026-11-16 | 2015-12-05 |
 | [cast-unity-plugin](https://github.com/googlecodelabs/cast-unity-plugin) | Google Cast Remote Display Plugin For Unity Codelab | C# | 16 | Other | 2015-12-01 | 2026-11-16 | 2018-05-09 |
-| [tools](https://github.com/googlecodelabs/tools) | Codelabs management & hosting tools | Go | 4934 | Apache License 2.0 | 2016-01-22 | 2026-12-25 | 2025-07-18 |
+| [tools](https://github.com/googlecodelabs/tools) | Codelabs management & hosting tools | Go | 4935 | Apache License 2.0 | 2016-01-22 | 2026-12-25 | 2025-07-18 |
 | [your-first-pwapp](https://github.com/googlecodelabs/your-first-pwapp) | Code associated with Your First Progressive Web App codelab | JavaScript | 631 | Apache License 2.0 | 2016-02-29 | 2026-11-20 | 2022-01-28 |
 | [cloud-nodejs](https://github.com/googlecodelabs/cloud-nodejs) | Build a Node.js Web App using Google Cloud Platform | JavaScript | 45 | Apache License 2.0 | 2016-03-17 | 2026-03-04 | 2023-12-19 |
 | [cloud-grpc](https://github.com/googlecodelabs/cloud-grpc) | Google Cloud Platform - Building a gRPC service with Node.js Source Repository | Go | 37 | Apache License 2.0 | 2016-03-22 | 2026-11-16 | 2020-10-07 |
@@ -10185,7 +10185,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [.allstar](https://github.com/googlecodelabs/.allstar) | None | None | 0 | - | 2022-10-26 | 2026-11-16 | 2022-12-06 |
 | [.github](https://github.com/googlecodelabs/.github) | None | None | 0 | - | 2022-10-26 | 2026-11-16 | 2022-10-26 |
 | [relay-codelabs](https://github.com/googlecodelabs/relay-codelabs) | None | Kotlin | 10 | Apache License 2.0 | 2023-03-27 | 2026-11-16 | 2024-04-30 |
-| [colabtools](https://github.com/googlecolab/colabtools) | Python libraries for Google Colaboratory | Jupyter Notebook | 2639 | Apache License 2.0 | 2017-11-14 | 2026-12-25 | 2026-12-18 |
+| [colabtools](https://github.com/googlecolab/colabtools) | Python libraries for Google Colaboratory | Jupyter Notebook | 2641 | Apache License 2.0 | 2017-11-14 | 2026-12-26 | 2026-12-18 |
 | [jupyter_http_over_ws](https://github.com/googlecolab/jupyter_http_over_ws) | None | Python | 267 | Apache License 2.0 | 2018-03-26 | 2026-12-24 | 2022-11-09 |
 | [tswidgets](https://github.com/googlecolab/tswidgets) | None | TypeScript | 11 | Apache License 2.0 | 2018-04-30 | 2026-06-30 | 2023-08-09 |
 | [open_in_colab](https://github.com/googlecolab/open_in_colab) | None | TypeScript | 213 | Apache License 2.0 | 2018-10-26 | 2026-11-26 | 2025-11-11 |
@@ -10196,9 +10196,9 @@ Statistics Date: 2026-12-25 15:33:23
 | [.github](https://github.com/googlecolab/.github) | None | None | 0 | - | 2022-10-26 | 2023-12-28 | 2022-10-26 |
 | [kernel_gateway](https://github.com/googlecolab/kernel_gateway) | Jupyter Kernel Gateway | None | 6 | Other | 2024-09-06 | 2026-07-27 | 2025-05-23 |
 | [colab-vscode](https://github.com/googlecolab/colab-vscode) | A Visual Studio Code extension for Colab. | TypeScript | 402 | Apache License 2.0 | 2024-11-25 | 2026-12-19 | 2026-12-23 |
-| [colab-mcp](https://github.com/googlecolab/colab-mcp) | An MCP server for interacting with Google Colab | Python | 2123 | Apache License 2.0 | 2025-10-24 | 2026-12-25 | 2026-06-23 |
+| [colab-mcp](https://github.com/googlecolab/colab-mcp) | An MCP server for interacting with Google Colab | Python | 2159 | Apache License 2.0 | 2025-10-24 | 2026-12-26 | 2026-06-23 |
 | [jupyter-kernel-client](https://github.com/googlecolab/jupyter-kernel-client) | 🪐 Jupyter Kernel Client through HTTP and WebSocket. | Python | 5 | BSD 3-Clause "New" or "Revised" License | 2025-12-04 | 2026-09-24 | 2026-06-20 |
-| [google-colab-cli](https://github.com/googlecolab/google-colab-cli) | A CLI for interacting with Google Colab runtimes | Python | 5117 | Apache License 2.0 | 2026-04-17 | 2026-12-25 | 2026-12-23 |
+| [google-colab-cli](https://github.com/googlecolab/google-colab-cli) | A CLI for interacting with Google Colab runtimes | Python | 5169 | Apache License 2.0 | 2026-04-17 | 2026-12-26 | 2026-12-23 |
 | [coder](https://github.com/googlecreativelab/coder) | A simple way to make web stuff on Raspberry Pi | JavaScript | 2421 | Apache License 2.0 | 2013-06-19 | 2026-11-23 | 2025-08-18 |
 | [coder-projects](https://github.com/googlecreativelab/coder-projects) | Fun projects and sneakily educational things that can all be made with Coder and Rasberry Pi. | HTML | 196 | Apache License 2.0 | 2013-10-30 | 2026-11-21 | 2025-08-18 |
 | [shadercam](https://github.com/googlecreativelab/shadercam) | Simple OpenGL Shaders with the camera2 apis in Android 5.0+ | Java | 240 | Other | 2015-07-20 | 2026-09-28 | 2025-08-18 |
@@ -10244,7 +10244,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [justaline-android](https://github.com/googlecreativelab/justaline-android) | The first cross-platform collaborative AR app (for doodling) | Java | 267 | Apache License 2.0 | 2018-05-30 | 2026-10-30 | 2018-05-30 |
 | [justaline-ios](https://github.com/googlecreativelab/justaline-ios) | The first cross-platform collaborative AR app (for doodling) | Swift | 126 | Apache License 2.0 | 2018-05-30 | 2026-06-28 | 2018-05-30 |
 | [creatability-components](https://github.com/googlecreativelab/creatability-components) | Web components for making creative tools more accessible. | TypeScript | 301 | Other | 2018-10-18 | 2026-10-10 | 2026-05-12 |
-| [quickdraw-component](https://github.com/googlecreativelab/quickdraw-component) | Use any of the of the 50 million Quick, Draw! doodles in your web-based project with one line of markup | JavaScript | 120 | Apache License 2.0 | 2018-11-15 | 2026-07-22 | 2025-08-18 |
+| [quickdraw-component](https://github.com/googlecreativelab/quickdraw-component) | Use any of the of the 50 million Quick, Draw! doodles in your web-based project with one line of markup | JavaScript | 119 | Apache License 2.0 | 2018-11-15 | 2026-12-26 | 2025-08-18 |
 | [creatability-seeing-music](https://github.com/googlecreativelab/creatability-seeing-music) | Experience music visually. | JavaScript | 119 | GNU General Public License v3.0 | 2019-04-02 | 2026-12-24 | 2026-06-28 |
 | [posenet-sketchbook](https://github.com/googlecreativelab/posenet-sketchbook) | PoseNet Sketchbook is a collection of open source, interactive web experiments designed to allude to the artistic possibilities of using PoseNet (running on tensorflow.js) to create a relationship between movement and machine. | JavaScript | 217 | Apache License 2.0 | 2019-05-01 | 2026-12-11 | 2025-08-18 |
 | [teachablemachine-community](https://github.com/googlecreativelab/teachablemachine-community) | Example code snippets and machine learning code for Teachable Machine | TypeScript | 1779 | Apache License 2.0 | 2019-06-17 | 2026-12-23 | 2026-06-19 |
@@ -10265,7 +10265,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [.allstar](https://github.com/googlecreativelab/.allstar) | None | None | 3 | - | 2022-10-26 | 2025-06-23 | 2022-12-06 |
 | [.github](https://github.com/googlecreativelab/.github) | None | None | 1 | - | 2022-10-26 | 2025-06-23 | 2022-10-26 |
 | [gemini-demos](https://github.com/googlecreativelab/gemini-demos) | None | TypeScript | 211 | Apache License 2.0 | 2024-06-04 | 2026-12-09 | 2026-06-24 |
-| [agent-skills](https://github.com/googlecreativelab/agent-skills) | A collection of reusable AI agent skills, workflows, and creative tooling developed by Google Creative Lab. | TypeScript | 294 | Apache License 2.0 | 2026-12-11 | 2026-12-25 | 2026-12-14 |
+| [agent-skills](https://github.com/googlecreativelab/agent-skills) | A collection of reusable AI agent skills, workflows, and creative tooling developed by Google Creative Lab. | TypeScript | 325 | Apache License 2.0 | 2026-12-11 | 2026-12-26 | 2026-12-14 |
 | [community-connectors](https://github.com/googledatastudio/community-connectors) | This repository contains open source content for Google Data Studio. | JavaScript | 562 | Apache License 2.0 | 2017-10-11 | 2026-12-14 | 2021-09-06 |
 | [ds-data-registry](https://github.com/googledatastudio/ds-data-registry) | A registry of data sources, categories, and organizations to use with Data Studio Community Connectors. | Shell | 93 | Apache License 2.0 | 2018-04-13 | 2026-12-02 | 2026-12-23 |
 | [experimental-visualizations](https://github.com/googledatastudio/experimental-visualizations) | None | TypeScript | 94 | Apache License 2.0 | 2018-04-29 | 2026-11-16 | 2024-03-26 |
@@ -10285,13 +10285,13 @@ Statistics Date: 2026-12-25 15:33:23
 | [gf-docs](https://github.com/googlefonts/gf-docs) | Documentation for things related to github.com/google/fonts | None | 99 | Apache License 2.0 | 2015-04-14 | 2026-10-15 | 2022-07-07 |
 | [compreffor](https://github.com/googlefonts/compreffor) | A CFF table subroutinizer for FontTools | Python | 25 | Apache License 2.0 | 2015-06-01 | 2026-12-20 | 2026-11-18 |
 | [noto-emoji](https://github.com/googlefonts/noto-emoji) | Noto Emoji fonts | Python | 5224 | SIL Open Font License 1.1 | 2015-06-05 | 2026-12-25 | 2026-12-14 |
-| [sfntly](https://github.com/googlefonts/sfntly) | A Library for Using, Editing, and Creating SFNT-based Fonts | Java | 468 | - | 2015-06-15 | 2026-11-11 | 2022-08-03 |
+| [sfntly](https://github.com/googlefonts/sfntly) | A Library for Using, Editing, and Creating SFNT-based Fonts | Java | 469 | - | 2015-06-15 | 2026-12-25 | 2022-08-03 |
 | [abeezee](https://github.com/googlefonts/abeezee) | None | None | 14 | SIL Open Font License 1.1 | 2015-06-15 | 2026-08-22 | 2022-02-04 |
 | [rubik](https://github.com/googlefonts/rubik) | Rubik fonts | Shell | 214 | SIL Open Font License 1.1 | 2015-07-14 | 2026-12-20 | 2023-06-22 |
 | [caveat](https://github.com/googlefonts/caveat) | Caveat handwriting fonts | Shell | 42 | SIL Open Font License 1.1 | 2015-10-07 | 2026-11-30 | 2026-11-10 |
 | [glyphsLib](https://github.com/googlefonts/glyphsLib) | A bridge from Glyphs source files (.glyphs) to UFOs | Python | 210 | Apache License 2.0 | 2015-10-19 | 2026-12-20 | 2026-11-23 |
 | [cu2qu](https://github.com/googlefonts/cu2qu) | Cubic-to-quadratic bezier curve conversion | Python | 65 | Apache License 2.0 | 2015-11-05 | 2026-08-22 | 2022-12-09 |
-| [fontmake](https://github.com/googlefonts/fontmake) | Compile fonts from sources (UFO, Glyphs) to binary (OpenType, TrueType). | Python | 907 | Apache License 2.0 | 2015-12-07 | 2026-12-23 | 2026-10-09 |
+| [fontmake](https://github.com/googlefonts/fontmake) | Compile fonts from sources (UFO, Glyphs) to binary (OpenType, TrueType). | Python | 908 | Apache License 2.0 | 2015-12-07 | 2026-12-26 | 2026-10-09 |
 | [molengo-fonts](https://github.com/googlefonts/molengo-fonts) | Automatically exported from code.google.com/p/molengo-fonts | Shell | 0 | Other | 2016-01-26 | 2026-04-19 | 2021-03-02 |
 | [overpass](https://github.com/googlefonts/overpass) | Overpass open source web font family — Sponsored by Red Hat | CSS | 1 | Other | 2016-01-28 | 2026-04-19 | 2021-03-02 |
 | [Fira](https://github.com/googlefonts/Fira) | Mozilla's new typeface, used in Firefox OS | HTML | 2 | Other | 2016-01-31 | 2026-04-19 | 2021-03-01 |
@@ -10387,7 +10387,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [Encode-Sans](https://github.com/googlefonts/Encode-Sans) | Encode Sans Fonts | None | 0 | SIL Open Font License 1.1 | 2019-01-18 | 2026-04-19 | 2021-03-01 |
 | [fontelemetry](https://github.com/googlefonts/fontelemetry) | A library and toolset for typeface software development reporting | Python | 2 | Apache License 2.0 | 2019-02-01 | 2026-08-22 | 2023-02-13 |
 | [Bandipur](https://github.com/googlefonts/Bandipur) | Kannada Typeface | None | 0 | - | 2019-02-11 | 2026-04-19 | 2021-03-01 |
-| [mashanzheng](https://github.com/googlefonts/mashanzheng) | None | Makefile | 77 | SIL Open Font License 1.1 | 2019-02-15 | 2026-12-25 | 2026-07-23 |
+| [mashanzheng](https://github.com/googlefonts/mashanzheng) | None | Makefile | 78 | SIL Open Font License 1.1 | 2019-02-15 | 2026-12-25 | 2026-07-23 |
 | [BethEllen](https://github.com/googlefonts/BethEllen) | Font project repo for the Beth Ellen font by Rob Jelinski | Python | 16 | SIL Open Font License 1.1 | 2019-03-07 | 2026-11-20 | 2026-11-20 |
 | [dm-fonts](https://github.com/googlefonts/dm-fonts) | DM Sans, DM Serif | Shell | 259 | SIL Open Font License 1.1 | 2019-05-20 | 2026-12-10 | 2024-07-03 |
 | [HanGlyphComposition](https://github.com/googlefonts/HanGlyphComposition) | Decomposition of Hanzi character glyphs into smaller encoded components, and more | Rich Text Format | 11 | Other | 2019-05-29 | 2026-10-30 | 2024-01-03 |
@@ -10408,7 +10408,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [Domine](https://github.com/googlefonts/Domine) | None | Shell | 7 | SIL Open Font License 1.1 | 2019-10-31 | 2026-11-10 | 2026-11-10 |
 | [PFE-analysis](https://github.com/googlefonts/PFE-analysis) | Code repository for tools for the the testing and analysis of potential Progressive Font Enrichment (PFE) solutions. | Python | 2 | Other | 2019-11-04 | 2026-04-19 | 2023-06-10 |
 | [specimen-skeleton](https://github.com/googlefonts/specimen-skeleton) | An Eleventy-based specimen boilerplate | JavaScript | 51 | Apache License 2.0 | 2019-11-14 | 2026-06-15 | 2026-06-10 |
-| [RobotoMono](https://github.com/googlefonts/RobotoMono) | None | None | 175 | SIL Open Font License 1.1 | 2019-11-18 | 2026-12-03 | 2026-11-06 |
+| [RobotoMono](https://github.com/googlefonts/RobotoMono) | None | None | 176 | SIL Open Font License 1.1 | 2019-11-18 | 2026-12-26 | 2026-11-06 |
 | [Catamaran-Tamil](https://github.com/googlefonts/Catamaran-Tamil) | 9 weight Tamil type-family | Shell | 1 | SIL Open Font License 1.1 | 2019-12-16 | 2026-11-10 | 2026-11-10 |
 | [Arimo](https://github.com/googlefonts/Arimo) | None | Python | 21 | SIL Open Font License 1.1 | 2020-01-08 | 2026-12-05 | 2026-11-05 |
 | [colr-gradients-spec](https://github.com/googlefonts/colr-gradients-spec) | None | HTML | 71 | - | 2020-02-21 | 2026-08-22 | 2022-10-11 |
@@ -10418,7 +10418,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [picosvg](https://github.com/googlefonts/picosvg) | Helps simplify SVG files. Intended for use as part of a font build. | Python | 225 | Apache License 2.0 | 2020-04-04 | 2026-12-18 | 2026-10-26 |
 | [nanoemoji](https://github.com/googlefonts/nanoemoji) | A wee tool to build color fonts. | Python | 337 | Apache License 2.0 | 2020-04-04 | 2026-12-19 | 2026-11-10 |
 | [color-fonts](https://github.com/googlefonts/color-fonts) | Experimental color font builds. | Python | 115 | Apache License 2.0 | 2020-04-05 | 2026-11-24 | 2026-11-05 |
-| [googlesans](https://github.com/googlefonts/googlesans) | Google Sans typeface | Python | 51 | SIL Open Font License 1.1 | 2020-04-20 | 2026-12-25 | 2026-12-18 |
+| [googlesans](https://github.com/googlefonts/googlesans) | Google Sans typeface | Python | 52 | SIL Open Font License 1.1 | 2020-04-20 | 2026-12-26 | 2026-12-18 |
 | [tinos](https://github.com/googlefonts/tinos) | Tinos sources, tests and development fonts | HTML | 5 | SIL Open Font License 1.1 | 2020-07-05 | 2026-12-04 | 2026-11-03 |
 | [cousine](https://github.com/googlefonts/cousine) | Cousine sources, tests and development fonts | HTML | 10 | SIL Open Font License 1.1 | 2020-07-05 | 2026-10-26 | 2026-06-09 |
 | [arimo-2](https://github.com/googlefonts/arimo-2) | Sources of the Arimo typefaces | HTML | 2 | SIL Open Font License 1.1 | 2020-07-27 | 2026-04-19 | 2021-02-28 |
@@ -10537,9 +10537,9 @@ Statistics Date: 2026-12-25 15:33:23
 | [zen-marugothic](https://github.com/googlefonts/zen-marugothic) | ZenFonts.jp Maru Gothic | Python | 122 | SIL Open Font License 1.1 | 2021-06-11 | 2026-12-20 | 2025-11-12 |
 | [zen-oldmincho](https://github.com/googlefonts/zen-oldmincho) | ZenFonts.jp Old Mincho | Python | 54 | SIL Open Font License 1.1 | 2021-06-11 | 2026-12-17 | 2024-08-02 |
 | [cls_calculator](https://github.com/googlefonts/cls_calculator) | Computes a set of CSS values suitable for use in a CLS fallback face. | HTML | 3 | Apache License 2.0 | 2021-06-11 | 2026-04-19 | 2021-07-26 |
-| [fez](https://github.com/googlefonts/fez) | Font Engineering made eaZy | Python | 19 | BSD 3-Clause "New" or "Revised" License | 2021-06-11 | 2026-11-25 | 2026-11-27 |
+| [fez](https://github.com/googlefonts/fez) | Font Engineering made eaZy | Python | 20 | BSD 3-Clause "New" or "Revised" License | 2021-06-11 | 2026-12-26 | 2026-11-27 |
 | [how-to-hint-variable-fonts](https://github.com/googlefonts/how-to-hint-variable-fonts) | A how-to guide to TrueType hinting variable fonts, with VTT | None | 48 | Apache License 2.0 | 2021-06-18 | 2026-08-22 | 2021-10-21 |
-| [chws_tool](https://github.com/googlefonts/chws_tool) | Add OpenType chws/vchw features to fonts. | HTML | 42 | Apache License 2.0 | 2021-06-25 | 2026-11-08 | 2026-12-22 |
+| [chws_tool](https://github.com/googlefonts/chws_tool) | Add OpenType chws/vchw features to fonts. | HTML | 42 | Apache License 2.0 | 2021-06-25 | 2026-11-08 | 2026-12-25 |
 | [birthstone-bounce](https://github.com/googlefonts/birthstone-bounce) | None | Makefile | 1 | SIL Open Font License 1.1 | 2021-06-30 | 2026-08-22 | 2021-09-17 |
 | [manrope](https://github.com/googlefonts/manrope) | Manrope font – modern geometric sans-serif | Makefile | 7 | SIL Open Font License 1.1 | 2021-06-30 | 2026-12-13 | 2026-09-14 |
 | [dynapuff](https://github.com/googlefonts/dynapuff) | Fun blobby display font | Python | 17 | Other | 2021-08-04 | 2026-09-05 | 2022-06-24 |
@@ -10568,8 +10568,8 @@ Statistics Date: 2026-12-25 15:33:23
 | [how-to-hint-complex-script-variable-fonts](https://github.com/googlefonts/how-to-hint-complex-script-variable-fonts) | A guide to hinting complex script variable fonts with Visual TrueType | None | 14 | Apache License 2.0 | 2022-01-04 | 2026-06-30 | 2022-05-24 |
 | [oxidize](https://github.com/googlefonts/oxidize) | Notes on moving tools and libraries to Rust. | None | 360 | Apache License 2.0 | 2022-01-09 | 2026-12-19 | 2026-07-14 |
 | [morisawa-biz-ud-gothic](https://github.com/googlefonts/morisawa-biz-ud-gothic) | None | Python | 681 | SIL Open Font License 1.1 | 2022-01-25 | 2026-12-19 | 2026-11-10 |
-| [morisawa-biz-ud-mincho](https://github.com/googlefonts/morisawa-biz-ud-mincho) | None | Python | 509 | SIL Open Font License 1.1 | 2022-01-25 | 2026-12-17 | 2026-11-10 |
-| [fontations](https://github.com/googlefonts/fontations) | Reading and writing font files | Rust | 875 | Apache License 2.0 | 2022-02-04 | 2026-12-23 | 2026-12-24 |
+| [morisawa-biz-ud-mincho](https://github.com/googlefonts/morisawa-biz-ud-mincho) | None | Python | 510 | SIL Open Font License 1.1 | 2022-01-25 | 2026-12-26 | 2026-11-10 |
+| [fontations](https://github.com/googlefonts/fontations) | Reading and writing font files | Rust | 875 | Apache License 2.0 | 2022-02-04 | 2026-12-23 | 2026-12-25 |
 | [lang](https://github.com/googlefonts/lang) | A python API for evaluating language support in the Google Fonts collection. | Python | 49 | Apache License 2.0 | 2022-02-16 | 2026-12-22 | 2026-12-16 |
 | [Libre-Bodoni](https://github.com/googlefonts/Libre-Bodoni) | Libre Bodoni Fonts | None | 7 | SIL Open Font License 1.1 | 2022-02-17 | 2025-02-26 | 2023-02-08 |
 | [googlefonts-project-template-blank](https://github.com/googlefonts/googlefonts-project-template-blank) | Template repo for OFL projects | None | 0 | SIL Open Font License 1.1 | 2022-02-18 | 2026-04-19 | 2022-02-18 |
@@ -10663,7 +10663,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [life-savers](https://github.com/googlefonts/life-savers) | None | Python | 2 | SIL Open Font License 1.1 | 2024-06-13 | 2025-08-19 | 2024-06-14 |
 | [google-fonts-sources](https://github.com/googlefonts/google-fonts-sources) | Rust utility to help find the sources of Google Fonts | Rust | 5 | Apache License 2.0 | 2024-06-24 | 2026-08-22 | 2026-06-23 |
 | [fraunces](https://github.com/googlefonts/fraunces) | Fraunces is an expressive Variable Font | None | 1 | SIL Open Font License 1.1 | 2024-07-10 | 2026-09-27 | 2021-12-15 |
-| [fontc_crater](https://github.com/googlefonts/fontc_crater) | Compile all the Google Fonts we have sources for | HTML | 4 | - | 2024-08-14 | 2026-11-12 | 2026-12-25 |
+| [fontc_crater](https://github.com/googlefonts/fontc_crater) | Compile all the Google Fonts we have sources for | HTML | 4 | - | 2024-08-14 | 2026-11-12 | 2026-12-26 |
 | [Exo-2.0](https://github.com/googlefonts/Exo-2.0) | Exo 2.0 Font Family | Makefile | 6 | SIL Open Font License 1.1 | 2024-09-20 | 2026-07-05 | 2024-10-04 |
 | [sudo-font](https://github.com/googlefonts/sudo-font) | Sudo, a font for programmers and command line users. | None | 1 | SIL Open Font License 1.1 | 2024-09-25 | 2025-11-10 | 2024-09-05 |
 | [quan-ziku-ziti-fonts](https://github.com/googlefonts/quan-ziku-ziti-fonts) | 全字庫字體 fonts, first published by the Taiwanese Government at https://data.gov.tw/dataset/5961 | Python | 3 | SIL Open Font License 1.1 | 2024-09-25 | 2025-11-28 | 2024-09-25 |
@@ -10678,8 +10678,8 @@ Statistics Date: 2026-12-25 15:33:23
 | [gidugu](https://github.com/googlefonts/gidugu) | updated copyright & version, no latin characters | Python | 0 | SIL Open Font License 1.1 | 2025-05-01 | 2026-11-06 | 2026-11-13 |
 | [parastoo-font](https://github.com/googlefonts/parastoo-font) | Google Fonts fork of Parastoo, a Persian (Farsi) font by @rastikerdar - فونت (قلم) فارسی پرستو | HTML | 12 | SIL Open Font License 1.1 | 2025-05-07 | 2026-07-30 | 2025-05-22 |
 | [manufacturing-consent-font](https://github.com/googlefonts/manufacturing-consent-font) | A fork of Fred Brennan's Chomsky, an original font in the style of the New York Times masthead | HTML | 4 | SIL Open Font License 1.1 | 2025-05-21 | 2026-08-26 | 2025-05-29 |
-| [googlesans-code](https://github.com/googlefonts/googlesans-code) | The Google Sans Code font family | Python | 2593 | SIL Open Font License 1.1 | 2025-06-10 | 2026-12-22 | 2026-12-07 |
-| [tagger](https://github.com/googlefonts/tagger) | Google Fonts tagger site | Vue | 3 | - | 2025-07-21 | 2026-11-12 | 2026-12-25 |
+| [googlesans-code](https://github.com/googlefonts/googlesans-code) | The Google Sans Code font family | Python | 2595 | SIL Open Font License 1.1 | 2025-06-10 | 2026-12-26 | 2026-12-07 |
+| [tagger](https://github.com/googlefonts/tagger) | Google Fonts tagger site | Vue | 3 | - | 2025-07-21 | 2026-11-12 | 2026-12-26 |
 | [fontra-test](https://github.com/googlefonts/fontra-test) | Archived Google Fonts org fontra-test repo | None | 0 | - | 2025-08-21 | 2025-08-21 | 2025-08-21 |
 | [fontra-compile](https://github.com/googlefonts/fontra-compile) | Archived Google Fonts org copy of fontra-compile repo, moved to @fontra org | Python | 0 | GNU General Public License v3.0 | 2025-08-21 | 2025-08-21 | 2025-08-21 |
 | [fontra](https://github.com/googlefonts/fontra) | Archived Google Fonts org copy of fontra repo, moved to @fontra org | JavaScript | 1 | GNU General Public License v3.0 | 2025-08-21 | 2025-11-14 | 2025-08-21 |
@@ -12141,7 +12141,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [java-on-demand-rides-deliveries-stub-provider](https://github.com/googlemaps/java-on-demand-rides-deliveries-stub-provider) | None | Java | 14 | Apache License 2.0 | 2021-11-02 | 2026-08-12 | 2025-09-08 |
 | [js-typescript-guards](https://github.com/googlemaps/js-typescript-guards) |  TypeScript guards for the Google Maps JavaScript API. | TypeScript | 22 | Apache License 2.0 | 2021-11-11 | 2026-10-23 | 2026-12-06 |
 | [eslint-config-googlemaps](https://github.com/googlemaps/eslint-config-googlemaps) | Shareable ESLint style configuration for Google Maps repositories. | TypeScript | 1 | Apache License 2.0 | 2021-11-15 | 2023-01-27 | 2022-05-19 |
-| [DefinitelyTyped](https://github.com/googlemaps/DefinitelyTyped) | The repository for high quality TypeScript type definitions. | TypeScript | 5 | Other | 2021-11-19 | 2026-04-07 | 2026-12-03 |
+| [DefinitelyTyped](https://github.com/googlemaps/DefinitelyTyped) | The repository for high quality TypeScript type definitions. | TypeScript | 6 | Other | 2021-11-19 | 2026-12-26 | 2026-12-03 |
 | [on-demand-rides-deliveries-samples](https://github.com/googlemaps/on-demand-rides-deliveries-samples) | None | None | 22 | Apache License 2.0 | 2021-12-10 | 2026-10-16 | 2025-08-05 |
 | [eslint-plugin-googlemaps](https://github.com/googlemaps/eslint-plugin-googlemaps) | ESLint rules for Google Maps Platform. | TypeScript | 8 | Apache License 2.0 | 2021-12-14 | 2026-01-17 | 2026-06-15 |
 | [android-maps-compose](https://github.com/googlemaps/android-maps-compose) | Jetpack Compose composables for the Maps SDK for Android | Kotlin | 1318 | Apache License 2.0 | 2022-02-03 | 2026-12-25 | 2026-12-24 |
@@ -12171,11 +12171,11 @@ Statistics Date: 2026-12-25 15:33:23
 | [android-places-compose](https://github.com/googlemaps/android-places-compose) | Android Places Compose Library | Kotlin | 23 | Apache License 2.0 | 2024-08-01 | 2026-11-09 | 2026-12-25 |
 | [ios-maps-3d-sdk](https://github.com/googlemaps/ios-maps-3d-sdk) | None | Swift | 4 | Apache License 2.0 | 2025-04-22 | 2026-12-05 | 2026-12-15 |
 | [platform-ai](https://github.com/googlemaps/platform-ai) | None | TypeScript | 104 | Apache License 2.0 | 2025-07-24 | 2026-10-02 | 2026-08-18 |
-| [a2ui](https://github.com/googlemaps/a2ui) | The A2UI implementation for the Maps Agentic UI Toolkit.  | HTML | 27 | Apache License 2.0 | 2026-05-14 | 2026-12-22 | 2026-12-25 |
+| [a2ui](https://github.com/googlemaps/a2ui) | The A2UI implementation for the Maps Agentic UI Toolkit.  | HTML | 27 | Apache License 2.0 | 2026-05-14 | 2026-12-22 | 2026-12-26 |
 | [agent-skills](https://github.com/googlemaps/agent-skills) | None | None | 86 | Apache License 2.0 | 2026-06-15 | 2026-12-23 | 2026-12-23 |
 | [android-maps-testing](https://github.com/googlemaps/android-maps-testing) | Testing toolkit for the Maps SDK for Android: Robolectric JVM shadows, deterministic golden screenshot testing, and Gemini visual testing | Kotlin | 0 | Apache License 2.0 | 2026-10-30 | 2026-11-11 | 2026-12-23 |
 | [react](https://github.com/googlemaps/react) | None | TypeScript | 0 | Apache License 2.0 | 2026-12-17 | 2026-12-17 | 2026-12-24 |
-| [android-samples](https://github.com/googlemaps-samples/android-samples) | Samples demonstrating how to use Maps SDK for Android | Kotlin | 2502 | Apache License 2.0 | 2015-04-22 | 2026-12-24 | 2026-12-24 |
+| [android-samples](https://github.com/googlemaps-samples/android-samples) | Samples demonstrating how to use Maps SDK for Android | Kotlin | 2502 | Apache License 2.0 | 2015-04-22 | 2026-12-25 | 2026-12-24 |
 | [maps-sdk-for-ios-samples](https://github.com/googlemaps-samples/maps-sdk-for-ios-samples) | Samples for the Google Maps and Places SDKs for iOS | Objective-C | 355 | Apache License 2.0 | 2016-09-21 | 2026-12-22 | 2026-10-23 |
 | [codelab-web-services-proxy-go](https://github.com/googlemaps-samples/codelab-web-services-proxy-go) | None | Go | 12 | Apache License 2.0 | 2017-03-06 | 2024-08-20 | 2021-01-06 |
 | [codelab-locator-maps-js](https://github.com/googlemaps-samples/codelab-locator-maps-js) | None | JavaScript | 86 | Apache License 2.0 | 2017-05-09 | 2026-07-21 | 2021-11-22 |
@@ -12245,8 +12245,8 @@ Statistics Date: 2026-12-25 15:33:23
 | [.github](https://github.com/googleprojectzero/.github) | None | None | 1 | - | 2022-10-26 | 2023-12-28 | 2022-10-26 |
 | [sandbox-attacksurface-analysis-tools.v1](https://github.com/googleprojectzero/sandbox-attacksurface-analysis-tools.v1) | Set of tools to analyze Windows sandboxes for exposed attack surface. (Maintained V1 branch). | C# | 19 | Apache License 2.0 | 2024-10-21 | 2026-06-09 | 2024-11-02 |
 | [MAccConc](https://github.com/googleprojectzero/MAccConc) | None | C++ | 60 | Apache License 2.0 | 2026-05-04 | 2026-12-15 | 2026-09-09 |
-| [.allstar](https://github.com/googlers/.allstar) | None | None | 39 | - | 2022-10-26 | 2026-12-14 | 2023-06-07 |
-| [.github](https://github.com/googlers/.github) | None | None | 34 | - | 2022-10-26 | 2026-12-09 | 2022-10-26 |
+| [.allstar](https://github.com/googlers/.allstar) | None | None | 40 | - | 2022-10-26 | 2026-12-25 | 2023-06-07 |
+| [.github](https://github.com/googlers/.github) | None | None | 35 | - | 2022-10-26 | 2026-12-25 | 2022-10-26 |
 | [web-fundamentals](https://github.com/googlesamples/web-fundamentals) | Google Web Fundamentals | HTML | 310 | - | 2014-05-13 | 2026-11-28 | 2020-12-04 |
 | [io2014-codelabs](https://github.com/googlesamples/io2014-codelabs) | Google I/O 2014 Codelabs | Java | 178 | Apache License 2.0 | 2014-06-14 | 2026-03-25 | 2015-08-30 |
 | [android-play-publisher-api](https://github.com/googlesamples/android-play-publisher-api) | None | Java | 498 | Apache License 2.0 | 2014-07-03 | 2026-10-24 | 2023-04-13 |
@@ -12256,7 +12256,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [identity-toolkit-ios](https://github.com/googlesamples/identity-toolkit-ios) | None | Objective-C | 14 | Apache License 2.0 | 2014-07-18 | 2023-01-28 | 2015-08-06 |
 | [identity-toolkit-go](https://github.com/googlesamples/identity-toolkit-go) | Identity toolkit sample code for Go | Go | 25 | Apache License 2.0 | 2014-10-01 | 2026-09-24 | 2016-05-25 |
 | [identity-toolkit-node](https://github.com/googlesamples/identity-toolkit-node) | None | JavaScript | 28 | Apache License 2.0 | 2014-10-16 | 2025-07-15 | 2016-08-03 |
-| [androidtv-sample-inputs](https://github.com/googlesamples/androidtv-sample-inputs) | Sample Channel App (TV Input Service) on Android TV using TIF | Java | 515 | Apache License 2.0 | 2014-11-20 | 2026-11-27 | 2024-01-01 |
+| [androidtv-sample-inputs](https://github.com/googlesamples/androidtv-sample-inputs) | Sample Channel App (TV Input Service) on Android TV using TIF | Java | 516 | Apache License 2.0 | 2014-11-20 | 2026-12-26 | 2024-01-01 |
 | [android-AppUsageStatistics](https://github.com/googlesamples/android-AppUsageStatistics) | None | Java | 385 | Apache License 2.0 | 2014-12-15 | 2026-12-21 | 2021-06-23 |
 | [android-PermissionRequest](https://github.com/googlesamples/android-PermissionRequest) | None | Java | 95 | Apache License 2.0 | 2014-12-15 | 2026-10-07 | 2018-02-16 |
 | [identity-toolkit-django](https://github.com/googlesamples/identity-toolkit-django) | None | None | 2 | Apache License 2.0 | 2014-12-16 | 2023-01-27 | 2015-08-02 |
@@ -12306,7 +12306,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [identity-appflip-ios](https://github.com/googlesamples/identity-appflip-ios) | Lightweight iOS app that simulates your native app role during App Flip | Swift | 15 | Apache License 2.0 | 2019-10-08 | 2026-12-24 | 2020-08-26 |
 | [glass-enterprise-samples](https://github.com/googlesamples/glass-enterprise-samples) | Glass Enterprise Edition 2 Samples | Java | 131 | Apache License 2.0 | 2020-01-15 | 2026-08-20 | 2023-03-15 |
 | [mlkit](https://github.com/googlesamples/mlkit) | A collection of sample apps to demonstrate how to use Google's ML Kit APIs on Android and iOS | Kotlin | 4318 | Apache License 2.0 | 2020-05-28 | 2026-12-24 | 2026-12-08 |
-| [arcore-depth-lab](https://github.com/googlesamples/arcore-depth-lab) | ARCore Depth Lab is a set of Depth API samples that provides assets using depth for advanced geometry-aware features in AR interaction and rendering. (UIST 2020) | C# | 878 | Apache License 2.0 | 2020-06-16 | 2026-12-23 | 2026-05-14 |
+| [arcore-depth-lab](https://github.com/googlesamples/arcore-depth-lab) | ARCore Depth Lab is a set of Depth API samples that provides assets using depth for advanced geometry-aware features in AR interaction and rendering. (UIST 2020) | C# | 879 | Apache License 2.0 | 2020-06-16 | 2026-12-25 | 2026-05-14 |
 | [task-interop](https://github.com/googlesamples/task-interop) | None | Kotlin | 11 | Apache License 2.0 | 2020-11-16 | 2026-07-30 | 2024-07-09 |
 | [gboard-dev-samples](https://github.com/googlesamples/gboard-dev-samples) | None | Java | 8 | Apache License 2.0 | 2021-02-03 | 2026-04-19 | 2021-02-03 |
 | [arcore-ml-sample](https://github.com/googlesamples/arcore-ml-sample) | None | Java | 85 | Apache License 2.0 | 2021-05-18 | 2026-06-26 | 2022-02-09 |
@@ -12344,9 +12344,9 @@ Statistics Date: 2026-12-25 15:33:23
 | [apps-script-samples](https://github.com/googleworkspace/apps-script-samples) | Apps Script samples for Google Workspace products. | JavaScript | 5287 | Apache License 2.0 | 2013-06-13 | 2026-12-24 | 2026-07-30 |
 | [drive-utils](https://github.com/googleworkspace/drive-utils) | Google Drive API utility functions. | JavaScript | 199 | Apache License 2.0 | 2013-09-18 | 2026-11-01 | 2023-08-09 |
 | [android-samples](https://github.com/googleworkspace/android-samples) | Android samples for Google Workspace APIs | Java | 636 | Apache License 2.0 | 2013-11-05 | 2026-12-01 | 2022-01-10 |
-| [python-samples](https://github.com/googleworkspace/python-samples) | 🐍 Python samples for Google Workspace APIs | Python | 1412 | Apache License 2.0 | 2013-11-06 | 2026-12-24 | 2026-10-27 |
+| [python-samples](https://github.com/googleworkspace/python-samples) | 🐍 Python samples for Google Workspace APIs | Python | 1413 | Apache License 2.0 | 2013-11-06 | 2026-12-26 | 2026-10-27 |
 | [java-samples](https://github.com/googleworkspace/java-samples) | ☕ Java samples for Google Workspace APIs. | Java | 368 | Apache License 2.0 | 2014-05-02 | 2026-12-03 | 2026-06-08 |
-| [apps-script-oauth2](https://github.com/googleworkspace/apps-script-oauth2) | An OAuth2 library for Google Apps Script. | JavaScript | 1763 | Apache License 2.0 | 2014-08-11 | 2026-12-24 | 2026-06-16 |
+| [apps-script-oauth2](https://github.com/googleworkspace/apps-script-oauth2) | An OAuth2 library for Google Apps Script. | JavaScript | 1762 | Apache License 2.0 | 2014-08-11 | 2026-12-26 | 2026-06-16 |
 | [apps-script-oauth1](https://github.com/googleworkspace/apps-script-oauth1) | An OAuth1 library for Google Apps Script. | JavaScript | 159 | Apache License 2.0 | 2015-01-27 | 2026-09-18 | 2025-11-18 |
 | [drive-quickeditors](https://github.com/googleworkspace/drive-quickeditors) | A text editor for Android, iOS, and web illustrating how to open and save files with the Google Drive API | Objective-C | 219 | Apache License 2.0 | 2015-03-06 | 2026-12-10 | 2023-01-30 |
 | [sheets-api-codelab](https://github.com/googleworkspace/sheets-api-codelab) | Use Google Sheets as your application's reporting tool | JavaScript | 169 | Apache License 2.0 | 2016-05-11 | 2026-12-24 | 2026-02-16 |
@@ -12395,26 +12395,26 @@ Statistics Date: 2026-12-25 15:33:23
 | [DefinitelyTyped](https://github.com/googleworkspace/DefinitelyTyped) | The repository for high quality TypeScript type definitions. | TypeScript | 8 | Other | 2024-10-16 | 2026-08-17 | 2026-07-24 |
 | [classroomrosetta](https://github.com/googleworkspace/classroomrosetta) | None | TypeScript | 5 | Apache License 2.0 | 2025-05-29 | 2026-12-23 | 2026-12-22 |
 | [dev-assist](https://github.com/googleworkspace/dev-assist) | A monorepo for the Google Workspace Dev Assist project, providing an MCP server with tools for AI assistants to access and search Google Workspace documentation. | TypeScript | 34 | Apache License 2.0 | 2025-06-09 | 2026-07-15 | 2025-11-18 |
-| [developer-tools](https://github.com/googleworkspace/developer-tools) | Google Workspace Developer Tools | TypeScript | 289 | Apache License 2.0 | 2025-06-20 | 2026-12-24 | 2026-06-01 |
+| [developer-tools](https://github.com/googleworkspace/developer-tools) | Google Workspace Developer Tools | TypeScript | 290 | Apache License 2.0 | 2025-06-20 | 2026-12-25 | 2026-06-01 |
 | [developer-mcp](https://github.com/googleworkspace/developer-mcp) | MCP Server for Google Workspace Developers | JavaScript | 10 | Apache License 2.0 | 2025-09-08 | 2026-11-01 | 2025-11-18 |
-| [cli](https://github.com/googleworkspace/cli) |  Community CLI for Google Workspace APIs. | Rust | 32933 | Apache License 2.0 | 2026-03-02 | 2026-12-25 | 2026-12-15 |
+| [cli](https://github.com/googleworkspace/cli) |  Community CLI for Google Workspace APIs. | Rust | 32936 | Apache License 2.0 | 2026-03-02 | 2026-12-26 | 2026-12-15 |
 | [devicetrustportal](https://github.com/googleworkspace/devicetrustportal) | None | Python | 10 | Apache License 2.0 | 2026-07-20 | 2026-12-13 | 2026-12-21 |
 | [ws-a11y-checker](https://github.com/googleworkspace/ws-a11y-checker) | None | TypeScript | 2 | Apache License 2.0 | 2026-08-21 | 2026-11-23 | 2026-12-21 |
 | [devrel-demos](https://github.com/googleworkspace/devrel-demos) | None | TypeScript | 4 | Apache License 2.0 | 2026-09-02 | 2026-12-17 | 2026-12-21 |
 | [apac-ce-accelerators](https://github.com/googleworkspace/apac-ce-accelerators) | None | None | 0 | Apache License 2.0 | 2026-10-28 | 2026-10-28 | 2026-12-21 |
-| [istio](https://github.com/istio/istio) | Connect, secure, control, and observe services. | Go | 38637 | Apache License 2.0 | 2016-11-18 | 2026-12-25 | 2026-12-25 |
+| [istio](https://github.com/istio/istio) | Connect, secure, control, and observe services. | Go | 38638 | Apache License 2.0 | 2016-11-18 | 2026-12-26 | 2026-12-25 |
 | [old_mixer_repo](https://github.com/istio/old_mixer_repo) | Deprecated home of Istio's Mixer and its adapters, now in istio/istio's mixer dir | Go | 65 | Apache License 2.0 | 2016-11-19 | 2026-12-14 | 2017-11-07 |
-| [proxy](https://github.com/istio/proxy) | The Istio proxy components. | Go | 918 | Apache License 2.0 | 2016-12-01 | 2026-12-20 | 2026-12-24 |
+| [proxy](https://github.com/istio/proxy) | The Istio proxy components. | Go | 918 | Apache License 2.0 | 2016-12-01 | 2026-12-20 | 2026-12-25 |
 | [old_pilot_repo](https://github.com/istio/old_pilot_repo) | Deprecated home of Istio's Pilot, now in istio/istio's pilot dir | Go | 138 | Apache License 2.0 | 2016-12-06 | 2026-09-02 | 2017-11-28 |
 | [api](https://github.com/istio/api) | API definitions for the Istio project | Go | 525 | Apache License 2.0 | 2016-12-15 | 2026-12-08 | 2026-12-25 |
 | [old_mixerclient_repo](https://github.com/istio/old_mixerclient_repo) | Deprecated home of the C++ client library for Mixer's API, now in istio/proxy | C++ | 15 | Apache License 2.0 | 2016-12-16 | 2023-12-19 | 2018-02-13 |
 | [test-infra](https://github.com/istio/test-infra) | None | Go | 85 | Apache License 2.0 | 2017-01-10 | 2026-12-03 | 2026-12-24 |
 | [old_auth_repo](https://github.com/istio/old_auth_repo) | Deprecated home of Istio authentication components, now in istio/istio's security dir | Go | 73 | Apache License 2.0 | 2017-02-10 | 2023-01-28 | 2017-11-07 |
-| [istio.io](https://github.com/istio/istio.io) | Source for the istio.io site | HTML | 822 | Apache License 2.0 | 2017-02-21 | 2026-12-16 | 2026-12-25 |
+| [istio.io](https://github.com/istio/istio.io) | Source for the istio.io site | HTML | 822 | Apache License 2.0 | 2017-02-21 | 2026-12-16 | 2026-12-26 |
 | [fortio-deployment](https://github.com/istio/fortio-deployment) | Deployment files for Fortio. | Makefile | 15 | Apache License 2.0 | 2017-03-14 | 2023-05-08 | 2019-05-11 |
 | [old_broker_repo](https://github.com/istio/old_broker_repo) | Deprecated home of Istio's Service Broker, now in istio/istio's broker dir | Go | 8 | Apache License 2.0 | 2017-05-11 | 2023-12-19 | 2017-10-03 |
 | [old_issues_repo](https://github.com/istio/old_issues_repo) | Deprecated issue-tracking repo, please post new issues or feature requests to istio/istio instead. | None | 34 | - | 2017-05-17 | 2026-04-07 | 2018-06-15 |
-| [community](https://github.com/istio/community) | Istio governance material. | Go | 3123 | Apache License 2.0 | 2017-08-10 | 2026-12-20 | 2026-12-23 |
+| [community](https://github.com/istio/community) | Istio governance material. | Go | 3124 | Apache License 2.0 | 2017-08-10 | 2026-12-25 | 2026-12-23 |
 | [old_manifest_repo](https://github.com/istio/old_manifest_repo) | None | None | 1 | - | 2017-10-17 | 2023-01-28 | 2018-04-17 |
 | [envoy](https://github.com/istio/envoy) | Fork of Envoy used for testing and tinkering as part of the Istio dev process | C++ | 36 | Apache License 2.0 | 2017-10-20 | 2025-10-17 | 2026-12-17 |
 | [gogo-genproto](https://github.com/istio/gogo-genproto) | Houses generated source code for imported libraries used within Istio. | Shell | 8 | Apache License 2.0 | 2017-12-12 | 2026-07-31 | 2023-07-05 |
@@ -12447,12 +12447,12 @@ Statistics Date: 2026-12-25 15:33:23
 | [k8s-at-home.github.io](https://github.com/k8s-at-home/k8s-at-home.github.io) | None | HTML | 12 | - | 2020-02-22 | 2026-12-14 | 2021-08-24 |
 | [charts](https://github.com/k8s-at-home/charts) | ⚠️ Deprecated : Helm charts for applications you run at home | Smarty | 1431 | Apache License 2.0 | 2020-08-29 | 2026-12-02 | 2022-08-21 |
 | [library-charts](https://github.com/k8s-at-home/library-charts) | ⚠️ Deprecated :  Helm library charts for the k8s@home Helm charts | Smarty | 174 | Apache License 2.0 | 2021-03-03 | 2026-05-31 | 2022-08-11 |
-| [tensorflow](https://github.com/tensorflow/tensorflow) | An Open Source Machine Learning Framework for Everyone | C++ | 200279 | Apache License 2.0 | 2015-11-07 | 2026-12-25 | 2026-12-25 |
+| [tensorflow](https://github.com/tensorflow/tensorflow) | An Open Source Machine Learning Framework for Everyone | C++ | 200314 | Apache License 2.0 | 2015-11-07 | 2026-12-26 | 2026-12-26 |
 | [skflow](https://github.com/tensorflow/skflow) | Simplified interface for TensorFlow (mimicking Scikit Learn) for Deep Learning | Python | 3160 | Apache License 2.0 | 2015-11-18 | 2026-12-05 | 2021-08-30 |
-| [serving](https://github.com/tensorflow/serving) | A flexible, high-performance serving system for machine learning models | C++ | 6368 | Apache License 2.0 | 2016-01-26 | 2026-12-17 | 2026-12-22 |
+| [serving](https://github.com/tensorflow/serving) | A flexible, high-performance serving system for machine learning models | C++ | 6369 | Apache License 2.0 | 2016-01-26 | 2026-12-26 | 2026-12-22 |
 | [rust](https://github.com/tensorflow/rust) | Rust language bindings for TensorFlow | Rust | 5478 | Apache License 2.0 | 2016-02-05 | 2026-12-25 | 2025-01-12 |
-| [models](https://github.com/tensorflow/models) | Models and examples built with TensorFlow | Python | 77613 | Other | 2016-02-05 | 2026-12-25 | 2026-12-22 |
-| [playground](https://github.com/tensorflow/playground) | Play with neural networks! | TypeScript | 13149 | Apache License 2.0 | 2016-04-04 | 2026-12-24 | 2026-06-10 |
+| [models](https://github.com/tensorflow/models) | Models and examples built with TensorFlow | Python | 77612 | Other | 2016-02-05 | 2026-12-26 | 2026-12-22 |
+| [playground](https://github.com/tensorflow/playground) | Play with neural networks! | TypeScript | 13148 | Apache License 2.0 | 2016-04-04 | 2026-12-26 | 2026-06-10 |
 | [benchmarks](https://github.com/tensorflow/benchmarks) |  A benchmark framework for Tensorflow | Python | 1149 | Apache License 2.0 | 2016-10-12 | 2026-12-07 | 2023-10-06 |
 | [ecosystem](https://github.com/tensorflow/ecosystem) | Integration of TensorFlow with other open-source frameworks | Scala | 1378 | Apache License 2.0 | 2016-10-14 | 2026-12-20 | 2024-09-25 |
 | [haskell](https://github.com/tensorflow/haskell) | Haskell bindings for TensorFlow | Haskell | 1601 | Apache License 2.0 | 2016-10-16 | 2026-12-18 | 2024-08-15 |
@@ -12479,12 +12479,12 @@ Statistics Date: 2026-12-25 15:33:23
 | [profiler-ui](https://github.com/tensorflow/profiler-ui) | [Deprecated] The TensorFlow Profiler (TFProf) UI provides a visual interface for profiling TensorFlow models. | HTML | 136 | Apache License 2.0 | 2018-02-07 | 2026-04-19 | 2019-09-10 |
 | [tfjs-node](https://github.com/tensorflow/tfjs-node) | TensorFlow powered JavaScript library for training and deploying ML models on Node.js. | TypeScript | 1050 | Apache License 2.0 | 2018-02-12 | 2026-12-23 | 2019-08-19 |
 | [tfjs-layers](https://github.com/tensorflow/tfjs-layers) | TensorFlow.js high-level layers API | TypeScript | 277 | Other | 2018-02-26 | 2026-12-11 | 2019-08-19 |
-| [tfjs](https://github.com/tensorflow/tfjs) | A WebGL accelerated JavaScript library for training and deploying ML models. | TypeScript | 19157 | Apache License 2.0 | 2018-03-05 | 2026-12-24 | 2026-12-16 |
+| [tfjs](https://github.com/tensorflow/tfjs) | A WebGL accelerated JavaScript library for training and deploying ML models. | TypeScript | 19155 | Apache License 2.0 | 2018-03-05 | 2026-12-26 | 2026-12-16 |
 | [tfjs-website](https://github.com/tensorflow/tfjs-website) | WebGL-accelerated ML // linear algebra // automatic differentiation for JavaScript. | CSS | 75 | Apache License 2.0 | 2018-03-05 | 2026-06-30 | 2026-06-16 |
-| [tfjs-examples](https://github.com/tensorflow/tfjs-examples) | Examples built with TensorFlow.js | JavaScript | 6781 | Apache License 2.0 | 2018-03-05 | 2026-12-22 | 2026-09-22 |
+| [tfjs-examples](https://github.com/tensorflow/tfjs-examples) | Examples built with TensorFlow.js | JavaScript | 6780 | Apache License 2.0 | 2018-03-05 | 2026-12-26 | 2026-09-22 |
 | [hub](https://github.com/tensorflow/hub) | A library for transfer learning by reusing parts of TensorFlow models. | Python | 3528 | Apache License 2.0 | 2018-03-12 | 2026-12-22 | 2025-01-17 |
 | [model-analysis](https://github.com/tensorflow/model-analysis) | Model analysis tools for TensorFlow | Python | 1272 | Apache License 2.0 | 2018-03-23 | 2026-12-12 | 2026-12-22 |
-| [tfjs-models](https://github.com/tensorflow/tfjs-models) | Pretrained models for TensorFlow.js | TypeScript | 14819 | Apache License 2.0 | 2018-04-03 | 2026-12-23 | 2026-06-23 |
+| [tfjs-models](https://github.com/tensorflow/tfjs-models) | Pretrained models for TensorFlow.js | TypeScript | 14818 | Apache License 2.0 | 2018-04-03 | 2026-12-26 | 2026-06-23 |
 | [docs](https://github.com/tensorflow/docs) | TensorFlow documentation | Jupyter Notebook | 6336 | Apache License 2.0 | 2018-04-12 | 2026-12-21 | 2026-12-21 |
 | [moonlight](https://github.com/tensorflow/moonlight) | Optical music recognition in TensorFlow | Python | 332 | Apache License 2.0 | 2018-04-17 | 2026-12-03 | 2022-06-02 |
 | [tfjs-data](https://github.com/tensorflow/tfjs-data) | Simple APIs to load and prepare data for use in machine learning models | TypeScript | 68 | Apache License 2.0 | 2018-04-23 | 2026-07-17 | 2019-08-14 |
@@ -12526,7 +12526,7 @@ Statistics Date: 2026-12-25 15:33:23
 | [java](https://github.com/tensorflow/java) | Java bindings for TensorFlow | Java | 927 | Apache License 2.0 | 2019-09-09 | 2026-12-13 | 2026-12-02 |
 | [java-models](https://github.com/tensorflow/java-models) | Models in Java | Java | 97 | - | 2019-09-09 | 2026-08-08 | 2025-02-05 |
 | [fairness-indicators](https://github.com/tensorflow/fairness-indicators) | Tensorflow's Fairness Evaluation and Visualization Toolkit | Python | 359 | Apache License 2.0 | 2019-09-30 | 2026-12-05 | 2026-12-21 |
-| [build](https://github.com/tensorflow/build) | Build-related tools for TensorFlow | Shell | 313 | Apache License 2.0 | 2019-11-15 | 2026-10-26 | 2026-09-04 |
+| [build](https://github.com/tensorflow/build) | Build-related tools for TensorFlow | Shell | 312 | Apache License 2.0 | 2019-11-15 | 2026-12-25 | 2026-09-04 |
 | [docs-l10n](https://github.com/tensorflow/docs-l10n) | Translations of TensorFlow documentation | Jupyter Notebook | 765 | Apache License 2.0 | 2020-01-23 | 2026-12-16 | 2026-12-17 |
 | [quantum](https://github.com/tensorflow/quantum) | An open-source Python framework for hybrid quantum-classical machine learning. | Python | 2227 | Apache License 2.0 | 2020-02-06 | 2026-12-22 | 2026-12-17 |
 | [cloud](https://github.com/tensorflow/cloud) | ⛔️ DEPRECATED - The TensorFlow Cloud repository provides APIs that will allow to easily go from debugging and training your Keras and TensorFlow code in a local environment to distributed training in the cloud. | Python | 381 | Apache License 2.0 | 2020-02-10 | 2026-12-03 | 2026-11-23 |
