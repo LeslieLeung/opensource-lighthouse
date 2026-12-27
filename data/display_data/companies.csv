@@ -1,62 +1,62 @@
 company,total_projects,total_teams,total_stars,top_3_languages,active_projects
-Microsoft,18327,29,6335130,"C#, Python, TypeScript",5549
-Google,12546,60,6164813,"Python, Java, JavaScript",3906
-阿里巴巴,1747,9,1483485,"Python, Java, Go",468
-The Apache Software Foundation,3208,1,1433857,"Java, Python, HTML",1409
-OpenAI,284,1,1081705,"Python, TypeScript, JavaScript",88
-腾讯,1230,12,834604,"Python, JavaScript, Java",367
-深度求索,47,1,804875,"Python, C++, TypeScript",20
-Hugging Face,499,1,758096,"Python, Jupyter Notebook, Rust",273
-Kubernetes,164,1,607284,"Go, Shell, HTML",148
-Vercel,248,1,536996,"TypeScript, JavaScript, Go",96
-百度,742,5,507838,"JavaScript, Python, C++",50
-Datawhale,234,1,436885,"Jupyter Notebook, Python, TypeScript",82
-Apple,812,6,421090,"C, C++, Swift",216
-字节跳动,503,4,406149,"Python, Go, C",113
-Cloudflare,584,1,398576,"TypeScript, Go, JavaScript",136
-HashiCorp,946,1,340610,"Go, HCL, Shell",365
-Amazon,599,1,273721,"Python, Go, Java",386
-JetBrains,913,1,253578,"Java, Kotlin, C#",320
-Cloud Native Computing Foundation (CNCF),431,4,247320,"Go, Shell, HTML",260
-Netflix,239,1,242478,"Java, JavaScript, Python",47
-X,102,1,217946,"Scala, Java, Python",3
-Grafana Labs,513,1,210491,"Go, TypeScript, JavaScript",496
-Uber,192,2,189588,"Go, JavaScript, Python",41
-Shopify,1241,1,172499,"Ruby, JavaScript, Go",524
-Docker,158,1,168980,"Go, TypeScript, Shell",72
-哔哩哔哩,85,1,163653,"Python, C++, C",8
-饿了么,94,2,124822,"JavaScript, Vue, Python",0
+Microsoft,18327,29,6337046,"C#, Python, TypeScript",5539
+Google,12546,60,6168766,"Python, Java, JavaScript",3896
+阿里巴巴,1747,9,1484134,"Python, Java, Go",461
+The Apache Software Foundation,3208,1,1434043,"Java, Python, HTML",1409
+OpenAI,284,1,1082928,"Python, TypeScript, JavaScript",87
+腾讯,1230,12,834802,"Python, JavaScript, Java",365
+深度求索,47,1,805409,"Python, C++, TypeScript",20
+Hugging Face,499,1,758665,"Python, Jupyter Notebook, Rust",273
+Kubernetes,164,1,607384,"Go, Shell, HTML",148
+Vercel,248,1,537095,"TypeScript, JavaScript, Go",95
+百度,742,5,507949,"JavaScript, Python, C++",50
+Datawhale,234,1,437070,"Jupyter Notebook, Python, TypeScript",82
+Apple,812,6,421143,"C, C++, Swift",216
+字节跳动,503,4,406201,"Python, Go, C",113
+Cloudflare,584,1,398838,"TypeScript, Go, JavaScript",135
+HashiCorp,946,1,340642,"Go, HCL, Shell",365
+Amazon,599,1,273750,"Python, Go, Java",384
+JetBrains,913,1,253600,"Java, Kotlin, C#",318
+Cloud Native Computing Foundation (CNCF),431,4,247352,"Go, Shell, HTML",260
+Netflix,239,1,242492,"Java, JavaScript, Python",47
+X,102,1,217952,"Scala, Java, Python",3
+Grafana Labs,513,1,210520,"Go, TypeScript, JavaScript",496
+Uber,192,2,189599,"Go, JavaScript, Python",41
+Shopify,1241,1,172512,"Ruby, JavaScript, Go",524
+Docker,158,1,169052,"Go, TypeScript, Shell",72
+哔哩哔哩,85,1,163703,"Python, C++, C",8
+饿了么,94,2,124821,"JavaScript, Vue, Python",0
 滴滴,99,2,113559,"JavaScript, Java, Go",18
 美团,143,3,92856,"Java, JavaScript, Python",1
-Canonical,3109,5,76630,"Python, Shell, Go",1682
-Jina AI,268,1,74281,"Python, TypeScript, Jupyter Notebook",13
-小米,86,1,56394,"Python, Java, Go",10
-京东,124,1,52000,"Java, Python, Go",24
-IBM,864,1,51258,"Python, Go, Java",767
-LLVM Foundation,45,1,48607,"HTML, Python, C++",28
-360,115,2,46585,"C++, JavaScript, Python",26
-清华大学,166,2,43158,"Python, HTML, Verilog",19
-网易,94,1,22857,"JavaScript, Java, Python",0
-Buf,78,1,22761,"Go, TypeScript, Makefile",59
-爱奇艺,19,1,21084,"Java, C, Python",0
+Canonical,3109,5,76640,"Python, Shell, Go",1681
+Jina AI,268,1,74283,"Python, TypeScript, Jupyter Notebook",13
+小米,86,1,56402,"Python, Java, Go",10
+京东,124,1,52042,"Java, Python, Go",23
+IBM,864,1,51277,"Python, Go, Java",767
+LLVM Foundation,45,1,48615,"HTML, Python, C++",28
+360,115,2,46586,"C++, JavaScript, Python",26
+清华大学,166,2,43166,"Python, HTML, Verilog",19
+网易,94,1,22855,"JavaScript, Java, Python",0
+Buf,78,1,22762,"Go, TypeScript, Makefile",59
+爱奇艺,19,1,21083,"Java, C, Python",0
 知乎,37,1,20990,"Java, C++, Python",3
-Sony,157,1,18637,"Python, C++, JavaScript",40
+Sony,157,1,18642,"Python, C++, JavaScript",40
 七牛,173,1,16663,"Go, Java, JavaScript",32
 豆瓣,70,1,15241,"Python, Go, C",6
 唯品会,37,1,14359,"Python, Go, Java",4
-蚂蚁集团,97,1,14297,"Python, Java, TypeScript",15
+蚂蚁集团,97,1,14313,"Python, Java, TypeScript",15
 极光开发者,99,1,13786,"Objective-C, Java, Python",14
-开放原子开源基金会,8,1,12782,"C++, Go, JavaScript",3
+开放原子开源基金会,8,1,12783,"C++, Go, JavaScript",3
 携程,54,1,11752,"Java, JavaScript, C",11
 58同城,33,1,11077,"TypeScript, Java, Dart",2
 新浪微博,21,1,9528,"Java, Go, C",4
 去哪儿,47,1,8191,"JavaScript, Objective-C, Java",0
-陌陌,15,1,7906,"Java, Python, PHP",0
+陌陌,15,1,7907,"Java, Python, PHP",0
 当当,8,1,5380,"Java, Lua",0
 斗鱼,10,1,5209,"Go, JavaScript, Shell",2
 快手,6,1,4069,"Python, C++, Dart",2
 华为,109,1,2170,"Python, Java, Go",6
-环信,120,1,1177,"Erlang, Java, JavaScript",25
+环信,120,1,1176,"Erlang, Java, JavaScript",25
 YY,40,1,1151,"JavaScript, Objective-C, CSS",0
 搜狐,3,1,771,"C, C++",0
 Boeing,38,1,669,"C++, Python, Go",10

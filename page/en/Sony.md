@@ -1,10 +1,10 @@
 # Sony
 
-A total of 157 projects, 40 active projects in the last six months, 1 teams, and 18637 stars.
+A total of 157 projects, 40 active projects in the last six months, 1 teams, and 18642 stars.
 
 Top 3 Languages: Python, C++, JavaScript
 
-Statistics Date: 2026-12-26 14:46:10
+Statistics Date: 2026-12-27 15:11:07
 
 | Project | Description | Language | Number of Stars | License | Creation Date | Last Updated Date | Last Pushed Date |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -52,7 +52,7 @@ Statistics Date: 2026-12-26 14:46:10
 | [nnabla-browser](https://github.com/sony/nnabla-browser) | Visualization toolkit for Neural Network Libraries | TypeScript | 9 | Apache License 2.0 | 2022-03-31 | 2026-07-29 | 2026-07-29 |
 | [sqvae](https://github.com/sony/sqvae) | Pytorch implementation of stochastically quantized variational autoencoder (SQ-VAE) | Python | 197 | Apache License 2.0 | 2022-05-26 | 2026-11-06 | 2022-07-20 |
 | [aibo-development-tutorial](https://github.com/sony/aibo-development-tutorial) | None | None | 9 | Other | 2022-06-28 | 2026-03-04 | 2022-06-30 |
-| [FxNorm-automix](https://github.com/sony/FxNorm-automix) | FxNorm-Automix - Implementation of automatic music mixing systems. We show how we can use wet music data and repurpose it to train a fully automatic mixing system | Python | 149 | MIT License | 2022-08-05 | 2026-12-05 | 2024-03-11 |
+| [FxNorm-automix](https://github.com/sony/FxNorm-automix) | FxNorm-Automix - Implementation of automatic music mixing systems. We show how we can use wet music data and repurpose it to train a fully automatic mixing system | Python | 151 | MIT License | 2022-08-05 | 2026-12-27 | 2024-03-11 |
 | [polar-densification](https://github.com/sony/polar-densification) | None | Python | 34 | MIT License | 2022-09-13 | 2026-08-03 | 2023-03-24 |
 | [nnabla-js](https://github.com/sony/nnabla-js) | None | TypeScript | 1 | Apache License 2.0 | 2022-09-16 | 2026-07-29 | 2026-07-24 |
 | [DiffRoll](https://github.com/sony/DiffRoll) | PyTorch implementation of DiffRoll, a diffusion-based generative automatic music transcription (AMT) model | Jupyter Notebook | 82 | MIT License | 2022-10-11 | 2026-09-26 | 2023-12-06 |
@@ -79,7 +79,7 @@ Statistics Date: 2026-12-26 14:46:10
 | [NeISF](https://github.com/sony/NeISF) | None | Python | 27 | Other | 2024-06-04 | 2026-11-10 | 2025-05-15 |
 | [nnc-desktop](https://github.com/sony/nnc-desktop) | None | TypeScript | 21 | Apache License 2.0 | 2024-06-04 | 2026-11-12 | 2026-07-24 |
 | [soundctm](https://github.com/sony/soundctm) | Pytorch implementation of SoundCTM | Python | 101 | MIT License | 2024-06-04 | 2026-02-27 | 2025-03-31 |
-| [silentcipher](https://github.com/sony/silentcipher) | None | Python | 114 | MIT License | 2024-06-05 | 2026-12-25 | 2024-07-22 |
+| [silentcipher](https://github.com/sony/silentcipher) | None | Python | 115 | MIT License | 2024-06-05 | 2026-12-26 | 2024-07-22 |
 | [MoLA](https://github.com/sony/MoLA) | Pytorch implementation of MoLA | Python | 22 | MIT License | 2024-07-09 | 2026-05-28 | 2025-06-09 |
 | [genwarp](https://github.com/sony/genwarp) | None | Python | 315 | MIT License | 2024-08-06 | 2026-11-13 | 2024-09-26 |
 | [diffusion-timbre-transfer](https://github.com/sony/diffusion-timbre-transfer) | None | Jupyter Notebook | 57 | MIT License | 2024-09-05 | 2026-09-14 | 2024-11-05 |
@@ -162,6 +162,6 @@ Statistics Date: 2026-12-26 14:46:10
 | [syn-omni](https://github.com/sony/syn-omni) | None | Python | 6 | Apache License 2.0 | 2026-10-07 | 2026-11-14 | 2026-12-03 |
 | [ALVR_webclient](https://github.com/sony/ALVR_webclient) | None | Rust | 0 | MIT License | 2026-11-24 | 2026-11-27 | 2026-12-06 |
 | [utadoli](https://github.com/sony/utadoli) | utadoli helps you meet the license obligations of the open source software in what you provide. For one package at one version, it works out the license and obligations of each file that goes into what it builds, keeps the evidence, and has a person approve every conclusion. | Python | 9 | Other | 2026-11-25 | 2026-12-21 | 2026-12-26 |
-| [pp-dac-open](https://github.com/sony/pp-dac-open) | None | Python | 0 | MIT License | 2026-11-26 | 2026-12-21 | 2026-12-21 |
-| [pianopoet-open](https://github.com/sony/pianopoet-open) | None | Python | 2 | MIT License | 2026-11-26 | 2026-12-22 | 2026-12-21 |
+| [pp-dac-open](https://github.com/sony/pp-dac-open) | None | Python | 1 | MIT License | 2026-11-26 | 2026-12-26 | 2026-12-21 |
+| [pianopoet-open](https://github.com/sony/pianopoet-open) | None | Python | 3 | MIT License | 2026-11-26 | 2026-12-26 | 2026-12-21 |
 | [ecp_mpqc](https://github.com/sony/ecp_mpqc) | Official Repo for The Paper "ECP-Bench: Benchmarking and Learning Entertainment Content Promotion with Foundation Models (AAAI'27) | Python | 0 | - | 2026-12-04 | 2026-12-24 | 2026-12-23 |
