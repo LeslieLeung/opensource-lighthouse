@@ -1,15 +1,15 @@
 # Jina AI
 
-共 269 个项目，近半年内活跃项目 14 个，1 个团队， 74293 个 Star。
+共 269 个项目，近半年内活跃项目 14 个，1 个团队， 74288 个 Star。
 
 语言 Top 3：Python, TypeScript, Jupyter Notebook
 
-统计时间：2026-12-30 15:53:41
+统计时间：2026-12-31 16:07:10
 
 | 项目 | 简介 | 语言 | Star 数 | 协议 | 创建时间 | 最后更新时间 | 最后提交时间 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [clip-as-service](https://github.com/jina-ai/clip-as-service) | 🏄 Scalable embedding, reasoning, ranking for images and sentences with CLIP | Python | 12834 | Other | 2018-11-12 | 2026-12-23 | 2024-01-23 |
-| [serve](https://github.com/jina-ai/serve) | ☁️ Build multimodal AI applications with cloud-native stack | Python | 21836 | Apache License 2.0 | 2020-02-13 | 2026-12-30 | 2025-03-24 |
+| [clip-as-service](https://github.com/jina-ai/clip-as-service) | 🏄 Scalable embedding, reasoning, ranking for images and sentences with CLIP | Python | 12833 | Other | 2018-11-12 | 2026-12-30 | 2024-01-23 |
+| [serve](https://github.com/jina-ai/serve) | ☁️ Build multimodal AI applications with cloud-native stack | Python | 21835 | Apache License 2.0 | 2020-02-13 | 2026-12-30 | 2025-03-24 |
 | [examples](https://github.com/jina-ai/examples) | Jina examples and demos to help you get started | Python | 461 | Apache License 2.0 | 2020-02-17 | 2026-11-19 | 2021-11-01 |
 | [docs](https://github.com/jina-ai/docs) | Jina V1 Official Documentation. For the latest one, please check out https://docs.jina.ai | HTML | 34 | - | 2020-03-09 | 2026-06-30 | 2022-06-13 |
 | [jina-hub](https://github.com/jina-ai/jina-hub) | An open-registry for hosting Jina executors via container images | Python | 106 | Apache License 2.0 | 2020-03-15 | 2026-11-12 | 2021-08-31 |
@@ -174,7 +174,7 @@
 | [executor-elasticsearch-indexer](https://github.com/jina-ai/executor-elasticsearch-indexer) | None | Python | 1 | - | 2022-05-06 | 2023-08-21 | 2022-11-24 |
 | [example-grafana-prometheus](https://github.com/jina-ai/example-grafana-prometheus) | Docker compose file to use prometheus and grafana with Jina | None | 1 | - | 2022-05-09 | 2024-07-28 | 2022-10-21 |
 | [helm-charts](https://github.com/jina-ai/helm-charts) | Jina Helm Chart Repository | Mustache | 1 | - | 2022-05-23 | 2023-08-09 | 2023-12-04 |
-| [discoart](https://github.com/jina-ai/discoart) | 🪩 Create Disco Diffusion artworks in one line | Python | 3805 | Other | 2022-06-30 | 2026-12-29 | 2023-05-16 |
+| [discoart](https://github.com/jina-ai/discoart) | 🪩 Create Disco Diffusion artworks in one line | Python | 3804 | Other | 2022-06-30 | 2026-12-31 | 2023-05-16 |
 | [docsQA-status](https://github.com/jina-ai/docsQA-status) | History of DocsQA service availability | Python | 2 | Apache License 2.0 | 2022-07-14 | 2022-07-26 | 2022-09-08 |
 | [jcap](https://github.com/jina-ai/jcap) | A repository for JCAP members to submit their tasks | None | 0 | - | 2022-07-15 | 2022-12-13 | 2022-07-29 |
 | [guided-diffusion](https://github.com/jina-ai/guided-diffusion) | None | Python | 0 | MIT License | 2022-07-15 | 2022-07-16 | 2022-08-04 |
@@ -209,7 +209,7 @@
 | [agentchain](https://github.com/jina-ai/agentchain) | Chain together LLMs for reasoning & orchestrate multiple large models for accomplishing complex tasks | Python | 612 | MIT License | 2023-03-13 | 2026-09-24 | 2023-04-11 |
 | [langchain](https://github.com/jina-ai/langchain) | ⚡ Building applications with LLMs through composability ⚡ | Python | 4 | MIT License | 2023-03-17 | 2026-10-07 | 2023-04-06 |
 | [dev-gpt](https://github.com/jina-ai/dev-gpt) | Your Virtual Development Team | Python | 1861 | Apache License 2.0 | 2023-03-17 | 2026-12-21 | 2023-08-01 |
-| [langchain-serve](https://github.com/jina-ai/langchain-serve) | ⚡ Langchain apps in production using Jina & FastAPI | Python | 1627 | Apache License 2.0 | 2023-03-21 | 2026-12-22 | 2023-09-20 |
+| [langchain-serve](https://github.com/jina-ai/langchain-serve) | ⚡ Langchain apps in production using Jina & FastAPI | Python | 1626 | Apache License 2.0 | 2023-03-21 | 2026-12-31 | 2023-09-20 |
 | [GoldRetriever](https://github.com/jina-ai/GoldRetriever) | Create and host retrieval plugins for ChatGPT in one click | Python | 66 | MIT License | 2023-03-30 | 2026-12-19 | 2023-07-21 |
 | [auto-gpt-web](https://github.com/jina-ai/auto-gpt-web) | Set Your Goals, AI Achieves Them. | TypeScript | 752 | MIT License | 2023-04-04 | 2026-12-25 | 2023-04-13 |
 | [rungpt](https://github.com/jina-ai/rungpt) | An open-source cloud-native of large multi-modal models (LMMs) serving framework. | Python | 167 | Apache License 2.0 | 2023-04-04 | 2026-12-05 | 2023-09-05 |
@@ -242,7 +242,7 @@
 | [chunking](https://github.com/jina-ai/chunking) | None | Python | 7 | - | 2024-06-23 | 2025-04-13 | 2024-07-10 |
 | [late-chunking](https://github.com/jina-ai/late-chunking) | Code for explaining and evaluating late chunking (chunked pooling) | Python | 543 | Apache License 2.0 | 2024-08-06 | 2026-12-10 | 2024-12-23 |
 | [vllm](https://github.com/jina-ai/vllm) | A high-throughput and memory-efficient inference and serving engine for LLMs | Python | 3 | Apache License 2.0 | 2024-08-29 | 2025-04-04 | 2025-01-17 |
-| [meta-prompt](https://github.com/jina-ai/meta-prompt) | For LLMs to better code with Jina API | HTML | 189 | Apache License 2.0 | 2024-10-28 | 2026-12-23 | 2026-12-30 |
+| [meta-prompt](https://github.com/jina-ai/meta-prompt) | For LLMs to better code with Jina API | HTML | 189 | Apache License 2.0 | 2024-10-28 | 2026-12-23 | 2026-12-31 |
 | [llm-query-expansion](https://github.com/jina-ai/llm-query-expansion) | Query Expension for Better Query Embedding using LLMs | Python | 74 | Apache License 2.0 | 2025-01-17 | 2026-12-20 | 2025-02-18 |
 | [node-DeepResearch](https://github.com/jina-ai/node-DeepResearch) | Keep searching, reading webpages, reasoning until it finds the answer (or exceeding the token budget) | TypeScript | 5269 | Apache License 2.0 | 2025-01-26 | 2026-12-30 | 2026-12-25 |
 | [deepsearch-ui](https://github.com/jina-ai/deepsearch-ui) | Jina DeepSearch UI | JavaScript | 128 | Apache License 2.0 | 2025-02-17 | 2026-10-26 | 2025-08-27 |
@@ -261,7 +261,7 @@
 | [mlx-retrieval](https://github.com/jina-ai/mlx-retrieval) | Train embedding and reranker models for retrieval tasks on Apple Silicon with MLX | Python | 188 | Apache License 2.0 | 2025-08-16 | 2026-10-05 | 2025-09-18 |
 | [bof-emnlp2025-embeddings-rerankers-smallLMs-for-better-search](https://github.com/jina-ai/bof-emnlp2025-embeddings-rerankers-smallLMs-for-better-search) | Nov. 7 EMNLP2025 BoF: Embeddings, Rerankers, Small LMs for Better Search | None | 4 | - | 2025-11-07 | 2025-11-17 | 2025-11-07 |
 | [markitdown](https://github.com/jina-ai/markitdown) | Python tool for converting files and office documents to Markdown. | Python | 4 | MIT License | 2025-11-28 | 2026-03-14 | 2025-12-02 |
-| [jzip-compressor](https://github.com/jina-ai/jzip-compressor) | Compression for unit-norm embedding vectors using spherical coordinates | C | 85 | - | 2026-01-21 | 2026-10-13 | 2026-01-23 |
+| [jzip-compressor](https://github.com/jina-ai/jzip-compressor) | Compression for unit-norm embedding vectors using spherical coordinates | C | 84 | - | 2026-01-21 | 2026-12-31 | 2026-01-23 |
 | [embedding-inversion-demo](https://github.com/jina-ai/embedding-inversion-demo) | Embedding Inversion via Conditional Masked Diffusion: recover original text from embedding vectors using parallel denoising. Live demo + training pipeline + technical report. | Python | 61 | Apache License 2.0 | 2026-02-11 | 2026-12-30 | 2026-03-07 |
 | [jina-grep-cli](https://github.com/jina-ai/jina-grep-cli) | Semantic grep powered by Jina embeddings v5 (MLX on Apple Silicon) | Python | 250 | Apache License 2.0 | 2026-02-26 | 2026-12-11 | 2026-05-13 |
 | [embedding-fingerprints](https://github.com/jina-ai/embedding-fingerprints) | Identify which embedding model produced a vector using digit-level tokenization and a tiny transformer | Python | 23 | - | 2026-03-07 | 2026-08-19 | 2026-03-07 |
@@ -272,8 +272,8 @@
 | [cli](https://github.com/jina-ai/cli) | All Jina AI APIs as Unix CLI commands. Search, read, embed, rerank - with pipes. | Python | 183 | Apache License 2.0 | 2026-03-13 | 2026-12-19 | 2026-08-03 |
 | [olmocr-bench](https://github.com/jina-ai/olmocr-bench) | None | Python | 2 | - | 2026-03-16 | 2026-06-30 | 2026-03-17 |
 | [mteb-rteb-news](https://github.com/jina-ai/mteb-rteb-news) | MTEB: Massive Text Embedding Benchmark | None | 0 | Apache License 2.0 | 2026-04-27 | 2026-04-27 | 2026-04-30 |
-| [jina-on-prem](https://github.com/jina-ai/jina-on-prem) | Air-gapped deployment toolkit for Jina AI models | Python | 27 | Apache License 2.0 | 2026-05-21 | 2026-12-28 | 2026-12-28 |
+| [jina-on-prem](https://github.com/jina-ai/jina-on-prem) | Air-gapped deployment toolkit for Jina AI models | Python | 27 | Apache License 2.0 | 2026-05-21 | 2026-12-28 | 2026-12-31 |
 | [dataroom-tpu-models](https://github.com/jina-ai/dataroom-tpu-models) | None | Python | 1 | - | 2026-05-28 | 2026-08-04 | 2026-05-28 |
 | [linkedom](https://github.com/jina-ai/linkedom) | A triple-linked lists based DOM implementation. | None | 0 | ISC License | 2026-09-27 | 2026-09-27 | 2026-09-27 |
-| [security-questions](https://github.com/jina-ai/security-questions) | Closed security questions, labelled answer sets, and baseline metrics for jina-decision-v1, mapped to MITRE ATLAS 2026.11 and OWASP 2026. | Python | 11 | Apache License 2.0 | 2026-12-16 | 2026-12-29 | 2026-12-23 |
+| [security-questions](https://github.com/jina-ai/security-questions) | Closed security questions, labelled answer sets, and baseline metrics for jina-decision-v1, mapped to MITRE ATLAS 2026.11 and OWASP 2026. | Python | 11 | Apache License 2.0 | 2026-12-16 | 2026-12-29 | 2026-12-30 |
 | [node-libcurl-impersonate](https://github.com/jina-ai/node-libcurl-impersonate) | libcurl-impersonate bindings for Node.js | None | 0 | MIT License | 2026-12-29 | 2026-12-29 | 2026-12-29 |

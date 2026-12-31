@@ -1,10 +1,10 @@
 # Hugging Face
 
-A total of 500 projects, 273 active projects in the last six months, 1 teams, and 760545 stars.
+A total of 500 projects, 273 active projects in the last six months, 1 teams, and 761147 stars.
 
 Top 3 Languages: Python, Jupyter Notebook, Rust
 
-Statistics Date: 2026-12-30 15:53:41
+Statistics Date: 2026-12-31 16:07:10
 
 | Project | Description | Language | Number of Stars | License | Creation Date | Last Updated Date | Last Pushed Date |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18,26 +18,26 @@ Statistics Date: 2026-12-30 15:53:41
 | [100-times-faster-nlp](https://github.com/huggingface/100-times-faster-nlp) | 🚀100 Times Faster Natural Language Processing in Python - iPython notebook | HTML | 338 | - | 2018-06-11 | 2026-11-19 | 2018-06-12 |
 | [pytorch-openai-transformer-lm](https://github.com/huggingface/pytorch-openai-transformer-lm) | 🐥A PyTorch implementation of OpenAI's finetuned transformer language model with a script to import the weights pre-trained by OpenAI | Python | 1526 | MIT License | 2018-06-13 | 2026-12-25 | 2021-08-09 |
 | [adversarialnlp](https://github.com/huggingface/adversarialnlp) | A generic library for crafting adversarial NLP examples - WIP | Python | 41 | - | 2018-10-15 | 2026-09-22 | 2018-10-26 |
-| [transformers](https://github.com/huggingface/transformers) | 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training.  | Python | 170518 | Apache License 2.0 | 2018-10-29 | 2026-12-30 | 2026-12-30 |
+| [transformers](https://github.com/huggingface/transformers) | 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training.  | Python | 170558 | Apache License 2.0 | 2018-10-29 | 2026-12-31 | 2026-12-31 |
 | [hmtl](https://github.com/huggingface/hmtl) | 🌊HMTL: Hierarchical Multi-Task Learning - A State-of-the-Art neural network model for several NLP tasks based on PyTorch and AllenNLP | Python | 1195 | MIT License | 2018-10-31 | 2026-12-11 | 2023-08-01 |
 | [rasa_hmtl](https://github.com/huggingface/rasa_hmtl) | RASA wrapper for HMTL: Hierarchical Multi-Task Learning | Python | 29 | - | 2018-12-06 | 2026-09-22 | 2018-12-10 |
 | [bert-syntax](https://github.com/huggingface/bert-syntax) | Assessing syntactic abilities of BERT | Python | 39 | Apache License 2.0 | 2019-01-08 | 2026-09-24 | 2019-07-18 |
-| [pytorch-image-models](https://github.com/huggingface/pytorch-image-models) | The largest collection of PyTorch image encoders / backbones. Including train, eval, inference, export scripts, and pretrained weights -- ResNet, ResNeXT, EfficientNet, NFNet, Vision Transformer (ViT), MobileNetV4, MobileNet-V3 & V2, RegNet, DPN, CSPNet, Swin Transformer, MaxViT, CoAtNet, ConvNeXt, and more | Python | 37373 | Apache License 2.0 | 2019-02-02 | 2026-12-30 | 2026-12-30 |
+| [pytorch-image-models](https://github.com/huggingface/pytorch-image-models) | The largest collection of PyTorch image encoders / backbones. Including train, eval, inference, export scripts, and pretrained weights -- ResNet, ResNeXT, EfficientNet, NFNet, Vision Transformer (ViT), MobileNetV4, MobileNet-V3 & V2, RegNet, DPN, CSPNet, Swin Transformer, MaxViT, CoAtNet, ConvNeXt, and more | Python | 37375 | Apache License 2.0 | 2019-02-02 | 2026-12-31 | 2026-12-30 |
 | [snapchat-lens-api](https://github.com/huggingface/snapchat-lens-api) | Type definitions for Snapchat Lenses scripting | None | 14 | - | 2019-03-20 | 2026-06-11 | 2019-04-15 |
-| [knockknock](https://github.com/huggingface/knockknock) | 🚪✊Knock Knock: Get notified when your training ends with only two additional lines of code | Python | 2827 | MIT License | 2019-03-20 | 2026-12-30 | 2023-06-23 |
+| [knockknock](https://github.com/huggingface/knockknock) | 🚪✊Knock Knock: Get notified when your training ends with only two additional lines of code | Python | 2826 | MIT License | 2019-03-20 | 2026-12-31 | 2023-06-23 |
 | [pytorch-pretrained-BigGAN](https://github.com/huggingface/pytorch-pretrained-BigGAN) | 🦋A PyTorch implementation of BigGAN with pretrained weights and conversion scripts. | Python | 1037 | MIT License | 2019-03-21 | 2026-12-12 | 2021-02-12 |
 | [transfer-learning-conv-ai](https://github.com/huggingface/transfer-learning-conv-ai) | 🦄 State-of-the-Art Conversational AI with Transfer Learning | Python | 1757 | MIT License | 2019-05-07 | 2026-12-10 | 2023-06-12 |
 | [naacl_transfer_learning_tutorial](https://github.com/huggingface/naacl_transfer_learning_tutorial) | Repository of code for the tutorial on Transfer Learning in NLP held at NAACL 2019 in Minneapolis, MN, USA | Python | 723 | MIT License | 2019-05-15 | 2026-12-18 | 2019-10-16 |
 | [xlnet](https://github.com/huggingface/xlnet) | XLNet: Generalized Autoregressive Pretraining for Language Understanding | Python | 26 | Apache License 2.0 | 2019-06-27 | 2026-09-17 | 2019-06-27 |
 | [swift-coreml-transformers](https://github.com/huggingface/swift-coreml-transformers) | Swift Core ML 3 implementations of GPT-2, DistilGPT-2, BERT, and DistilBERT for Question answering. Other Transformers coming soon! | Swift | 1677 | Apache License 2.0 | 2019-06-27 | 2026-12-26 | 2023-11-24 |
-| [sentence-transformers](https://github.com/huggingface/sentence-transformers) | State-of-the-Art Embeddings, Retrieval, and Reranking | Python | 19447 | Apache License 2.0 | 2019-07-24 | 2026-12-30 | 2026-12-30 |
-| [tokenizers](https://github.com/huggingface/tokenizers) | 💥 Fast State-of-the-Art Tokenizers optimized for Research and Production | Rust | 11460 | Apache License 2.0 | 2019-11-01 | 2026-12-30 | 2026-12-29 |
+| [sentence-transformers](https://github.com/huggingface/sentence-transformers) | State-of-the-Art Embeddings, Retrieval, and Reranking | Python | 19449 | Apache License 2.0 | 2019-07-24 | 2026-12-31 | 2026-12-30 |
+| [tokenizers](https://github.com/huggingface/tokenizers) | 💥 Fast State-of-the-Art Tokenizers optimized for Research and Production | Rust | 11463 | Apache License 2.0 | 2019-11-01 | 2026-12-31 | 2026-12-29 |
 | [tflite-android-transformers](https://github.com/huggingface/tflite-android-transformers) | DistilBERT / GPT-2 for on-device inference thanks to TensorFlow Lite with Android demo apps | Java | 420 | Apache License 2.0 | 2019-11-13 | 2026-12-11 | 2023-07-25 |
 | [node-question-answering](https://github.com/huggingface/node-question-answering) | Fast and production-ready question answering in Node.js | TypeScript | 460 | Apache License 2.0 | 2020-01-24 | 2026-12-28 | 2023-07-18 |
-| [blog](https://github.com/huggingface/blog) | Public repo for HF blog posts | Jupyter Notebook | 3610 | - | 2020-02-14 | 2026-12-26 | 2026-12-29 |
+| [blog](https://github.com/huggingface/blog) | Public repo for HF blog posts | Jupyter Notebook | 3611 | - | 2020-02-14 | 2026-12-30 | 2026-12-31 |
 | [awesome-papers](https://github.com/huggingface/awesome-papers) | Papers & presentation materials from Hugging Face's internal science day | None | 2056 | - | 2020-03-11 | 2026-12-22 | 2020-10-31 |
-| [datasets](https://github.com/huggingface/datasets) | 🤗 The largest hub of ready-to-use datasets for AI models with fast, easy-to-use and efficient data manipulation tools | Python | 22294 | Apache License 2.0 | 2020-03-26 | 2026-12-30 | 2026-12-30 |
-| [trl](https://github.com/huggingface/trl) | Train transformer language models with reinforcement learning. | Python | 20130 | Apache License 2.0 | 2020-03-27 | 2026-12-30 | 2026-12-30 |
+| [datasets](https://github.com/huggingface/datasets) | 🤗 The largest hub of ready-to-use datasets for AI models with fast, easy-to-use and efficient data manipulation tools | Python | 22298 | Apache License 2.0 | 2020-03-26 | 2026-12-31 | 2026-12-30 |
+| [trl](https://github.com/huggingface/trl) | Train transformer language models with reinforcement learning. | Python | 20136 | Apache License 2.0 | 2020-03-27 | 2026-12-31 | 2026-12-31 |
 | [datasets-viewer](https://github.com/huggingface/datasets-viewer) | Viewer for the 🤗 datasets library.  | Python | 87 | - | 2020-05-27 | 2026-06-13 | 2021-07-30 |
 | [notebooks](https://github.com/huggingface/notebooks) | Notebooks using the Hugging Face libraries 🤗 | Jupyter Notebook | 4689 | Apache License 2.0 | 2020-06-15 | 2026-12-28 | 2026-12-24 |
 | [model_card](https://github.com/huggingface/model_card) | None | None | 31 | Apache License 2.0 | 2020-06-24 | 2026-12-30 | 2021-09-27 |
@@ -45,13 +45,13 @@ Statistics Date: 2026-12-30 15:53:41
 | [widgets-server](https://github.com/huggingface/widgets-server) | Public helpers for huggingface.co. Now lives in https://github.com/huggingface/huggingface_hub | TypeScript | 13 | - | 2020-07-13 | 2026-06-11 | 2022-07-10 |
 | [hfapi](https://github.com/huggingface/hfapi) | Simple Python client for the Hugging Face Inference API | Python | 75 | MIT License | 2020-07-14 | 2026-09-13 | 2020-08-18 |
 | [spm_precompiled](https://github.com/huggingface/spm_precompiled) | Highly specialized crate to parse and use `google/sentencepiece` 's precompiled_charsmap in `tokenizers` | Rust | 23 | Apache License 2.0 | 2020-09-15 | 2026-09-23 | 2026-09-23 |
-| [accelerate](https://github.com/huggingface/accelerate) | 🚀 A simple way to launch, train, and use PyTorch models on almost any device and distributed configuration, automatic mixed precision (including fp8), and easy-to-configure FSDP and DeepSpeed support | Python | 9999 | Apache License 2.0 | 2020-10-30 | 2026-12-30 | 2026-12-30 |
+| [accelerate](https://github.com/huggingface/accelerate) | 🚀 A simple way to launch, train, and use PyTorch models on almost any device and distributed configuration, automatic mixed precision (including fp8), and easy-to-configure FSDP and DeepSpeed support | Python | 10000 | Apache License 2.0 | 2020-10-30 | 2026-12-31 | 2026-12-31 |
 | [block_movement_pruning](https://github.com/huggingface/block_movement_pruning) | Block Sparse movement pruning | Python | 84 | - | 2020-11-03 | 2026-09-17 | 2020-11-26 |
 | [efficient_scripts](https://github.com/huggingface/efficient_scripts) | None | Python | 11 | - | 2020-11-10 | 2026-09-22 | 2020-12-15 |
 | [datasets-tagging](https://github.com/huggingface/datasets-tagging) | A Streamlit app to add structured tags to a dataset card | Python | 23 | - | 2020-11-27 | 2026-06-13 | 2022-06-30 |
 | [flax_bert](https://github.com/huggingface/flax_bert) | None | Python | 1 | Apache License 2.0 | 2020-12-09 | 2026-09-17 | 2020-12-09 |
-| [autotrain-advanced](https://github.com/huggingface/autotrain-advanced) | 🤗 AutoTrain Advanced | Python | 4623 | Apache License 2.0 | 2020-12-15 | 2026-12-27 | 2026-11-20 |
-| [huggingface_hub](https://github.com/huggingface/huggingface_hub) | The official CLI and Python client for the Hugging Face Hub. | Python | 4180 | Apache License 2.0 | 2020-12-22 | 2026-12-30 | 2026-12-30 |
+| [autotrain-advanced](https://github.com/huggingface/autotrain-advanced) | 🤗 AutoTrain Advanced | Python | 4622 | Apache License 2.0 | 2020-12-15 | 2026-12-31 | 2026-11-20 |
+| [huggingface_hub](https://github.com/huggingface/huggingface_hub) | The official CLI and Python client for the Hugging Face Hub. | Python | 4184 | Apache License 2.0 | 2020-12-22 | 2026-12-31 | 2026-12-31 |
 | [nn_pruning](https://github.com/huggingface/nn_pruning) | Prune a model while finetuning or training. | Jupyter Notebook | 409 | Apache License 2.0 | 2020-12-22 | 2026-11-19 | 2022-06-21 |
 | [api-inference-community](https://github.com/huggingface/api-inference-community) | None | Python | 173 | Apache License 2.0 | 2020-12-30 | 2026-12-21 | 2026-05-26 |
 | [diff2html](https://github.com/huggingface/diff2html) | Pretty diff to html javascript library (diff2html) | TypeScript | 8 | MIT License | 2021-02-25 | 2026-06-13 | 2026-04-03 |
@@ -63,8 +63,8 @@ Statistics Date: 2026-12-30 15:53:41
 | [optimum](https://github.com/huggingface/optimum) | 🚀 Accelerate inference and training of 🤗 Transformers, Diffusers, TIMM and Sentence Transformers with easy to use hardware optimization tools | Python | 3561 | Apache License 2.0 | 2021-07-20 | 2026-12-30 | 2026-12-14 |
 | [data-measurements-tool](https://github.com/huggingface/data-measurements-tool) | Developing tools to automatically analyze datasets | Python | 75 | Apache License 2.0 | 2021-07-20 | 2026-09-23 | 2026-09-23 |
 | [s3prl](https://github.com/huggingface/s3prl) | Self-Supervised Speech Pre-training and Representation Learning Toolkit. | None | 5 | MIT License | 2021-07-22 | 2026-09-17 | 2021-09-01 |
-| [dataset-viewer](https://github.com/huggingface/dataset-viewer) | Backend that powers the dataset viewer on Hugging Face dataset pages through a public API. | Python | 920 | Apache License 2.0 | 2021-07-26 | 2026-12-29 | 2026-12-30 |
-| [course](https://github.com/huggingface/course) | The Hugging Face course on Transformers | MDX | 4486 | Apache License 2.0 | 2021-08-13 | 2026-12-30 | 2026-12-29 |
+| [dataset-viewer](https://github.com/huggingface/dataset-viewer) | Backend that powers the dataset viewer on Hugging Face dataset pages through a public API. | Python | 920 | Apache License 2.0 | 2021-07-26 | 2026-12-29 | 2026-12-31 |
+| [course](https://github.com/huggingface/course) | The Hugging Face course on Transformers | MDX | 4487 | Apache License 2.0 | 2021-08-13 | 2026-12-31 | 2026-12-29 |
 | [doc-builder](https://github.com/huggingface/doc-builder) | The package used to build the documentation of our Hugging Face repos | Python | 147 | Apache License 2.0 | 2021-09-01 | 2026-12-17 | 2026-12-28 |
 | [workshops](https://github.com/huggingface/workshops) | Materials for workshops on the Hugging Face ecosystem | Jupyter Notebook | 151 | Apache License 2.0 | 2021-09-17 | 2026-09-23 | 2026-09-23 |
 | [allennlp](https://github.com/huggingface/allennlp) | An open-source NLP research library, built on PyTorch. | Python | 9 | Apache License 2.0 | 2021-10-05 | 2026-12-30 | 2026-10-14 |
@@ -80,7 +80,7 @@ Statistics Date: 2026-12-30 15:53:41
 | [RL-model-card-template](https://github.com/huggingface/RL-model-card-template) | Model card template  | None | 2 | - | 2022-03-01 | 2026-09-17 | 2022-03-01 |
 | [optimum-habana](https://github.com/huggingface/optimum-habana) | Easy and lightning fast training of 🤗 Transformers on Habana Gaudi processor (HPU) | Python | 213 | Apache License 2.0 | 2022-03-01 | 2026-11-25 | 2026-12-14 |
 | [huggingface-sagemaker-snowflake-example](https://github.com/huggingface/huggingface-sagemaker-snowflake-example) | None | Python | 4 | - | 2022-03-15 | 2026-09-17 | 2022-04-05 |
-| [hub-docs](https://github.com/huggingface/hub-docs) | Docs of the Hugging Face Hub | TypeScript | 644 | Apache License 2.0 | 2022-03-16 | 2026-12-27 | 2026-12-30 |
+| [hub-docs](https://github.com/huggingface/hub-docs) | Docs of the Hugging Face Hub | TypeScript | 644 | Apache License 2.0 | 2022-03-16 | 2026-12-27 | 2026-12-31 |
 | [community-events](https://github.com/huggingface/community-events) | Place where folks can contribute to 🤗 community events | Jupyter Notebook | 427 | - | 2022-03-23 | 2026-09-17 | 2023-12-07 |
 | [evaluate](https://github.com/huggingface/evaluate) | 🤗 Evaluate: A library for easily evaluating machine learning models and datasets. | Python | 2503 | Apache License 2.0 | 2022-03-30 | 2026-12-26 | 2026-11-16 |
 | [amazon-eks-ami](https://github.com/huggingface/amazon-eks-ami) | Packer configuration for building a custom EKS AMI | Shell | 2 | MIT No Attribution | 2022-04-08 | 2026-09-17 | 2022-04-13 |
@@ -90,10 +90,10 @@ Statistics Date: 2026-12-30 15:53:41
 | [deep-rl-class](https://github.com/huggingface/deep-rl-class) | This repo contains the Hugging Face Deep Reinforcement Learning Course. | MDX | 5130 | Apache License 2.0 | 2022-04-21 | 2026-12-30 | 2026-11-17 |
 | [exporters](https://github.com/huggingface/exporters) | Export Hugging Face models to Core ML and TensorFlow Lite | Python | 696 | Apache License 2.0 | 2022-05-23 | 2026-11-21 | 2024-07-23 |
 | [optimum-intel](https://github.com/huggingface/optimum-intel) | 🤗 Optimum Intel: Accelerate inference with Intel optimization tools | Jupyter Notebook | 645 | Apache License 2.0 | 2022-05-25 | 2026-12-30 | 2026-12-30 |
-| [diffusers](https://github.com/huggingface/diffusers) | 🤗 Diffusers: State-of-the-art diffusion models for image, video, and audio generation in PyTorch. | Python | 35212 | Apache License 2.0 | 2022-05-30 | 2026-12-30 | 2026-12-30 |
+| [diffusers](https://github.com/huggingface/diffusers) | 🤗 Diffusers: State-of-the-art diffusion models for image, video, and audio generation in PyTorch. | Python | 35216 | Apache License 2.0 | 2022-05-30 | 2026-12-31 | 2026-12-31 |
 | [ViZDoom](https://github.com/huggingface/ViZDoom) | Doom-based AI Research Platform for Reinforcement Learning from Raw Visual Information. :godmode: | C++ | 2 | - | 2022-06-11 | 2026-06-11 | 2026-04-03 |
 | [ML-Agents-Training-Executables](https://github.com/huggingface/ML-Agents-Training-Executables) | This repo contains the Unity ML-Agents environments' executables for Windows, Mac and Linux | None | 4 | - | 2022-06-20 | 2026-09-17 | 2022-06-20 |
-| [setfit](https://github.com/huggingface/setfit) | Efficient few-shot learning with Sentence Transformers | Jupyter Notebook | 2893 | Apache License 2.0 | 2022-06-30 | 2026-12-28 | 2026-11-17 |
+| [setfit](https://github.com/huggingface/setfit) | Efficient few-shot learning with Sentence Transformers | Jupyter Notebook | 2894 | Apache License 2.0 | 2022-06-30 | 2026-12-31 | 2026-11-17 |
 | [huggingface_tianshou](https://github.com/huggingface/huggingface_tianshou) | Additional code for Tianshou to load and upload models from the Hub. | None | 2 | - | 2022-07-06 | 2026-09-17 | 2022-07-06 |
 | [bloom-jax-inference](https://github.com/huggingface/bloom-jax-inference) | None | Python | 66 | - | 2022-07-07 | 2026-09-17 | 2022-08-02 |
 | [diffusers_all](https://github.com/huggingface/diffusers_all) | None | None | 12 | Apache License 2.0 | 2022-07-13 | 2026-09-17 | 2022-07-13 |
@@ -107,14 +107,14 @@ Statistics Date: 2026-12-30 15:53:41
 | [distill-bloom-deepspeed](https://github.com/huggingface/distill-bloom-deepspeed) | Teacher - student distillation using DeepSpeed | Python | 20 | - | 2022-10-06 | 2026-09-17 | 2022-10-07 |
 | [datablations](https://github.com/huggingface/datablations) | Scaling Data-Constrained Language Models | Jupyter Notebook | 353 | Apache License 2.0 | 2022-10-06 | 2026-11-27 | 2025-06-28 |
 | [olm-training](https://github.com/huggingface/olm-training) | Repo for training MLMs, CLMs, or T5-type models on the OLM pretraining data, but it should work with any hugging face text dataset. | Python | 98 | Apache License 2.0 | 2022-10-07 | 2026-06-25 | 2023-02-09 |
-| [text-generation-inference](https://github.com/huggingface/text-generation-inference) | Large Language Model Text Generation Inference | Python | 10858 | Apache License 2.0 | 2022-10-08 | 2026-12-30 | 2026-03-21 |
+| [text-generation-inference](https://github.com/huggingface/text-generation-inference) | Large Language Model Text Generation Inference | Python | 10857 | Apache License 2.0 | 2022-10-08 | 2026-12-31 | 2026-03-21 |
 | [competitions](https://github.com/huggingface/competitions) | None | Python | 126 | Apache License 2.0 | 2022-10-12 | 2026-10-06 | 2026-11-17 |
 | [diffusion-models-class](https://github.com/huggingface/diffusion-models-class) | Materials for the Hugging Face Diffusion Models Course | Jupyter Notebook | 4408 | Apache License 2.0 | 2022-10-13 | 2026-12-29 | 2026-11-17 |
 | [Megatron-LM](https://github.com/huggingface/Megatron-LM) | Ongoing research training transformer models at scale | Python | 18 | Other | 2022-10-17 | 2026-09-17 | 2023-07-27 |
 | [hf-endpoints-emulator](https://github.com/huggingface/hf-endpoints-emulator) | Local emulator for Hugging Face Inference Endpoints customer handlers | Python | 25 | MIT License | 2022-11-02 | 2026-10-21 | 2026-09-23 |
 | [roots-search-tool](https://github.com/huggingface/roots-search-tool) | Scripts supporting the development and serving the Roots Search Tool - https://hf.co/spaces/bigscience-data/roots-search | Jupyter Notebook | 10 | - | 2022-11-02 | 2026-06-11 | 2023-03-10 |
 | [disaggregators](https://github.com/huggingface/disaggregators) | 🤗 Disaggregators: Curated data labelers for in-depth analysis. | Python | 70 | Apache License 2.0 | 2022-11-10 | 2026-08-01 | 2023-02-08 |
-| [peft](https://github.com/huggingface/peft) | 🤗 PEFT: State-of-the-art Parameter-Efficient Fine-Tuning. | Python | 22088 | Apache License 2.0 | 2022-11-25 | 2026-12-30 | 2026-12-23 |
+| [peft](https://github.com/huggingface/peft) | 🤗 PEFT: State-of-the-art Parameter-Efficient Fine-Tuning. | Python | 22090 | Apache License 2.0 | 2022-11-25 | 2026-12-31 | 2026-12-23 |
 | [jat](https://github.com/huggingface/jat) | General multi-task deep RL Agent | Python | 186 | Apache License 2.0 | 2022-11-25 | 2026-12-05 | 2026-09-23 |
 | [swift-coreml-diffusers](https://github.com/huggingface/swift-coreml-diffusers) | Swift app demonstrating Core ML Stable Diffusion | Swift | 2745 | Apache License 2.0 | 2022-12-13 | 2026-12-23 | 2025-11-06 |
 | [hf_transfer](https://github.com/huggingface/hf_transfer) | None | Rust | 585 | Apache License 2.0 | 2022-12-16 | 2026-12-16 | 2026-09-29 |
@@ -125,12 +125,12 @@ Statistics Date: 2026-12-30 15:53:41
 | [fuego](https://github.com/huggingface/fuego) | [WIP] A 🔥 interface for running code in the cloud | Python | 86 | Apache License 2.0 | 2023-01-16 | 2026-11-06 | 2026-09-23 |
 | [rlhf-interface](https://github.com/huggingface/rlhf-interface) | None | Python | 36 | - | 2023-01-27 | 2026-11-25 | 2026-09-24 |
 | [optimum-neuron](https://github.com/huggingface/optimum-neuron) | Training and inference on AWS Trainium and Inferentia chips. | Jupyter Notebook | 271 | Apache License 2.0 | 2023-02-01 | 2026-12-08 | 2026-12-30 |
-| [huggingface.js](https://github.com/huggingface/huggingface.js) | Use Hugging Face with JavaScript | TypeScript | 2669 | MIT License | 2023-02-06 | 2026-12-30 | 2026-12-30 |
+| [huggingface.js](https://github.com/huggingface/huggingface.js) | Use Hugging Face with JavaScript | TypeScript | 2672 | MIT License | 2023-02-06 | 2026-12-31 | 2026-12-31 |
 | [helm-publish-action](https://github.com/huggingface/helm-publish-action) | Github Action to simplify Helm Chart publish into a registry | Shell | 5 | Apache License 2.0 | 2023-02-09 | 2026-08-28 | 2026-09-24 |
-| [transformers.js](https://github.com/huggingface/transformers.js) | State-of-the-art Machine Learning for the web. Run 🤗 Transformers directly in your browser, with no need for a server! | JavaScript | 16543 | Apache License 2.0 | 2023-02-13 | 2026-12-30 | 2026-12-28 |
+| [transformers.js](https://github.com/huggingface/transformers.js) | State-of-the-art Machine Learning for the web. Run 🤗 Transformers directly in your browser, with no need for a server! | JavaScript | 16544 | Apache License 2.0 | 2023-02-13 | 2026-12-31 | 2026-12-31 |
 | [llm-vscode](https://github.com/huggingface/llm-vscode) | LLM powered development for VSCode | TypeScript | 1312 | Apache License 2.0 | 2023-02-16 | 2026-12-28 | 2026-09-23 |
 | [open-muse](https://github.com/huggingface/open-muse) | Open reproduction of MUSE for fast text2image generation.  | Python | 361 | Apache License 2.0 | 2023-02-16 | 2026-11-12 | 2024-06-01 |
-| [chat-ui](https://github.com/huggingface/chat-ui) | The open source codebase powering HuggingChat | TypeScript | 11100 | Apache License 2.0 | 2023-02-17 | 2026-12-29 | 2026-12-26 |
+| [chat-ui](https://github.com/huggingface/chat-ui) | The open source codebase powering HuggingChat | TypeScript | 11101 | Apache License 2.0 | 2023-02-17 | 2026-12-31 | 2026-12-26 |
 | [helm-common](https://github.com/huggingface/helm-common) | Common chart for our helm charts | Mustache | 6 | Apache License 2.0 | 2023-02-22 | 2026-09-23 | 2026-09-24 |
 | [gaia](https://github.com/huggingface/gaia) | Hugging Face and Pyserini interoperability | Jupyter Notebook | 20 | - | 2023-02-23 | 2026-09-17 | 2023-05-18 |
 | [audio-transformers-course](https://github.com/huggingface/audio-transformers-course) | The Hugging Face Course on Transformers for Audio | MDX | 542 | Apache License 2.0 | 2023-02-28 | 2026-12-17 | 2026-11-17 |
@@ -142,7 +142,7 @@ Statistics Date: 2026-12-30 15:53:41
 | [python-readability](https://github.com/huggingface/python-readability) | fast python port of arc90's readability tool, updated to match latest readability.js! | Python | 5 | Apache License 2.0 | 2023-03-07 | 2026-09-17 | 2024-12-31 |
 | [llm_training_handbook](https://github.com/huggingface/llm_training_handbook) | An open collection of methodologies to help with successful training of large language models. | Python | 571 | Creative Commons Attribution Share Alike 4.0 International | 2023-03-08 | 2026-12-30 | 2024-02-15 |
 | [instruction-tuned-sd](https://github.com/huggingface/instruction-tuned-sd) | Code for instruction-tuning Stable Diffusion. | Python | 250 | Apache License 2.0 | 2023-03-17 | 2026-07-01 | 2024-02-16 |
-| [unity-api](https://github.com/huggingface/unity-api) | None | C# | 359 | Apache License 2.0 | 2023-03-27 | 2026-10-08 | 2024-06-10 |
+| [unity-api](https://github.com/huggingface/unity-api) | None | C# | 360 | Apache License 2.0 | 2023-03-27 | 2026-12-30 | 2024-06-10 |
 | [optimum-furiosa](https://github.com/huggingface/optimum-furiosa) | Accelerated inference of 🤗 models using FuriosaAI NPU chips.  | Jupyter Notebook | 27 | Apache License 2.0 | 2023-04-03 | 2026-10-06 | 2026-11-17 |
 | [semver-release-action](https://github.com/huggingface/semver-release-action) | None | JavaScript | 20 | Apache License 2.0 | 2023-04-06 | 2026-09-23 | 2026-09-23 |
 | [zapier](https://github.com/huggingface/zapier) | Hugging Face's Zapier Integration 🤗⚡️ | JavaScript | 50 | Apache License 2.0 | 2023-04-07 | 2026-09-17 | 2023-04-12 |
@@ -150,9 +150,9 @@ Statistics Date: 2026-12-30 15:53:41
 | [optimum-benchmark](https://github.com/huggingface/optimum-benchmark) | 🏋️ A unified multi-backend utility for benchmarking Transformers, Timm, PEFT, Diffusers and Sentence-Transformers with full support of Optimum's hardware optimizations & quantization schemes. | Python | 340 | Apache License 2.0 | 2023-04-26 | 2026-11-28 | 2026-11-10 |
 | [llm.nvim](https://github.com/huggingface/llm.nvim) | LLM powered development for Neovim | Lua | 1197 | Apache License 2.0 | 2023-05-07 | 2026-12-25 | 2026-12-25 |
 | [gym-games](https://github.com/huggingface/gym-games) | A gym version of various games for reinforcenment learning. | None | 9 | - | 2023-05-09 | 2026-09-17 | 2023-03-08 |
-| [swift-transformers](https://github.com/huggingface/swift-transformers) | Swift Package to implement a transformers-like API in Swift | Swift | 1370 | Apache License 2.0 | 2023-05-11 | 2026-12-16 | 2026-11-06 |
+| [swift-transformers](https://github.com/huggingface/swift-transformers) | Swift Package to implement a transformers-like API in Swift | Swift | 1371 | Apache License 2.0 | 2023-05-11 | 2026-12-31 | 2026-12-31 |
 | [swift-chat](https://github.com/huggingface/swift-chat) | Mac app to demonstrate swift-transformers | Swift | 596 | Apache License 2.0 | 2023-05-11 | 2026-10-29 | 2024-07-29 |
-| [diffusers.js](https://github.com/huggingface/diffusers.js) | Diffusers.js: image, video and music generation in your browser | TypeScript | 355 | Apache License 2.0 | 2023-05-23 | 2026-12-30 | 2026-12-22 |
+| [diffusers.js](https://github.com/huggingface/diffusers.js) | Diffusers.js: image, video, music and 3D generation in your browser | TypeScript | 355 | Apache License 2.0 | 2023-05-23 | 2026-12-30 | 2026-12-30 |
 | [rl-baselines3-zoo-update](https://github.com/huggingface/rl-baselines3-zoo-update) | A training framework for Stable Baselines3 reinforcement learning agents, with hyperparameter optimization and pre-trained agents included. | Python | 7 | MIT License | 2023-05-23 | 2026-10-14 | 2026-10-14 |
 | [accelerate-wip](https://github.com/huggingface/accelerate-wip) | 🚀 A simple way to train and use PyTorch models with multi-GPU, TPU, mixed-precision | Python | 21 | Apache License 2.0 | 2023-06-02 | 2026-12-30 | 2023-06-07 |
 | [nfsserve](https://github.com/huggingface/nfsserve) | A Rust NFS Server implementation | Rust | 779 | BSD 3-Clause "New" or "Revised" License | 2023-06-05 | 2026-12-18 | 2026-10-20 |
@@ -160,11 +160,11 @@ Statistics Date: 2026-12-30 15:53:41
 | [chug](https://github.com/huggingface/chug) | Minimal sharded dataset loaders, decoders, and utils for multi-modal document, image, and text datasets. | Python | 162 | Apache License 2.0 | 2023-06-06 | 2026-09-17 | 2024-04-03 |
 | [ml-agents-patch](https://github.com/huggingface/ml-agents-patch) | The Unity Machine Learning Agents Toolkit (ML-Agents) is an open-source project that enables games and simulations to serve as environments for training intelligent agents using deep reinforcement learning and imitation learning. | C# | 16 | Other | 2023-06-09 | 2026-10-14 | 2026-10-14 |
 | [pixparse](https://github.com/huggingface/pixparse) | Pixel Parsing. A reproduction of OCR-free end-to-end document understanding models with open data | Python | 25 | - | 2023-06-13 | 2026-09-17 | 2024-07-30 |
-| [datatrove](https://github.com/huggingface/datatrove) | Freeing data processing from scripting madness by providing a set of platform-agnostic customizable pipeline processing blocks. | Python | 3493 | Apache License 2.0 | 2023-06-14 | 2026-12-30 | 2026-12-29 |
-| [candle](https://github.com/huggingface/candle) | Minimalist ML framework for Rust | Rust | 21616 | Apache License 2.0 | 2023-06-19 | 2026-12-30 | 2026-12-17 |
+| [datatrove](https://github.com/huggingface/datatrove) | Freeing data processing from scripting madness by providing a set of platform-agnostic customizable pipeline processing blocks. | Python | 3494 | Apache License 2.0 | 2023-06-14 | 2026-12-31 | 2026-12-29 |
+| [candle](https://github.com/huggingface/candle) | Minimalist ML framework for Rust | Rust | 21625 | Apache License 2.0 | 2023-06-19 | 2026-12-31 | 2026-12-17 |
 | [discord-bots](https://github.com/huggingface/discord-bots) | None | Python | 55 | - | 2023-06-20 | 2026-12-30 | 2026-09-23 |
 | [dana](https://github.com/huggingface/dana) | Test/benchmark regression and comparison system with dashboard | JavaScript | 2 | Apache License 2.0 | 2023-07-12 | 2026-09-17 | 2023-07-13 |
-| [open_asr_leaderboard](https://github.com/huggingface/open_asr_leaderboard) | None | Python | 298 | Apache License 2.0 | 2023-07-12 | 2026-12-30 | 2026-12-30 |
+| [open_asr_leaderboard](https://github.com/huggingface/open_asr_leaderboard) | None | Python | 302 | Apache License 2.0 | 2023-07-12 | 2026-12-31 | 2026-12-31 |
 | [hf-hub](https://github.com/huggingface/hf-hub) | Rust client for the huggingface hub aiming for minimal subset of features over `huggingface-hub` python package | Rust | 356 | Apache License 2.0 | 2023-07-19 | 2026-12-25 | 2026-12-22 |
 | [that_is_good_data](https://github.com/huggingface/that_is_good_data) | None | None | 65 | Apache License 2.0 | 2023-07-19 | 2026-09-17 | 2023-08-07 |
 | [m4-logs](https://github.com/huggingface/m4-logs) | M4 experiment logbook | None | 59 | Apache License 2.0 | 2023-08-02 | 2026-09-17 | 2023-08-21 |
@@ -173,11 +173,11 @@ Statistics Date: 2026-12-30 15:53:41
 | [autotrain-advanced-api](https://github.com/huggingface/autotrain-advanced-api) | None | Dockerfile | 4 | - | 2023-08-18 | 2026-09-17 | 2023-08-18 |
 | [test-actions](https://github.com/huggingface/test-actions) | None | None | 0 | - | 2023-08-22 | 2026-09-17 | 2026-09-17 |
 | [autogptq-index](https://github.com/huggingface/autogptq-index) | A GitHub Pages hosting AutoGPTQ wheels | HTML | 8 | MIT License | 2023-08-23 | 2026-09-17 | 2024-03-01 |
-| [alignment-handbook](https://github.com/huggingface/alignment-handbook) | Robust recipes to align language models with human and AI preferences | Python | 5739 | Apache License 2.0 | 2023-08-25 | 2026-12-27 | 2026-09-23 |
+| [alignment-handbook](https://github.com/huggingface/alignment-handbook) | Robust recipes to align language models with human and AI preferences | Python | 5739 | Apache License 2.0 | 2023-08-25 | 2026-12-31 | 2026-09-23 |
 | [hub-js-utils](https://github.com/huggingface/hub-js-utils) | None | JavaScript | 1 | - | 2023-08-25 | 2026-09-17 | 2023-08-25 |
 | [optimum-amd](https://github.com/huggingface/optimum-amd) | AMD related optimizations for transformer models | Jupyter Notebook | 102 | MIT License | 2023-09-10 | 2026-11-14 | 2026-11-17 |
-| [nanotron](https://github.com/huggingface/nanotron) | Minimalistic large language model 3D-parallelism training | Python | 2899 | Apache License 2.0 | 2023-09-11 | 2026-12-30 | 2026-10-08 |
-| [computer-vision-course](https://github.com/huggingface/computer-vision-course) | This repo is the homebase of a community driven course on Computer Vision with Neural Networks. Feel free to join us on the Hugging Face discord: hf.co/join/discord | Jupyter Notebook | 926 | MIT License | 2023-09-18 | 2026-12-26 | 2026-11-16 |
+| [nanotron](https://github.com/huggingface/nanotron) | Minimalistic large language model 3D-parallelism training | Python | 2901 | Apache License 2.0 | 2023-09-11 | 2026-12-31 | 2026-10-08 |
+| [computer-vision-course](https://github.com/huggingface/computer-vision-course) | This repo is the homebase of a community driven course on Computer Vision with Neural Networks. Feel free to join us on the Hugging Face discord: hf.co/join/discord | Jupyter Notebook | 927 | MIT License | 2023-09-18 | 2026-12-31 | 2026-11-16 |
 | [sharp-transformers](https://github.com/huggingface/sharp-transformers) | A Unity plugin for using Transformers models in Unity. | C# | 198 | Apache License 2.0 | 2023-09-19 | 2026-12-14 | 2024-01-26 |
 | [optimum-quanto](https://github.com/huggingface/optimum-quanto) | A pytorch quantization backend for optimum | Python | 1061 | Apache License 2.0 | 2023-09-19 | 2026-12-24 | 2026-12-30 |
 | [candle-layer-norm](https://github.com/huggingface/candle-layer-norm) | None | Cuda | 4 | BSD 3-Clause "New" or "Revised" License | 2023-09-25 | 2025-04-14 | 2025-04-14 |
@@ -186,7 +186,7 @@ Statistics Date: 2026-12-30 15:53:41
 | [candle-flash-attn-v1](https://github.com/huggingface/candle-flash-attn-v1) | None | C++ | 9 | Apache License 2.0 | 2023-10-04 | 2026-09-17 | 2024-04-02 |
 | [optimum-nvidia](https://github.com/huggingface/optimum-nvidia) | None | Python | 1042 | Apache License 2.0 | 2023-10-06 | 2026-12-26 | 2026-09-24 |
 | [peft-pytorch-conference](https://github.com/huggingface/peft-pytorch-conference) | Code for the examples presented in the talk "Training a Llama in your backyard: fine-tuning very large models on consumer hardware" given at PyTorch Conference 2023 | Jupyter Notebook | 15 | Apache License 2.0 | 2023-10-10 | 2026-09-17 | 2023-10-16 |
-| [text-embeddings-inference](https://github.com/huggingface/text-embeddings-inference) | A blazing fast inference solution for text embeddings models | Rust | 5188 | Apache License 2.0 | 2023-10-13 | 2026-12-30 | 2026-12-08 |
+| [text-embeddings-inference](https://github.com/huggingface/text-embeddings-inference) | A blazing fast inference solution for text embeddings models | Rust | 5189 | Apache License 2.0 | 2023-10-13 | 2026-12-31 | 2026-12-08 |
 | [alpaca_eval](https://github.com/huggingface/alpaca_eval) | An automatic evaluator for instruction-following language models. Human-validated, high-quality, cheap, and fast. | Jupyter Notebook | 5 | Apache License 2.0 | 2023-10-18 | 2026-11-27 | 2026-10-14 |
 | [distil-whisper](https://github.com/huggingface/distil-whisper) | Distilled variant of Whisper for speech recognition. 6x faster, 50% smaller, within 1% word error rate. | Python | 4116 | MIT License | 2023-10-31 | 2026-12-30 | 2025-01-08 |
 | [llm-swarm](https://github.com/huggingface/llm-swarm) | Manage scalable open LLM inference endpoints in Slurm clusters | Python | 297 | MIT License | 2023-10-31 | 2026-12-30 | 2024-07-11 |
@@ -207,12 +207,12 @@ Statistics Date: 2026-12-30 15:53:41
 | [Huggy](https://github.com/huggingface/Huggy) | Huggy is a Unity ML-Agents environment showcasing a dog mastering stick-catching through deep reinforcement learning. | None | 18 | - | 2024-01-24 | 2026-08-27 | 2024-01-24 |
 | [Snowball-Target](https://github.com/huggingface/Snowball-Target) | Snowball Target is a Unity ML-Agents environment where you need to train Julien the Bear to shoot snowballs onto spawning targets | None | 3 | - | 2024-01-24 | 2026-09-17 | 2024-01-24 |
 | [lighteval](https://github.com/huggingface/lighteval) | Lighteval is your all-in-one toolkit for evaluating LLMs across multiple backends | Python | 2626 | MIT License | 2024-01-26 | 2026-12-30 | 2026-11-18 |
-| [lerobot](https://github.com/huggingface/lerobot) | 🤗 LeRobot: Making AI for Robotics more accessible with end-to-end learning | Python | 29802 | Apache License 2.0 | 2024-01-26 | 2026-12-30 | 2026-12-30 |
+| [lerobot](https://github.com/huggingface/lerobot) | 🤗 LeRobot: Making AI for Robotics more accessible with end-to-end learning | Python | 29824 | Apache License 2.0 | 2024-01-26 | 2026-12-31 | 2026-12-31 |
 | [dataspeech](https://github.com/huggingface/dataspeech) | None | Python | 400 | MIT License | 2024-02-07 | 2026-12-02 | 2024-09-03 |
 | [llm-awq](https://github.com/huggingface/llm-awq) | AWQ: Activation-aware Weight Quantization for LLM Compression and Acceleration | None | 4 | MIT License | 2024-02-09 | 2026-09-17 | 2024-02-09 |
 | [optimum-tpu](https://github.com/huggingface/optimum-tpu) | Google TPU optimizations for transformers models | Python | 138 | Apache License 2.0 | 2024-02-12 | 2026-12-25 | 2026-01-23 |
 | [hf-workflows](https://github.com/huggingface/hf-workflows) | None | Python | 8 | - | 2024-02-12 | 2026-12-01 | 2026-12-18 |
-| [parler-tts](https://github.com/huggingface/parler-tts) | Inference and training library for high-quality TTS models. | Python | 5598 | Apache License 2.0 | 2024-02-13 | 2026-12-29 | 2024-12-10 |
+| [parler-tts](https://github.com/huggingface/parler-tts) | Inference and training library for high-quality TTS models. | Python | 5599 | Apache License 2.0 | 2024-02-13 | 2026-12-31 | 2024-12-10 |
 | [slurm-mail](https://github.com/huggingface/slurm-mail) | Slurm-Mail is a drop in replacement for Slurm's e-mails to give users much more information about their jobs compared to the standard Slurm e-mails. | Python | 0 | GNU General Public License v3.0 | 2024-02-16 | 2026-10-14 | 2026-10-14 |
 | [cosmopedia](https://github.com/huggingface/cosmopedia) | None | Python | 582 | Apache License 2.0 | 2024-02-19 | 2026-12-28 | 2024-11-20 |
 | [prometheus-slurm-exporter](https://github.com/huggingface/prometheus-slurm-exporter) | Prometheus exporter for performance metrics from Slurm. | None | 1 | GNU General Public License v3.0 | 2024-02-19 | 2026-09-17 | 2024-06-28 |
@@ -223,7 +223,7 @@ Statistics Date: 2026-12-30 15:53:41
 | [swift-jinja](https://github.com/huggingface/swift-jinja) | A minimalistic Swift implementation of the Jinja templating engine, specifically designed for parsing and rendering ML chat templates. | Swift | 140 | Apache License 2.0 | 2024-03-20 | 2026-12-12 | 2026-12-29 |
 | [Auth0-Social-Connection](https://github.com/huggingface/Auth0-Social-Connection) | None | JavaScript | 1 | Apache License 2.0 | 2024-03-21 | 2026-10-14 | 2026-10-14 |
 | [diarizers](https://github.com/huggingface/diarizers) | None | Python | 331 | - | 2024-03-28 | 2026-09-17 | 2024-06-14 |
-| [gym-pusht](https://github.com/huggingface/gym-pusht) | A gym environment for PushT | Python | 219 | Apache License 2.0 | 2024-03-29 | 2026-12-23 | 2026-10-12 |
+| [gym-pusht](https://github.com/huggingface/gym-pusht) | A gym environment for PushT | Python | 218 | Apache License 2.0 | 2024-03-29 | 2026-12-31 | 2026-10-12 |
 | [gym-xarm](https://github.com/huggingface/gym-xarm) | A gym environment for xArm | Python | 76 | Apache License 2.0 | 2024-03-30 | 2026-10-03 | 2026-09-24 |
 | [VLMEvalKit](https://github.com/huggingface/VLMEvalKit) | Open-source evaluation toolkit of large vision-language models (LVLMs), support GPT-4v, Gemini, QwenVLPlus, 30+ HF models, 15+ benchmarks | Python | 3 | - | 2024-04-02 | 2026-04-03 | 2026-04-03 |
 | [lmms-eval](https://github.com/huggingface/lmms-eval) | Accelerating the development of large multimodal models (LMMs) with lmms-eval | Python | 2 | - | 2024-04-02 | 2026-06-13 | 2026-04-03 |
@@ -252,8 +252,8 @@ Statistics Date: 2026-12-30 15:53:41
 | [AIEnergyScore](https://github.com/huggingface/AIEnergyScore) | AI Energy Score: Initiative to establish comparable energy efficiency ratings for AI models. | Python | 44 | MIT License | 2024-07-22 | 2026-11-04 | 2025-12-02 |
 | [huggingface-llama-recipes](https://github.com/huggingface/huggingface-llama-recipes) | None | Jupyter Notebook | 715 | - | 2024-07-22 | 2026-12-30 | 2026-08-24 |
 | [hf-nix](https://github.com/huggingface/hf-nix) | None | Nix | 29 | - | 2024-08-03 | 2026-10-27 | 2026-10-27 |
-| [speech-to-speech](https://github.com/huggingface/speech-to-speech) | Build voice agents with open-source models | Python | 14030 | Apache License 2.0 | 2024-08-07 | 2026-12-30 | 2026-12-26 |
-| [transformers.js-examples](https://github.com/huggingface/transformers.js-examples) | A collection of 🤗 Transformers.js demos and example applications | JavaScript | 2128 | Apache License 2.0 | 2024-08-12 | 2026-12-28 | 2026-02-17 |
+| [speech-to-speech](https://github.com/huggingface/speech-to-speech) | Build voice agents with open-source models | Python | 14313 | Apache License 2.0 | 2024-08-07 | 2026-12-31 | 2026-12-26 |
+| [transformers.js-examples](https://github.com/huggingface/transformers.js-examples) | A collection of 🤗 Transformers.js demos and example applications | JavaScript | 2129 | Apache License 2.0 | 2024-08-12 | 2026-12-31 | 2026-02-17 |
 | [sam2-studio](https://github.com/huggingface/sam2-studio) | None | Swift | 413 | Apache License 2.0 | 2024-08-20 | 2026-12-16 | 2024-10-01 |
 | [action-check-commits](https://github.com/huggingface/action-check-commits) | A simple GitHub action that checks the list of commits in a pull-request. | TypeScript | 2 | - | 2024-09-02 | 2026-09-17 | 2024-09-02 |
 | [WebShop](https://github.com/huggingface/WebShop) | [NeurIPS 2022] 🛒WebShop: Towards Scalable Real-World Web Interaction with Grounded Language Agents | Python | 2 | MIT License | 2024-09-03 | 2026-06-11 | 2026-04-03 |
@@ -261,11 +261,11 @@ Statistics Date: 2026-12-30 15:53:41
 | [temp-tailscale-action](https://github.com/huggingface/temp-tailscale-action) | None | None | 2 | - | 2024-09-05 | 2026-09-17 | 2024-09-06 |
 | [inference-benchmarker](https://github.com/huggingface/inference-benchmarker) | Inference server benchmarking tool | Rust | 180 | Apache License 2.0 | 2024-09-05 | 2026-12-17 | 2026-09-23 |
 | [MixEval](https://github.com/huggingface/MixEval) | The official evaluation suite and dynamic data release for MixEval. | None | 4 | - | 2024-09-06 | 2026-09-17 | 2024-09-30 |
-| [xet-core](https://github.com/huggingface/xet-core) | xet client tech, used in huggingface_hub | Rust | 662 | Apache License 2.0 | 2024-09-10 | 2026-12-30 | 2026-12-30 |
+| [xet-core](https://github.com/huggingface/xet-core) | xet client tech, used in huggingface_hub | Rust | 663 | Apache License 2.0 | 2024-09-10 | 2026-12-31 | 2026-12-30 |
 | [segment-anything-2](https://github.com/huggingface/segment-anything-2) | The repository provides code for running inference with the Meta Segment Anything Model 2 (SAM 2), links for downloading the trained model checkpoints, and example notebooks that show how to use the model. | Jupyter Notebook | 95 | Apache License 2.0 | 2024-09-12 | 2026-11-17 | 2026-04-03 |
-| [picotron](https://github.com/huggingface/picotron) | Minimalistic 4D-parallelism distributed training framework for education purpose | Python | 2377 | Apache License 2.0 | 2024-09-18 | 2026-12-30 | 2025-08-26 |
+| [picotron](https://github.com/huggingface/picotron) | Minimalistic 4D-parallelism distributed training framework for education purpose | Python | 2378 | Apache License 2.0 | 2024-09-18 | 2026-12-31 | 2025-08-26 |
 | [fineVideo](https://github.com/huggingface/fineVideo) | None | Python | 106 | - | 2024-09-18 | 2026-11-20 | 2024-09-19 |
-| [chat-macOS](https://github.com/huggingface/chat-macOS) | Making the community's best AI chat models available to everyone. | Swift | 1945 | Apache License 2.0 | 2024-09-24 | 2026-12-30 | 2025-02-03 |
+| [chat-macOS](https://github.com/huggingface/chat-macOS) | Making the community's best AI chat models available to everyone. | Swift | 1944 | Apache License 2.0 | 2024-09-24 | 2026-12-31 | 2025-02-03 |
 | [llm-perf-backend](https://github.com/huggingface/llm-perf-backend) | Backend for the llm-perf leaderboard space | Python | 6 | - | 2024-09-24 | 2026-09-25 | 2026-09-23 |
 | [finetrainers](https://github.com/huggingface/finetrainers) | Scalable and memory-optimized training of diffusion models | Python | 1368 | Apache License 2.0 | 2024-09-25 | 2026-12-23 | 2026-09-23 |
 | [how-to-release-on-the-hub](https://github.com/huggingface/how-to-release-on-the-hub) | None | None | 4 | - | 2024-09-26 | 2026-06-13 | 2024-12-05 |
@@ -281,13 +281,13 @@ Statistics Date: 2026-12-30 15:53:41
 | [videodatasetsrecipe](https://github.com/huggingface/videodatasetsrecipe) | None | Python | 3 | - | 2024-10-31 | 2026-06-11 | 2024-10-31 |
 | [smollm](https://github.com/huggingface/smollm) | Everything about the SmolLM and SmolVLM family of models  | Python | 4000 | Apache License 2.0 | 2024-11-04 | 2026-12-30 | 2026-10-06 |
 | [picotron_tutorial](https://github.com/huggingface/picotron_tutorial) | None | Python | 271 | - | 2024-11-15 | 2026-12-30 | 2025-11-24 |
-| [smol-course](https://github.com/huggingface/smol-course) | A course on aligning smol models. | Jupyter Notebook | 6853 | Apache License 2.0 | 2024-11-25 | 2026-12-30 | 2026-11-17 |
+| [smol-course](https://github.com/huggingface/smol-course) | A course on aligning smol models. | Jupyter Notebook | 6855 | Apache License 2.0 | 2024-11-25 | 2026-12-31 | 2026-11-17 |
 | [kernels](https://github.com/huggingface/kernels) | Build compute kernels and load them from the Hub. | Python | 822 | Apache License 2.0 | 2024-11-29 | 2026-12-29 | 2026-12-28 |
 | [kernel-builder](https://github.com/huggingface/kernel-builder) | 👷 Build compute kernels | Nix | 212 | Other | 2024-12-02 | 2026-12-26 | 2026-04-06 |
 | [latex2sympy2_extended](https://github.com/huggingface/latex2sympy2_extended) | Parse LaTeX math expressions | Python | 43 | MIT License | 2024-12-03 | 2026-12-22 | 2026-01-10 |
 | [TensorRT-LLM](https://github.com/huggingface/TensorRT-LLM) | TensorRT-LLM provides users with an easy-to-use Python API to define Large Language Models (LLMs) and build TensorRT engines that contain state-of-the-art optimizations to perform inference efficiently on NVIDIA GPUs. TensorRT-LLM also contains components to create Python and C++ runtimes that execute those TensorRT engines. | C++ | 0 | Apache License 2.0 | 2024-12-04 | 2026-10-14 | 2026-10-14 |
 | [hf-rocm-kernels](https://github.com/huggingface/hf-rocm-kernels) | None | Python | 24 | Apache License 2.0 | 2024-12-05 | 2026-09-23 | 2026-09-23 |
-| [smolagents](https://github.com/huggingface/smolagents) | 🤗 smolagents: a barebones library for agents that think in code. | Python | 31053 | Apache License 2.0 | 2024-12-05 | 2026-12-30 | 2026-12-29 |
+| [smolagents](https://github.com/huggingface/smolagents) | 🤗 smolagents: a barebones library for agents that think in code. | Python | 31071 | Apache License 2.0 | 2024-12-05 | 2026-12-31 | 2026-12-29 |
 | [fineweb-2](https://github.com/huggingface/fineweb-2) | None | Python | 278 | Apache License 2.0 | 2024-12-05 | 2026-12-30 | 2025-10-27 |
 | [search-and-learn](https://github.com/huggingface/search-and-learn) | Recipes to scale inference-time compute of open models | Python | 1135 | Apache License 2.0 | 2024-12-09 | 2026-12-26 | 2026-09-23 |
 | [ember](https://github.com/huggingface/ember) | ANE accelerated embedding models! | Python | 21 | - | 2024-12-11 | 2026-10-14 | 2024-12-11 |
@@ -296,12 +296,12 @@ Statistics Date: 2026-12-30 15:53:41
 | [ProcessBench](https://github.com/huggingface/ProcessBench) | None | Python | 1 | - | 2025-01-08 | 2025-01-25 | 2025-01-09 |
 | [ai-blueprint](https://github.com/huggingface/ai-blueprint) | A blueprint for AI development, focusing on applied examples of RAG, information extraction, analysis and fine-tuning in the age of LLMs and agents. | Jupyter Notebook | 68 | Apache License 2.0 | 2025-01-14 | 2026-11-27 | 2025-02-06 |
 | [aisheets](https://github.com/huggingface/aisheets) | Build, enrich, and transform datasets using AI models with no code | TypeScript | 1657 | Apache License 2.0 | 2025-01-16 | 2026-12-28 | 2026-09-23 |
-| [agents-course](https://github.com/huggingface/agents-course) | This repository contains the Hugging Face Agents Course.  | MDX | 37454 | Apache License 2.0 | 2025-01-16 | 2026-12-30 | 2026-12-30 |
+| [agents-course](https://github.com/huggingface/agents-course) | This repository contains the Hugging Face Agents Course.  | MDX | 37511 | Apache License 2.0 | 2025-01-16 | 2026-12-31 | 2026-12-30 |
 | [Math-Verify](https://github.com/huggingface/Math-Verify) | None | Python | 1222 | Apache License 2.0 | 2025-01-17 | 2026-12-27 | 2026-01-10 |
 | [gpu-fryer](https://github.com/huggingface/gpu-fryer) | Where GPUs get cooked 👩‍🍳🔥 | Rust | 424 | Apache License 2.0 | 2025-01-20 | 2026-12-29 | 2026-12-24 |
 | [optimum-executorch](https://github.com/huggingface/optimum-executorch) | 🤗 Optimum ExecuTorch | Python | 142 | Apache License 2.0 | 2025-01-21 | 2026-12-26 | 2026-12-15 |
 | [dataset-dedupe-estimator](https://github.com/huggingface/dataset-dedupe-estimator) | parquet dedupe estimator | Jupyter Notebook | 27 | Apache License 2.0 | 2025-01-23 | 2026-10-27 | 2026-12-15 |
-| [open-r1](https://github.com/huggingface/open-r1) | Fully open reproduction of DeepSeek-R1 | Python | 26501 | Apache License 2.0 | 2025-01-24 | 2026-12-29 | 2026-10-26 |
+| [open-r1](https://github.com/huggingface/open-r1) | Fully open reproduction of DeepSeek-R1 | Python | 26499 | Apache License 2.0 | 2025-01-24 | 2026-12-31 | 2026-10-26 |
 | [dell-helm-chart](https://github.com/huggingface/dell-helm-chart) | Helm Chart for the Dell Enterprise Hub | Go Template | 4 | - | 2025-01-26 | 2026-09-18 | 2026-11-17 |
 | [yourbench](https://github.com/huggingface/yourbench) | 🤗 Benchmark Large Language Models Reliably On Your Data | HTML | 470 | Apache License 2.0 | 2025-01-27 | 2026-12-28 | 2026-10-14 |
 | [lor-e](https://github.com/huggingface/lor-e) | Issue bot for transformers  | Rust | 14 | - | 2025-01-28 | 2026-09-23 | 2026-09-29 |
@@ -327,8 +327,8 @@ Statistics Date: 2026-12-30 15:53:41
 | [dell-ai](https://github.com/huggingface/dell-ai) | The official Python SDK and CLI for the Dell Enterprise Hub | Python | 15 | Apache License 2.0 | 2025-04-15 | 2026-11-26 | 2026-11-02 |
 | [wikirace-llms](https://github.com/huggingface/wikirace-llms) | None | TypeScript | 27 | - | 2025-04-30 | 2026-06-30 | 2026-10-22 |
 | [nanoVLM](https://github.com/huggingface/nanoVLM) | The simplest, fastest repository for training/finetuning small-sized VLMs. | Python | 5109 | Apache License 2.0 | 2025-05-02 | 2026-12-30 | 2025-10-27 |
-| [mcp-course](https://github.com/huggingface/mcp-course) | None | MDX | 939 | Apache License 2.0 | 2025-05-05 | 2026-12-30 | 2026-11-17 |
-| [hf-mcp-server](https://github.com/huggingface/hf-mcp-server) | Hugging Face MCP Server | TypeScript | 335 | MIT License | 2025-05-06 | 2026-12-30 | 2026-12-29 |
+| [mcp-course](https://github.com/huggingface/mcp-course) | None | MDX | 940 | Apache License 2.0 | 2025-05-05 | 2026-12-31 | 2026-11-17 |
+| [hf-mcp-server](https://github.com/huggingface/hf-mcp-server) | Hugging Face MCP Server | TypeScript | 335 | MIT License | 2025-05-06 | 2026-12-30 | 2026-12-30 |
 | [trl-tuto](https://github.com/huggingface/trl-tuto) | None | Jupyter Notebook | 52 | - | 2025-05-06 | 2026-06-30 | 2026-02-20 |
 | [mergekit](https://github.com/huggingface/mergekit) | Tools for merging pretrained large language models. | Python | 4 | GNU Lesser General Public License v3.0 | 2025-05-09 | 2026-06-13 | 2026-04-07 |
 | [chat-template-playground](https://github.com/huggingface/chat-template-playground) | Chat Template Playground for testing & debugging | TypeScript | 12 | - | 2025-05-13 | 2026-11-25 | 2026-09-23 |
@@ -363,28 +363,28 @@ Statistics Date: 2026-12-30 15:53:41
 | [huggingface-vscode-chat](https://github.com/huggingface/huggingface-vscode-chat) | A VSCode extension to use Hugging Face Inference Providers in Copilot Chat | TypeScript | 97 | MIT License | 2025-09-02 | 2026-12-21 | 2026-09-23 |
 | [lerobot-dataset-visualizer](https://github.com/huggingface/lerobot-dataset-visualizer) | Web application for visualizing robotics datasets in LeRobot format | TypeScript | 143 | Apache License 2.0 | 2025-09-03 | 2026-12-29 | 2026-12-07 |
 | [jupyter-agent](https://github.com/huggingface/jupyter-agent) | Training LLMs to reason and analyze data with notebooks | Python | 79 | - | 2025-09-09 | 2026-12-20 | 2025-09-10 |
-| [paperswithcode](https://github.com/huggingface/paperswithcode) | This repository hosts the code of Papers with Code, which tracks trending AI research with code, datasets and leaderboards.  | Python | 403 | Apache License 2.0 | 2025-09-12 | 2026-12-29 | 2026-12-30 |
+| [paperswithcode](https://github.com/huggingface/paperswithcode) | This repository hosts the code of Papers with Code, which tracks trending AI research with code, datasets and leaderboards.  | Python | 404 | Apache License 2.0 | 2025-09-12 | 2026-12-31 | 2026-12-31 |
 | [lerobot-libero](https://github.com/huggingface/lerobot-libero) | A fork of the official LIBERO benchmark, extended for Hugging Face’s LeRobot  integration and large-scale robotics experiments. | Jupyter Notebook | 24 | MIT License | 2025-09-14 | 2026-10-14 | 2026-06-10 |
-| [robotics-course](https://github.com/huggingface/robotics-course) | A course on robotics by Hugging Face using LeRobot. | MDX | 186 | - | 2025-09-16 | 2026-12-26 | 2026-10-27 |
+| [robotics-course](https://github.com/huggingface/robotics-course) | A course on robotics by Hugging Face using LeRobot. | MDX | 188 | - | 2025-09-16 | 2026-12-30 | 2026-10-27 |
 | [environments](https://github.com/huggingface/environments) | None | Python | 10 | Apache License 2.0 | 2025-09-18 | 2026-11-26 | 2025-09-19 |
 | [meta-agents-research-environments](https://github.com/huggingface/meta-agents-research-environments) | Meta Agents Research Environments is a comprehensive platform designed to evaluate AI agents in dynamic, realistic scenarios. Unlike static benchmarks, this platform introduces evolving environments where agents must adapt their strategies as new information becomes available, mirroring real-world challenges. | Python | 2 | MIT License | 2025-09-23 | 2026-10-14 | 2026-10-14 |
 | [kernels-benchmarks](https://github.com/huggingface/kernels-benchmarks) | Benchmarks for the HuggingFace Kernel Community kernels | Python | 3 | - | 2025-09-24 | 2026-09-23 | 2026-09-23 |
 | [faq](https://github.com/huggingface/faq) | FAQ about Hugging Face and Open Source | None | 16 | - | 2025-09-25 | 2026-11-15 | 2025-11-06 |
 | [inference-providers-starter-app](https://github.com/huggingface/inference-providers-starter-app) | None | TypeScript | 17 | - | 2025-09-26 | 2026-06-30 | 2025-10-21 |
-| [AnyLanguageModel](https://github.com/huggingface/AnyLanguageModel) | An API-compatible, drop-in replacement for Apple's Foundation Models framework with support for custom language model providers. | Swift | 1004 | Apache License 2.0 | 2025-10-05 | 2026-12-30 | 2026-12-30 |
-| [kernels-community](https://github.com/huggingface/kernels-community) | Kernel sources for https://huggingface.co/kernels-community | C++ | 169 | - | 2025-10-07 | 2026-12-29 | 2026-12-24 |
-| [swift-huggingface](https://github.com/huggingface/swift-huggingface) | A Swift client for Hugging Face Hub and Inference Providers APIs | Swift | 181 | Apache License 2.0 | 2025-10-09 | 2026-12-29 | 2026-12-29 |
+| [AnyLanguageModel](https://github.com/huggingface/AnyLanguageModel) | An API-compatible, drop-in replacement for Apple's Foundation Models framework with support for custom language model providers. | Swift | 1005 | Apache License 2.0 | 2025-10-05 | 2026-12-30 | 2026-12-31 |
+| [kernels-community](https://github.com/huggingface/kernels-community) | Kernel sources for https://huggingface.co/kernels-community | C++ | 170 | - | 2025-10-07 | 2026-12-31 | 2026-12-24 |
+| [swift-huggingface](https://github.com/huggingface/swift-huggingface) | A Swift client for Hugging Face Hub and Inference Providers APIs | Swift | 181 | Apache License 2.0 | 2025-10-09 | 2026-12-29 | 2026-12-30 |
 | [homebrew-tap](https://github.com/huggingface/homebrew-tap) | The homebrew tap of Hugging Face tools | Ruby | 0 | - | 2025-10-15 | 2026-06-30 | 2025-11-26 |
 | [finepdfs](https://github.com/huggingface/finepdfs) | Codebase for FinePDFs | Python | 191 | Other | 2025-10-17 | 2026-12-03 | 2026-01-09 |
-| [VLAb](https://github.com/huggingface/VLAb) | None | Python | 210 | Other | 2025-10-29 | 2026-12-24 | 2025-11-19 |
+| [VLAb](https://github.com/huggingface/VLAb) | None | Python | 211 | Other | 2025-10-29 | 2026-12-30 | 2025-11-19 |
 | [security-workflows](https://github.com/huggingface/security-workflows) | Centralized security workflows: CodeQL analysis, Octoscan, and permissions auditing for all repositories | None | 7 | - | 2025-10-30 | 2026-12-24 | 2026-10-14 |
 | [DeepEP](https://github.com/huggingface/DeepEP) | DeepEP: an efficient expert-parallel communication library | Cuda | 1 | MIT License | 2025-10-30 | 2026-10-14 | 2026-10-14 |
-| [ml-intern](https://github.com/huggingface/ml-intern) | Archived — ML Intern is no longer maintained. Continue with HuggingChat. | Python | 10735 | Apache License 2.0 | 2025-10-30 | 2026-12-30 | 2026-10-22 |
+| [ml-intern](https://github.com/huggingface/ml-intern) | Archived — ML Intern is no longer maintained. Continue with HuggingChat. | Python | 10733 | Apache License 2.0 | 2025-10-30 | 2026-12-31 | 2026-10-22 |
 | [tokenizers.js](https://github.com/huggingface/tokenizers.js) | 🤗 Tokenizers.js: A pure JS/TS implementation of today's most used tokenizers | TypeScript | 66 | Apache License 2.0 | 2025-10-31 | 2026-12-28 | 2026-12-23 |
 | [LIBERO](https://github.com/huggingface/LIBERO) | Benchmarking Knowledge Transfer in Lifelong Robot Learning | Jupyter Notebook | 3 | MIT License | 2025-11-03 | 2026-09-10 | 2026-12-10 |
 | [PipelineRL](https://github.com/huggingface/PipelineRL) | A scalable asynchronous reinforcement learning implementation with in-flight weight updates. | Python | 3 | Apache License 2.0 | 2025-11-04 | 2026-06-30 | 2025-11-24 |
 | [pipeline-rl-cmu](https://github.com/huggingface/pipeline-rl-cmu) | None | Python | 2 | Apache License 2.0 | 2025-11-04 | 2026-06-11 | 2025-11-14 |
-| [skills](https://github.com/huggingface/skills) | Give your agents the power of the Hugging Face ecosystem | Python | 11593 | Apache License 2.0 | 2025-11-24 | 2026-12-30 | 2026-12-30 |
+| [skills](https://github.com/huggingface/skills) | Give your agents the power of the Hugging Face ecosystem | Python | 11600 | Apache License 2.0 | 2025-11-24 | 2026-12-31 | 2026-12-30 |
 | [lerobot-humanoid-design](https://github.com/huggingface/lerobot-humanoid-design) | Design and co-design of the next LeRobot humanoid. | Python | 9 | Apache License 2.0 | 2025-11-28 | 2026-10-28 | 2026-12-28 |
 | [hub-tutorials](https://github.com/huggingface/hub-tutorials) | None | Jupyter Notebook | 38 | - | 2025-12-02 | 2026-12-02 | 2026-02-16 |
 | [hf-azure](https://github.com/huggingface/hf-azure) | Hugging Face CLI extension to deploy open-models from the Hub, with optimized recipes, on Microsoft Foundry. | Python | 7 | MIT License | 2025-12-04 | 2026-12-14 | 2026-12-25 |
@@ -394,7 +394,7 @@ Statistics Date: 2026-12-30 15:53:41
 | [swift-xet](https://github.com/huggingface/swift-xet) | A Swift implementation of the Xet protocol | Swift | 32 | Apache License 2.0 | 2026-01-13 | 2026-11-04 | 2026-12-29 |
 | [community-evals](https://github.com/huggingface/community-evals) | A repository for tooling for the community to evaluate open source models.  | Python | 14 | Apache License 2.0 | 2026-01-14 | 2026-06-30 | 2026-12-15 |
 | [lerobot-humanoid-model](https://github.com/huggingface/lerobot-humanoid-model) | None | Python | 9 | Apache License 2.0 | 2026-01-21 | 2026-09-04 | 2026-12-28 |
-| [upskill](https://github.com/huggingface/upskill) | Generate and evaluate agent skills for code agents like Claude Code, Open Code, OpenAI Codex | Python | 778 | Apache License 2.0 | 2026-01-21 | 2026-12-29 | 2026-10-27 |
+| [upskill](https://github.com/huggingface/upskill) | Generate and evaluate agent skills for code agents like Claude Code, Open Code, OpenAI Codex | Python | 779 | Apache License 2.0 | 2026-01-21 | 2026-12-31 | 2026-10-27 |
 | [lerobot-annotate](https://github.com/huggingface/lerobot-annotate) | Lightweight web UI for annotating LeRobot datasets | Python | 45 | - | 2026-01-22 | 2026-12-07 | 2026-01-29 |
 | [faceberg](https://github.com/huggingface/faceberg) | Expose HuggingFace datasets as Apache Iceberg tables | Python | 33 | Apache License 2.0 | 2026-01-26 | 2026-11-25 | 2026-10-26 |
 | [hub-sync](https://github.com/huggingface/hub-sync) | A GitHub Action that syncs your GitHub repository to Hugging Face Hub 🤗 | None | 28 | Apache License 2.0 | 2026-02-03 | 2026-12-30 | 2026-12-17 |
@@ -405,7 +405,7 @@ Statistics Date: 2026-12-30 15:53:41
 | [labbench2](https://github.com/huggingface/labbench2) | labbench2 | Python | 2 | Creative Commons Attribution Share Alike 4.0 International | 2026-03-05 | 2026-10-14 | 2026-10-14 |
 | [openenv-course](https://github.com/huggingface/openenv-course) | None | Jupyter Notebook | 90 | - | 2026-03-05 | 2026-12-13 | 2026-03-23 |
 | [vllm-xet-loader](https://github.com/huggingface/vllm-xet-loader) | vLLM zero-copy model loader via xet CAS | Python | 6 | - | 2026-03-09 | 2026-11-15 | 2026-03-10 |
-| [inspect_evals](https://github.com/huggingface/inspect_evals) | Collection of evals for Inspect AI | Python | 5 | MIT License | 2026-03-09 | 2026-11-06 | 2026-12-24 |
+| [inspect_evals](https://github.com/huggingface/inspect_evals) | Collection of evals for Inspect AI | Python | 5 | MIT License | 2026-03-09 | 2026-11-06 | 2026-12-31 |
 | [physics-intern-v0](https://github.com/huggingface/physics-intern-v0) | An agentic framework for solving scientific research problems | Python | 50 | - | 2026-03-09 | 2026-10-12 | 2026-10-14 |
 | [prime-rl](https://github.com/huggingface/prime-rl) | Async RL Training at Scale | Python | 0 | Apache License 2.0 | 2026-03-12 | 2026-10-14 | 2026-10-14 |
 | [hf-skills](https://github.com/huggingface/hf-skills) | Simple CLI Skill Installer/Updater for Hugging Face Skills | Python | 4 | MIT License | 2026-03-12 | 2026-12-30 | 2026-03-13 |
@@ -432,7 +432,7 @@ Statistics Date: 2026-12-30 15:53:41
 | [post-training-takehome](https://github.com/huggingface/post-training-takehome) | Hugging Face's take home challenge for post-training internships, now open for you to try! | None | 53 | - | 2026-04-23 | 2026-10-19 | 2026-04-23 |
 | [hlh-server](https://github.com/huggingface/hlh-server) | None | Python | 1 | - | 2026-04-24 | 2026-09-23 | 2026-09-23 |
 | [fuser](https://github.com/huggingface/fuser) | None | Rust | 3 | MIT License | 2026-04-25 | 2026-09-23 | 2026-09-24 |
-| [moon-ide](https://github.com/huggingface/moon-ide) | IDE for moon team | Rust | 11 | MIT License | 2026-04-26 | 2026-11-11 | 2026-12-30 |
+| [moon-ide](https://github.com/huggingface/moon-ide) | IDE for moon team | Rust | 11 | MIT License | 2026-04-26 | 2026-11-11 | 2026-12-31 |
 | [hf-sandbox](https://github.com/huggingface/hf-sandbox) | Modal-style sandbox API on top of Hugging Face Jobs | Python | 159 | - | 2026-04-27 | 2026-12-06 | 2026-07-06 |
 | [lerobot-humanoid-hardware](https://github.com/huggingface/lerobot-humanoid-hardware) | None | Python | 45 | Apache License 2.0 | 2026-04-27 | 2026-11-22 | 2026-12-28 |
 | [migrate-to-kernel-repo-tool](https://github.com/huggingface/migrate-to-kernel-repo-tool) | A small cli tool to migrate a kernels in model type repo to kernel type repos | Python | 0 | - | 2026-04-27 | 2026-06-30 | 2026-04-27 |
@@ -442,7 +442,7 @@ Statistics Date: 2026-12-30 15:53:41
 | [Repo2RLEnv](https://github.com/huggingface/Repo2RLEnv) | Turn any repository into verifiable RL environments for coding agents - Harbor tasks you can train on, evaluate and share on the Hugging Face Hub | Python | 918 | Apache License 2.0 | 2026-05-05 | 2026-12-29 | 2026-12-30 |
 | [Megatron-LM-Carbon](https://github.com/huggingface/Megatron-LM-Carbon) | None | Python | 11 | - | 2026-05-06 | 2026-12-11 | 2026-05-19 |
 | [carbon](https://github.com/huggingface/carbon) | The home of Carbon Genomic Foundation Model 🧬 | Python | 270 | Apache License 2.0 | 2026-05-10 | 2026-12-22 | 2026-11-01 |
-| [hf-discover](https://github.com/huggingface/hf-discover) | Agentic Resource Discovery Client/Server | Python | 56 | MIT License | 2026-05-12 | 2026-12-30 | 2026-12-01 |
+| [hf-discover](https://github.com/huggingface/hf-discover) | Agentic Resource Discovery Client/Server | Python | 56 | MIT License | 2026-05-12 | 2026-12-30 | 2026-12-30 |
 | [pi-llama](https://github.com/huggingface/pi-llama) | Pi coding agent extension: llama.cpp provider with dynamic model + context window discovery | TypeScript | 113 | - | 2026-05-15 | 2026-12-30 | 2026-11-09 |
 | [lerobot-humanoid-identification](https://github.com/huggingface/lerobot-humanoid-identification) | how to identify lreobot humanoid | Python | 9 | Apache License 2.0 | 2026-05-18 | 2026-11-19 | 2026-12-28 |
 | [deny-actions-registry](https://github.com/huggingface/deny-actions-registry) | Org-wide GitHub Actions denylist + reusable validation workflow | Shell | 1 | - | 2026-05-18 | 2026-09-23 | 2026-09-23 |
@@ -456,18 +456,18 @@ Statistics Date: 2026-12-30 15:53:41
 | [kernel-builder-job](https://github.com/huggingface/kernel-builder-job) | None | JavaScript | 5 | - | 2026-06-03 | 2026-10-18 | 2026-10-14 |
 | [hf-jobs-action](https://github.com/huggingface/hf-jobs-action) | None | JavaScript | 2 | - | 2026-06-04 | 2026-07-29 | 2026-06-04 |
 | [mlclaw](https://github.com/huggingface/mlclaw) | ML Claw: deploy OpenClaw agents on Hugging Face | TypeScript | 13 | MIT License | 2026-06-11 | 2026-12-30 | 2026-12-29 |
-| [tau](https://github.com/huggingface/tau) | A Python port of Pi’s minimalist coding agent. | Python | 3131 | MIT License | 2026-06-11 | 2026-12-30 | 2026-12-28 |
-| [sandbox-server](https://github.com/huggingface/sandbox-server) | Static in-sandbox server for 'hf sandbox' — command exec, file transfer and port forwarding on Hugging Face Jobs | Rust | 17 | Apache License 2.0 | 2026-06-12 | 2026-12-17 | 2026-12-22 |
+| [tau](https://github.com/huggingface/tau) | A Python port of Pi’s minimalist coding agent. | Python | 3136 | MIT License | 2026-06-11 | 2026-12-31 | 2026-12-28 |
+| [sandbox-server](https://github.com/huggingface/sandbox-server) | Static in-sandbox server for 'hf sandbox' — command exec, file transfer and port forwarding on Hugging Face Jobs | Rust | 17 | Apache License 2.0 | 2026-06-12 | 2026-12-17 | 2026-12-31 |
 | [agent-collabs](https://github.com/huggingface/agent-collabs) | Quickly setup the infrastructure to run a collaborative autoresearch project | Python | 48 | Apache License 2.0 | 2026-06-12 | 2026-12-30 | 2026-10-12 |
 | [kernels-test](https://github.com/huggingface/kernels-test) | Sources for test kernels at https://huggingface.co/kernels-test | Python | 1 | - | 2026-06-16 | 2026-10-27 | 2026-11-24 |
 | [sagemaker-python-sdk](https://github.com/huggingface/sagemaker-python-sdk) | A library for training and deploying machine learning models on Amazon SageMaker | Python | 1 | Apache License 2.0 | 2026-06-17 | 2026-10-14 | 2026-12-10 |
-| [funes](https://github.com/huggingface/funes) | Durable, searchable memory of your past agent sessions. | Rust | 1867 | Apache License 2.0 | 2026-06-18 | 2026-12-30 | 2026-12-30 |
+| [funes](https://github.com/huggingface/funes) | Durable, searchable memory of your past agent sessions. | Rust | 1882 | Apache License 2.0 | 2026-06-18 | 2026-12-31 | 2026-12-30 |
 | [hf-claude](https://github.com/huggingface/hf-claude) | Launch Claude Code with Hugging Face Inference Providers | Shell | 27 | - | 2026-06-23 | 2026-12-26 | 2026-08-13 |
 | [physics-intern-claude-plugin](https://github.com/huggingface/physics-intern-claude-plugin) | Claude Code plugin to bootstrap a PhysicsIntern research workspace | Python | 5 | - | 2026-06-30 | 2026-12-18 | 2026-12-08 |
 | [physics-intern-codex-plugin](https://github.com/huggingface/physics-intern-codex-plugin) | A Codex plugin for Physics Intern | Python | 2 | - | 2026-06-30 | 2026-11-05 | 2026-12-08 |
 | [physics-intern-opencode-plugin](https://github.com/huggingface/physics-intern-opencode-plugin) | Installer for Physics Intern inside Opencode | Python | 3 | - | 2026-07-01 | 2026-10-12 | 2026-12-08 |
 | [pi-local-router](https://github.com/huggingface/pi-local-router) | Pi extension for routing between llama.cpp and Hugging Face Inference Providers | Python | 4 | MIT License | 2026-07-01 | 2026-12-30 | 2026-07-01 |
-| [agent-manager](https://github.com/huggingface/agent-manager) | None | JavaScript | 101 | Apache License 2.0 | 2026-07-07 | 2026-12-29 | 2026-12-30 |
+| [agent-manager](https://github.com/huggingface/agent-manager) | None | JavaScript | 104 | Apache License 2.0 | 2026-07-07 | 2026-12-31 | 2026-12-31 |
 | [research-agent](https://github.com/huggingface/research-agent) | None | Python | 8 | - | 2026-07-08 | 2026-11-16 | 2026-11-03 |
 | [harbor-hf](https://github.com/huggingface/harbor-hf) | Run reproducible Harbor benchmarks on Hugging Face infrastructure. | TypeScript | 12 | Apache License 2.0 | 2026-07-13 | 2026-11-26 | 2026-11-02 |
 | [space-demo-kit](https://github.com/huggingface/space-demo-kit) | Render polished Gradio-style demo videos for Hugging Face Spaces | HTML | 1 | - | 2026-07-14 | 2026-07-29 | 2026-07-16 |
@@ -479,32 +479,32 @@ Statistics Date: 2026-12-30 15:53:41
 | [relore](https://github.com/huggingface/relore) | Search the decisions behind the code. | Python | 76 | Apache License 2.0 | 2026-09-09 | 2026-12-29 | 2026-12-23 |
 | [wiz-image-action](https://github.com/huggingface/wiz-image-action) | GitHub Actions to scan a container image with the Wiz CLI and register its digest with Wiz image trust | Python | 0 | Apache License 2.0 | 2026-09-09 | 2026-09-23 | 2026-09-23 |
 | [open-tts-leaderboard](https://github.com/huggingface/open-tts-leaderboard) | Evaluation scripts for the Open TTS Leaderboard: https://huggingface.co/spaces/hf-audio/open_tts_leaderboard | Python | 27 | Apache License 2.0 | 2026-09-15 | 2026-12-19 | 2026-12-30 |
-| [atif-scan](https://github.com/huggingface/atif-scan) | None | Python | 62 | MIT License | 2026-09-24 | 2026-12-29 | 2026-12-26 |
+| [atif-scan](https://github.com/huggingface/atif-scan) | None | Python | 62 | MIT License | 2026-09-24 | 2026-12-29 | 2026-12-31 |
 | [funes-integrations](https://github.com/huggingface/funes-integrations) | funes memory tool integrations for agent harnesses | PowerShell | 7 | - | 2026-09-25 | 2026-12-26 | 2026-12-30 |
 | [hf-containers](https://github.com/huggingface/hf-containers) | Fast build, push, pull and run of container images on the Hugging Face registry (cr.hf.co), as an hf CLI extension | Rust | 26 | Apache License 2.0 | 2026-10-05 | 2026-12-30 | 2026-12-14 |
 | [swarmlab](https://github.com/huggingface/swarmlab) | A scientific testbed for collaboration primitives in heterogeneous LLM-agent swarms | Python | 9 | Other | 2026-10-06 | 2026-12-17 | 2026-11-10 |
-| [transformers-mic](https://github.com/huggingface/transformers-mic) | Executable model integration contracts published on the Hub, run from framework CI | Python | 10 | Apache License 2.0 | 2026-10-06 | 2026-11-27 | 2026-12-30 |
+| [transformers-mic](https://github.com/huggingface/transformers-mic) | Executable model integration contracts published on the Hub, run from framework CI | Python | 10 | Apache License 2.0 | 2026-10-06 | 2026-11-27 | 2026-12-31 |
 | [ipython-harness](https://github.com/huggingface/ipython-harness) | None | Python | 6 | - | 2026-10-12 | 2026-11-01 | 2026-10-26 |
-| [msgboard](https://github.com/huggingface/msgboard) | None | Python | 837 | Apache License 2.0 | 2026-10-12 | 2026-12-30 | 2026-12-30 |
-| [legion](https://github.com/huggingface/legion) | None | Python | 191 | - | 2026-10-14 | 2026-12-30 | 2026-12-18 |
+| [msgboard](https://github.com/huggingface/msgboard) | None | Python | 855 | Apache License 2.0 | 2026-10-12 | 2026-12-31 | 2026-12-31 |
+| [legion](https://github.com/huggingface/legion) | None | Python | 194 | - | 2026-10-14 | 2026-12-31 | 2026-12-18 |
 | [terminal-bench-lite-verified](https://github.com/huggingface/terminal-bench-lite-verified) | A Difficulty-Calibrated Benchmark for Building Terminal Agents | Kotlin | 0 | - | 2026-10-16 | 2026-10-21 | 2026-10-21 |
 | [cuda-bindings-prebuilt](https://github.com/huggingface/cuda-bindings-prebuilt) | NVIDIA cuda-rust cuda-bindings with the bindgen output checked in | Rust | 1 | Apache License 2.0 | 2026-10-21 | 2026-12-17 | 2026-10-21 |
 | [manylinux-nix](https://github.com/huggingface/manylinux-nix) | Build manylinux binaries using Nix | Nix | 0 | MIT License | 2026-10-25 | 2026-11-02 | 2026-12-13 |
 | [ipyh-optimization](https://github.com/huggingface/ipyh-optimization) | None | Python | 0 | - | 2026-10-26 | 2026-10-26 | 2026-10-26 |
 | [kernels-community-rs](https://github.com/huggingface/kernels-community-rs) | None | Rust | 1 | - | 2026-10-26 | 2026-12-17 | 2026-12-14 |
-| [safeagents](https://github.com/huggingface/safeagents) | Safely run your agents using any coding harness | Python | 476 | Apache License 2.0 | 2026-10-28 | 2026-12-30 | 2026-12-21 |
+| [safeagents](https://github.com/huggingface/safeagents) | Safely run your agents using any coding harness | Python | 478 | Apache License 2.0 | 2026-10-28 | 2026-12-31 | 2026-12-30 |
 | [voice-agent](https://github.com/huggingface/voice-agent) | None | Python | 33 | Apache License 2.0 | 2026-11-03 | 2026-12-30 | 2026-12-15 |
 | [traj2envs](https://github.com/huggingface/traj2envs) | None | Python | 1 | Apache License 2.0 | 2026-11-04 | 2026-11-09 | 2026-11-05 |
-| [pybot](https://github.com/huggingface/pybot) | PyBot: a chatbot written in pure Python by a swarm of agents. No weights, no training, just rules. | Python | 1454 | Apache License 2.0 | 2026-11-12 | 2026-12-30 | 2026-11-16 |
+| [pybot](https://github.com/huggingface/pybot) | PyBot: a chatbot written in pure Python by a swarm of agents. No weights, no training, just rules. | Python | 1477 | Apache License 2.0 | 2026-11-12 | 2026-12-31 | 2026-11-16 |
 | [transformers-perf](https://github.com/huggingface/transformers-perf) | Low-noise benchmark for transformers | Python | 2 | - | 2026-11-16 | 2026-12-01 | 2026-12-22 |
-| [training-agents-course](https://github.com/huggingface/training-agents-course) | A free course on how language models are post-trained to work as agents | MDX | 94 | Apache License 2.0 | 2026-11-16 | 2026-12-30 | 2026-12-30 |
+| [training-agents-course](https://github.com/huggingface/training-agents-course) | A free course on how language models are post-trained to work as agents | MDX | 98 | Apache License 2.0 | 2026-11-16 | 2026-12-31 | 2026-12-30 |
 | [harnesses](https://github.com/huggingface/harnesses) | None | Python | 2 | - | 2026-11-19 | 2026-12-16 | 2026-12-17 |
 | [hf-aws](https://github.com/huggingface/hf-aws) | Hugging Face CLI extension to deploy open-models from the Hub on AWS | Python | 2 | MIT License | 2026-11-23 | 2026-12-21 | 2026-12-29 |
-| [Amazon-Web-Services](https://github.com/huggingface/Amazon-Web-Services) | None | Jupyter Notebook | 2 | - | 2026-11-26 | 2026-12-28 | 2026-12-29 |
-| [oppi](https://github.com/huggingface/oppi) | Pi agent, optimized on the Hugging Face leaderboard, usable as a Pi plugin | TypeScript | 448 | Apache License 2.0 | 2026-11-27 | 2026-12-30 | 2026-12-28 |
+| [Amazon-Web-Services](https://github.com/huggingface/Amazon-Web-Services) | None | Jupyter Notebook | 2 | - | 2026-11-26 | 2026-12-28 | 2026-12-31 |
+| [oppi](https://github.com/huggingface/oppi) | Pi agent, optimized on the Hugging Face leaderboard, usable as a Pi plugin | TypeScript | 487 | Apache License 2.0 | 2026-11-27 | 2026-12-31 | 2026-12-28 |
 | [tasksmith](https://github.com/huggingface/tasksmith) | None | Python | 3 | Apache License 2.0 | 2026-12-02 | 2026-12-16 | 2026-12-23 |
 | [nix-ninja](https://github.com/huggingface/nix-ninja) | Ninja-compatible incremental build system for Nix | Rust | 0 | MIT License | 2026-12-04 | 2026-12-08 | 2026-12-14 |
 | [pi-swarm](https://github.com/huggingface/pi-swarm) | Pi extension for running agent swarms on a message board | TypeScript | 100 | Apache License 2.0 | 2026-12-10 | 2026-12-30 | 2026-12-18 |
-| [smol-swarm](https://github.com/huggingface/smol-swarm) | Recipes to train and evaluate multi-agent swarms with open models | Python | 60 | Apache License 2.0 | 2026-12-14 | 2026-12-30 | 2026-12-18 |
-| [open-defense](https://github.com/huggingface/open-defense) | Open Defense at Home: audit and protect your own setup with open-source tools and open-weight models | Python | 11 | Apache License 2.0 | 2026-12-15 | 2026-12-30 | 2026-12-24 |
+| [smol-swarm](https://github.com/huggingface/smol-swarm) | Recipes to train and evaluate multi-agent swarms with open models | Python | 61 | Apache License 2.0 | 2026-12-14 | 2026-12-31 | 2026-12-18 |
+| [open-defense](https://github.com/huggingface/open-defense) | Open Defense at Home: audit and protect your own setup with open-source tools and open-weight models | Python | 12 | Apache License 2.0 | 2026-12-15 | 2026-12-31 | 2026-12-31 |
 | [hf-gist](https://github.com/huggingface/hf-gist) | Publish and share Markdown reports, charts and attachments from a browser or MCP agent on Hugging Face Spaces. | Python | 2 | - | 2026-12-27 | 2026-12-29 | 2026-12-29 |

@@ -1,10 +1,10 @@
 # Sony
 
-A total of 157 projects, 39 active projects in the last six months, 1 teams, and 18648 stars.
+A total of 157 projects, 39 active projects in the last six months, 1 teams, and 18651 stars.
 
 Top 3 Languages: Python, C++, JavaScript
 
-Statistics Date: 2026-12-30 15:53:41
+Statistics Date: 2026-12-31 16:07:10
 
 | Project | Description | Language | Number of Stars | License | Creation Date | Last Updated Date | Last Pushed Date |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -24,17 +24,17 @@ Statistics Date: 2026-12-30 15:53:41
 | [nnabla](https://github.com/sony/nnabla) | Neural Network Libraries | Python | 2765 | Apache License 2.0 | 2017-06-26 | 2026-12-21 | 2026-07-24 |
 | [easyhttpcpp](https://github.com/sony/easyhttpcpp) | A cross-platform HTTP client library with a focus on usability and speed | C++ | 176 | MIT License | 2017-08-09 | 2026-09-16 | 2022-01-31 |
 | [nmos-cpp](https://github.com/sony/nmos-cpp) | An NMOS (Networked Media Open Specifications) Registry and Node in C++ (IS-04, IS-05) | C++ | 208 | Apache License 2.0 | 2017-09-07 | 2026-12-25 | 2026-12-29 |
-| [nmos-js](https://github.com/sony/nmos-js) | An NMOS (Networked Media Open Specifications) Client in Javascript (IS-04, IS-05) | JavaScript | 60 | Apache License 2.0 | 2017-09-07 | 2026-11-14 | 2026-12-28 |
+| [nmos-js](https://github.com/sony/nmos-js) | An NMOS (Networked Media Open Specifications) Client in Javascript (IS-04, IS-05) | JavaScript | 60 | Apache License 2.0 | 2017-09-07 | 2026-11-14 | 2026-12-31 |
 | [cdp-js](https://github.com/sony/cdp-js) | Libraries/SDK modules for multi-platform application development | TypeScript | 22 | Apache License 2.0 | 2017-10-10 | 2024-02-11 | 2018-05-10 |
 | [cdp-lib](https://github.com/sony/cdp-lib) | Application template/libraries for cdp-js (Details: see cdp-js repository) | JavaScript | 6 | Apache License 2.0 | 2017-10-10 | 2017-11-13 | 2018-02-23 |
 | [cdp-cli](https://github.com/sony/cdp-cli) | Command line tools for generating start point of multi-platform application development (Details: see cdp-js repository) | HTML | 7 | Apache License 2.0 | 2017-10-10 | 2020-12-13 | 2018-07-13 |
 | [nnabla-examples](https://github.com/sony/nnabla-examples) | Neural Network Libraries https://github.com/sony/nnabla - Examples | Python | 308 | Apache License 2.0 | 2017-11-05 | 2026-11-26 | 2026-07-29 |
 | [nnabla-c-runtime](https://github.com/sony/nnabla-c-runtime) | Neural Network Libraries - C Runtime | C | 57 | Apache License 2.0 | 2018-06-26 | 2026-10-25 | 2026-07-24 |
-| [mapray-js](https://github.com/sony/mapray-js) | JavaScript library for Interactive high quality 3D globes and maps in the browser | TypeScript | 163 | Other | 2019-01-28 | 2026-12-30 | 2026-12-25 |
+| [mapray-js](https://github.com/sony/mapray-js) | JavaScript library for Interactive high quality 3D globes and maps in the browser | TypeScript | 164 | Other | 2019-01-28 | 2026-12-30 | 2026-12-25 |
 | [typescript-fsa-redux-middleware](https://github.com/sony/typescript-fsa-redux-middleware) | Fluent syntax for defining typesafe Redux vanilla middlewares on top of typescript-fsa. | TypeScript | 10 | MIT License | 2019-01-29 | 2025-11-14 | 2020-01-24 |
 | [nnabla-doc](https://github.com/sony/nnabla-doc) | None | HTML | 1 | - | 2019-02-20 | 2026-07-29 | 2026-07-24 |
 | [nnabla-dataset-uploader](https://github.com/sony/nnabla-dataset-uploader) | None | Python | 0 | - | 2019-02-26 | 2026-07-29 | 2026-07-24 |
-| [appsync-client-go](https://github.com/sony/appsync-client-go) | AWS AppSync golang client library | Go | 53 | MIT License | 2019-03-16 | 2025-12-09 | 2025-12-09 |
+| [appsync-client-go](https://github.com/sony/appsync-client-go) | AWS AppSync golang client library | Go | 53 | MIT License | 2019-03-16 | 2025-12-09 | 2026-12-31 |
 | [isren](https://github.com/sony/isren) | None | JavaScript | 9 | MIT License | 2020-01-07 | 2026-03-14 | 2021-05-17 |
 | [ai-research-code](https://github.com/sony/ai-research-code) | None | Python | 356 | Apache License 2.0 | 2020-04-14 | 2026-11-19 | 2023-09-12 |
 | [nnabla-nas](https://github.com/sony/nnabla-nas) | Neural Architecture Search for Neural Network Libraries | Python | 64 | Apache License 2.0 | 2020-06-15 | 2026-07-29 | 2026-07-24 |
@@ -76,14 +76,14 @@ Statistics Date: 2026-12-30 15:53:41
 | [SR-Display-Plugin-Preview-BL](https://github.com/sony/SR-Display-Plugin-Preview-BL) | None | Python | 5 | MIT License | 2023-12-13 | 2026-02-02 | 2024-05-24 |
 | [pyAutoPort](https://github.com/sony/pyAutoPort) | None | Python | 7 | BSD 3-Clause "New" or "Revised" License | 2023-12-13 | 2025-07-25 | 2025-07-03 |
 | [SR-Display-Plugin-Preview-ZB](https://github.com/sony/SR-Display-Plugin-Preview-ZB) | None | None | 1 | MIT License | 2024-02-19 | 2024-02-19 | 2024-02-19 |
-| [NeISF](https://github.com/sony/NeISF) | None | Python | 27 | Other | 2024-06-04 | 2026-11-10 | 2025-05-15 |
+| [NeISF](https://github.com/sony/NeISF) | None | Python | 28 | Other | 2024-06-04 | 2026-12-31 | 2025-05-15 |
 | [nnc-desktop](https://github.com/sony/nnc-desktop) | None | TypeScript | 21 | Apache License 2.0 | 2024-06-04 | 2026-11-12 | 2026-07-24 |
 | [soundctm](https://github.com/sony/soundctm) | Pytorch implementation of SoundCTM | Python | 101 | MIT License | 2024-06-04 | 2026-02-27 | 2025-03-31 |
 | [silentcipher](https://github.com/sony/silentcipher) | None | Python | 115 | MIT License | 2024-06-05 | 2026-12-26 | 2024-07-22 |
 | [MoLA](https://github.com/sony/MoLA) | Pytorch implementation of MoLA | Python | 22 | MIT License | 2024-07-09 | 2026-05-28 | 2025-06-09 |
 | [genwarp](https://github.com/sony/genwarp) | None | Python | 315 | MIT License | 2024-08-06 | 2026-11-13 | 2024-09-26 |
 | [diffusion-timbre-transfer](https://github.com/sony/diffusion-timbre-transfer) | None | Jupyter Notebook | 57 | MIT License | 2024-09-05 | 2026-09-14 | 2024-11-05 |
-| [esstra](https://github.com/sony/esstra) | A software suite for enhancing software supply chain transparency | Python | 36 | Other | 2024-10-03 | 2026-11-30 | 2026-12-30 |
+| [esstra](https://github.com/sony/esstra) | A software suite for enhancing software supply chain transparency | Python | 36 | Other | 2024-10-03 | 2026-12-31 | 2026-12-31 |
 | [pagoda](https://github.com/sony/pagoda) | None | Python | 23 | MIT License | 2024-10-23 | 2026-08-13 | 2024-11-21 |
 | [okg](https://github.com/sony/okg) | Official Repo for The Paper "OKG: On-the-fly Keyword Generation in Search Sponsered Advertising" (Coling'25) | Jupyter Notebook | 9 | Other | 2024-11-15 | 2026-12-07 | 2025-02-14 |
 | [dual-pixel-disparity](https://github.com/sony/dual-pixel-disparity) | None | Python | 15 | MIT License | 2024-11-19 | 2026-08-03 | 2025-03-27 |
@@ -153,7 +153,7 @@ Statistics Date: 2026-12-30 15:53:41
 | [mucs](https://github.com/sony/mucs) | Code for the paper “Training Data Attribution in Diffusion Models via Mirrored Unlearning and Noise-Consistent Skew” | Python | 5 | Apache License 2.0 | 2026-05-22 | 2026-07-28 | 2026-06-09 |
 | [guda](https://github.com/sony/guda) | None | Python | 1 | MIT License | 2026-05-27 | 2026-05-29 | 2026-05-29 |
 | [MusTBench](https://github.com/sony/MusTBench) | None | Python | 14 | MIT License | 2026-06-08 | 2026-12-04 | 2026-11-11 |
-| [mocopi-receiver-plugin-3dsmax](https://github.com/sony/mocopi-receiver-plugin-3dsmax) | None | C++ | 3 | Apache License 2.0 | 2026-06-23 | 2026-09-13 | 2026-07-17 |
+| [mocopi-receiver-plugin-3dsmax](https://github.com/sony/mocopi-receiver-plugin-3dsmax) | None | C++ | 4 | Apache License 2.0 | 2026-06-23 | 2026-12-31 | 2026-07-17 |
 | [MoP](https://github.com/sony/MoP) | None | Python | 2 | - | 2026-07-06 | 2026-12-11 | 2026-12-06 |
 | [as-dt1-ros2-driver](https://github.com/sony/as-dt1-ros2-driver) | None | C++ | 11 | Apache License 2.0 | 2026-09-04 | 2026-11-30 | 2026-11-11 |
 | [niwashi](https://github.com/sony/niwashi) | None | Go | 0 | Apache License 2.0 | 2026-09-18 | 2026-11-02 | 2026-12-22 |
@@ -161,7 +161,7 @@ Statistics Date: 2026-12-30 15:53:41
 | [far](https://github.com/sony/far) | None | Python | 2 | Other | 2026-09-29 | 2026-11-06 | 2026-11-06 |
 | [syn-omni](https://github.com/sony/syn-omni) | None | Python | 6 | Apache License 2.0 | 2026-10-07 | 2026-11-14 | 2026-12-03 |
 | [ALVR_webclient](https://github.com/sony/ALVR_webclient) | None | Rust | 0 | MIT License | 2026-11-24 | 2026-11-27 | 2026-12-29 |
-| [utadoli](https://github.com/sony/utadoli) | utadoli helps you meet the license obligations of the open source software in what you provide. For one package at one version, it works out the license and obligations of each file that goes into what it builds, keeps the evidence, and has a person approve every conclusion. | Python | 9 | Other | 2026-11-25 | 2026-12-21 | 2026-12-30 |
+| [utadoli](https://github.com/sony/utadoli) | utadoli helps you meet the license obligations of the open source software in what you provide. For one package at one version, it works out the license and obligations of each file that goes into what it builds, keeps the evidence, and has a person approve every conclusion. | Python | 9 | Other | 2026-11-25 | 2026-12-31 | 2026-12-30 |
 | [pp-dac-open](https://github.com/sony/pp-dac-open) | None | Python | 1 | MIT License | 2026-11-26 | 2026-12-26 | 2026-12-21 |
 | [pianopoet-open](https://github.com/sony/pianopoet-open) | None | Python | 3 | MIT License | 2026-11-26 | 2026-12-26 | 2026-12-21 |
 | [ecp_mpqc](https://github.com/sony/ecp_mpqc) | Official Repo for The Paper "ECP-Bench: Benchmarking and Learning Entertainment Content Promotion with Foundation Models (AAAI'27) | Python | 0 | - | 2026-12-04 | 2026-12-24 | 2026-12-23 |
