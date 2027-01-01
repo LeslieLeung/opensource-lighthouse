@@ -4,7 +4,7 @@
 
 语言 Top 3：Scala, Java, Python
 
-统计时间：2026-12-31 16:07:10
+统计时间：2027-01-01 16:28:37
 
 | 项目 | 简介 | 语言 | Star 数 | 协议 | 创建时间 | 最后更新时间 | 最后提交时间 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15,7 +15,7 @@
 | [scala_school](https://github.com/twitter/scala_school) | Lessons in the Fundamentals of Scala | HTML | 3678 | Apache License 2.0 | 2010-09-08 | 2026-12-30 | 2023-04-10 |
 | [finagle](https://github.com/twitter/finagle) | A fault tolerant, protocol-agnostic RPC system | Scala | 8867 | Apache License 2.0 | 2010-10-19 | 2026-12-31 | 2026-12-14 |
 | [joauth](https://github.com/twitter/joauth) | A Java library for authenticating HTTP Requests using OAuth | Java | 218 | Apache License 2.0 | 2010-12-16 | 2026-03-30 | 2023-04-10 |
-| [opensource-website](https://github.com/twitter/opensource-website) | Twitter's open source website, identifying projects we've released, organizations we support, and the work we do to support open source. | SCSS | 3395 | Apache License 2.0 | 2011-02-23 | 2026-12-29 | 2026-04-13 |
+| [opensource-website](https://github.com/twitter/opensource-website) | Twitter's open source website, identifying projects we've released, organizations we support, and the work we do to support open source. | SCSS | 3396 | Apache License 2.0 | 2011-02-23 | 2027-01-01 | 2026-04-13 |
 | [util](https://github.com/twitter/util) | Wonderful reusable code from Twitter | Scala | 2715 | Apache License 2.0 | 2011-03-26 | 2026-12-31 | 2025-12-08 |
 | [scrooge](https://github.com/twitter/scrooge) | A Thrift parser/generator | Scala | 791 | Apache License 2.0 | 2011-08-22 | 2026-12-15 | 2025-04-02 |
 | [hogan.js](https://github.com/twitter/hogan.js) | A compiler for the Mustache templating language | JavaScript | 5111 | Apache License 2.0 | 2011-12-21 | 2026-12-28 | 2023-04-10 |
@@ -29,7 +29,7 @@
 | [activerecord-reputation-system](https://github.com/twitter/activerecord-reputation-system) | An Active Record Reputation System for Rails | Ruby | 1318 | Apache License 2.0 | 2012-05-17 | 2026-12-04 | 2016-01-14 |
 | [twemcache](https://github.com/twitter/twemcache) | Twemcache is the Twitter Memcached | C | 928 | BSD 3-Clause "New" or "Revised" License | 2012-07-10 | 2026-10-06 | 2021-11-01 |
 | [twitter-cldr-js](https://github.com/twitter/twitter-cldr-js) | JavaScript implementation of the ICU (International Components for Unicode) that uses the Common Locale Data Repository to format dates, plurals, and more.  Based on twitter-cldr-rb. | JavaScript | 349 | Apache License 2.0 | 2012-07-25 | 2026-11-19 | 2023-04-10 |
-| [algebird](https://github.com/twitter/algebird) | Abstract Algebra for Scala | Scala | 2297 | Apache License 2.0 | 2012-08-02 | 2026-12-20 | 2025-11-21 |
+| [algebird](https://github.com/twitter/algebird) | Abstract Algebra for Scala | Scala | 2298 | Apache License 2.0 | 2012-08-02 | 2027-01-01 | 2025-11-21 |
 | [twitter-cldr-npm](https://github.com/twitter/twitter-cldr-npm) | TwitterCldr npm package | JavaScript | 52 | Apache License 2.0 | 2012-09-11 | 2026-11-24 | 2023-04-10 |
 | [tormenta](https://github.com/twitter/tormenta) | Scala extensions for Storm | Scala | 132 | Apache License 2.0 | 2012-09-14 | 2026-07-25 | 2019-06-07 |
 | [summingbird](https://github.com/twitter/summingbird) | Streaming MapReduce with Scalding and Storm | Scala | 2119 | Apache License 2.0 | 2012-09-25 | 2026-12-21 | 2022-01-19 |
@@ -38,7 +38,7 @@
 | [fatcache](https://github.com/twitter/fatcache) | Memcache on SSD | C | 1295 | Apache License 2.0 | 2013-01-02 | 2026-12-08 | 2021-11-01 |
 | [storehaus](https://github.com/twitter/storehaus) | Storehaus is a library that makes it easy to work with asynchronous key value stores | Scala | 466 | Apache License 2.0 | 2013-01-22 | 2026-10-13 | 2020-07-17 |
 | [hbc](https://github.com/twitter/hbc) | A Java HTTP client for consuming Twitter's realtime Streaming API | Java | 953 | Apache License 2.0 | 2013-02-07 | 2026-11-28 | 2022-04-06 |
-| [typeahead.js](https://github.com/twitter/typeahead.js) | typeahead.js is a fast and fully-featured autocomplete library | JavaScript | 16400 | MIT License | 2013-02-19 | 2026-12-30 | 2023-04-14 |
+| [typeahead.js](https://github.com/twitter/typeahead.js) | typeahead.js is a fast and fully-featured autocomplete library | JavaScript | 16398 | MIT License | 2013-02-19 | 2027-01-01 | 2023-04-14 |
 | [twitter-server](https://github.com/twitter/twitter-server) | Twitter-Server defines a template from which services at Twitter are built | Scala | 1604 | Apache License 2.0 | 2013-04-22 | 2026-11-30 | 2026-02-13 |
 | [netty-http2](https://github.com/twitter/netty-http2) | HTTP/2 for Netty | Java | 124 | Apache License 2.0 | 2013-06-15 | 2026-06-01 | 2023-04-10 |
 | [interactive](https://github.com/twitter/interactive) | Twitter interactive visualization | HTML | 218 | MIT License | 2013-06-19 | 2026-05-24 | 2021-11-01 |
@@ -59,7 +59,7 @@
 | [pants](https://github.com/twitter/pants) | Pants Build System | Python | 86 | Apache License 2.0 | 2015-01-15 | 2026-09-09 | 2023-08-05 |
 | [sslconfig](https://github.com/twitter/sslconfig) | Twitter's OpenSSL Configuration | None | 44 | MIT License | 2015-03-05 | 2026-06-19 | 2021-10-08 |
 | [whiskey](https://github.com/twitter/whiskey) | HTTP library for Android (beta) | Java | 134 | Apache License 2.0 | 2015-04-30 | 2026-12-21 | 2023-04-10 |
-| [labella.js](https://github.com/twitter/labella.js) | Placing labels on a timeline without overlap. | JavaScript | 3865 | Apache License 2.0 | 2015-06-04 | 2026-12-22 | 2023-04-10 |
+| [labella.js](https://github.com/twitter/labella.js) | Placing labels on a timeline without overlap. | JavaScript | 3864 | Apache License 2.0 | 2015-06-04 | 2026-12-31 | 2023-04-10 |
 | [pelikan](https://github.com/twitter/pelikan) | Pelikan is Twitter's unified cache backend | C | 1954 | Apache License 2.0 | 2015-09-20 | 2026-12-21 | 2023-10-11 |
 | [ccommon](https://github.com/twitter/ccommon) | Cache Commons | C | 104 | Apache License 2.0 | 2015-09-23 | 2026-01-25 | 2022-09-29 |
 | [rpc-perf](https://github.com/twitter/rpc-perf) | A tool for benchmarking RPC services | Rust | 477 | Apache License 2.0 | 2015-11-24 | 2026-08-21 | 2023-04-03 |
@@ -97,7 +97,7 @@
 | [TwitterTextEditor](https://github.com/twitter/TwitterTextEditor) | A standalone, flexible API that provides a full-featured rich text editor for iOS applications. | Swift | 2991 | Apache License 2.0 | 2020-10-22 | 2026-12-27 | 2023-04-10 |
 | [ios-twitter-apache-thrift](https://github.com/twitter/ios-twitter-apache-thrift) | A thrift encoding and decoding library for Swift | Swift | 48 | Apache License 2.0 | 2020-12-03 | 2026-11-24 | 2022-02-04 |
 | [check-my-repo](https://github.com/twitter/check-my-repo) | Automatically check repositories health and quality and build reports that help us understand the current state of Sauce Labs repositories | Vue | 13 | MIT License | 2021-01-21 | 2026-03-03 | 2023-04-10 |
-| [communitynotes](https://github.com/twitter/communitynotes) | Documentation and source code powering Twitter's Community Notes | Python | 1906 | Apache License 2.0 | 2021-01-25 | 2026-12-30 | 2026-12-18 |
+| [communitynotes](https://github.com/twitter/communitynotes) | Documentation and source code powering Twitter's Community Notes | Python | 1907 | Apache License 2.0 | 2021-01-25 | 2027-01-01 | 2026-12-18 |
 | [dodo-build](https://github.com/twitter/dodo-build) | A Github Action for running Dodo: The Twitter OSS Project Builder | TypeScript | 5 | Apache License 2.0 | 2021-02-09 | 2025-12-22 | 2023-05-12 |
 | [twitter.github.io](https://github.com/twitter/twitter.github.io) | None | HTML | 76 | Apache License 2.0 | 2021-05-25 | 2026-04-03 | 2021-10-11 |
 | [compose-rules](https://github.com/twitter/compose-rules) | Static checks to aid with a healthy adoption of Compose | Kotlin | 1371 | Other | 2022-05-25 | 2026-12-16 | 2023-12-30 |
@@ -106,7 +106,7 @@
 | [diffusion-rl](https://github.com/twitter/diffusion-rl) | None | Python | 80 | Apache License 2.0 | 2022-08-09 | 2026-01-19 | 2022-12-09 |
 | [focus](https://github.com/twitter/focus) | Focus aligns Git worktree content based on outlines of a repository's Bazel build graph. Focused repos are sparse, shallow, and thin and unlock markedly better performance in large repos. | Rust | 117 | Apache License 2.0 | 2022-08-30 | 2026-12-11 | 2023-05-12 |
 | [birdwatch](https://github.com/twitter/birdwatch) | None | None | 65 | - | 2022-11-06 | 2025-12-22 | 2023-04-03 |
-| [the-algorithm](https://github.com/twitter/the-algorithm) | Source code for the X Recommendation Algorithm | Scala | 74163 | GNU Affero General Public License v3.0 | 2023-03-27 | 2026-12-31 | 2025-09-08 |
+| [the-algorithm](https://github.com/twitter/the-algorithm) | Source code for the X Recommendation Algorithm | Scala | 74163 | GNU Affero General Public License v3.0 | 2023-03-27 | 2027-01-01 | 2025-09-08 |
 | [the-algorithm-ml](https://github.com/twitter/the-algorithm-ml) | Source code for Twitter's Recommendation Algorithm | Python | 10597 | GNU Affero General Public License v3.0 | 2023-03-27 | 2026-12-31 | 2024-07-10 |
 | [stitch](https://github.com/twitter/stitch) | None | Scala | 117 | Apache License 2.0 | 2024-11-05 | 2026-08-16 | 2024-11-07 |
 | [x-ads-conversion-api-gtm-template](https://github.com/twitter/x-ads-conversion-api-gtm-template) | None | Smarty | 1 | Apache License 2.0 | 2026-06-08 | 2026-08-25 | 2026-06-10 |

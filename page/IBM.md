@@ -1,27 +1,27 @@
 # IBM
 
-共 857 个项目，近半年内活跃项目 759 个，1 个团队， 51164 个 Star。
+共 857 个项目，近半年内活跃项目 759 个，1 个团队， 51176 个 Star。
 
 语言 Top 3：Python, Go, Java
 
-统计时间：2026-12-31 16:07:10
+统计时间：2027-01-01 16:28:37
 
 | 项目 | 简介 | 语言 | Star 数 | 协议 | 创建时间 | 最后更新时间 | 最后提交时间 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [sarama](https://github.com/IBM/sarama) | Sarama is a Go library for Apache Kafka. | Go | 12524 | MIT License | 2013-07-05 | 2026-12-31 | 2026-12-26 |
+| [sarama](https://github.com/IBM/sarama) | Sarama is a Go library for Apache Kafka. | Go | 12523 | MIT License | 2013-07-05 | 2027-01-01 | 2026-12-26 |
 | [cloudant-kafka-connector](https://github.com/IBM/cloudant-kafka-connector) | A Kafka connector for Cloudant | Java | 14 | Apache License 2.0 | 2016-09-22 | 2026-11-11 | 2026-12-17 |
 | [mobx-react-router](https://github.com/IBM/mobx-react-router) | Keep your MobX state in sync with react-router | JavaScript | 436 | MIT License | 2016-09-30 | 2026-12-21 | 2026-12-28 |
 | [message-catalog-manager](https://github.com/IBM/message-catalog-manager) | message-catalog-manager | JavaScript | 2 | MIT License | 2016-10-25 | 2026-11-11 | 2026-09-09 |
 | [node-i18n-utilities](https://github.com/IBM/node-i18n-utilities) | node-i18n-utilities | JavaScript | 5 | MIT License | 2017-01-11 | 2026-11-11 | 2026-04-01 |
 | [couchbackup](https://github.com/IBM/couchbackup) | Cloudant backup and restore library and command-line utility | JavaScript | 91 | Apache License 2.0 | 2017-04-11 | 2026-11-11 | 2026-12-22 |
-| [charts](https://github.com/IBM/charts) | The IBM/charts repository provides helm charts for IBM and Third Party middleware. | Go Template | 310 | Other | 2017-06-13 | 2026-11-19 | 2026-12-30 |
+| [charts](https://github.com/IBM/charts) | The IBM/charts repository provides helm charts for IBM and Third Party middleware. | Go Template | 310 | Other | 2017-06-13 | 2026-11-19 | 2026-12-31 |
 | [IBM-Z-zOS](https://github.com/IBM/IBM-Z-zOS) | The helpful and handy location for finding and sharing z/OS files, which are not included in the product. | REXX | 473 | Apache License 2.0 | 2017-07-17 | 2026-12-31 | 2026-12-28 |
 | [ibm-cos-sdk-java](https://github.com/IBM/ibm-cos-sdk-java) | ibm-cos-sdk-java | Java | 35 | Apache License 2.0 | 2017-09-09 | 2026-11-11 | 2026-12-02 |
 | [ibm-cos-sdk-js](https://github.com/IBM/ibm-cos-sdk-js) | ibm-cos-sdk-js | JavaScript | 39 | Apache License 2.0 | 2017-09-09 | 2026-11-11 | 2026-08-18 |
 | [ibm-cos-sdk-python](https://github.com/IBM/ibm-cos-sdk-python) | ibm-cos-sdk-python | Python | 47 | Apache License 2.0 | 2017-09-09 | 2026-11-11 | 2026-04-14 |
 | [ibm-cos-sdk-python-core](https://github.com/IBM/ibm-cos-sdk-python-core) | ibm-cos-sdk-python-core | Python | 6 | Apache License 2.0 | 2017-09-09 | 2026-11-11 | 2026-04-14 |
 | [metrics-collector-client-java](https://github.com/IBM/metrics-collector-client-java) | Java version of the Metrics tracker | Java | 0 | Apache License 2.0 | 2017-09-25 | 2026-11-11 | 2026-11-10 |
-| [plex](https://github.com/IBM/plex) | The package of IBM’s typeface, IBM Plex. | CSS | 11885 | SIL Open Font License 1.1 | 2017-10-03 | 2026-12-31 | 2026-12-30 |
+| [plex](https://github.com/IBM/plex) | The package of IBM’s typeface, IBM Plex. | CSS | 11888 | SIL Open Font License 1.1 | 2017-10-03 | 2027-01-01 | 2026-12-30 |
 | [cloudant-spring](https://github.com/IBM/cloudant-spring) | None | Java | 16 | Apache License 2.0 | 2017-11-29 | 2026-11-11 | 2026-12-28 |
 | [microprobe](https://github.com/IBM/microprobe) | Microprobe: Microbenchmark generation framework | Python | 29 | Apache License 2.0 | 2018-03-16 | 2026-11-11 | 2026-02-05 |
 | [WA-Testing-Tool](https://github.com/IBM/WA-Testing-Tool) | Scripts that run against Watson Assistant for K fold validation on training set, testing on blind test, and draw precision curves for comparison. | Python | 79 | Apache License 2.0 | 2018-03-26 | 2026-11-11 | 2026-12-14 |
@@ -35,9 +35,9 @@
 | [node-odbc](https://github.com/IBM/node-odbc) | ODBC bindings for node | JavaScript | 162 | MIT License | 2018-08-27 | 2026-12-11 | 2026-12-27 |
 | [repo-template](https://github.com/IBM/repo-template) | template repo with recommended content for projects under the IBM org | None | 0 | Apache License 2.0 | 2018-10-05 | 2026-11-12 | 2026-12-16 |
 | [openapi-validator](https://github.com/IBM/openapi-validator) | Configurable and extensible validator/linter for OpenAPI documents | JavaScript | 4 | Apache License 2.0 | 2018-10-15 | 2026-12-18 | 2026-12-11 |
-| [cloud-pak](https://github.com/IBM/cloud-pak) | IBM Cloud Paks are enterprise-grade containerized software by combining container images with enterprise capabilities for deployment in production use cases with integrations for management and lifecycle operations. Features such as pre-configured deployments based on product expertise, rolling upgrades, and management of production workloads.  | Standard ML | 148 | Apache License 2.0 | 2018-10-17 | 2026-11-11 | 2026-12-31 |
+| [cloud-pak](https://github.com/IBM/cloud-pak) | IBM Cloud Paks are enterprise-grade containerized software by combining container images with enterprise capabilities for deployment in production use cases with integrations for management and lifecycle operations. Features such as pre-configured deployments based on product expertise, rolling upgrades, and management of production workloads.  | Standard ML | 148 | Apache License 2.0 | 2018-10-17 | 2026-11-11 | 2027-01-01 |
 | [Guardium_External_S-TAP](https://github.com/IBM/Guardium_External_S-TAP) | Guardium_External_S-TAP | Shell | 13 | Apache License 2.0 | 2018-10-22 | 2026-11-11 | 2026-10-28 |
-| [audit-ci](https://github.com/IBM/audit-ci) | Audit NPM, Yarn, PNPM, and Bun dependencies in continuous integration environments, preventing integration if vulnerabilities are found at or above a configurable threshold while ignoring allowlisted advisories | TypeScript | 300 | Apache License 2.0 | 2018-11-13 | 2026-12-16 | 2026-12-25 |
+| [audit-ci](https://github.com/IBM/audit-ci) | Audit NPM, Yarn, PNPM, and Bun dependencies in continuous integration environments, preventing integration if vulnerabilities are found at or above a configurable threshold while ignoring allowlisted advisories | TypeScript | 301 | Apache License 2.0 | 2018-11-13 | 2027-01-01 | 2027-01-01 |
 | [zopeneditor-sample](https://github.com/IBM/zopeneditor-sample) | Code samples for IBM Z Open Editor | Assembly | 71 | Apache License 2.0 | 2018-12-07 | 2026-11-29 | 2026-12-10 |
 | [zopeneditor-about](https://github.com/IBM/zopeneditor-about) | IBM Z Open Editor: File issues here! | None | 66 | Apache License 2.0 | 2018-12-07 | 2026-12-14 | 2026-12-15 |
 | [python-itoolkit](https://github.com/IBM/python-itoolkit) | itoolkit is a Python interface to the XMLSERVICE toolkit for the IBM i platform. | Python | 24 | MIT License | 2018-12-21 | 2026-11-19 | 2026-12-14 |
@@ -50,8 +50,8 @@
 | [ibm-cos-sdk-go](https://github.com/IBM/ibm-cos-sdk-go) | ibm-cos-sdk-go | Go | 19 | Apache License 2.0 | 2019-02-01 | 2026-12-14 | 2026-10-27 |
 | [java-sdk-core](https://github.com/IBM/java-sdk-core) | Core functionality required by Java code generated by the IBM Cloud OpenAPI SDK Generator (openapi-sdkgen) | Java | 20 | Apache License 2.0 | 2019-02-09 | 2026-12-03 | 2026-12-31 |
 | [JSONata4Java](https://github.com/IBM/JSONata4Java) | Open Source Java version of JSONata | Java | 136 | Apache License 2.0 | 2019-02-09 | 2026-12-29 | 2026-12-30 |
-| [ibm-block-csi-driver](https://github.com/IBM/ibm-block-csi-driver) | The IBM block storage CSI driver enables container orchestrators, such as Kubernetes and Openshift, to manage the life-cycle of persistent storage | Python | 41 | Apache License 2.0 | 2019-02-10 | 2026-12-08 | 2026-12-30 |
-| [go-sdk-core](https://github.com/IBM/go-sdk-core) | The go-sdk-core repository contains core functionality required by Go code generated by the IBM OpenAPI SDK Generator. | Go | 34 | Apache License 2.0 | 2019-02-11 | 2026-11-11 | 2026-12-31 |
+| [ibm-block-csi-driver](https://github.com/IBM/ibm-block-csi-driver) | The IBM block storage CSI driver enables container orchestrators, such as Kubernetes and Openshift, to manage the life-cycle of persistent storage | Python | 41 | Apache License 2.0 | 2019-02-10 | 2026-12-08 | 2027-01-01 |
+| [go-sdk-core](https://github.com/IBM/go-sdk-core) | The go-sdk-core repository contains core functionality required by Go code generated by the IBM OpenAPI SDK Generator. | Go | 34 | Apache License 2.0 | 2019-02-11 | 2026-11-11 | 2027-01-01 |
 | [python-sdk-core](https://github.com/IBM/python-sdk-core) | The python-sdk-core repository contains core functionality required by Python code generated by the IBM OpenAPI SDK Generator.  | Python | 24 | Apache License 2.0 | 2019-02-11 | 2026-11-19 | 2026-12-28 |
 | [ruby-sdk-core](https://github.com/IBM/ruby-sdk-core) | The ruby-sdk-core repository contains core functionality required by Ruby code generated by the IBM OpenAPI SDK Generator.  | Ruby | 3 | Apache License 2.0 | 2019-02-11 | 2026-11-11 | 2026-10-05 |
 | [node-sdk-core](https://github.com/IBM/node-sdk-core) | The node-sdk-core repository contains core functionality required by code generated by the IBM OpenAPI SDK Generator.  | JavaScript | 21 | Apache License 2.0 | 2019-02-11 | 2026-11-11 | 2026-12-17 |
@@ -63,7 +63,7 @@
 | [chopstix](https://github.com/IBM/chopstix) | ChopStix: framework to extract representative microbenchmarks | C++ | 6 | Apache License 2.0 | 2019-06-06 | 2026-11-11 | 2026-10-26 |
 | [check_spectrumarchive](https://github.com/IBM/check_spectrumarchive) | Includes the check_spectrumarchive script and integration with Icinga | Shell | 4 | MIT License | 2019-06-10 | 2026-11-11 | 2026-06-17 |
 | [differential-privacy-library](https://github.com/IBM/differential-privacy-library) | Diffprivlib: The IBM Differential Privacy Library | Python | 922 | MIT License | 2019-06-18 | 2026-12-14 | 2026-12-21 |
-| [carbon-components-ember](https://github.com/IBM/carbon-components-ember) | Ember implementation of the Carbon Design System | TypeScript | 26 | MIT License | 2019-07-11 | 2026-12-25 | 2026-12-31 |
+| [carbon-components-ember](https://github.com/IBM/carbon-components-ember) | Ember implementation of the Carbon Design System | TypeScript | 26 | MIT License | 2019-07-11 | 2026-12-25 | 2027-01-01 |
 | [pysvc](https://github.com/IBM/pysvc) | IBM Spectrum Virtualize Python Client | Python | 7 | Apache License 2.0 | 2019-07-17 | 2026-11-11 | 2026-12-08 |
 | [db2-samples](https://github.com/IBM/db2-samples) | Db2 application code, configuration samples, and other examples | HTML | 102 | Apache License 2.0 | 2019-07-19 | 2026-12-02 | 2026-10-22 |
 | [nzgo](https://github.com/IBM/nzgo) | This project provides native Go language database driver for IBM Performance Server for PostgreSQL | Go | 5 | MIT License | 2019-07-24 | 2026-11-11 | 2026-11-25 |
@@ -77,7 +77,7 @@
 | [node-red-contrib-db2-for-i](https://github.com/IBM/node-red-contrib-db2-for-i) | A Node-RED node to read and write to a Db2 for i database from Node-RED on IBM i. | JavaScript | 7 | - | 2019-09-02 | 2026-11-11 | 2026-11-16 |
 | [ansible-lifecycle-driver](https://github.com/IBM/ansible-lifecycle-driver) | Lifecycle driver implementation that uses Ansible to execute operations | Python | 4 | Apache License 2.0 | 2019-09-02 | 2026-11-11 | 2026-09-15 |
 | [ansible-automation-for-lmt](https://github.com/IBM/ansible-automation-for-lmt) | Ansible for LMT | None | 15 | MIT License | 2019-09-04 | 2026-11-11 | 2026-12-15 |
-| [ibm-block-csi-operator](https://github.com/IBM/ibm-block-csi-operator) | Operator for IBM block storage CSI driver | Go | 16 | Apache License 2.0 | 2019-09-05 | 2026-11-30 | 2026-12-30 |
+| [ibm-block-csi-operator](https://github.com/IBM/ibm-block-csi-operator) | Operator for IBM block storage CSI driver | Go | 16 | Apache License 2.0 | 2019-09-05 | 2026-11-30 | 2027-01-01 |
 | [pyds8k](https://github.com/IBM/pyds8k) | DS8000 Python client(pyds8k), which establishes terminal connection with IBM DS8000 storage systems | Python | 8 | Apache License 2.0 | 2019-11-04 | 2026-11-11 | 2026-12-22 |
 | [zOSMF](https://github.com/IBM/zOSMF) | This is for management of IBM z/OS Management Facility (z/OSMF) One Stop Hub website and sample code. | None | 10 | Apache License 2.0 | 2019-11-04 | 2026-11-11 | 2026-10-06 |
 | [case](https://github.com/IBM/case) | Container Application Software for Enterprises specification. | Shell | 32 | Apache License 2.0 | 2019-11-08 | 2026-11-11 | 2026-01-29 |
@@ -102,10 +102,10 @@
 | [Selmate-a-customizable-test-automation-tool](https://github.com/IBM/Selmate-a-customizable-test-automation-tool) | Selmate is developed as an extensible and customizable tool to automate regression testing for Web applications. It provides its own scripting language based on spreadsheet/xml and relevant API in Java for external communication. Selenium WebDriver is used internally by Selmate for all browser communication. This is an endeavor to minimize the programming effort required for test automation using Selenium. | Java | 3 | Apache License 2.0 | 2020-02-25 | 2026-11-11 | 2025-12-19 |
 | [dbb-zappbuild](https://github.com/IBM/dbb-zappbuild) | zAppBuild is a generic build solution for building z/OS applications using Apache Groovy build scripts and IBM Dependency Based Build (DBB) APIs. | Groovy | 55 | Apache License 2.0 | 2020-02-25 | 2026-11-21 | 2026-09-30 |
 | [ansible-power-aix](https://github.com/IBM/ansible-power-aix) | Developer contributions for Ansible Automation on Power | Python | 91 | GNU General Public License v3.0 | 2020-02-26 | 2026-11-11 | 2026-12-17 |
-| [spectrum-virtualize-exporter](https://github.com/IBM/spectrum-virtualize-exporter) | A prometheus.io exporter for IBM Spectrum Virtualize (e.g. FlashSystem 9150) . | Go | 16 | Apache License 2.0 | 2020-02-28 | 2026-11-11 | 2026-12-27 |
+| [spectrum-virtualize-exporter](https://github.com/IBM/spectrum-virtualize-exporter) | A prometheus.io exporter for IBM Spectrum Virtualize (e.g. FlashSystem 9150) . | Go | 16 | Apache License 2.0 | 2020-02-28 | 2026-11-11 | 2026-12-31 |
 | [platform-services-go-sdk](https://github.com/IBM/platform-services-go-sdk) | Go client library for IBM Cloud Platform Services | Go | 19 | Apache License 2.0 | 2020-03-09 | 2026-11-11 | 2026-12-31 |
 | [platform-services-java-sdk](https://github.com/IBM/platform-services-java-sdk) | Java SDK for IBM Cloud Platform Services | Java | 14 | Apache License 2.0 | 2020-03-09 | 2026-11-11 | 2026-12-21 |
-| [platform-services-node-sdk](https://github.com/IBM/platform-services-node-sdk) | Node.js client library for IBM Cloud Platform Services | JavaScript | 7 | Apache License 2.0 | 2020-03-09 | 2026-11-11 | 2026-12-27 |
+| [platform-services-node-sdk](https://github.com/IBM/platform-services-node-sdk) | Node.js client library for IBM Cloud Platform Services | JavaScript | 7 | Apache License 2.0 | 2020-03-09 | 2026-11-11 | 2027-01-01 |
 | [platform-services-python-sdk](https://github.com/IBM/platform-services-python-sdk) | Python client library for IBM Cloud Platform Services | Python | 15 | Apache License 2.0 | 2020-03-09 | 2026-11-11 | 2026-11-19 |
 | [ibm-cloud-sdk-common](https://github.com/IBM/ibm-cloud-sdk-common) | This repository contains common files used by various IBM Cloud SDK projects. | None | 33 | Apache License 2.0 | 2020-03-16 | 2026-11-11 | 2026-04-27 |
 | [ibm-cos-sdk-go-config](https://github.com/IBM/ibm-cos-sdk-go-config) | IBM Cloud Object Storage Resource Configuration using Go | Go | 0 | Apache License 2.0 | 2020-03-23 | 2026-11-11 | 2026-09-22 |
@@ -116,10 +116,10 @@
 | [conductor-h2o-sparklingwater](https://github.com/IBM/conductor-h2o-sparklingwater) | An integration of H2O Sparkling Water as a notebook for IBM Spectrum Conductor. | Shell | 3 | Apache License 2.0 | 2020-05-07 | 2026-11-11 | 2026-02-24 |
 | [sliding-window-aggregators](https://github.com/IBM/sliding-window-aggregators) | Reference implementations of sliding window aggregation algorithms | C++ | 51 | Apache License 2.0 | 2020-05-13 | 2026-12-26 | 2026-11-12 |
 | [apiconnect-trawler](https://github.com/IBM/apiconnect-trawler) | API Connect metrics exporter | Go | 6 | MIT License | 2020-05-15 | 2026-11-12 | 2026-12-18 |
-| [cloudant-java-sdk](https://github.com/IBM/cloudant-java-sdk) | Cloudant SDK for Java | Java | 28 | Apache License 2.0 | 2020-05-18 | 2026-11-11 | 2026-12-28 |
+| [cloudant-java-sdk](https://github.com/IBM/cloudant-java-sdk) | Cloudant SDK for Java | Java | 28 | Apache License 2.0 | 2020-05-18 | 2026-11-11 | 2027-01-01 |
 | [cloudant-node-sdk](https://github.com/IBM/cloudant-node-sdk) | Cloudant SDK for Node.js | TypeScript | 29 | Apache License 2.0 | 2020-05-18 | 2026-11-12 | 2026-12-30 |
-| [cloudant-python-sdk](https://github.com/IBM/cloudant-python-sdk) | Cloudant SDK for Python | Python | 58 | Apache License 2.0 | 2020-05-18 | 2026-11-12 | 2026-12-30 |
-| [cloudant-go-sdk](https://github.com/IBM/cloudant-go-sdk) | Cloudant SDK for Go | Go | 22 | Apache License 2.0 | 2020-05-18 | 2026-12-09 | 2026-12-30 |
+| [cloudant-python-sdk](https://github.com/IBM/cloudant-python-sdk) | Cloudant SDK for Python | Python | 58 | Apache License 2.0 | 2020-05-18 | 2026-11-12 | 2026-12-31 |
+| [cloudant-go-sdk](https://github.com/IBM/cloudant-go-sdk) | Cloudant SDK for Go | Go | 22 | Apache License 2.0 | 2020-05-18 | 2026-12-09 | 2027-01-01 |
 | [django-ibmi](https://github.com/IBM/django-ibmi) | Django adapter for IBM i | Python | 4 | Apache License 2.0 | 2020-05-19 | 2026-11-11 | 2026-10-06 |
 | [z_ansible_collections_doc](https://github.com/IBM/z_ansible_collections_doc) | Repository for Z collections documentation | Jinja | 10 | Apache License 2.0 | 2020-05-20 | 2026-11-11 | 2026-12-22 |
 | [db2forzosdeveloperextension-about](https://github.com/IBM/db2forzosdeveloperextension-about) | IBM Db2 for z/OS Developer Extension for VS Code | PowerShell | 15 | Other | 2020-05-20 | 2026-11-11 | 2026-11-03 |
@@ -135,7 +135,7 @@
 | [zoau-samples](https://github.com/IBM/zoau-samples) | A repository for finding and sharing example IBM Z Open Automation Utilities (ZOAU) scripts and snippets. | None | 51 | Apache License 2.0 | 2020-06-25 | 2026-11-11 | 2026-01-12 |
 | [vpc-python-sdk](https://github.com/IBM/vpc-python-sdk) | Python client library for IBM Cloud VPC | Python | 13 | Apache License 2.0 | 2020-06-25 | 2026-12-24 | 2026-12-24 |
 | [networking-go-sdk](https://github.com/IBM/networking-go-sdk) | IBM Cloud Networking Services Go SDK | Go | 12 | Apache License 2.0 | 2020-07-02 | 2026-11-11 | 2026-12-30 |
-| [networking-node-sdk](https://github.com/IBM/networking-node-sdk) | IBM Cloud Networking Services Node SDK | JavaScript | 6 | Apache License 2.0 | 2020-07-02 | 2026-11-11 | 2026-12-31 |
+| [networking-node-sdk](https://github.com/IBM/networking-node-sdk) | IBM Cloud Networking Services Node SDK | JavaScript | 6 | Apache License 2.0 | 2020-07-02 | 2026-11-11 | 2027-01-01 |
 | [networking-java-sdk](https://github.com/IBM/networking-java-sdk) | IBM Cloud Networking Services Java SDK | Java | 6 | Apache License 2.0 | 2020-07-02 | 2026-11-11 | 2026-12-16 |
 | [core-dump-operator](https://github.com/IBM/core-dump-operator) | A process for collecting core dumps and uploading them to object storage  | Go | 2 | Apache License 2.0 | 2020-07-02 | 2026-11-18 | 2026-11-10 |
 | [watsonx-ai-samples](https://github.com/IBM/watsonx-ai-samples) | IBM watsonx.ai sample models, notebooks and apps. | HTML | 178 | Apache License 2.0 | 2020-07-06 | 2026-12-14 | 2026-12-30 |
@@ -160,9 +160,9 @@
 | [ansible-power-hmc](https://github.com/IBM/ansible-power-hmc) | Developer contributions for Ansible Automation on Power (HMC) | Python | 34 | GNU General Public License v3.0 | 2020-09-14 | 2026-11-11 | 2026-12-16 |
 | [manifests](https://github.com/IBM/manifests) | A repository for Kustomize manifests | YAML | 2 | Apache License 2.0 | 2020-09-14 | 2026-11-11 | 2026-10-16 |
 | [aihwkit](https://github.com/IBM/aihwkit) | IBM Analog Hardware Acceleration Kit | Jupyter Notebook | 543 | MIT License | 2020-09-17 | 2026-12-30 | 2026-12-30 |
-| [vpc-java-sdk](https://github.com/IBM/vpc-java-sdk) | Java client library for IBM Cloud VPC | Java | 0 | Apache License 2.0 | 2020-09-18 | 2026-11-11 | 2026-12-24 |
+| [vpc-java-sdk](https://github.com/IBM/vpc-java-sdk) | Java client library for IBM Cloud VPC | Java | 0 | Apache License 2.0 | 2020-09-18 | 2027-01-01 | 2027-01-01 |
 | [AMLPipelineBase.jl](https://github.com/IBM/AMLPipelineBase.jl) | The base package for AutoMLPipeline.jl and TSML.jl | Julia | 7 | MIT License | 2020-09-23 | 2026-12-28 | 2026-11-21 |
-| [vpc-node-sdk](https://github.com/IBM/vpc-node-sdk) | Node.js client library for IBM Cloud VPC | TypeScript | 2 | Apache License 2.0 | 2020-09-30 | 2026-11-11 | 2026-12-24 |
+| [vpc-node-sdk](https://github.com/IBM/vpc-node-sdk) | Node.js client library for IBM Cloud VPC | TypeScript | 2 | Apache License 2.0 | 2020-09-30 | 2027-01-01 | 2027-01-01 |
 | [code-engine-node-sdk](https://github.com/IBM/code-engine-node-sdk) | Node SDK for IBM Cloud Code Engine | TypeScript | 1 | Apache License 2.0 | 2020-10-01 | 2026-11-11 | 2026-11-05 |
 | [code-engine-python-sdk](https://github.com/IBM/code-engine-python-sdk) | Python SDK for IBM Cloud Code Engine | Python | 4 | Apache License 2.0 | 2020-10-01 | 2026-11-11 | 2026-11-05 |
 | [code-engine-go-sdk](https://github.com/IBM/code-engine-go-sdk) | Go SDK for IBM Cloud Code Engine | Go | 2 | Apache License 2.0 | 2020-10-01 | 2026-11-11 | 2026-12-14 |
@@ -175,10 +175,10 @@
 | [secrets-manager-node-sdk](https://github.com/IBM/secrets-manager-node-sdk) | Node.js SDK for IBM Cloud Secrets Manager | TypeScript | 3 | Apache License 2.0 | 2020-11-05 | 2026-12-11 | 2026-12-31 |
 | [schematics-go-sdk](https://github.com/IBM/schematics-go-sdk) | GO SDK for IBM Cloud Schematics service | Go | 0 | Apache License 2.0 | 2020-11-17 | 2026-11-11 | 2026-11-27 |
 | [mdm-java-sdk](https://github.com/IBM/mdm-java-sdk) | Java SDK for MDM on IBM Cloud | Java | 1 | Apache License 2.0 | 2020-11-25 | 2026-11-11 | 2026-12-01 |
-| [secrets-manager-go-sdk](https://github.com/IBM/secrets-manager-go-sdk) | Golang SDK for IBM Cloud Secrets Manager | Go | 5 | Apache License 2.0 | 2020-11-29 | 2026-11-11 | 2026-12-31 |
-| [secrets-manager-java-sdk](https://github.com/IBM/secrets-manager-java-sdk) | Java SDK for IBM Cloud Secrets Manager | Java | 2 | Apache License 2.0 | 2020-11-29 | 2026-11-12 | 2026-12-29 |
-| [secrets-manager-python-sdk](https://github.com/IBM/secrets-manager-python-sdk) | Python SDK for IBM Cloud Secrets Manager | Python | 2 | Apache License 2.0 | 2020-11-29 | 2026-11-11 | 2026-12-29 |
-| [aspera-cli](https://github.com/IBM/aspera-cli) | IBM Aspera CLI (ascli): the automation interface for IBM Aspera, from command line to AI agents. Transfers, packages, files and administration of Aspera on Cloud, Faspex, HSTS, Node, Shares, Console, Orchestrator. MCP server. | Ruby | 105 | Apache License 2.0 | 2020-11-30 | 2026-12-23 | 2026-12-31 |
+| [secrets-manager-go-sdk](https://github.com/IBM/secrets-manager-go-sdk) | Golang SDK for IBM Cloud Secrets Manager | Go | 5 | Apache License 2.0 | 2020-11-29 | 2026-11-11 | 2027-01-01 |
+| [secrets-manager-java-sdk](https://github.com/IBM/secrets-manager-java-sdk) | Java SDK for IBM Cloud Secrets Manager | Java | 2 | Apache License 2.0 | 2020-11-29 | 2026-11-12 | 2027-01-01 |
+| [secrets-manager-python-sdk](https://github.com/IBM/secrets-manager-python-sdk) | Python SDK for IBM Cloud Secrets Manager | Python | 2 | Apache License 2.0 | 2020-11-29 | 2026-11-11 | 2027-01-01 |
+| [aspera-cli](https://github.com/IBM/aspera-cli) | IBM Aspera CLI (ascli): the automation interface for IBM Aspera, from command line to AI agents. Transfers, packages, files and administration of Aspera on Cloud, Faspex, HSTS, Node, Shares, Console, Orchestrator. MCP server. | Ruby | 105 | Apache License 2.0 | 2020-11-30 | 2026-12-23 | 2027-01-01 |
 | [schematics-java-sdk](https://github.com/IBM/schematics-java-sdk) | Java SDK for IBM Cloud Schematics service | Java | 0 | Apache License 2.0 | 2020-12-01 | 2026-11-12 | 2026-11-26 |
 | [schematics-python-sdk](https://github.com/IBM/schematics-python-sdk) | Python SDK for IBM Cloud Schematics service | Python | 0 | Apache License 2.0 | 2020-12-02 | 2026-11-23 | 2026-11-25 |
 | [schematics-node-sdk](https://github.com/IBM/schematics-node-sdk) | Node SDK for IBM Cloud Schematics service | TypeScript | 0 | Apache License 2.0 | 2020-12-03 | 2026-11-23 | 2026-12-28 |
@@ -194,13 +194,13 @@
 | [universal-connectors](https://github.com/IBM/universal-connectors) | A collection of Universal connector plug-ins for IBM Guardium Data Protection and IBM Guardium Insights. A universal connector allows Guardium customers to digest data activity events from various data sources and to quickly develop such a plug-in, if required. | Java | 29 | Apache License 2.0 | 2021-01-20 | 2026-11-12 | 2026-12-30 |
 | [cert-manager-webhook-ibmcis](https://github.com/IBM/cert-manager-webhook-ibmcis) | Cert-manager.io webhook to use IBM Cloud Internet Service (ibmcis) | Go | 2 | Apache License 2.0 | 2021-01-26 | 2026-11-11 | 2026-12-30 |
 | [appconfiguration-python-sdk](https://github.com/IBM/appconfiguration-python-sdk) | Python server SDK for IBM Cloud App Configuration service | Python | 0 | Apache License 2.0 | 2021-01-27 | 2026-12-15 | 2026-12-16 |
-| [eventstreams-go-sdk](https://github.com/IBM/eventstreams-go-sdk) | Event Streams SDK allows you to integrate your application with Event Streams RESTful APIs. | Go | 2 | Apache License 2.0 | 2021-01-27 | 2026-11-11 | 2026-09-13 |
-| [eventstreams-python-sdk](https://github.com/IBM/eventstreams-python-sdk) | Event Streams SDK allows you to integrate your application with Event Streams RESTful APIs. | Python | 5 | Apache License 2.0 | 2021-01-27 | 2026-11-11 | 2026-12-28 |
+| [eventstreams-go-sdk](https://github.com/IBM/eventstreams-go-sdk) | Event Streams SDK allows you to integrate your application with Event Streams RESTful APIs. | Go | 2 | Apache License 2.0 | 2021-01-27 | 2026-11-11 | 2027-01-01 |
+| [eventstreams-python-sdk](https://github.com/IBM/eventstreams-python-sdk) | Event Streams SDK allows you to integrate your application with Event Streams RESTful APIs. | Python | 5 | Apache License 2.0 | 2021-01-27 | 2026-11-11 | 2027-01-01 |
 | [eventstreams-node-sdk](https://github.com/IBM/eventstreams-node-sdk) | Event Streams SDK allows you to integrate your application with Event Streams RESTful APIs. | JavaScript | 2 | Apache License 2.0 | 2021-01-27 | 2026-11-11 | 2026-12-26 |
 | [tmpfs-4-hana](https://github.com/IBM/tmpfs-4-hana) | A convenience script to recreate tmpfs filesystems for the SAP HANA Fast Restart Option | Python | 1 | Apache License 2.0 | 2021-01-27 | 2026-11-11 | 2026-11-09 |
 | [camunda-external-task-demo](https://github.com/IBM/camunda-external-task-demo) | a demo of realizing Camunda External Task pattern | Java | 5 | Apache License 2.0 | 2021-02-04 | 2026-11-11 | 2026-11-04 |
 | [vpc-ruby-sdk](https://github.com/IBM/vpc-ruby-sdk) | Ruby gem for IBM Cloud VPC | Ruby | 1 | Apache License 2.0 | 2021-02-04 | 2026-11-11 | 2026-10-07 |
-| [ibm-object-csi-driver](https://github.com/IBM/ibm-object-csi-driver) | Object storage plugin for IBM satellite | Go | 3 | Apache License 2.0 | 2021-02-08 | 2026-11-11 | 2026-12-30 |
+| [ibm-object-csi-driver](https://github.com/IBM/ibm-object-csi-driver) | Object storage plugin for IBM satellite | Go | 3 | Apache License 2.0 | 2021-02-08 | 2026-11-11 | 2026-12-31 |
 | [appconfiguration-node-sdk](https://github.com/IBM/appconfiguration-node-sdk) | Node server SDK for IBM Cloud App Configuration service | JavaScript | 4 | Other | 2021-02-09 | 2026-12-15 | 2026-12-30 |
 | [ansible-power-aix-oracle](https://github.com/IBM/ansible-power-aix-oracle) | Automate oracle database 19c installation on AIX | Jinja | 13 | Apache License 2.0 | 2021-02-09 | 2026-11-11 | 2026-03-04 |
 | [appconfiguration-go-sdk](https://github.com/IBM/appconfiguration-go-sdk) | None | Go | 0 | Apache License 2.0 | 2021-02-09 | 2026-11-11 | 2026-12-25 |
@@ -212,7 +212,7 @@
 | [keyprotect-nodejs-client](https://github.com/IBM/keyprotect-nodejs-client) | Nodejs SDK for interacting with the IBMCloud KeyProtect service. | TypeScript | 0 | Apache License 2.0 | 2021-03-12 | 2026-11-11 | 2026-12-18 |
 | [cp4waiops-samples](https://github.com/IBM/cp4waiops-samples) | None | Shell | 0 | Apache License 2.0 | 2021-03-19 | 2026-12-11 | 2026-12-14 |
 | [container-registry-node-sdk](https://github.com/IBM/container-registry-node-sdk) | NodeJS SDK for the IBM Cloud Container Registry service. | JavaScript | 0 | Apache License 2.0 | 2021-03-23 | 2026-12-17 | 2026-12-23 |
-| [cloud-databases-go-sdk](https://github.com/IBM/cloud-databases-go-sdk) | Go SDK for IBM Cloud Databases | Go | 4 | Apache License 2.0 | 2021-03-24 | 2026-11-11 | 2026-12-28 |
+| [cloud-databases-go-sdk](https://github.com/IBM/cloud-databases-go-sdk) | Go SDK for IBM Cloud Databases | Go | 4 | Apache License 2.0 | 2021-03-24 | 2027-01-01 | 2026-12-28 |
 | [container-registry-python-sdk](https://github.com/IBM/container-registry-python-sdk) | Python SDK for the IBM Cloud Container Registry service. | Python | 3 | Apache License 2.0 | 2021-03-26 | 2026-11-11 | 2026-12-30 |
 | [ibm_zosmf](https://github.com/IBM/ibm_zosmf) | z/OSMF Ansible collection as part of Red Hat Ansible Certified Content for IBM Z | Python | 13 | Apache License 2.0 | 2021-04-14 | 2026-11-11 | 2026-07-29 |
 | [container-registry-java-sdk](https://github.com/IBM/container-registry-java-sdk) | Java SDK for the IBM Cloud Container Registry service. | Java | 0 | Apache License 2.0 | 2021-04-15 | 2026-11-11 | 2026-12-27 |
@@ -285,7 +285,7 @@
 | [continuous-delivery-java-sdk](https://github.com/IBM/continuous-delivery-java-sdk) | Java client library for IBM Cloud Continuous Delivery | Java | 0 | Apache License 2.0 | 2022-05-26 | 2026-11-11 | 2026-09-29 |
 | [continuous-delivery-node-sdk](https://github.com/IBM/continuous-delivery-node-sdk) | Node client library for IBM Cloud Continuous Delivery | JavaScript | 0 | Apache License 2.0 | 2022-05-26 | 2026-11-11 | 2026-12-31 |
 | [continuous-delivery-python-sdk](https://github.com/IBM/continuous-delivery-python-sdk) | Python client library for IBM Cloud Continuous Delivery | Python | 1 | Apache License 2.0 | 2022-05-26 | 2026-11-11 | 2026-09-29 |
-| [cloud-pak-deployer](https://github.com/IBM/cloud-pak-deployer) | Configuration-based installation of OpenShift and Cloud Pak for Data/Integration/Watson AIOps/Business Automation on various private and public cloud infrastructure providers. Deployment attempts to achieve the end-state defined in the configuration. If something fails along the way, you only need to restart the process to continue the deployment. | Jinja | 164 | Apache License 2.0 | 2022-05-31 | 2026-12-08 | 2026-12-30 |
+| [cloud-pak-deployer](https://github.com/IBM/cloud-pak-deployer) | Configuration-based installation of OpenShift and Cloud Pak for Data/Integration/Watson AIOps/Business Automation on various private and public cloud infrastructure providers. Deployment attempts to achieve the end-state defined in the configuration. If something fails along the way, you only need to restart the process to continue the deployment. | Jinja | 164 | Apache License 2.0 | 2022-05-31 | 2026-12-08 | 2026-12-31 |
 | [wazi-devspaces-images](https://github.com/IBM/wazi-devspaces-images) | IBM Developer for z/OS on Cloud Image Samples | Shell | 4 | Eclipse Public License 2.0 | 2022-06-16 | 2026-11-11 | 2026-07-29 |
 | [ServiceNow-Guardium-Vulnerability-Assessment](https://github.com/IBM/ServiceNow-Guardium-Vulnerability-Assessment) | Synchronize Guardium VA data with ServiceNow to facilitate centralized management and tracking of database vulnerabilities | None | 1 | Apache License 2.0 | 2022-06-21 | 2026-11-11 | 2026-12-18 |
 | [py-to-proto](https://github.com/IBM/py-to-proto) | Python utility project to provide interoperability between JSON Typedef and Protobuf | Python | 30 | MIT License | 2022-06-22 | 2026-12-21 | 2026-12-15 |
@@ -296,7 +296,7 @@
 | [powervs-tang-server-automation](https://github.com/IBM/powervs-tang-server-automation) | Automation to support Tang Infrastructure on IBM Power Servers | HCL | 2 | Apache License 2.0 | 2022-08-26 | 2026-11-11 | 2026-12-17 |
 | [IBM-Sustainability-Software-Portfolio-Connectors](https://github.com/IBM/IBM-Sustainability-Software-Portfolio-Connectors) | A central hub for all of the connectors between applications such as Maximo, TRIRIGA, and Envizi. | HTML | 6 | Apache License 2.0 | 2022-09-03 | 2026-12-28 | 2026-03-03 |
 | [ada](https://github.com/IBM/ada) | ADA is a microservice created to retrieve analytics metrics from an Airflow database instance. | Python | 55 | Apache License 2.0 | 2022-09-12 | 2026-11-11 | 2026-12-08 |
-| [oss-ecosystem-grpc](https://github.com/IBM/oss-ecosystem-grpc) | ppc64le build for gRPC which is a modern, open source, high-performance remote procedure call (RPC) framework that can run anywhere. | None | 3 | Apache License 2.0 | 2022-09-15 | 2026-11-11 | 2026-12-22 |
+| [oss-ecosystem-grpc](https://github.com/IBM/oss-ecosystem-grpc) | ppc64le build for gRPC which is a modern, open source, high-performance remote procedure call (RPC) framework that can run anywhere. | None | 3 | Apache License 2.0 | 2022-09-15 | 2026-11-11 | 2027-01-01 |
 | [EMSVM](https://github.com/IBM/EMSVM) | EMSVM | Python | 3 | Apache License 2.0 | 2022-09-26 | 2026-11-11 | 2026-07-02 |
 | [libertydiag](https://github.com/IBM/libertydiag) | Liberty diagnostic web application | Java | 0 | Apache License 2.0 | 2022-10-03 | 2026-11-11 | 2026-10-27 |
 | [customized-deployable-architecture](https://github.com/IBM/customized-deployable-architecture) | An example of customizing secure landing zone | HCL | 1 | Apache License 2.0 | 2022-10-26 | 2026-11-11 | 2026-09-29 |
@@ -311,7 +311,7 @@
 | [ibmi-company_system](https://github.com/IBM/ibmi-company_system) | IBM i Example Application | RPGLE | 32 | MIT License | 2022-11-22 | 2026-12-28 | 2026-10-30 |
 | [diesel-core](https://github.com/IBM/diesel-core) | Diesel is a library for creating and using languages easily. | Scala | 2 | Apache License 2.0 | 2022-11-22 | 2026-11-11 | 2026-12-21 |
 | [diesel-json](https://github.com/IBM/diesel-json) | Schema-driven JSON language implementation with diesel | Scala | 0 | Apache License 2.0 | 2022-11-28 | 2026-11-11 | 2026-12-31 |
-| [vpc-beta-go-sdk](https://github.com/IBM/vpc-beta-go-sdk) | Go client library to interact with the various IBM Cloud VPC Services APIs in Beta. | Go | 2 | Apache License 2.0 | 2022-11-29 | 2026-11-11 | 2026-12-21 |
+| [vpc-beta-go-sdk](https://github.com/IBM/vpc-beta-go-sdk) | Go client library to interact with the various IBM Cloud VPC Services APIs in Beta. | Go | 2 | Apache License 2.0 | 2022-11-29 | 2027-01-01 | 2026-12-21 |
 | [softlayer-tiny-tools](https://github.com/IBM/softlayer-tiny-tools) | some tools to enhance your workload | Python | 3 | Apache License 2.0 | 2022-11-30 | 2026-11-11 | 2026-10-29 |
 | [md-enricher-for-cicd](https://github.com/IBM/md-enricher-for-cicd) | Enrich your markdown authoring with continuous integration and continuous delivery features. | Python | 3 | Apache License 2.0 | 2022-12-02 | 2026-12-28 | 2026-12-11 |
 | [powervm-tang-server-automation](https://github.com/IBM/powervm-tang-server-automation) | Automation to support Tang Infrastructure on IBM Power Servers | HCL | 2 | Apache License 2.0 | 2022-12-06 | 2026-11-11 | 2026-12-15 |
@@ -348,7 +348,7 @@
 | [kstar](https://github.com/IBM/kstar) | K* search based implementation of top-k and top-quality planners | C++ | 19 | GNU General Public License v3.0 | 2023-05-15 | 2026-12-28 | 2026-12-15 |
 | [finspector](https://github.com/IBM/finspector) | Finspector is a human-centered visual inspection tool for exploring and comparing biases among foundation models. | JavaScript | 7 | MIT License | 2023-05-17 | 2026-11-11 | 2026-12-29 |
 | [AutoPeptideML](https://github.com/IBM/AutoPeptideML) | AutoML system for building trustworthy peptide bioactivity predictors | Python | 44 | MIT License | 2023-05-18 | 2026-12-28 | 2026-10-25 |
-| [vpc-file-storage-mount-helper](https://github.com/IBM/vpc-file-storage-mount-helper) | Mount helper is a utility to automate tasks required to mount encryption in transit enabled shares VPC File Storage. The mount helper will only support using the combination of strongswan and swanctl to configure IPsec on the customer VSI. | Python | 0 | - | 2023-05-24 | 2026-11-11 | 2026-11-18 |
+| [vpc-file-storage-mount-helper](https://github.com/IBM/vpc-file-storage-mount-helper) | Mount helper is a utility to automate tasks required to mount encryption in transit enabled shares VPC File Storage. The mount helper will only support using the combination of strongswan and swanctl to configure IPsec on the customer VSI. | Python | 0 | - | 2023-05-24 | 2026-11-11 | 2027-01-01 |
 | [ibm-event-automation](https://github.com/IBM/ibm-event-automation) | IBM Event Automation Samples and Tools | Shell | 8 | Apache License 2.0 | 2023-05-25 | 2026-11-11 | 2026-12-17 |
 | [classfinder](https://github.com/IBM/classfinder) | Find a Java class in a folder | Java | 2 | Apache License 2.0 | 2023-05-31 | 2026-11-11 | 2026-09-30 |
 | [bamoe-canvas-quarkus-accelerator](https://github.com/IBM/bamoe-canvas-quarkus-accelerator) | Code for IBM Business Automation Manager Open Editions (BAMOE) Accelerators | None | 3 | Apache License 2.0 | 2023-05-31 | 2026-11-11 | 2026-12-16 |
@@ -363,7 +363,7 @@
 | [kafka-connect-loosehangerjeans-source](https://github.com/IBM/kafka-connect-loosehangerjeans-source) | Kafka Connect source connector used for generating simulated events for demos and tests. | Java | 1 | Apache License 2.0 | 2023-06-26 | 2026-11-11 | 2026-03-14 |
 | [event-automation-demo](https://github.com/IBM/event-automation-demo) | Ansible playbooks for deploying an instance of IBM Event Automation, populated with events for use in demos. | Shell | 11 | Apache License 2.0 | 2023-06-27 | 2026-11-11 | 2026-07-06 |
 | [libertyEventDrivenSurvey](https://github.com/IBM/libertyEventDrivenSurvey) | Event-driven survey application on Liberty | JavaScript | 1 | Apache License 2.0 | 2023-06-28 | 2026-11-11 | 2026-11-16 |
-| [ibmi-eventf-parser](https://github.com/IBM/ibmi-eventf-parser) | Parses the event files that are generated by IBM i compilers.  Allows processing of compiler errors and mapping to original source lines. | TypeScript | 8 | Apache License 2.0 | 2023-06-30 | 2026-11-11 | 2026-12-29 |
+| [ibmi-eventf-parser](https://github.com/IBM/ibmi-eventf-parser) | Parses the event files that are generated by IBM i compilers.  Allows processing of compiler errors and mapping to original source lines. | TypeScript | 8 | Apache License 2.0 | 2023-06-30 | 2026-11-11 | 2027-01-01 |
 | [fp-go](https://github.com/IBM/fp-go) | Functional programming library for Go 1.24+, inspired by fp-ts. Uses generic type aliases for a clean, composable API. Provides Option, Either, Result, IO, IOResult, Reader, and ReaderIOResult monads, plus optics (Lens, Prism, Traversal) for immutable data manipulation. Supports Functor, Applicative, and Monad abstractions with do-notation-style | Go | 2041 | Apache License 2.0 | 2023-07-05 | 2026-12-30 | 2026-12-27 |
 | [ibm-integration](https://github.com/IBM/ibm-integration) | IBM Integration portfolio artefacts | None | 2 | Apache License 2.0 | 2023-07-11 | 2026-11-11 | 2026-12-26 |
 | [magkit](https://github.com/IBM/magkit) | Magkit: a toolkit of modules for the Magnolia CMS https://docs.magnolia-cms.com/ | Java | 1 | Apache License 2.0 | 2023-07-13 | 2026-12-28 | 2026-12-14 |
@@ -373,7 +373,7 @@
 | [textfile-exporter](https://github.com/IBM/textfile-exporter) | a prometheus target for metrics from textual files | Go | 5 | MIT License | 2023-07-24 | 2026-11-12 | 2026-12-23 |
 | [app-mod-journey](https://github.com/IBM/app-mod-journey) | This will an opinionated set of scenarios for modernzing a customers java application estate using Transformation Advisor. | JavaScript | 1 | Apache License 2.0 | 2023-08-10 | 2026-11-11 | 2026-12-30 |
 | [pySigma_QRadar_base](https://github.com/IBM/pySigma_QRadar_base) | QRadar backend and pipelines as submodule for pySigma-backend-QRadar-AQL and pySigma-backend-QRadar-KQL | Python | 0 | MIT License | 2023-08-17 | 2026-11-11 | 2026-11-03 |
-| [grafana-ibmlogs-datasource](https://github.com/IBM/grafana-ibmlogs-datasource) | None | TypeScript | 3 | Apache License 2.0 | 2023-08-24 | 2026-11-11 | 2026-12-30 |
+| [grafana-ibmlogs-datasource](https://github.com/IBM/grafana-ibmlogs-datasource) | None | TypeScript | 3 | Apache License 2.0 | 2023-08-24 | 2026-11-11 | 2026-12-31 |
 | [ocp4-upi-compute-powervs-ibmcloud](https://github.com/IBM/ocp4-upi-compute-powervs-ibmcloud) | Automation to support the Red Hat OpenShift Container Platform on Power with additional compute on IBM Cloud VPC | HCL | 2 | Apache License 2.0 | 2023-08-28 | 2026-11-11 | 2026-12-17 |
 | [matilda](https://github.com/IBM/matilda) | maTilDA - Multipurpose toolkit for TDA | Python | 7 | Apache License 2.0 | 2023-08-30 | 2026-11-11 | 2026-10-15 |
 | [dotnet-s390x](https://github.com/IBM/dotnet-s390x) | Cross-build scripts for .NET | Shell | 12 | - | 2023-08-31 | 2026-12-28 | 2026-12-28 |
@@ -382,7 +382,7 @@
 | [magkit-monitoring](https://github.com/IBM/magkit-monitoring) | Magkit monitoring module for the Magnolia CMS | Java | 0 | Apache License 2.0 | 2023-09-12 | 2026-12-11 | 2026-12-15 |
 | [multimodal-3d-image-segmentation](https://github.com/IBM/multimodal-3d-image-segmentation) | This repository contains the source code of our proposed multimodal image segmentation frameworks. The network architectures and training procedure are provided to reproduce the experimental results in our publications. | Python | 23 | Apache License 2.0 | 2023-09-13 | 2026-12-09 | 2026-10-26 |
 | [zvm_ansible_collection](https://github.com/IBM/zvm_ansible_collection) | None | Python | 13 | Apache License 2.0 | 2023-09-18 | 2026-11-11 | 2026-09-29 |
-| [ACE-RISCV](https://github.com/IBM/ACE-RISCV) | Assured confidential execution (ACE) implements VM-based trusted execution environment (TEE) for embedded RISC-V systems with focus on a formally verified and auditable firmware. | Rust | 228 | Apache License 2.0 | 2023-09-22 | 2026-12-31 | 2026-12-31 |
+| [ACE-RISCV](https://github.com/IBM/ACE-RISCV) | Assured confidential execution (ACE) implements VM-based trusted execution environment (TEE) for embedded RISC-V systems with focus on a formally verified and auditable firmware. | Rust | 228 | Apache License 2.0 | 2023-09-22 | 2026-12-31 | 2027-01-01 |
 | [ibmz-accelerated-for-tensorflow](https://github.com/IBM/ibmz-accelerated-for-tensorflow) | Accelerate seamless integration of TensorFlow with IBM Z Accelerated for TensorFlow to develop and deploy machine learning (ML) models on neural networks. | None | 2 | Apache License 2.0 | 2023-09-28 | 2026-11-11 | 2026-11-06 |
 | [ibmz-accelerated-serving-for-tensorflow](https://github.com/IBM/ibmz-accelerated-serving-for-tensorflow) | Harness the benefits of TensorFlow Serving—a flexible and high performance serving system—with IBM Z Accelerated for TensorFlow Serving to help deploy ML models in production. | None | 1 | Apache License 2.0 | 2023-09-28 | 2026-11-11 | 2026-11-06 |
 | [OpenCryptographyKitC](https://github.com/IBM/OpenCryptographyKitC) | The Open Cryptography Kit for C to which this document refers is based on the C language and is usable by products that are based on C or C++. | C | 4 | Apache License 2.0 | 2023-10-19 | 2026-12-28 | 2026-11-09 |
@@ -430,7 +430,7 @@
 | [CSM-SPGI-app-mod](https://github.com/IBM/CSM-SPGI-app-mod) | IBM CSM SPGI Application Modernisation on Red Hat OpenShift Workshop | None | 0 | Apache License 2.0 | 2024-04-08 | 2026-11-11 | 2026-10-08 |
 | [godsect](https://github.com/IBM/godsect) | A utility to create Go structure types from DSECT information in ADATA file created by HLASM. | Go | 3 | Apache License 2.0 | 2024-04-08 | 2026-11-11 | 2026-09-28 |
 | [go-dsect](https://github.com/IBM/go-dsect) | A utility to create Go structure types from DSECT information in ADATA file created by HLASM. | Go | 0 | Apache License 2.0 | 2024-04-08 | 2026-11-11 | 2026-09-26 |
-| [logs-go-sdk](https://github.com/IBM/logs-go-sdk) | GO SDK repo for logs | Go | 0 | Apache License 2.0 | 2024-04-15 | 2026-12-09 | 2026-12-16 |
+| [logs-go-sdk](https://github.com/IBM/logs-go-sdk) | GO SDK repo for logs | Go | 0 | Apache License 2.0 | 2024-04-15 | 2026-12-09 | 2027-01-01 |
 | [fuzz-testing](https://github.com/IBM/fuzz-testing) | Scripts to perform fuzz testing on the PCIe exposed space | Python | 1 | Apache License 2.0 | 2024-04-15 | 2026-11-11 | 2026-08-23 |
 | [dbb-git-migration-modeler](https://github.com/IBM/dbb-git-migration-modeler) | The Migration-Modeler project, to help with scoping the applications boundaries and migrating z/OS applications to Git using DBB. | Java | 9 | Apache License 2.0 | 2024-04-26 | 2026-11-11 | 2026-10-10 |
 | [Environmental-Intelligence-Suite](https://github.com/IBM/Environmental-Intelligence-Suite) | IBM Environmental Intelligence Suite | Jupyter Notebook | 30 | Apache License 2.0 | 2024-05-15 | 2026-11-11 | 2026-04-13 |
@@ -458,7 +458,7 @@
 | [aihwkit-lightning](https://github.com/IBM/aihwkit-lightning) | Scalable HW-Aware Training for Analog In-Memory Computing | Python | 52 | MIT License | 2024-08-22 | 2026-12-11 | 2026-12-30 |
 | [ibmdiagrams](https://github.com/IBM/ibmdiagrams) | Generate architecture diagrams following IBM Diagram Standard. | Python | 9 | Apache License 2.0 | 2024-08-28 | 2026-11-11 | 2026-12-07 |
 | [LCN](https://github.com/IBM/LCN) | LCN or Logical Credal Networks is a new probabilistic logic that allows specifying conditional probability bounds on propositional logic formulas. | Jupyter Notebook | 15 | Apache License 2.0 | 2024-09-02 | 2026-11-11 | 2026-12-13 |
-| [extremal-python-dependencies](https://github.com/IBM/extremal-python-dependencies) | A utility for installing extremal versions of dependencies for more robust testing | Python | 3 | Apache License 2.0 | 2024-09-03 | 2026-11-11 | 2026-12-30 |
+| [extremal-python-dependencies](https://github.com/IBM/extremal-python-dependencies) | A utility for installing extremal versions of dependencies for more robust testing | Python | 3 | Apache License 2.0 | 2024-09-03 | 2026-11-11 | 2027-01-01 |
 | [AI-on-Power-Level3](https://github.com/IBM/AI-on-Power-Level3) | AI on Power - Level 3 course contents | None | 1 | Apache License 2.0 | 2024-09-11 | 2026-11-11 | 2026-08-28 |
 | [granite-workshop](https://github.com/IBM/granite-workshop) | Source code for the IBM Granite AI Model Workshop | Jupyter Notebook | 48 | Apache License 2.0 | 2024-09-11 | 2026-11-19 | 2026-12-23 |
 | [cics-ia-vs-code-extension](https://github.com/IBM/cics-ia-vs-code-extension) | CICS IA VS Code extension - file issues here! | None | 1 | Other | 2024-09-11 | 2026-11-11 | 2026-09-21 |
@@ -502,7 +502,7 @@
 | [mt-rag-benchmark](https://github.com/IBM/mt-rag-benchmark) | Multi-Turn RAG Benchmark | Python | 164 | Apache License 2.0 | 2024-12-17 | 2026-12-22 | 2026-10-29 |
 | [lionheart](https://github.com/IBM/lionheart) | Source code for the framework introduced in LionHeart: A Layer-based Mapping Framework for Heterogeneous Systems with Analog In-Memory Computing Tiles. | Python | 6 | Apache License 2.0 | 2024-12-18 | 2026-11-11 | 2026-09-25 |
 | [selective-dense-state-space-model](https://github.com/IBM/selective-dense-state-space-model) | Open-sourcing code associated with the AAAI-25 paper "On the Expressiveness and Length Generalization of Selective State-Space Models on Regular Languages" | Python | 17 | Apache License 2.0 | 2024-12-18 | 2026-11-11 | 2026-09-28 |
-| [vscode-ibmi-testing](https://github.com/IBM/vscode-ibmi-testing) | 🧪 IBM i Testing Extension for VS Code | TypeScript | 31 | Apache License 2.0 | 2024-12-18 | 2026-12-23 | 2026-12-30 |
+| [vscode-ibmi-testing](https://github.com/IBM/vscode-ibmi-testing) | 🧪 IBM i Testing Extension for VS Code | TypeScript | 31 | Apache License 2.0 | 2024-12-18 | 2026-12-23 | 2026-12-31 |
 | [mocktail](https://github.com/IBM/mocktail) | HTTP & gRPC server mocking for Rust, with native support for streaming | Rust | 89 | Apache License 2.0 | 2025-01-06 | 2026-12-28 | 2026-04-16 |
 | [MGS](https://github.com/IBM/MGS) | Model Graph Simulator (MGS) use two custom scripting languages: Model Definition Language (MDL) and Graph Specification Language (GSL). MDL allows model developers to define model data members and how data is exposed and received and to generate C++ code that a model developer can modify. | C | 4 | Apache License 2.0 | 2025-01-06 | 2026-11-11 | 2026-11-16 |
 | [power-dra-driver](https://github.com/IBM/power-dra-driver) | Power Dynamic Resource Driver provides access to Power Architecture features | Go | 3 | Apache License 2.0 | 2025-01-18 | 2026-12-17 | 2026-12-17 |
@@ -532,7 +532,7 @@
 | [oas-overlay-java](https://github.com/IBM/oas-overlay-java) | Java library for processing OpenAPI Overlay documents | Java | 3 | Apache License 2.0 | 2025-03-26 | 2026-11-11 | 2026-12-30 |
 | [EEL-agentic-ai-bootcamp](https://github.com/IBM/EEL-agentic-ai-bootcamp) | The documentation is hosted on the link below. | Shell | 1 | Apache License 2.0 | 2025-03-26 | 2026-11-11 | 2026-04-13 |
 | [ibm-watsonx-orchestrate-adk](https://github.com/IBM/ibm-watsonx-orchestrate-adk) | The command line client for watsonx Orchestrate's agent builder experience. | Python | 181 | MIT License | 2025-03-28 | 2026-12-26 | 2026-12-07 |
-| [mcp](https://github.com/IBM/mcp) | A collection of Model Context Protocol (MCP) servers, clients and developer tools by IBM. | None | 422 | Apache License 2.0 | 2025-04-02 | 2026-12-28 | 2026-10-01 |
+| [mcp](https://github.com/IBM/mcp) | A collection of Model Context Protocol (MCP) servers, clients and developer tools by IBM. | None | 423 | Apache License 2.0 | 2025-04-02 | 2027-01-01 | 2026-10-01 |
 | [chuk-mcp-runtime](https://github.com/IBM/chuk-mcp-runtime) | None | Python | 9 | Apache License 2.0 | 2025-04-06 | 2026-11-11 | 2026-12-23 |
 | [SAP-watsonx.Gov-Integration](https://github.com/IBM/SAP-watsonx.Gov-Integration) | SAP & watsonX Governance integration code | Python | 1 | Apache License 2.0 | 2025-04-08 | 2026-11-11 | 2026-10-12 |
 | [qgen-studio](https://github.com/IBM/qgen-studio) | QGen Studio: An Adaptive Question-Answer Generation, Training, and Evaluation Platform. | JavaScript | 12 | Apache License 2.0 | 2025-04-09 | 2026-11-11 | 2026-12-28 |
@@ -541,11 +541,11 @@
 | [peft-geofm](https://github.com/IBM/peft-geofm) | Parameter-Efficient Fine-Tuning for Geospatial Foundation Models | Python | 34 | Apache License 2.0 | 2025-04-22 | 2026-12-29 | 2026-09-18 |
 | [SpaRTA](https://github.com/IBM/SpaRTA) | Code for the SpaRTA paper | Python | 2 | Apache License 2.0 | 2025-04-29 | 2026-12-14 | 2026-10-20 |
 | [pandasqlite](https://github.com/IBM/pandasqlite) | Light-weight Text-2-SQL on Pandas Data Frames | Python | 7 | Apache License 2.0 | 2025-04-30 | 2026-11-11 | 2026-04-03 |
-| [terraform-provider-ode](https://github.com/IBM/terraform-provider-ode) | The IBM On-Demand Environments Terraform Provider is used to manage On-Demand z/OS Environments with IBM Test Accelerator for Z | Go | 3 | Apache License 2.0 | 2025-04-30 | 2026-11-11 | 2026-12-09 |
+| [terraform-provider-ode](https://github.com/IBM/terraform-provider-ode) | The IBM On-Demand Environments Terraform Provider is used to manage On-Demand z/OS Environments with IBM Test Accelerator for Z | Go | 3 | Apache License 2.0 | 2025-04-30 | 2026-11-11 | 2027-01-01 |
 | [actionspz](https://github.com/IBM/actionspz) | Instructions for using and issue tracking for the hosted GitHub Actions runner for IBM Power and IBM Z and LinuxONE | None | 30 | Apache License 2.0 | 2025-04-30 | 2026-12-19 | 2026-12-15 |
 | [velox](https://github.com/IBM/velox) | A composable and fully extensible C++ execution engine library for data management systems. | C++ | 18 | Apache License 2.0 | 2025-05-01 | 2026-12-05 | 2026-12-29 |
 | [analog-foundation-models](https://github.com/IBM/analog-foundation-models) | Code for paper "Analog Foundation Models" | Python | 40 | MIT License | 2025-05-02 | 2026-12-02 | 2026-03-25 |
-| [mcp-context-forge](https://github.com/IBM/mcp-context-forge) | An AI Gateway, registry, and proxy that sits in front of any MCP, A2A, or REST/gRPC APIs, exposing a unified endpoint with centralized discovery, guardrails and management. Optimizes Agent & Tool calling, and supports plugins. | Python | 5110 | Apache License 2.0 | 2025-05-08 | 2026-12-31 | 2026-12-31 |
+| [mcp-context-forge](https://github.com/IBM/mcp-context-forge) | An AI Gateway, registry, and proxy that sits in front of any MCP, A2A, or REST/gRPC APIs, exposing a unified endpoint with centralized discovery, guardrails and management. Optimizes Agent & Tool calling, and supports plugins. | Python | 5115 | Apache License 2.0 | 2025-05-08 | 2027-01-01 | 2026-12-31 |
 | [kubernetes-must-gather](https://github.com/IBM/kubernetes-must-gather) | Custom must-gather image and collection script for Kubernetes and OpenShift. | Shell | 1 | Apache License 2.0 | 2025-05-13 | 2026-11-11 | 2026-10-28 |
 | [flow-bench](https://github.com/IBM/flow-bench) | High quality dataset designed specifically to support research in natural language-driven business process automation | None | 4 | Apache License 2.0 | 2025-05-13 | 2026-11-11 | 2026-03-07 |
 | [cp4aiops-gitops](https://github.com/IBM/cp4aiops-gitops) | Manage Your IBM Cloud Pak for AIOps With GitOps | None | 1 | Apache License 2.0 | 2025-05-16 | 2026-11-11 | 2026-12-14 |
@@ -558,7 +558,7 @@
 | [watsonx-ai-provider](https://github.com/IBM/watsonx-ai-provider) | watsonx.ai provider for Vercel AI SDK | TypeScript | 4 | MIT License | 2025-05-27 | 2026-12-28 | 2026-12-18 |
 | [intro-ai-llm-workshop](https://github.com/IBM/intro-ai-llm-workshop) | Intro into AI and Windows Granite Workshop | None | 1 | Apache License 2.0 | 2025-05-28 | 2026-11-11 | 2026-09-29 |
 | [diveye](https://github.com/IBM/diveye) | [TMLR '26] Code for Diversity Boosts AI-generated Text Detection | Python | 17 | Other | 2025-05-30 | 2026-12-14 | 2026-02-20 |
-| [contextual-privacy-LLM](https://github.com/IBM/contextual-privacy-LLM) | Contextual privacy in User-LLM Interactions | Python | 15 | Apache License 2.0 | 2025-05-31 | 2026-12-15 | 2026-09-28 |
+| [contextual-privacy-LLM](https://github.com/IBM/contextual-privacy-LLM) | Contextual privacy in User-LLM Interactions | Python | 16 | Apache License 2.0 | 2025-05-31 | 2027-01-01 | 2026-09-28 |
 | [chuk-artifacts](https://github.com/IBM/chuk-artifacts) | None | Python | 3 | Apache License 2.0 | 2025-05-31 | 2026-11-11 | 2026-12-27 |
 | [agentic-tool-monitoring-blog](https://github.com/IBM/agentic-tool-monitoring-blog) | A repo for Monitoring Agent tool usage with Traceloop and Instana | Python | 2 | Apache License 2.0 | 2025-06-02 | 2026-12-21 | 2026-10-19 |
 | [wxsappforcontainers](https://github.com/IBM/wxsappforcontainers) | WXS App for Containers | Java | 0 | Apache License 2.0 | 2025-06-03 | 2026-11-11 | 2026-10-29 |
@@ -569,14 +569,14 @@
 | [SSSRCL](https://github.com/IBM/SSSRCL) | Front end tool for deploying a container in specific IBM HW | Python | 2 | - | 2025-06-13 | 2026-11-11 | 2026-10-30 |
 | [SSSDEPLOYGUI](https://github.com/IBM/SSSDEPLOYGUI) | Front end tool for deploying a container in specific IBM HW | Python | 0 | - | 2025-06-13 | 2026-11-11 | 2026-10-30 |
 | [SSSAPI](https://github.com/IBM/SSSAPI) | Front end tool for deploying a container in specific IBM HW | Python | 0 | - | 2025-06-13 | 2026-11-11 | 2026-10-30 |
-| [dapcs-oso-plugins](https://github.com/IBM/dapcs-oso-plugins) | Plugins for the IBM Hyper Protect Offline Signing Orchestrator | Python | 1 | Apache License 2.0 | 2025-06-16 | 2026-11-19 | 2026-12-28 |
-| [dapcs-oso-framework](https://github.com/IBM/dapcs-oso-framework) | Open Source Plugin Framework for IBM Hyper Protect Offline Signing Orchestrator | Python | 2 | Apache License 2.0 | 2025-06-16 | 2026-11-24 | 2026-12-28 |
+| [dapcs-oso-plugins](https://github.com/IBM/dapcs-oso-plugins) | Plugins for the IBM Hyper Protect Offline Signing Orchestrator | Python | 1 | Apache License 2.0 | 2025-06-16 | 2026-11-19 | 2026-12-31 |
+| [dapcs-oso-framework](https://github.com/IBM/dapcs-oso-framework) | Open Source Plugin Framework for IBM Hyper Protect Offline Signing Orchestrator | Python | 2 | Apache License 2.0 | 2025-06-16 | 2026-11-24 | 2027-01-01 |
 | [AutoToS](https://github.com/IBM/AutoToS) | The repository for the code associated with the paper "Automating Thought of Search: A Journey Towards Soundness and Completeness" | PDDL | 5 | MIT License | 2025-06-16 | 2026-11-11 | 2026-10-02 |
 | [ReActXen](https://github.com/IBM/ReActXen) | This is a base-react agent for AssetOpsBench | Python | 24 | Apache License 2.0 | 2025-06-17 | 2026-11-25 | 2026-12-30 |
 | [ibm-storageinsights-mcpserver](https://github.com/IBM/ibm-storageinsights-mcpserver) | MCP Server for IBM Storage Insights publishing existing REST APIs as Tools. | Python | 9 | Apache License 2.0 | 2025-06-18 | 2026-11-11 | 2026-05-11 |
 | [watsonx-ai-java-sdk](https://github.com/IBM/watsonx-ai-java-sdk) | The watsonx.ai Java SDK is an open-source library that simplifies the integration of IBM watsonx.ai APIs into Java applications. It supports chat completions, streaming, tool calling, embeddings, text classification, text extraction, text detection, reranking, and time-series forecasting. | Java | 10 | Apache License 2.0 | 2025-06-20 | 2026-11-11 | 2026-12-31 |
 | [ibm-watsonx-data-integration-sdk](https://github.com/IBM/ibm-watsonx-data-integration-sdk) | The `ibm-watsonx-data-integration` SDK for Python. | None | 1 | Apache License 2.0 | 2025-06-24 | 2026-11-11 | 2026-12-09 |
-| [FactReasoner](https://github.com/IBM/FactReasoner) | Long-form factuality assessor for large language models | Python | 48 | Apache License 2.0 | 2025-06-25 | 2026-12-22 | 2026-12-31 |
+| [FactReasoner](https://github.com/IBM/FactReasoner) | Long-form factuality assessor for large language models | Python | 48 | Apache License 2.0 | 2025-06-25 | 2026-12-22 | 2027-01-01 |
 | [bounded-assembler](https://github.com/IBM/bounded-assembler) | Assembler for natural deduction proofs in PV. | Lean | 0 | MIT License | 2025-07-06 | 2026-11-11 | 2026-03-31 |
 | [CLEAR](https://github.com/IBM/CLEAR) | Comprehensive LLM Error Analysis and Reporting | Python | 67 | Apache License 2.0 | 2025-07-07 | 2026-12-23 | 2026-11-10 |
 | [struct-text](https://github.com/IBM/struct-text) | This repo contains the baseline code associated with the dataset "StructText: A Comprehensive Benchmark for Structured-to-Text Generation with Multi-Dimensional Evaluation". | Jupyter Notebook | 2 | MIT License | 2025-07-07 | 2026-11-11 | 2026-10-10 |
@@ -591,10 +591,10 @@
 | [z-observability-connect](https://github.com/IBM/z-observability-connect) | Provides quality of life assets to aid in using the IBM Telemetry Controller | Shell | 1 | Apache License 2.0 | 2025-08-12 | 2026-11-11 | 2026-12-09 |
 | [AI-Noether](https://github.com/IBM/AI-Noether) | Code for "Bridging the Gap Between Scientific Laws Derived by AI Systems and Canonical Knowledge via Abductive Inference with AI-Noether" (Nature Communications). Authors: Karan Srivastava, Sanjeeb Dash, Ryan Cory-Wright, Barry Trager, Cristina Cornelio, Lior Horesh. Code written by Karan Srivastava. | Macaulay2 | 6 | MIT License | 2025-08-12 | 2026-12-31 | 2026-10-09 |
 | [Scale_System_PRECHECK_TOOL](https://github.com/IBM/Scale_System_PRECHECK_TOOL) | The upgrade_precheck tool is a standalone utility tool for Storage Scale System | Python | 2 | Apache License 2.0 | 2025-08-14 | 2026-11-11 | 2026-11-30 |
-| [ares](https://github.com/IBM/ares) | AI Robustness Evaluation System | Python | 94 | Apache License 2.0 | 2025-08-14 | 2026-12-16 | 2026-12-31 |
+| [ares](https://github.com/IBM/ares) | AI Robustness Evaluation System | Python | 94 | Apache License 2.0 | 2025-08-14 | 2026-12-16 | 2027-01-01 |
 | [WxMCPServer](https://github.com/IBM/WxMCPServer) | **WxMCPServer** is an IBM webMethods Hybrid Integration (IWHI) based MCP server, that enables existing APIs to be used as MCP tools. | Java | 22 | Apache License 2.0 | 2025-08-14 | 2026-11-11 | 2026-08-10 |
 | [chuk-term](https://github.com/IBM/chuk-term) | None | Python | 7 | Apache License 2.0 | 2025-08-23 | 2026-12-28 | 2026-12-03 |
-| [ado](https://github.com/IBM/ado) | Run computational experiment campaigns at scale, and let coding agents autonomously formulate, execute, and analyze them for you. | Python | 69 | MIT License | 2025-08-25 | 2026-12-31 | 2026-12-27 |
+| [ado](https://github.com/IBM/ado) | Run computational experiment campaigns at scale, and let coding agents autonomously formulate, execute, and analyze them for you. | Python | 69 | MIT License | 2025-08-25 | 2026-12-31 | 2026-12-31 |
 | [formalite](https://github.com/IBM/formalite) | A Python package for the manipulation of mathematical and logical expressions, including simplification, substitution, skolemization, term rewriting, and constraint propagation. | Python | 0 | Apache License 2.0 | 2025-08-27 | 2026-11-11 | 2026-12-31 |
 | [ibm-developer-java](https://github.com/IBM/ibm-developer-java) | Java Code Samples for various developer.ibm.com projects | Java | 2 | Apache License 2.0 | 2025-08-28 | 2026-11-11 | 2026-12-25 |
 | [ai-atlas-nexus-extensions](https://github.com/IBM/ai-atlas-nexus-extensions) | Companion repo to AI Atlas Nexus project, to store extensions | Python | 2 | Apache License 2.0 | 2025-09-03 | 2026-11-11 | 2026-03-02 |
@@ -619,7 +619,7 @@
 | [terraform-guardium-gdp](https://github.com/IBM/terraform-guardium-gdp) | Guardium Data Protection operations terraform module | HCL | 1 | Apache License 2.0 | 2025-10-23 | 2026-11-11 | 2026-12-01 |
 | [terraform-guardium-common](https://github.com/IBM/terraform-guardium-common) | Guardium common terraform modules | HCL | 1 | Apache License 2.0 | 2025-10-23 | 2026-11-11 | 2026-12-01 |
 | [ibm-quarkus-ai-langchain4j-workshop](https://github.com/IBM/ibm-quarkus-ai-langchain4j-workshop) | A workshop to learn how to build AI-Infused applications with IBM build of Quarkus and LangChain4j. | Java | 3 | Apache License 2.0 | 2025-10-28 | 2026-11-11 | 2026-12-30 |
-| [kineto-spyre](https://github.com/IBM/kineto-spyre) | Kineto extension for IBM Spyre card. This is a stop-gap repo before the kineto Spyre upstream version shows up in public PyTorch (2.10.x expected) | HTML | 2 | Other | 2025-10-31 | 2026-11-11 | 2026-12-31 |
+| [kineto-spyre](https://github.com/IBM/kineto-spyre) | Kineto extension for IBM Spyre card. This is a stop-gap repo before the kineto Spyre upstream version shows up in public PyTorch (2.10.x expected) | HTML | 2 | Other | 2025-10-31 | 2026-11-11 | 2027-01-01 |
 | [da-bootstrap](https://github.com/IBM/da-bootstrap) | Onboarding a Deployable Architecture to the IBM cloud. | Python | 0 | Apache License 2.0 | 2025-11-03 | 2026-11-11 | 2026-02-11 |
 | [stock-market-multi-agent-application](https://github.com/IBM/stock-market-multi-agent-application) | A repository of stock market Multi-Agent application with opentelemetry tracing usage with Traceloop. | Python | 0 | Apache License 2.0 | 2025-11-05 | 2026-11-11 | 2026-03-01 |
 | [IBM-Db2-Developer-Extension](https://github.com/IBM/IBM-Db2-Developer-Extension) | Db2 Developer Extension | CSS | 4 | - | 2025-11-05 | 2026-11-19 | 2026-12-18 |
@@ -628,14 +628,14 @@
 | [contextforge-cli](https://github.com/IBM/contextforge-cli) | ContextForge CLI | Python | 7 | Apache License 2.0 | 2025-11-11 | 2026-12-15 | 2026-12-12 |
 | [SPIRAL](https://github.com/IBM/SPIRAL) | This is an AAAI-2026 conference paper repo. | Jupyter Notebook | 19 | Apache License 2.0 | 2025-11-12 | 2026-11-23 | 2026-03-01 |
 | [vLLM-Hook](https://github.com/IBM/vLLM-Hook) | Repo for vLLM Hook, an vLLM plug-in for programming internal states of models deployed on vLLM | Python | 188 | Apache License 2.0 | 2025-11-12 | 2026-12-30 | 2026-12-29 |
-| [action-runner-image-pz](https://github.com/IBM/action-runner-image-pz) | Github Actions on Power and Z LXD Image Builder | Shell | 3 | Apache License 2.0 | 2025-11-13 | 2026-12-31 | 2026-12-31 |
-| [iac-spec-kit](https://github.com/IBM/iac-spec-kit) | AI-assisted workflows for translating business requirements into infrastructure code | Python | 97 | MIT License | 2025-11-14 | 2026-12-22 | 2026-12-03 |
+| [action-runner-image-pz](https://github.com/IBM/action-runner-image-pz) | Github Actions on Power and Z LXD Image Builder | Shell | 3 | Apache License 2.0 | 2025-11-13 | 2026-12-31 | 2027-01-01 |
+| [iac-spec-kit](https://github.com/IBM/iac-spec-kit) | AI-assisted workflows for translating business requirements into infrastructure code | Python | 98 | MIT License | 2025-11-14 | 2026-12-31 | 2026-12-03 |
 | [mcp-workshop](https://github.com/IBM/mcp-workshop) | MCP Workshop teaching you how to build, secure and manage MCP Servers | None | 4 | - | 2025-11-15 | 2026-12-11 | 2026-12-11 |
 | [ImpactMesh](https://github.com/IBM/ImpactMesh) | Multimodal, multitemporal dataset for flood and wildfire prediction | Python | 15 | Apache License 2.0 | 2025-11-18 | 2026-11-11 | 2026-09-25 |
 | [dra-python-sdk](https://github.com/IBM/dra-python-sdk) | Enabling SDK for python for the IBM Power Virtual Server DR Automation offer | Python | 0 | Apache License 2.0 | 2025-11-20 | 2026-11-11 | 2026-10-08 |
 | [dra-java-sdk](https://github.com/IBM/dra-java-sdk) | Enabling SDK for java for the IBM Power Virtual Server DR Automation offer | Java | 0 | Apache License 2.0 | 2025-11-20 | 2026-11-11 | 2026-10-08 |
 | [dra-node-sdk](https://github.com/IBM/dra-node-sdk) | Enabling SDK for node js for the IBM Power Virtual Server DR Automation offer | JavaScript | 0 | Apache License 2.0 | 2025-11-20 | 2026-11-11 | 2026-12-27 |
-| [dra-go-sdk](https://github.com/IBM/dra-go-sdk) | Enabling SDK for go for the IBM Power Virtual Server DR Automation offer | Go | 0 | Apache License 2.0 | 2025-11-20 | 2026-11-11 | 2026-10-08 |
+| [dra-go-sdk](https://github.com/IBM/dra-go-sdk) | Enabling SDK for go for the IBM Power Virtual Server DR Automation offer | Go | 0 | Apache License 2.0 | 2025-11-20 | 2026-11-11 | 2027-01-01 |
 | [strimzi-stretch-mcs-plugin](https://github.com/IBM/strimzi-stretch-mcs-plugin) | Strimzi plugin for Stretch Kafka cluster using Kubernetes multi-cluster services (MCS) API | Java | 0 | Apache License 2.0 | 2025-11-20 | 2026-12-18 | 2026-03-01 |
 | [power-access-cloud](https://github.com/IBM/power-access-cloud) | This repository provides a full-stack application with a self-service portal to access Power systems temporarily. | Go | 2 | Apache License 2.0 | 2025-11-24 | 2026-11-11 | 2026-12-29 |
 | [terraform-aws-gdp](https://github.com/IBM/terraform-aws-gdp) | Terraform module to deploy IBM Guardium Data Protection appliance on AWS | HCL | 7 | Apache License 2.0 | 2025-11-24 | 2026-11-11 | 2026-10-15 |
@@ -645,7 +645,7 @@
 | [ai-demos](https://github.com/IBM/ai-demos) | The repository covers python based AI example apps like iris and fraud detection which use traditional machine learning models with ONNX runtime. | Python | 1 | Apache License 2.0 | 2025-12-01 | 2026-11-11 | 2026-12-22 |
 | [corosync](https://github.com/IBM/corosync) | The Corosync Cluster Engine | C | 0 | Other | 2025-12-02 | 2026-12-28 | 2026-07-17 |
 | [grafite](https://github.com/IBM/grafite) | GraFiTe is a platform to track and manage domain-specific model issues for continuous LLM evaluation. | TypeScript | 12 | Apache License 2.0 | 2025-12-03 | 2026-11-11 | 2026-12-25 |
-| [kubeportal](https://github.com/IBM/kubeportal) | Cross-cluster Kubernetes API access with native identity federation. Hub and Agent model, with no public endpoints required for Agent clusters. | Go | 6 | Apache License 2.0 | 2025-12-03 | 2026-11-11 | 2026-12-17 |
+| [kubeportal](https://github.com/IBM/kubeportal) | Cross-cluster Kubernetes API access with native identity federation. Hub and Agent model, with no public endpoints required for Agent clusters. | Go | 6 | Apache License 2.0 | 2025-12-03 | 2026-11-11 | 2027-01-01 |
 | [updated-opendmk-1.0-b02](https://github.com/IBM/updated-opendmk-1.0-b02) | OpenDMK package updated for Java versions above Java 8 | Java | 0 | Other | 2025-12-05 | 2026-11-11 | 2026-04-15 |
 | [chuk-puzzles-gym](https://github.com/IBM/chuk-puzzles-gym) | None | Python | 1 | Apache License 2.0 | 2025-12-09 | 2026-11-11 | 2026-02-16 |
 | [cpex](https://github.com/IBM/cpex) | A policy enforcement runtime for AI agents | Rust | 18 | Apache License 2.0 | 2025-12-18 | 2026-12-30 | 2026-12-28 |
@@ -653,7 +653,7 @@
 | [sac-finetuning](https://github.com/IBM/sac-finetuning) | None | Python | 0 | MIT License | 2025-12-22 | 2026-11-11 | 2026-03-01 |
 | [Site-reliability-agent-SRA](https://github.com/IBM/Site-reliability-agent-SRA) | this is for the Tutorial | None | 0 | Apache License 2.0 | 2025-12-22 | 2026-11-11 | 2025-12-22 |
 | [ibmi-repo-snapshot](https://github.com/IBM/ibmi-repo-snapshot) | IBM i RPM repo snapshot tool | Java | 1 | Apache License 2.0 | 2026-01-05 | 2026-11-11 | 2026-12-16 |
-| [ce-vcd-power-schedule](https://github.com/IBM/ce-vcd-power-schedule) | Lightweight tool to start/stop vApp and VM in IBM Cloud VCFaaS (VMware Cloud Director) based on cron schedules and exclusion rules | Go | 0 | MIT License | 2026-01-07 | 2026-11-11 | 2026-09-11 |
+| [ce-vcd-power-schedule](https://github.com/IBM/ce-vcd-power-schedule) | Lightweight tool to start/stop vApp and VM in IBM Cloud VCFaaS (VMware Cloud Director) based on cron schedules and exclusion rules | Go | 0 | MIT License | 2026-01-07 | 2026-11-11 | 2027-01-01 |
 | [ibm-cos-sdk-go-v2](https://github.com/IBM/ibm-cos-sdk-go-v2) | IBM COS SDK for the Go programming language | Go | 0 | Apache License 2.0 | 2026-01-07 | 2026-11-11 | 2026-10-14 |
 | [ibm-cos-sdk-java-v2](https://github.com/IBM/ibm-cos-sdk-java-v2) | IBM COS SDK for the Java programming language | Java | 0 | Apache License 2.0 | 2026-01-07 | 2026-11-11 | 2026-11-02 |
 | [guardium-helm](https://github.com/IBM/guardium-helm) | Helm charts for Guardium components | Go Template | 0 | Apache License 2.0 | 2026-01-08 | 2026-11-11 | 2026-08-21 |
@@ -671,7 +671,7 @@
 | [data-intelligence-sdk](https://github.com/IBM/data-intelligence-sdk) | A Python SDK for Data intelligence component, first version contains data quality validations on streaming data records (arrays) using predefined asset metadata and validation rules. | Python | 1 | Apache License 2.0 | 2026-02-04 | 2026-11-11 | 2026-11-05 |
 | [guardauto-cli](https://github.com/IBM/guardauto-cli) | Guardium CLI to be able to discover database in cloud and onboard to Guardium Data Protection | None | 0 | Apache License 2.0 | 2026-02-04 | 2026-11-11 | 2026-12-15 |
 | [bob-demo](https://github.com/IBM/bob-demo) | A playground of fun, bite-sized IBM Bob demos. Because learning works better when you push it. | COBOL | 43 | Apache License 2.0 | 2026-02-05 | 2026-12-14 | 2026-12-28 |
-| [ibm-bob](https://github.com/IBM/ibm-bob) | IBM Bob is an AI SDLC (Software Development Lifecycle) partner that augments your existing workflows and helps you work confidently with real codebases. | None | 41 | Apache License 2.0 | 2026-02-05 | 2026-12-19 | 2026-12-22 |
+| [ibm-bob](https://github.com/IBM/ibm-bob) | IBM Bob is an AI SDLC (Software Development Lifecycle) partner that augments your existing workflows and helps you work confidently with real codebases. | None | 42 | Apache License 2.0 | 2026-02-05 | 2026-12-31 | 2026-12-22 |
 | [text2sql-eval-toolkit](https://github.com/IBM/text2sql-eval-toolkit) | Text-to-SQL Evaluation Toolkit: A modular framework for evaluating natural language to SQL systems | Python | 19 | Apache License 2.0 | 2026-02-06 | 2026-12-29 | 2026-12-30 |
 | [terraform-gcp-gdp](https://github.com/IBM/terraform-gcp-gdp) | Terraform module to deploy IBM Guardium Data Protection appliance on Google Cloud | HCL | 0 | Apache License 2.0 | 2026-02-09 | 2026-11-11 | 2026-07-21 |
 | [datapower-nano-charts](https://github.com/IBM/datapower-nano-charts) | Helm charts for IBM DataPower Nano Gateway | Mustache | 0 | Apache License 2.0 | 2026-02-10 | 2026-12-11 | 2026-12-11 |
@@ -687,9 +687,9 @@
 | [software-hub](https://github.com/IBM/software-hub) | Patch delivery repo for IBM Software Hub | None | 1 | Apache License 2.0 | 2026-02-24 | 2026-11-16 | 2026-12-23 |
 | [lsf-quantum](https://github.com/IBM/lsf-quantum) | Quantum computing extensions for the LSF workload manager | Rust | 2 | Apache License 2.0 | 2026-02-25 | 2026-11-19 | 2026-11-27 |
 | [vakra](https://github.com/IBM/vakra) | A Benchmark for Evaluating Multi-Hop, Multi-Source Tool-Calling in AI Agents | Python | 82 | Other | 2026-02-25 | 2026-12-28 | 2026-12-22 |
-| [business-automation-pm](https://github.com/IBM/business-automation-pm) | Private Repo for business-automation-pm | TypeScript | 0 | Apache License 2.0 | 2026-02-26 | 2026-11-11 | 2026-12-30 |
+| [business-automation-pm](https://github.com/IBM/business-automation-pm) | Private Repo for business-automation-pm | TypeScript | 0 | Apache License 2.0 | 2026-02-26 | 2026-11-11 | 2027-01-01 |
 | [business-automation-ibm](https://github.com/IBM/business-automation-ibm) | Private Repo for business-automation-pm | None | 0 | Apache License 2.0 | 2026-02-26 | 2026-11-11 | 2026-02-26 |
-| [ocp-ipi-powervc](https://github.com/IBM/ocp-ipi-powervc) | Useful tool to create and check OpenShift clusters on IBM Cloud PowerVC | Go | 2 | Apache License 2.0 | 2026-02-28 | 2026-11-11 | 2026-12-28 |
+| [ocp-ipi-powervc](https://github.com/IBM/ocp-ipi-powervc) | Useful tool to create and check OpenShift clusters on IBM Cloud PowerVC | Go | 2 | Apache License 2.0 | 2026-02-28 | 2026-11-11 | 2027-01-01 |
 | [hyper-protect-tutorials](https://github.com/IBM/hyper-protect-tutorials) | Tutorials for IBM Hyper Protect Services | Shell | 0 | Apache License 2.0 | 2026-03-03 | 2026-11-11 | 2026-03-14 |
 | [GhostForge](https://github.com/IBM/GhostForge) | About Powerful KVM/libvirt VM automation tool. Create and manage Ubuntu, openSUSE, and Windows VMs with custom networks, cloud-init, and flexible resource allocation. Built for developers and sysadmins. | Python | 5 | Apache License 2.0 | 2026-03-03 | 2026-11-11 | 2026-03-03 |
 | [star-G](https://github.com/IBM/star-G) | Group-algebraic tensor framework for optimal equivariant learning and physical symmetry discovery. Star-G algebra, star-G-SVD, irreducible representation decomposition, and Lean 4 formal verification. | None | 0 | MIT License | 2026-03-09 | 2026-11-11 | 2026-03-09 |
@@ -707,22 +707,22 @@
 | [scarfbench](https://github.com/IBM/scarfbench) | None | HTML | 0 | - | 2026-03-17 | 2026-11-11 | 2026-03-17 |
 | [nz-node](https://github.com/IBM/nz-node) | Node JS native driver for IBM Netezza | JavaScript | 0 | Apache License 2.0 | 2026-03-19 | 2026-11-11 | 2026-12-14 |
 | [watsonxdata-ams-java-sdk](https://github.com/IBM/watsonxdata-ams-java-sdk) | This is used for watsonxdata-ams java sdk | None | 0 | Apache License 2.0 | 2026-03-19 | 2026-11-11 | 2026-03-19 |
-| [ce-vpc-power-schedule](https://github.com/IBM/ce-vpc-power-schedule) | Lightweight tool to start/stop Virtual Server Instances (VSI) in IBM Cloud VPC based on cron schedules and exclusion rules. | Go | 0 | MIT License | 2026-03-19 | 2026-11-11 | 2026-09-11 |
+| [ce-vpc-power-schedule](https://github.com/IBM/ce-vpc-power-schedule) | Lightweight tool to start/stop Virtual Server Instances (VSI) in IBM Cloud VPC based on cron schedules and exclusion rules. | Go | 0 | MIT License | 2026-03-19 | 2026-11-11 | 2027-01-01 |
 | [awesome-agentic-workflow-optimization](https://github.com/IBM/awesome-agentic-workflow-optimization) | Survey paper: From Static Templates to Dynamic Runtime Graphs: A Survey of Workflow Optimization for LLM Agents. | None | 92 | Apache License 2.0 | 2026-03-20 | 2026-12-26 | 2026-04-03 |
 | [eolas](https://github.com/IBM/eolas) | Code for a publication for Nature Communications AI & Computing | None | 0 | Apache License 2.0 | 2026-03-20 | 2026-11-11 | 2026-03-20 |
-| [kubectl-ibmpg](https://github.com/IBM/kubectl-ibmpg) | CLI plugin for managing IBM PostgreSQL clusters | Shell | 0 | Apache License 2.0 | 2026-03-23 | 2026-11-11 | 2026-12-18 |
+| [kubectl-ibmpg](https://github.com/IBM/kubectl-ibmpg) | CLI plugin for managing IBM PostgreSQL clusters | Shell | 0 | Apache License 2.0 | 2026-03-23 | 2026-11-11 | 2026-12-31 |
 | [pyperplan-mcts-public](https://github.com/IBM/pyperplan-mcts-public) | A fork of [Pyperplan](https://github.com/aibasel/pyperplan) that contains python-based implementations of various Monte-Carlo Tree Search algorithms | Python | 0 | GNU General Public License v3.0 | 2026-03-24 | 2026-11-11 | 2026-04-16 |
 | [downward-mcts-public](https://github.com/IBM/downward-mcts-public) | FastDownward-based implementations of various Monte-Carlo Tree Search algorithms | None | 0 | GNU General Public License v3.0 | 2026-03-24 | 2026-11-11 | 2026-03-24 |
 | [storage-protect-mcp-server](https://github.com/IBM/storage-protect-mcp-server) | This project offers MCP server built on the IBM Storage Protect Server CLIs and tools, enabling LLMs to interact with them. | Python | 7 | Apache License 2.0 | 2026-03-25 | 2026-12-04 | 2026-12-25 |
 | [cpex-plugins](https://github.com/IBM/cpex-plugins) | ContextForge Plugin Extensability Framework Plugins | Rust | 10 | Apache License 2.0 | 2026-03-31 | 2026-11-11 | 2026-12-28 |
 | [deepview](https://github.com/IBM/deepview) | DeepView is a backend-agnostic debugging framework designed to systematically accelerate model enablement on any such accelerator. | Python | 4 | Apache License 2.0 | 2026-04-02 | 2026-12-18 | 2026-06-26 |
 | [wxa4z-agent-building](https://github.com/IBM/wxa4z-agent-building) | Agent Builder Hands-on Lab for watsonx Assistant for Z. | None | 1 | Apache License 2.0 | 2026-04-07 | 2026-11-11 | 2026-08-05 |
-| [remote-control](https://github.com/IBM/remote-control) | Secure remote control for terminal-based applications with mutual TLS authentication. | Go | 0 | Apache License 2.0 | 2026-04-08 | 2026-11-12 | 2026-12-30 |
-| [algorithm-nexus](https://github.com/IBM/algorithm-nexus) | A unified distribution for IBM AI Science models, handling dependency alignment and integration with vLLM. | Python | 4 | Apache License 2.0 | 2026-04-09 | 2026-11-11 | 2026-12-26 |
+| [remote-control](https://github.com/IBM/remote-control) | Secure remote control for terminal-based applications with mutual TLS authentication. | Go | 0 | Apache License 2.0 | 2026-04-08 | 2026-11-12 | 2027-01-01 |
+| [algorithm-nexus](https://github.com/IBM/algorithm-nexus) | A unified distribution for IBM AI Science models, handling dependency alignment and integration with vLLM. | Python | 4 | Apache License 2.0 | 2026-04-09 | 2026-11-11 | 2026-12-31 |
 | [test-for-jj](https://github.com/IBM/test-for-jj) | this is a test to make sure things work | None | 0 | Apache License 2.0 | 2026-04-09 | 2026-11-11 | 2026-04-09 |
 | [sbom-utilities](https://github.com/IBM/sbom-utilities) | A collection of lightweight utilities and examples intended to support Software Bill of Materials (SBOM) analysis. | HTML | 1 | Apache License 2.0 | 2026-04-09 | 2026-11-11 | 2026-11-03 |
 | [contextforge-examples](https://github.com/IBM/contextforge-examples) | Lightly supported examples of ContextForge assets (plugins, MCP servers, etc) | Python | 1 | Apache License 2.0 | 2026-04-10 | 2026-11-11 | 2026-12-30 |
-| [ai-security-baseline](https://github.com/IBM/ai-security-baseline) | Open Source AI Project Governance and Security Baseline (OSAIPGS Baseline) | Go | 30 | Apache License 2.0 | 2026-04-13 | 2026-12-24 | 2026-12-21 |
+| [ai-security-baseline](https://github.com/IBM/ai-security-baseline) | Open Source AI Project Governance and Security Baseline (OSAIPGS Baseline) | Go | 30 | Apache License 2.0 | 2026-04-13 | 2026-12-24 | 2027-01-01 |
 | [modern-devops-ibm-i](https://github.com/IBM/modern-devops-ibm-i) | IBM i team will be developing a guide here similar to https://ibm.github.io/z-devops-acceleration-program/ | HTML | 0 | Apache License 2.0 | 2026-04-14 | 2026-11-11 | 2026-08-27 |
 | [ibm-openpages-mcp-server](https://github.com/IBM/ibm-openpages-mcp-server) | An MCP (Model Context Protocol) server that provides various tools for OpenPages based on published ontology. The MCP server can be deployed as local or remote MCP server. | Python | 5 | - | 2026-04-14 | 2026-11-11 | 2026-12-30 |
 | [confluent-flink-alert-demo](https://github.com/IBM/confluent-flink-alert-demo) | The project consists of five interconnected components that work together to detect and alert on simulated payment anomalies. | Shell | 0 | Apache License 2.0 | 2026-04-15 | 2026-11-11 | 2026-06-25 |
@@ -790,17 +790,17 @@
 | [PFAS-regulations](https://github.com/IBM/PFAS-regulations) | RegExtract: A Benchmark for PFAS Regulatory Information Extraction with LLMs | Python | 0 | Apache License 2.0 | 2026-07-09 | 2026-11-11 | 2026-10-04 |
 | [S23D](https://github.com/IBM/S23D) | S23D | Python | 1 | Apache License 2.0 | 2026-07-09 | 2026-11-11 | 2026-11-08 |
 | [RAGaphene](https://github.com/IBM/RAGaphene) | RAGaphene | TypeScript | 0 | Apache License 2.0 | 2026-07-10 | 2026-11-11 | 2026-12-24 |
-| [s390x-porting-mcp](https://github.com/IBM/s390x-porting-mcp) | s390x poring mcp server to accelerate the software development on Linux on Z | Python | 1 | Apache License 2.0 | 2026-07-15 | 2026-11-11 | 2026-12-15 |
+| [s390x-porting-mcp](https://github.com/IBM/s390x-porting-mcp) | s390x poring mcp server to accelerate the software development on Linux on Z | Python | 1 | Apache License 2.0 | 2026-07-15 | 2026-11-11 | 2027-01-01 |
 | [chuk-mcp-rs](https://github.com/IBM/chuk-mcp-rs) | Model Context Protocol (MCP) client and server in Rust, with Python bindings — the Rust core of chuk-mcp | Rust | 0 | Apache License 2.0 | 2026-07-17 | 2026-11-11 | 2026-11-02 |
 | [embasi-qiskit-integration](https://github.com/IBM/embasi-qiskit-integration) | embasi-qiskit-integration | Python | 2 | Apache License 2.0 | 2026-07-21 | 2026-12-14 | 2026-12-22 |
 | [agentic-text2sparql](https://github.com/IBM/agentic-text2sparql) | agentic-text2sparql | Python | 4 | Apache License 2.0 | 2026-07-21 | 2026-12-10 | 2026-10-10 |
 | [ccop](https://github.com/IBM/ccop) | Confidential Operations (ccop) | Go | 0 | Apache License 2.0 | 2026-07-28 | 2026-11-11 | 2026-12-15 |
 | [chuk-tool-runtime-rs](https://github.com/IBM/chuk-tool-runtime-rs) | None | Rust | 0 | - | 2026-07-31 | 2026-11-11 | 2026-07-31 |
 | [ibmstreamsets-tutorials](https://github.com/IBM/ibmstreamsets-tutorials) | ibmstreamsets tutorials | Java | 1 | Apache License 2.0 | 2026-08-03 | 2026-11-11 | 2026-10-10 |
-| [contextforge-web-ui](https://github.com/IBM/contextforge-web-ui) | None | TypeScript | 21 | Apache License 2.0 | 2026-08-07 | 2026-12-29 | 2026-12-30 |
+| [contextforge-web-ui](https://github.com/IBM/contextforge-web-ui) | None | TypeScript | 21 | Apache License 2.0 | 2026-08-07 | 2026-12-29 | 2027-01-01 |
 | [watsonx-orchestrate](https://github.com/IBM/watsonx-orchestrate) | Watsonx Orchestrate | None | 2 | Apache License 2.0 | 2026-08-07 | 2026-11-11 | 2026-08-07 |
 | [ibm-cas-nvidia-nemo-agent-toolkit](https://github.com/IBM/ibm-cas-nvidia-nemo-agent-toolkit) | None | None | 0 | - | 2026-08-10 | 2026-11-11 | 2026-08-20 |
-| [sovereign-core-catalog](https://github.com/IBM/sovereign-core-catalog) | IBM Sovereign Core Catalog | Go Template | 2 | Apache License 2.0 | 2026-08-10 | 2026-12-16 | 2026-12-31 |
+| [sovereign-core-catalog](https://github.com/IBM/sovereign-core-catalog) | IBM Sovereign Core Catalog | Go Template | 2 | Apache License 2.0 | 2026-08-10 | 2026-12-16 | 2027-01-01 |
 | [db2-audit-facility-toolkit](https://github.com/IBM/db2-audit-facility-toolkit) | DB2 Audit Facility Toolkit | Python | 0 | Apache License 2.0 | 2026-08-10 | 2026-11-11 | 2026-10-04 |
 | [ibm-concert-operate](https://github.com/IBM/ibm-concert-operate) | ibm-concert-operate | None | 0 | Apache License 2.0 | 2026-08-14 | 2026-11-11 | 2026-08-14 |
 | [md-to-pdf](https://github.com/IBM/md-to-pdf) | Professional Markdown to PDF converter with Mermaid diagrams, clickable links, table of contents, and custom styles | Python | 8 | Apache License 2.0 | 2026-08-17 | 2026-12-30 | 2026-11-23 |
@@ -820,7 +820,7 @@
 | [GeoVLM-R1-Toolkit](https://github.com/IBM/GeoVLM-R1-Toolkit) | GeoVLM-R1: A specialized VLM for high-resolution remote sensing image Reasoning. We propose GeoVLM-R1, a reinforcement learning framework that encourages VLM to enhance its reasoning capabilities with flexibility, scalability, and ease of experimentation in mind for diverse EO tasks. | Python | 2 | Other | 2026-09-10 | 2026-11-11 | 2026-12-30 |
 | [cf-gap](https://github.com/IBM/cf-gap) | CF-GAP | Jupyter Notebook | 0 | Other | 2026-09-15 | 2026-11-11 | 2026-09-22 |
 | [perturber](https://github.com/IBM/perturber) | perturber | Python | 0 | Apache License 2.0 | 2026-09-21 | 2026-11-11 | 2026-09-24 |
-| [cracks-in-the-foundation-dataset](https://github.com/IBM/cracks-in-the-foundation-dataset) | Cracks in the Foundation | HTML | 0 | - | 2026-09-21 | 2026-11-12 | 2026-12-31 |
+| [cracks-in-the-foundation-dataset](https://github.com/IBM/cracks-in-the-foundation-dataset) | Cracks in the Foundation | HTML | 0 | - | 2026-09-21 | 2026-11-12 | 2027-01-01 |
 | [Analog_ReRAM_Training_Simulator](https://github.com/IBM/Analog_ReRAM_Training_Simulator) | Analog ReRAM In-Memory Training Simulator | Jupyter Notebook | 0 | Apache License 2.0 | 2026-09-22 | 2026-11-11 | 2026-09-28 |
 | [fusion-lab-workbooks](https://github.com/IBM/fusion-lab-workbooks) | IBM Technology Zone Lab Guides | Shell | 4 | Apache License 2.0 | 2026-09-23 | 2026-11-11 | 2026-12-11 |
 | [build-with-bob](https://github.com/IBM/build-with-bob) | None | HTML | 0 | - | 2026-09-25 | 2026-11-11 | 2026-12-08 |
@@ -834,7 +834,7 @@
 | [kit-cat](https://github.com/IBM/kit-cat) | Knowledge Ingestion via Corrupted Autoregressive Training | None | 0 | Apache License 2.0 | 2026-10-07 | 2026-11-11 | 2026-10-07 |
 | [ibm-brs-migration-sdk-go](https://github.com/IBM/ibm-brs-migration-sdk-go) | Backup and Recovery | BRS Migration Service | Go | 0 | Apache License 2.0 | 2026-10-07 | 2026-12-10 | 2026-12-27 |
 | [cics-ia-smart-ai-assistant](https://github.com/IBM/cics-ia-smart-ai-assistant) | cics-ia-smart-ai-assistant | None | 0 | Other | 2026-10-07 | 2026-11-11 | 2026-10-08 |
-| [flink-rs](https://github.com/IBM/flink-rs) | Apache Flink CLI | Rust | 0 | Apache License 2.0 | 2026-10-12 | 2026-11-11 | 2026-12-31 |
+| [flink-rs](https://github.com/IBM/flink-rs) | Apache Flink CLI | Rust | 0 | Apache License 2.0 | 2026-10-12 | 2026-11-11 | 2027-01-01 |
 | [ACPBenchGenerator](https://github.com/IBM/ACPBenchGenerator) | ACPBench | PDDL | 2 | MIT License | 2026-10-13 | 2026-11-11 | 2026-10-16 |
 | [QueryGym](https://github.com/IBM/QueryGym) | QueryGym | Python | 4 | MIT License | 2026-10-13 | 2026-11-13 | 2026-11-11 |
 | [wildfly-ai-demo](https://github.com/IBM/wildfly-ai-demo) | wildfly-ai-demo | Java | 0 | Apache License 2.0 | 2026-10-14 | 2026-11-11 | 2026-10-16 |
@@ -852,7 +852,7 @@
 | [swe-kernel-bench](https://github.com/IBM/swe-kernel-bench) | SWE-kernel-bench: A Live Benchmark for GPU Kernel Generation | Python | 5 | Apache License 2.0 | 2026-11-10 | 2026-12-25 | 2026-12-29 |
 | [observability](https://github.com/IBM/observability) | This repository hosts tutorials and samples for Cloud Observability Services | None | 0 | Apache License 2.0 | 2026-11-10 | 2026-12-15 | 2026-12-15 |
 | [swe-kernel-bench-harness](https://github.com/IBM/swe-kernel-bench-harness) | SWE-kernel-bench-harness: GPU Kernel Evaluation Harness | Python | 0 | Apache License 2.0 | 2026-11-11 | 2026-12-14 | 2026-12-27 |
-| [partner-solution-hub](https://github.com/IBM/partner-solution-hub) | Partner Solution Hub: Demo apps using the IBM Building Blocks. | HTML | 10 | Apache License 2.0 | 2026-11-12 | 2026-12-08 | 2026-12-31 |
+| [partner-solution-hub](https://github.com/IBM/partner-solution-hub) | Partner Solution Hub: Demo apps using the IBM Building Blocks. | HTML | 10 | Apache License 2.0 | 2026-11-12 | 2026-12-08 | 2027-01-01 |
 | [gist-neurips-2026](https://github.com/IBM/gist-neurips-2026) | GIST: Gauge-Invariant Spectral Transformers for Scalable Graph Neural Operators | Python | 1 | Apache License 2.0 | 2026-11-17 | 2026-12-18 | 2026-12-07 |
 | [gitnl](https://github.com/IBM/gitnl) | GitNL | Python | 8 | Apache License 2.0 | 2026-11-19 | 2026-12-19 | 2026-12-27 |
 | [agenticharvest](https://github.com/IBM/agenticharvest) | AgenticHarvest | Python | 10 | Apache License 2.0 | 2026-11-19 | 2026-12-09 | 2026-12-01 |
