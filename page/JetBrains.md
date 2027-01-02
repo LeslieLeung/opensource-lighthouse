@@ -1,17 +1,17 @@
 # JetBrains
 
-共 913 个项目，近半年内活跃项目 315 个，1 个团队， 245086 个 Star。
+共 913 个项目，近半年内活跃项目 313 个，1 个团队， 245097 个 Star。
 
 语言 Top 3：Java, Kotlin, C#
 
-统计时间：2027-01-01 16:28:37
+统计时间：2027-01-02 15:11:46
 
 | 项目 | 简介 | 语言 | Star 数 | 协议 | 创建时间 | 最后更新时间 | 最后提交时间 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [JPS](https://github.com/JetBrains/JPS) | Gant based build framework + dsl, with declarative project structure definition and automatic IntelliJ IDEA projects build | Java | 28 | Apache License 2.0 | 2009-09-01 | 2026-04-01 | 2023-02-01 |
 | [YouTrackSharp](https://github.com/JetBrains/YouTrackSharp) | .NET Standard 2.0 Library to access YouTrack API. | C# | 142 | Apache License 2.0 | 2010-11-20 | 2026-10-18 | 2023-06-07 |
-| [colorSchemeTool](https://github.com/JetBrains/colorSchemeTool) | None | Python | 512 | Apache License 2.0 | 2010-12-10 | 2026-10-15 | 2024-05-16 |
-| [ideavim](https://github.com/JetBrains/ideavim) | IdeaVim – A Vim engine for JetBrains IDEs | Kotlin | 10303 | MIT License | 2011-03-09 | 2027-01-01 | 2027-01-01 |
+| [colorSchemeTool](https://github.com/JetBrains/colorSchemeTool) | None | Python | 511 | Apache License 2.0 | 2010-12-10 | 2027-01-01 | 2024-05-16 |
+| [ideavim](https://github.com/JetBrains/ideavim) | IdeaVim – A Vim engine for JetBrains IDEs | Kotlin | 10303 | MIT License | 2011-03-09 | 2027-01-01 | 2027-01-02 |
 | [psiviewer](https://github.com/JetBrains/psiviewer) | PSI Viewer for IntelliJ IDEA plugin development | Java | 207 | GNU General Public License v2.0 | 2011-03-30 | 2026-12-23 | 2026-12-22 |
 | [youtrack-vcs-hooks](https://github.com/JetBrains/youtrack-vcs-hooks) | version control hooks to use with YouTrack bug tracker | Ruby | 6 | - | 2011-06-15 | 2025-02-13 | 2017-10-13 |
 | [youtrack-rest-ruby-library](https://github.com/JetBrains/youtrack-rest-ruby-library) | Ruby wrapper around YouTrack REST api  | Ruby | 9 | - | 2011-06-15 | 2025-02-13 | 2017-10-13 |
@@ -22,19 +22,19 @@
 | [Grammar-Kit](https://github.com/JetBrains/Grammar-Kit) | Grammar files support & parser/PSI generation for IntelliJ IDEA | Java | 780 | Other | 2011-08-04 | 2026-12-22 | 2026-12-20 |
 | [intellij-starteam-plugin](https://github.com/JetBrains/intellij-starteam-plugin) | StarTeam plugin for IntelliJ IDEA (no longer maintained by JetBrains) | Java | 7 | Apache License 2.0 | 2011-08-05 | 2023-03-12 | 2023-01-31 |
 | [la-clojure](https://github.com/JetBrains/la-clojure) | Clojure plugin for IntelliJ IDEA | Java | 221 | Apache License 2.0 | 2011-08-08 | 2026-12-02 | 2024-06-01 |
-| [MPS](https://github.com/JetBrains/MPS) | JetBrains Meta programming System | JetBrains MPS | 1678 | Apache License 2.0 | 2011-08-15 | 2026-12-30 | 2027-01-01 |
-| [intellij-community](https://github.com/JetBrains/intellij-community) | IntelliJ IDEA & IntelliJ Platform | Kotlin | 20841 | Other | 2011-09-30 | 2027-01-01 | 2027-01-01 |
+| [MPS](https://github.com/JetBrains/MPS) | JetBrains Meta programming System | JetBrains MPS | 1678 | Apache License 2.0 | 2011-08-15 | 2026-12-30 | 2027-01-02 |
+| [intellij-community](https://github.com/JetBrains/intellij-community) | IntelliJ IDEA & IntelliJ Platform | Kotlin | 20842 | Other | 2011-09-30 | 2027-01-02 | 2027-01-02 |
 | [TeamCity.ServiceMessages](https://github.com/JetBrains/TeamCity.ServiceMessages) | .NET library to deal with TeamCity Service messages | C# | 44 | Apache License 2.0 | 2011-10-19 | 2026-11-20 | 2025-03-19 |
 | [intellij-scala](https://github.com/JetBrains/intellij-scala) | Scala plugin for IntelliJ IDEA | Scala | 1230 | Apache License 2.0 | 2011-11-11 | 2026-12-21 | 2026-12-30 |
 | [teamcity-messages](https://github.com/JetBrains/teamcity-messages) | Python Unit Test Reporting to TeamCity | Python | 140 | Apache License 2.0 | 2011-12-06 | 2026-06-12 | 2026-06-12 |
 | [teamcity-cpp](https://github.com/JetBrains/teamcity-cpp) | C++ Unit Test Reporting | C++ | 30 | Apache License 2.0 | 2011-12-06 | 2026-09-15 | 2024-02-07 |
-| [kotlin](https://github.com/JetBrains/kotlin) | The Kotlin Programming Language.  | Kotlin | 53758 | - | 2012-02-13 | 2027-01-01 | 2027-01-01 |
+| [kotlin](https://github.com/JetBrains/kotlin) | The Kotlin Programming Language.  | Kotlin | 53761 | - | 2012-02-13 | 2027-01-02 | 2027-01-01 |
 | [teamcity-local-cloud](https://github.com/JetBrains/teamcity-local-cloud) | TeamCity plugin that creates a "cloud" on the server's machine using its local agents. | Java | 12 | Apache License 2.0 | 2012-02-17 | 2026-02-19 | 2024-02-07 |
 | [kotlin-web-demo](https://github.com/JetBrains/kotlin-web-demo) | Online mini-IDE for Kotlin | Kotlin | 166 | Apache License 2.0 | 2012-03-02 | 2026-03-25 | 2021-08-27 |
 | [intellij-plugin-verifier](https://github.com/JetBrains/intellij-plugin-verifier) | Compatibility verification tool for IntelliJ Platform plugins | Kotlin | 210 | Apache License 2.0 | 2012-03-11 | 2026-11-19 | 2026-12-28 |
 | [intellij-samples](https://github.com/JetBrains/intellij-samples) | Code that demonstrates various IntelliJ IDEA features | Java | 174 | MIT License | 2012-04-04 | 2026-12-02 | 2025-12-02 |
 | [youtrack-workflows](https://github.com/JetBrains/youtrack-workflows) | YouTrack Custom Workflow Repository | JavaScript | 231 | Apache License 2.0 | 2012-08-09 | 2026-12-08 | 2026-11-06 |
-| [intellij-plugins](https://github.com/JetBrains/intellij-plugins) | Open-source plugins included in the distribution of IntelliJ IDEA Ultimate and other IDEs based on the IntelliJ Platform | JavaScript | 2282 | - | 2012-08-17 | 2026-12-23 | 2027-01-01 |
+| [intellij-plugins](https://github.com/JetBrains/intellij-plugins) | Open-source plugins included in the distribution of IntelliJ IDEA Ultimate and other IDEs based on the IntelliJ Platform | JavaScript | 2282 | - | 2012-08-17 | 2026-12-23 | 2027-01-02 |
 | [teamcity-shared-resources](https://github.com/JetBrains/teamcity-shared-resources) | Shared resources plugin for TeamCity | Java | 6 | Apache License 2.0 | 2012-09-07 | 2026-11-11 | 2026-12-14 |
 | [resharper-plugins](https://github.com/JetBrains/resharper-plugins) | Various simple plugins for ReSharper | C# | 12 | Apache License 2.0 | 2012-09-12 | 2021-11-21 | 2017-08-30 |
 | [kannotator](https://github.com/JetBrains/kannotator) | This project has been retired | Kotlin | 34 | - | 2012-09-21 | 2026-09-18 | 2017-08-30 |
@@ -66,7 +66,7 @@
 | [ttorrent-lib](https://github.com/JetBrains/ttorrent-lib) | Turn's BitTorrent Java library (tracker and client) | Java | 41 | Apache License 2.0 | 2013-07-17 | 2026-02-02 | 2018-09-21 |
 | [pty4j](https://github.com/JetBrains/pty4j) | Pty for Java | Java | 438 | Eclipse Public License 1.0 | 2013-07-20 | 2026-12-19 | 2026-11-30 |
 | [clazz-loaderz](https://github.com/JetBrains/clazz-loaderz) | None | Java | 2 | - | 2013-07-24 | 2023-09-08 | 2017-09-05 |
-| [Exposed](https://github.com/JetBrains/Exposed) | Kotlin SQL Framework | Kotlin | 9301 | Apache License 2.0 | 2013-07-30 | 2027-01-01 | 2026-12-23 |
+| [Exposed](https://github.com/JetBrains/Exposed) | Kotlin SQL Framework | Kotlin | 9300 | Apache License 2.0 | 2013-07-30 | 2027-01-01 | 2026-12-23 |
 | [teamcity-torrent-plugin](https://github.com/JetBrains/teamcity-torrent-plugin) | Teamcity torrent plugin | Java | 18 | Apache License 2.0 | 2013-07-30 | 2026-06-24 | 2024-02-08 |
 | [NuGetOperations](https://github.com/JetBrains/NuGetOperations) | Backend Operations for the NuGet Gallery | C# | 2 | Apache License 2.0 | 2013-08-19 | 2026-03-24 | 2022-06-22 |
 | [python-skeletons](https://github.com/JetBrains/python-skeletons) | The python-skeltons repo is deprecated: use PEP 484 and Typeshed instead | Python | 134 | Other | 2013-09-02 | 2024-08-29 | 2021-11-20 |
@@ -93,7 +93,7 @@
 | [teamcity-achievements](https://github.com/JetBrains/teamcity-achievements) | TeamCity achievements plugin | Java | 19 | Apache License 2.0 | 2014-04-07 | 2026-08-06 | 2024-02-08 |
 | [teamcity-investigations-auto-assigner](https://github.com/JetBrains/teamcity-investigations-auto-assigner) | Assigns investigations of build failures automatically based on heuristics | Java | 14 | Apache License 2.0 | 2014-04-09 | 2026-11-11 | 2026-11-23 |
 | [intellij-ipnb](https://github.com/JetBrains/intellij-ipnb) | IPython notebook support in IntelliJ | Java | 14 | Apache License 2.0 | 2014-04-14 | 2023-09-11 | 2023-02-02 |
-| [xodus](https://github.com/JetBrains/xodus) | Transactional schema-less embedded database used by JetBrains YouTrack and JetBrains Hub. | Java | 1260 | Apache License 2.0 | 2014-04-29 | 2026-11-19 | 2026-12-22 |
+| [xodus](https://github.com/JetBrains/xodus) | Transactional schema-less embedded database used by JetBrains YouTrack and JetBrains Hub. | Java | 1259 | Apache License 2.0 | 2014-04-29 | 2027-01-02 | 2026-12-22 |
 | [TeamCity.Widgets](https://github.com/JetBrains/TeamCity.Widgets) | None | HTML | 2 | MIT License | 2014-04-29 | 2023-07-25 | 2017-09-20 |
 | [teamcity-vmware-plugin](https://github.com/JetBrains/teamcity-vmware-plugin) | Enables Teamcity cloud integration with vCenter and vSphere Hypervisor | Java | 28 | Apache License 2.0 | 2014-05-08 | 2026-11-11 | 2026-12-14 |
 | [resharper-devguide](https://github.com/JetBrains/resharper-devguide) | Developer guide for the ReSharper Platform | None | 73 | Apache License 2.0 | 2014-05-12 | 2026-12-30 | 2025-08-27 |
@@ -110,22 +110,22 @@
 | [netty-socketio](https://github.com/JetBrains/netty-socketio) | Socket.IO server implemented on Java. Realtime java framework | None | 4 | Apache License 2.0 | 2014-09-05 | 2023-01-28 | 2019-07-07 |
 | [vijava](https://github.com/JetBrains/vijava) | None | Java | 1 | BSD 3-Clause "New" or "Revised" License | 2014-09-11 | 2026-06-24 | 2024-01-19 |
 | [mocha-intellij](https://github.com/JetBrains/mocha-intellij) | None | JavaScript | 9 | Apache License 2.0 | 2014-09-18 | 2025-01-12 | 2017-09-21 |
-| [swot](https://github.com/JetBrains/swot) | Identify email addresses or domains names that belong to colleges or universities. Help automate the process of approving or rejecting academic discounts. | Kotlin | 2451 | MIT License | 2014-09-24 | 2026-12-29 | 2026-12-31 |
+| [swot](https://github.com/JetBrains/swot) | Identify email addresses or domains names that belong to colleges or universities. Help automate the process of approving or rejecting academic discounts. | Kotlin | 2450 | MIT License | 2014-09-24 | 2027-01-02 | 2027-01-02 |
 | [odata4j](https://github.com/JetBrains/odata4j) | odata4j libs fork with set of changes to make OData4j feed compatible with existing .NET client | Java | 1 | - | 2014-09-30 | 2023-01-28 | 2019-05-29 |
-| [fernflower](https://github.com/JetBrains/fernflower) | Decompiler from Java bytecode to Java, used in IntelliJ IDEA. | Java | 4467 | Apache License 2.0 | 2014-10-03 | 2026-12-29 | 2026-12-23 |
+| [fernflower](https://github.com/JetBrains/fernflower) | Decompiler from Java bytecode to Java, used in IntelliJ IDEA. | Java | 4468 | Apache License 2.0 | 2014-10-03 | 2027-01-01 | 2026-12-23 |
 | [TeamCity.VsOnline.WorkItems](https://github.com/JetBrains/TeamCity.VsOnline.WorkItems) | TeamCity Visual Studio Team Services plugin (Obsolete) | Java | 2 | Apache License 2.0 | 2014-10-12 | 2023-01-28 | 2019-08-08 |
 | [ReSharperPowerToys](https://github.com/JetBrains/ReSharperPowerToys) | ReSharper PowerToys are plugins developed by both the Community and JetBrains for use with ReSharper. | C# | 17 | Apache License 2.0 | 2014-10-12 | 2026-10-11 | 2023-04-15 |
 | [node-tick](https://github.com/JetBrains/node-tick) | node.js-runnable v8.log processor (d8 + %platform%-tick-processor friend) | JavaScript | 5 | - | 2014-11-17 | 2021-11-21 | 2014-11-24 |
 | [appcode-workshop](https://github.com/JetBrains/appcode-workshop) | AppCode Workshop Materials | None | 81 | - | 2014-11-18 | 2026-04-02 | 2018-10-26 |
 | [web-po2json](https://github.com/JetBrains/web-po2json) | Simple we tool for converting .po files to .json. Based on https://github.com/rubenv/angular-gettext | JavaScript | 5 | - | 2014-11-24 | 2023-01-28 | 2019-04-26 |
-| [intellij-sdk-docs](https://github.com/JetBrains/intellij-sdk-docs) | IntelliJ SDK Platform Documentation | Markdown | 1298 | Apache License 2.0 | 2014-11-25 | 2026-12-31 | 2027-01-01 |
+| [intellij-sdk-docs](https://github.com/JetBrains/intellij-sdk-docs) | IntelliJ SDK Platform Documentation | Markdown | 1300 | Apache License 2.0 | 2014-11-25 | 2027-01-02 | 2027-01-02 |
 | [intellij-coverage](https://github.com/JetBrains/intellij-coverage) | IntelliJ IDEA code coverage agent | Java | 90 | Other | 2014-12-09 | 2026-12-31 | 2026-12-22 |
 | [markdown](https://github.com/JetBrains/markdown) | Markdown parser written in kotlin | Kotlin | 977 | Apache License 2.0 | 2014-12-11 | 2026-12-28 | 2026-12-23 |
 | [resharper-presentation-assistant](https://github.com/JetBrains/resharper-presentation-assistant) | ReSharper extension to show executing commands and keystrokes | C# | 53 | Apache License 2.0 | 2015-01-09 | 2026-12-16 | 2026-02-11 |
 | [teamcity-deployer-plugin](https://github.com/JetBrains/teamcity-deployer-plugin) | Deployer plugin for TeamCity CI server | Java | 40 | Apache License 2.0 | 2015-01-12 | 2026-11-09 | 2026-12-28 |
 | [ot-coq](https://github.com/JetBrains/ot-coq) | ot-coq | Coq | 17 | Apache License 2.0 | 2015-01-15 | 2025-04-09 | 2023-09-05 |
 | [ide-features-trainer](https://github.com/JetBrains/ide-features-trainer) | This IntelliJ IDEA plugin helps use IDE effectively | Ruby | 50 | Apache License 2.0 | 2015-01-28 | 2024-11-01 | 2020-06-05 |
-| [sbt-ide-settings](https://github.com/JetBrains/sbt-ide-settings) | SBT plugin for tweaking various IDE settings | Scala | 69 | Apache License 2.0 | 2015-02-13 | 2026-12-01 | 2026-12-22 |
+| [sbt-ide-settings](https://github.com/JetBrains/sbt-ide-settings) | SBT plugin for tweaking various IDE settings | Scala | 68 | Apache License 2.0 | 2015-02-13 | 2027-01-02 | 2026-12-22 |
 | [Arend](https://github.com/JetBrains/Arend) | The Arend Proof Assistant | Java | 765 | Apache License 2.0 | 2015-02-16 | 2026-12-07 | 2025-02-25 |
 | [teamcity-azure-active-directory](https://github.com/JetBrains/teamcity-azure-active-directory) | TeamCity plugin which supports authentication via Microsoft Azure Active Directory | Kotlin | 25 | Apache License 2.0 | 2015-02-20 | 2026-02-19 | 2025-11-25 |
 | [phpstorm-stubs](https://github.com/JetBrains/phpstorm-stubs) | PHP runtime & extensions header files for PhpStorm | PHP | 1399 | Apache License 2.0 | 2015-03-31 | 2026-12-29 | 2026-12-27 |
@@ -190,10 +190,10 @@
 | [resharper-xunit-templates](https://github.com/JetBrains/resharper-xunit-templates) | ReSharper Live Templates for xUnit.net | None | 18 | Apache License 2.0 | 2016-04-19 | 2022-04-13 | 2017-08-30 |
 | [teamcity-aws-codepipeline-plugin](https://github.com/JetBrains/teamcity-aws-codepipeline-plugin) | None | Java | 8 | Apache License 2.0 | 2016-04-19 | 2026-06-24 | 2024-02-07 |
 | [karma-gwt](https://github.com/JetBrains/karma-gwt) | None | Java | 3 | Apache License 2.0 | 2016-04-25 | 2026-08-09 | 2016-05-19 |
-| [kotlin-native](https://github.com/JetBrains/kotlin-native) | Kotlin/Native infrastructure | Kotlin | 6964 | Apache License 2.0 | 2016-05-16 | 2026-12-24 | 2021-08-10 |
+| [kotlin-native](https://github.com/JetBrains/kotlin-native) | Kotlin/Native infrastructure | Kotlin | 6963 | Apache License 2.0 | 2016-05-16 | 2027-01-01 | 2021-08-10 |
 | [UIforETW](https://github.com/JetBrains/UIforETW) | User interface for recording and managing ETW traces | C++ | 2 | Apache License 2.0 | 2016-05-19 | 2023-10-27 | 2016-05-13 |
 | [teamcity-symbol-server](https://github.com/JetBrains/teamcity-symbol-server) | TeamCity Symbol Server plugin | Java | 24 | Apache License 2.0 | 2016-05-27 | 2026-06-24 | 2024-07-11 |
-| [android](https://github.com/JetBrains/android) | Android Plugin for IntelliJ IDEA. This repository is a subset of git://git.jetbrains.org/idea/android.git cut according to GitHub file size limitations. | Kotlin | 1147 | Apache License 2.0 | 2016-06-08 | 2026-12-30 | 2026-12-28 |
+| [android](https://github.com/JetBrains/android) | Android Plugin for IntelliJ IDEA. This repository is a subset of git://git.jetbrains.org/idea/android.git cut according to GitHub file size limitations. | Kotlin | 1147 | Apache License 2.0 | 2016-06-08 | 2026-12-30 | 2027-01-01 |
 | [adt-tools-base](https://github.com/JetBrains/adt-tools-base) | 3rd party tools used by Android Plugin for IntelliJ IDEA in 2019.3 and older versions. This repository isn't used in IntelliJ IDEA 2020.1 and newer versions. | Java | 69 | - | 2016-06-08 | 2025-05-26 | 2017-04-07 |
 | [nunit](https://github.com/JetBrains/nunit) | NUnit 3.0 framework, engine and console runner | C# | 2 | MIT License | 2016-06-17 | 2021-11-21 | 2016-06-27 |
 | [programmer-games](https://github.com/JetBrains/programmer-games) | None | Elm | 6 | Apache License 2.0 | 2016-06-17 | 2021-11-21 | 2017-09-19 |
@@ -205,7 +205,7 @@
 | [Unity3dRider](https://github.com/JetBrains/Unity3dRider) | Unity JetBrains Rider integration | None | 343 | - | 2016-08-04 | 2026-12-26 | 2018-06-02 |
 | [VSCodeDebugger](https://github.com/JetBrains/VSCodeDebugger) | Xamarin Studio/MonoDevelop debugger AddIn for VSCode debugging protocol, currently with only CoreClr debugger adaptor. | C# | 3 | MIT License | 2016-08-31 | 2024-12-04 | 2017-02-12 |
 | [webpack-toolkit](https://github.com/JetBrains/webpack-toolkit) | A set of utils to make Webpack extensions development easier | JavaScript | 3 | - | 2016-09-03 | 2023-08-04 | 2022-12-06 |
-| [teamcity-commit-hooks](https://github.com/JetBrains/teamcity-commit-hooks) | Plugin for TeamCity simplifying installation of webhooks for repositories in GitHub and GitHub Enterprise.  | Kotlin | 26 | Apache License 2.0 | 2016-09-05 | 2026-11-20 | 2026-12-10 |
+| [teamcity-commit-hooks](https://github.com/JetBrains/teamcity-commit-hooks) | Plugin for TeamCity simplifying installation of webhooks for repositories in GitHub and GitHub Enterprise.  | Kotlin | 25 | Apache License 2.0 | 2016-09-05 | 2027-01-01 | 2026-12-10 |
 | [teamcity-github-auth](https://github.com/JetBrains/teamcity-github-auth) | None | Java | 5 | Apache License 2.0 | 2016-09-08 | 2025-07-21 | 2023-04-07 |
 | [teamcity-docker-server](https://github.com/JetBrains/teamcity-docker-server) | TeamCity server docker image sources | Dockerfile | 70 | Apache License 2.0 | 2016-09-28 | 2026-12-10 | 2023-02-21 |
 | [teamcity-docker-agent](https://github.com/JetBrains/teamcity-docker-agent) | TeamCity agent docker image sources | Dockerfile | 77 | Apache License 2.0 | 2016-09-28 | 2026-10-09 | 2023-02-17 |
@@ -225,7 +225,7 @@
 | [telegraf](https://github.com/JetBrains/telegraf) | The plugin-driven server agent for collecting & reporting metrics. | Go | 4 | MIT License | 2017-01-25 | 2026-12-04 | 2025-06-09 |
 | [babel-plugin-angular-annotate](https://github.com/JetBrains/babel-plugin-angular-annotate) | Make angular dependency annotation minification proof | JavaScript | 3 | - | 2017-01-25 | 2021-11-21 | 2019-08-07 |
 | [intellij-deps-trove4j](https://github.com/JetBrains/intellij-deps-trove4j) | Fork of trove4j (https://bitbucket.org/trove4j/trove) used in IntelliJ Platform | Java | 57 | Other | 2017-02-03 | 2026-12-24 | 2023-02-01 |
-| [resharper-fsharp](https://github.com/JetBrains/resharper-fsharp) | F# support in JetBrains Rider | F# | 352 | Apache License 2.0 | 2017-02-10 | 2026-11-27 | 2027-01-01 |
+| [resharper-fsharp](https://github.com/JetBrains/resharper-fsharp) | F# support in JetBrains Rider | F# | 352 | Apache License 2.0 | 2017-02-10 | 2026-11-27 | 2027-01-02 |
 | [zendesk-java-client](https://github.com/JetBrains/zendesk-java-client) | A Java client library for interacting with Zendesk | Java | 2 | Apache License 2.0 | 2017-02-13 | 2025-02-07 | 2019-06-07 |
 | [capture-points](https://github.com/JetBrains/capture-points) | IDEA debugger sample Capture Points | None | 36 | Apache License 2.0 | 2017-02-21 | 2026-12-02 | 2021-09-10 |
 | [cpp-russia-2017-clion](https://github.com/JetBrains/cpp-russia-2017-clion) | None | C++ | 8 | Apache License 2.0 | 2017-02-22 | 2024-09-26 | 2017-09-18 |
@@ -253,7 +253,7 @@
 | [andel](https://github.com/JetBrains/andel) | Code editor component for web apps | Java | 40 | Other | 2017-05-31 | 2024-12-07 | 2020-03-11 |
 | [coreclr](https://github.com/JetBrains/coreclr) | This repo contains the .NET Core runtime, called CoreCLR, and the base library, called mscorlib. It includes the garbage collector, JIT compiler, base .NET data types and many low-level classes. | C# | 2 | MIT License | 2017-05-31 | 2026-12-02 | 2017-05-31 |
 | [corefx](https://github.com/JetBrains/corefx) | This repo contains the .NET Core foundational libraries, called CoreFX. It includes classes for collections, file systems, console, XML, async and many others. | C# | 1 | MIT License | 2017-06-01 | 2026-12-02 | 2017-06-01 |
-| [kotlin-wrappers](https://github.com/JetBrains/kotlin-wrappers) | Kotlin wrappers for popular JavaScript libraries | Kotlin | 1606 | Apache License 2.0 | 2017-06-03 | 2026-12-31 | 2027-01-01 |
+| [kotlin-wrappers](https://github.com/JetBrains/kotlin-wrappers) | Kotlin wrappers for popular JavaScript libraries | Kotlin | 1606 | Apache License 2.0 | 2017-06-03 | 2026-12-31 | 2027-01-02 |
 | [create-react-kotlin-app](https://github.com/JetBrains/create-react-kotlin-app) | Create React apps using Kotlin with no build configuration | JavaScript | 2462 | MIT License | 2017-06-05 | 2026-12-21 | 2023-01-31 |
 | [ideolog](https://github.com/JetBrains/ideolog) | Interactive viewer for '.log' files. | Kotlin | 284 | MIT License | 2017-06-06 | 2026-12-02 | 2026-12-27 |
 | [upsource-psi-agent-with-tools-docker](https://github.com/JetBrains/upsource-psi-agent-with-tools-docker) | None | None | 1 | - | 2017-06-07 | 2023-05-26 | 2017-12-12 |
@@ -292,8 +292,8 @@
 | [jdk8u_jb](https://github.com/JetBrains/jdk8u_jb) | None | CMake | 2 | - | 2017-10-21 | 2024-03-08 | 2020-04-30 |
 | [toolbox-browser-extension](https://github.com/JetBrains/toolbox-browser-extension) | JetBrains Toolbox App browser extension | JavaScript | 130 | Apache License 2.0 | 2017-10-23 | 2026-11-24 | 2026-02-07 |
 | [banner-rotator-webpack-plugin](https://github.com/JetBrains/banner-rotator-webpack-plugin) | None | JavaScript | 2 | MIT License | 2017-10-24 | 2024-12-27 | 2023-03-21 |
-| [kotlinconf-app](https://github.com/JetBrains/kotlinconf-app) | The official KotlinConf application | Kotlin | 3580 | Apache License 2.0 | 2017-10-26 | 2026-12-27 | 2026-12-17 |
-| [MPS-extensions](https://github.com/JetBrains/MPS-extensions) | MPS-extensions aims to ease language development within MPS. | JetBrains MPS | 91 | Apache License 2.0 | 2017-11-07 | 2026-11-08 | 2027-01-01 |
+| [kotlinconf-app](https://github.com/JetBrains/kotlinconf-app) | The official KotlinConf application | Kotlin | 3581 | Apache License 2.0 | 2017-10-26 | 2027-01-01 | 2026-12-17 |
+| [MPS-extensions](https://github.com/JetBrains/MPS-extensions) | MPS-extensions aims to ease language development within MPS. | JetBrains MPS | 91 | Apache License 2.0 | 2017-11-07 | 2026-11-08 | 2027-01-02 |
 | [gradle-ruby-envs](https://github.com/JetBrains/gradle-ruby-envs) | Gradle plugin to install different Ruby environments | Groovy | 4 | Apache License 2.0 | 2017-12-04 | 2022-12-31 | 2019-08-01 |
 | [intellij-deps-jdom](https://github.com/JetBrains/intellij-deps-jdom) | Patched version of JDOM library used in IntelliJ Platform | Java | 2 | Other | 2017-12-07 | 2023-11-03 | 2018-09-17 |
 | [teamcity-cloudformation-template](https://github.com/JetBrains/teamcity-cloudformation-template) | None | None | 11 | Apache License 2.0 | 2017-12-11 | 2026-02-19 | 2023-03-03 |
@@ -310,7 +310,7 @@
 | [http-request-in-editor-spec](https://github.com/JetBrains/http-request-in-editor-spec) | HTTP Request in Editor Specification | None | 152 | Creative Commons Attribution 4.0 International | 2018-02-05 | 2026-09-12 | 2023-05-30 |
 | [KotlinMultiplatformPlayground](https://github.com/JetBrains/KotlinMultiplatformPlayground) | KotlinMultiplatformPlayground | Kotlin | 63 | Apache License 2.0 | 2018-02-13 | 2026-07-28 | 2026-01-24 |
 | [hub-project-team-widget](https://github.com/JetBrains/hub-project-team-widget) | Displays a list of users who are members of a project team in Hub | JavaScript | 4 | Apache License 2.0 | 2018-02-15 | 2022-05-17 | 2023-08-23 |
-| [java-annotations](https://github.com/JetBrains/java-annotations) | Annotations for JVM-based languages. | Kotlin | 462 | Apache License 2.0 | 2018-02-16 | 2026-12-31 | 2026-08-03 |
+| [java-annotations](https://github.com/JetBrains/java-annotations) | Annotations for JVM-based languages. | Kotlin | 463 | Apache License 2.0 | 2018-02-16 | 2027-01-02 | 2026-08-03 |
 | [phpstorm-library-plugin](https://github.com/JetBrains/phpstorm-library-plugin) | Example usage of a "libraryRoot" API of PhpStorm | PHP | 21 | Apache License 2.0 | 2018-02-21 | 2026-06-25 | 2018-02-21 |
 | [hunspell-dictionaries](https://github.com/JetBrains/hunspell-dictionaries) | None | Python | 44 | - | 2018-02-23 | 2026-12-23 | 2022-12-05 |
 | [embeddedProjectJdk](https://github.com/JetBrains/embeddedProjectJdk) | This plugin allows put jdk.table.xml into .idea project folder and commit into VCS. If JDK with name from per project jdk.table.xml not found or invalid plugin add it automatically. | Kotlin | 11 | MIT License | 2018-02-26 | 2026-08-28 | 2024-06-14 |
@@ -326,7 +326,7 @@
 | [teamcity-minimal-dockerfile](https://github.com/JetBrains/teamcity-minimal-dockerfile) | None | None | 1 | - | 2018-05-21 | 2021-11-21 | 2016-10-17 |
 | [homebrew-utils](https://github.com/JetBrains/homebrew-utils) | None | Ruby | 8 | Apache License 2.0 | 2018-05-22 | 2026-12-24 | 2026-12-24 |
 | [clrstack](https://github.com/JetBrains/clrstack) | Tool for capture stack traces for .NET application. | C# | 24 | MIT License | 2018-05-28 | 2026-05-30 | 2025-03-31 |
-| [jetCheck](https://github.com/JetBrains/jetCheck) | Property-based test framework  | Java | 103 | Apache License 2.0 | 2018-06-01 | 2026-12-28 | 2026-08-12 |
+| [jetCheck](https://github.com/JetBrains/jetCheck) | Property-based test framework  | Java | 104 | Apache License 2.0 | 2018-06-01 | 2027-01-01 | 2026-08-12 |
 | [azure-tools-for-intellij](https://github.com/JetBrains/azure-tools-for-intellij) | Azure Toolkit for JetBrains Rider. | Java | 51 | MIT License | 2018-06-12 | 2026-11-11 | 2026-11-27 |
 | [requirements](https://github.com/JetBrains/requirements) | Intellij plugin for requirements.txt file | Kotlin | 71 | GNU Lesser General Public License v3.0 | 2018-06-17 | 2026-10-24 | 2023-11-29 |
 | [debugger-memory-agent](https://github.com/JetBrains/debugger-memory-agent) | None | C++ | 26 | Apache License 2.0 | 2018-06-28 | 2025-08-18 | 2024-11-04 |
@@ -343,7 +343,7 @@
 | [univocity-parsers](https://github.com/JetBrains/univocity-parsers) | uniVocity-parsers is a suite of extremely fast and reliable parsers for Java. It provides a consistent interface for handling different file formats, and a solid framework for the development of new parsers. | Java | 1 | - | 2018-08-30 | 2021-12-10 | 2021-12-10 |
 | [hub-widget-ui](https://github.com/JetBrains/hub-widget-ui) | Common ReactJS components for Hub widgets development | JavaScript | 3 | Apache License 2.0 | 2018-09-05 | 2024-10-18 | 2024-10-18 |
 | [intellij-deps-java-compatibility](https://github.com/JetBrains/intellij-deps-java-compatibility) | Classes from JDK8 excluded from JDK9 | Java | 4 | GNU General Public License v2.0 | 2018-09-05 | 2026-12-02 | 2023-11-13 |
-| [JetBrainsRuntime](https://github.com/JetBrains/JetBrainsRuntime) | Runtime environment based on OpenJDK for running IntelliJ Platform-based products on Windows, macOS, and Linux | Java | 2029 | GNU General Public License v2.0 | 2018-09-05 | 2026-12-31 | 2027-01-01 |
+| [JetBrainsRuntime](https://github.com/JetBrains/JetBrainsRuntime) | Runtime environment based on OpenJDK for running IntelliJ Platform-based products on Windows, macOS, and Linux | Java | 2029 | GNU General Public License v2.0 | 2018-09-05 | 2026-12-31 | 2027-01-02 |
 | [jdk-sa-jdwp](https://github.com/JetBrains/jdk-sa-jdwp) | Java serviceability agent to jdwp adapter | Java | 26 | GNU General Public License v2.0 | 2018-09-11 | 2026-12-02 | 2026-02-13 |
 | [kotlin-dokka-stdlib](https://github.com/JetBrains/kotlin-dokka-stdlib) | None | None | 5 | Apache License 2.0 | 2018-09-12 | 2024-08-12 | 2021-06-10 |
 | [teamcity-project-status-widget](https://github.com/JetBrains/teamcity-project-status-widget) | Hub dashboard widget to show statuses of projects in TeamCity | JavaScript | 3 | Apache License 2.0 | 2018-09-13 | 2024-09-13 | 2024-09-13 |
@@ -385,9 +385,9 @@
 | [java-mission-control](https://github.com/JetBrains/java-mission-control) | None | Java | 10 | - | 2019-01-25 | 2025-03-27 | 2023-11-03 |
 | [profiler-api](https://github.com/JetBrains/profiler-api) | The portable version of JetBrains profiler API for .NET Framework / .NET Core / .NET / .NET Standard / Mono | C# | 36 | Apache License 2.0 | 2019-02-12 | 2026-10-20 | 2026-10-20 |
 | [teamcity-pipelines-dsl](https://github.com/JetBrains/teamcity-pipelines-dsl) | Experimental Kotlin DSL library for TeamCity pipelines | Kotlin | 39 | Apache License 2.0 | 2019-02-19 | 2026-12-10 | 2024-11-07 |
-| [lets-plot-kotlin](https://github.com/JetBrains/lets-plot-kotlin) | Grammar of Graphics for Kotlin | Kotlin | 486 | MIT License | 2019-02-26 | 2026-12-27 | 2026-07-02 |
-| [JetBrainsMono](https://github.com/JetBrains/JetBrainsMono) | JetBrains Mono – the free and open-source typeface for developers | Shell | 13321 | SIL Open Font License 1.1 | 2019-03-01 | 2027-01-01 | 2025-01-31 |
-| [lets-plot](https://github.com/JetBrains/lets-plot) | Multiplatform plotting library based on the Grammar of Graphics | Kotlin | 1783 | MIT License | 2019-03-20 | 2026-12-31 | 2026-12-31 |
+| [lets-plot-kotlin](https://github.com/JetBrains/lets-plot-kotlin) | Grammar of Graphics for Kotlin | Kotlin | 485 | MIT License | 2019-02-26 | 2027-01-01 | 2026-07-02 |
+| [JetBrainsMono](https://github.com/JetBrains/JetBrainsMono) | JetBrains Mono – the free and open-source typeface for developers | Shell | 13322 | SIL Open Font License 1.1 | 2019-03-01 | 2027-01-02 | 2025-01-31 |
+| [lets-plot](https://github.com/JetBrains/lets-plot) | Multiplatform plotting library based on the Grammar of Graphics | Kotlin | 1784 | MIT License | 2019-03-20 | 2027-01-02 | 2027-01-02 |
 | [teamcity-sdk-docs](https://github.com/JetBrains/teamcity-sdk-docs) | TeamCity SDK Documentation  | None | 7 | Apache License 2.0 | 2019-04-09 | 2026-10-15 | 2026-11-26 |
 | [intellij-obsolete-plugins](https://github.com/JetBrains/intellij-obsolete-plugins) | Plugins which used to be bundled in IntelliJ IDEA but are no longer actively maintained | Java | 47 | Apache License 2.0 | 2019-04-29 | 2026-12-17 | 2026-12-22 |
 | [webteam-test](https://github.com/JetBrains/webteam-test) | None | JavaScript | 2 | MIT License | 2019-05-06 | 2024-12-27 | 2023-04-07 |
@@ -401,7 +401,7 @@
 | [marketplace-docs](https://github.com/JetBrains/marketplace-docs) | JetBrains Marketplace Documentation | None | 4 | Apache License 2.0 | 2019-06-04 | 2026-10-21 | 2026-10-21 |
 | [tree-sitter-go](https://github.com/JetBrains/tree-sitter-go) | Go grammar for tree-sitter | JavaScript | 3 | MIT License | 2019-06-06 | 2024-01-05 | 2019-06-06 |
 | [tree-sitter](https://github.com/JetBrains/tree-sitter) | An incremental parsing system for programming tools | Rust | 4 | MIT License | 2019-06-12 | 2026-05-02 | 2023-07-22 |
-| [kotless](https://github.com/JetBrains/kotless) | Kotlin Serverless Framework | Kotlin | 1167 | Apache License 2.0 | 2019-06-17 | 2026-12-21 | 2024-02-01 |
+| [kotless](https://github.com/JetBrains/kotless) | Kotlin Serverless Framework | Kotlin | 1166 | Apache License 2.0 | 2019-06-17 | 2027-01-01 | 2024-02-01 |
 | [JetBrains.Rider.Debugger.Launcher](https://github.com/JetBrains/JetBrains.Rider.Debugger.Launcher) | None | C# | 2 | - | 2019-06-24 | 2024-11-20 | 2019-06-28 |
 | [web-types](https://github.com/JetBrains/web-types) | JSON standard for documenting web component libraries for IDEs, documentation generators and other tools | TypeScript | 305 | Apache License 2.0 | 2019-06-25 | 2026-12-03 | 2026-05-19 |
 | [youtrack-work-item-exporter-widget](https://github.com/JetBrains/youtrack-work-item-exporter-widget) | A widget that provides an interface for exporting work item data from YouTrack. | JavaScript | 8 | Apache License 2.0 | 2019-06-28 | 2026-12-14 | 2026-02-26 |
@@ -457,10 +457,10 @@
 | [kotlin-mobile-docs](https://github.com/JetBrains/kotlin-mobile-docs) | Kotlin Multiplatform Mobile documentation: https://kotlinlang.org/docs/mobile/home.html | None | 58 | - | 2020-01-22 | 2023-09-18 | 2021-09-14 |
 | [intellij-platform-plugin-template](https://github.com/JetBrains/intellij-platform-plugin-template) | Template repository for creating plugins for IntelliJ Platform | Kotlin | 3772 | Apache License 2.0 | 2020-01-24 | 2026-12-31 | 2026-11-26 |
 | [marketplace-zip-signer](https://github.com/JetBrains/marketplace-zip-signer) | Marketplace ZIP Signer tool handles signing and verification of the JetBrains plugins. | Kotlin | 21 | Apache License 2.0 | 2020-02-10 | 2026-12-03 | 2026-10-30 |
-| [space-kotlin-sdk](https://github.com/JetBrains/space-kotlin-sdk) | Kotlin client for JetBrains Space HTTP API | Kotlin | 50 | Apache License 2.0 | 2020-02-12 | 2026-11-06 | 2026-02-11 |
+| [space-kotlin-sdk](https://github.com/JetBrains/space-kotlin-sdk) | Kotlin client for JetBrains Space HTTP API | Kotlin | 49 | Apache License 2.0 | 2020-02-12 | 2027-01-01 | 2026-02-11 |
 | [teamcity-git](https://github.com/JetBrains/teamcity-git) | Git VCS Support for TeamCity | Java | 15 | Apache License 2.0 | 2020-02-13 | 2026-11-08 | 2026-12-21 |
 | [chef-example](https://github.com/JetBrains/chef-example) | None | Ruby | 0 | - | 2020-02-21 | 2026-08-27 | 2022-10-06 |
-| [godot-support](https://github.com/JetBrains/godot-support) | Plugins for Rider/JetBrains IDEs, Addon for Godot | Kotlin | 510 | Apache License 2.0 | 2020-02-25 | 2026-12-31 | 2027-01-01 |
+| [godot-support](https://github.com/JetBrains/godot-support) | Plugins for Rider/JetBrains IDEs, Addon for Godot | Kotlin | 511 | Apache License 2.0 | 2020-02-25 | 2027-01-01 | 2027-01-02 |
 | [ac_tutorial_swiftui](https://github.com/JetBrains/ac_tutorial_swiftui) | None | Swift | 4 | - | 2020-03-13 | 2023-05-19 | 2022-01-19 |
 | [ac_tutorial_cocoapods](https://github.com/JetBrains/ac_tutorial_cocoapods) | None | Swift | 1 | - | 2020-03-13 | 2023-07-14 | 2022-01-18 |
 | [DPA-demo](https://github.com/JetBrains/DPA-demo) | Solution for demonstration "Memory Allocations" inspection of Dynamic Program Analysis feature. Solving anti-brute-force sudoku w/o optimization produces enough memory traffic to be reported by DPA. | C# | 3 | Apache License 2.0 | 2020-03-17 | 2026-10-11 | 2024-01-26 |
@@ -468,7 +468,7 @@
 | [spotbugs-intellij-plugin](https://github.com/JetBrains/spotbugs-intellij-plugin) | The SpotBugs Plugin for IntelliJ IDEA | Java | 87 | GNU Lesser General Public License v2.1 | 2020-03-26 | 2026-10-30 | 2025-03-05 |
 | [intellij-structural-search-for-kotlin](https://github.com/JetBrains/intellij-structural-search-for-kotlin) | Structural Search support for Kotlin | Kotlin | 19 | Apache License 2.0 | 2020-03-26 | 2026-06-21 | 2020-12-01 |
 | [code-analytics-examples](https://github.com/JetBrains/code-analytics-examples) | code-analytics-examples | C++ | 3 | Apache License 2.0 | 2020-03-31 | 2026-05-02 | 2025-07-31 |
-| [intellij-sdk-code-samples](https://github.com/JetBrains/intellij-sdk-code-samples) | Mirror of the IntelliJ SDK Docs Code Samples | Java | 1225 | Apache License 2.0 | 2020-04-02 | 2026-12-30 | 2026-12-08 |
+| [intellij-sdk-code-samples](https://github.com/JetBrains/intellij-sdk-code-samples) | Mirror of the IntelliJ SDK Docs Code Samples | Java | 1226 | Apache License 2.0 | 2020-04-02 | 2027-01-02 | 2026-12-08 |
 | [skija](https://github.com/JetBrains/skija) | Java bindings for Skia | Java | 2657 | Apache License 2.0 | 2020-04-06 | 2026-12-29 | 2023-08-14 |
 | [golandtipsandtricks](https://github.com/JetBrains/golandtipsandtricks) | This is an ever evolving repository for GoLand Tips&Tricks | Go | 147 | Apache License 2.0 | 2020-04-28 | 2026-11-05 | 2022-02-13 |
 | [teamcity-agent-state-plugin](https://github.com/JetBrains/teamcity-agent-state-plugin) | TeamCity plugin for replicating the current state of the agent to the file | Java | 2 | MIT License | 2020-05-04 | 2022-02-15 | 2022-02-15 |
@@ -499,7 +499,7 @@
 | [intellij-kotlin](https://github.com/JetBrains/intellij-kotlin) | IntelliJ IDEA plugin for the Kotlin programming language | Kotlin | 83 | - | 2020-07-09 | 2026-12-17 | 2022-05-16 |
 | [intellij-deps-ssh-nio-fs](https://github.com/JetBrains/intellij-deps-ssh-nio-fs) | Java nio FileSystem implementation over SSH | Java | 5 | MIT License | 2020-07-17 | 2023-03-23 | 2021-07-14 |
 | [eslint-plugin-angular](https://github.com/JetBrains/eslint-plugin-angular) | ESLint plugin for AngularJS applications | JavaScript | 1 | - | 2020-07-23 | 2021-11-21 | 2020-08-02 |
-| [skiko](https://github.com/JetBrains/skiko) | Kotlin Multiplatform bindings to Skia | Kotlin | 2198 | Apache License 2.0 | 2020-07-27 | 2026-12-31 | 2026-12-29 |
+| [skiko](https://github.com/JetBrains/skiko) | Kotlin Multiplatform bindings to Skia | Kotlin | 2197 | Apache License 2.0 | 2020-07-27 | 2027-01-01 | 2026-12-29 |
 | [vscode-debug-visualizer](https://github.com/JetBrains/vscode-debug-visualizer) | An extension for VS Code that visualizes data during debugging. | None | 2 | GNU General Public License v3.0 | 2020-08-04 | 2023-05-29 | 2020-08-04 |
 | [rider-debug-visualizer-web-view](https://github.com/JetBrains/rider-debug-visualizer-web-view) | None | SCSS | 7 | Apache License 2.0 | 2020-08-06 | 2024-02-10 | 2023-02-01 |
 | [teamcity-search-ql](https://github.com/JetBrains/teamcity-search-ql) | None | Kotlin | 3 | Apache License 2.0 | 2020-08-06 | 2026-02-19 | 2025-04-28 |
@@ -509,7 +509,7 @@
 | [exposed-intellij-plugin](https://github.com/JetBrains/exposed-intellij-plugin) | Exposed Kotlin ORM framework gradle and intellij plugins | Kotlin | 43 | Apache License 2.0 | 2020-08-24 | 2025-08-27 | 2023-01-19 |
 | [teamcity-sakura-ui-plugins](https://github.com/JetBrains/teamcity-sakura-ui-plugins) | None | Java | 3 | Apache License 2.0 | 2020-09-02 | 2026-06-24 | 2026-03-06 |
 | [teamcity-ui](https://github.com/JetBrains/teamcity-ui) | None | TypeScript | 6 | Apache License 2.0 | 2020-09-07 | 2026-11-09 | 2027-01-01 |
-| [compose-multiplatform](https://github.com/JetBrains/compose-multiplatform) | Compose Multiplatform, a modern UI framework for Kotlin that makes building performant and beautiful user interfaces easy and enjoyable. | Kotlin | 19559 | Apache License 2.0 | 2020-09-07 | 2027-01-01 | 2026-12-28 |
+| [compose-multiplatform](https://github.com/JetBrains/compose-multiplatform) | Compose Multiplatform, a modern UI framework for Kotlin that makes building performant and beautiful user interfaces easy and enjoyable. | Kotlin | 19560 | Apache License 2.0 | 2020-09-07 | 2027-01-02 | 2026-12-28 |
 | [teamcity-slack-notifier](https://github.com/JetBrains/teamcity-slack-notifier) | TeamCity Slack Notifier plugin | Kotlin | 7 | Apache License 2.0 | 2020-09-10 | 2026-11-11 | 2026-11-11 |
 | [teamcity-dashboard-plugin](https://github.com/JetBrains/teamcity-dashboard-plugin) | None | JavaScript | 2 | - | 2020-09-14 | 2023-02-01 | 2021-02-16 |
 | [ac_tutorial_debugging](https://github.com/JetBrains/ac_tutorial_debugging) | None | Swift | 1 | - | 2020-09-18 | 2023-07-14 | 2020-10-28 |
@@ -551,7 +551,7 @@
 | [jitsi-meet](https://github.com/JetBrains/jitsi-meet) | Jitsi Meet - Secure, Simple and Scalable Video Conferences that you use as a standalone app or embed in your web application. | JavaScript | 1 | Apache License 2.0 | 2021-02-16 | 2021-12-06 | 2021-12-06 |
 | [teamcity-kotlin-script-runner](https://github.com/JetBrains/teamcity-kotlin-script-runner) | None | Kotlin | 2 | Apache License 2.0 | 2021-03-12 | 2026-11-11 | 2026-12-28 |
 | [EzArgs](https://github.com/JetBrains/EzArgs) | Plugin for Rider for Unreal Engine to pass arguments to C++ run configurations in convenient matter | Kotlin | 15 | Apache License 2.0 | 2021-03-24 | 2026-03-10 | 2026-03-10 |
-| [compose-multiplatform-core](https://github.com/JetBrains/compose-multiplatform-core) | Development environment for Android Jetpack extension libraries under the androidx namespace. Synchronized with Android Jetpack's primary development branch on AOSP. | Kotlin | 686 | Apache License 2.0 | 2021-03-26 | 2026-12-29 | 2027-01-01 |
+| [compose-multiplatform-core](https://github.com/JetBrains/compose-multiplatform-core) | Development environment for Android Jetpack extension libraries under the androidx namespace. Synchronized with Android Jetpack's primary development branch on AOSP. | Kotlin | 686 | Apache License 2.0 | 2021-03-26 | 2026-12-29 | 2027-01-02 |
 | [jpa-buddy-petclinic-flyway-kt](https://github.com/JetBrains/jpa-buddy-petclinic-flyway-kt) | A sample Spring-based application on Kotlin with Flyway | Kotlin | 1 | Apache License 2.0 | 2021-04-12 | 2023-11-08 | 2024-03-06 |
 | [qodana-sarif](https://github.com/JetBrains/qodana-sarif) | ☕️ Java library for working with SARIF files by Qodana team | Java | 21 | Apache License 2.0 | 2021-04-29 | 2026-11-11 | 2026-11-18 |
 | [qodana-license-audit-action](https://github.com/JetBrains/qodana-license-audit-action) | ⚠️ The action is deprecated, use https://github.com/jetbrains/qodana-action | None | 8 | - | 2021-04-29 | 2026-12-21 | 2022-04-11 |
@@ -580,7 +580,7 @@
 | [clion-custom-defined-compiler-examples](https://github.com/JetBrains/clion-custom-defined-compiler-examples) | Set of examples how to use CLion with various unsupported compilers using Custom Defined Compiler feature | C | 76 | Apache License 2.0 | 2021-10-12 | 2026-11-30 | 2025-01-03 |
 | [format-ripper](https://github.com/JetBrains/format-ripper) | Library for ELF / Mach-O / Fat-Mach-O / PE / Compound / MSI / DMG formats parsing and checking signatures | C# | 22 | Apache License 2.0 | 2021-10-26 | 2026-10-20 | 2026-10-20 |
 | [intellij-uncrustify](https://github.com/JetBrains/intellij-uncrustify) | None | Java | 1 | Apache License 2.0 | 2021-10-29 | 2021-12-08 | 2023-11-06 |
-| [rider-efcore](https://github.com/JetBrains/rider-efcore) | Entity Framework Core UI plugin for JetBrains Rider | Kotlin | 195 | MIT License | 2021-11-09 | 2026-12-23 | 2027-01-01 |
+| [rider-efcore](https://github.com/JetBrains/rider-efcore) | Entity Framework Core UI plugin for JetBrains Rider | Kotlin | 195 | MIT License | 2021-11-09 | 2026-12-23 | 2027-01-02 |
 | [jpa-buddy-documentation](https://github.com/JetBrains/jpa-buddy-documentation) | This repository contains the source code of the JPA Buddy Documentation. | None | 9 | Apache License 2.0 | 2021-11-16 | 2023-11-30 | 2024-03-06 |
 | [mps-kotlin-typesystem](https://github.com/JetBrains/mps-kotlin-typesystem) | None | JetBrains MPS | 7 | Apache License 2.0 | 2021-11-19 | 2026-09-14 | 2026-04-24 |
 | [rules_idea](https://github.com/JetBrains/rules_idea) | None | Starlark | 10 | Apache License 2.0 | 2021-11-29 | 2024-09-25 | 2024-04-12 |
@@ -697,7 +697,7 @@
 | [sbt-kotlin-plugin](https://github.com/JetBrains/sbt-kotlin-plugin) | Build kotlin code using sbt | Scala | 10 | MIT License | 2024-01-16 | 2026-12-10 | 2026-12-22 |
 | [terraform-kubernetes-helm-charts](https://github.com/JetBrains/terraform-kubernetes-helm-charts) | Deploy at least one Helm chart in a Kubernetes cluster | HCL | 0 | Apache License 2.0 | 2024-02-15 | 2024-02-19 | 2024-04-12 |
 | [actions](https://github.com/JetBrains/actions) | A re-usable collection of GitHub workflows | None | 0 | - | 2024-02-15 | 2024-02-19 | 2024-06-03 |
-| [youtrackdb](https://github.com/JetBrains/youtrackdb) | YouTrackDB is a general-use object-oriented graph database with storage format native to handle graph relations. YouTrackDB supports Gremlin queries and ACID transactions. YTDB supports both embedded and client-server deployment models. | Java | 447 | Apache License 2.0 | 2024-02-19 | 2026-12-24 | 2026-12-29 |
+| [youtrackdb](https://github.com/JetBrains/youtrackdb) | YouTrackDB is a general-use object-oriented graph database with storage format native to handle graph relations. YouTrackDB supports Gremlin queries and ACID transactions. YTDB supports both embedded and client-server deployment models. | Java | 447 | Apache License 2.0 | 2024-02-19 | 2026-12-24 | 2027-01-02 |
 | [profiler-timeline-api](https://github.com/JetBrains/profiler-timeline-api) | None | C++ | 0 | Apache License 2.0 | 2024-03-20 | 2024-03-20 | 2024-04-12 |
 | [terraform-aws-amplify](https://github.com/JetBrains/terraform-aws-amplify) | Creates an AWS Amplify web app or hosting environment for a static website  | Python | 3 | Apache License 2.0 | 2024-04-09 | 2025-03-29 | 2024-09-30 |
 | [JetAsteroids](https://github.com/JetBrains/JetAsteroids) | None | ShaderLab | 4 | MIT License | 2024-04-24 | 2026-04-11 | 2024-04-25 |
@@ -782,13 +782,13 @@
 | [teamcity-operator](https://github.com/JetBrains/teamcity-operator) | TeamCity Kubernetes Operator | Go | 20 | Mozilla Public License 2.0 | 2025-10-28 | 2026-10-25 | 2026-12-29 |
 | [intellij-platform-modular-plugin-template](https://github.com/JetBrains/intellij-platform-modular-plugin-template) | An example of a plugin that is ready to work in a distributed environment. Plugin is supposed to be installed into both frontend and backend IDE, the set of features to be available is determined by their registration in either backend or frontend-specific XML descriptor files. | Kotlin | 10 | Apache License 2.0 | 2025-11-02 | 2026-09-28 | 2026-06-25 |
 | [n8n-nodes-youtrack](https://github.com/JetBrains/n8n-nodes-youtrack) | YTB-2490 | TypeScript | 3 | MIT License | 2025-11-06 | 2026-02-20 | 2026-03-21 |
-| [go-modern-guidelines](https://github.com/JetBrains/go-modern-guidelines) | Help AI coding agents write modern Go | Go | 4065 | Apache License 2.0 | 2025-11-24 | 2027-01-01 | 2026-10-15 |
+| [go-modern-guidelines](https://github.com/JetBrains/go-modern-guidelines) | Help AI coding agents write modern Go | Go | 4066 | Apache License 2.0 | 2025-11-24 | 2027-01-01 | 2026-10-15 |
 | [junie-github-action](https://github.com/JetBrains/junie-github-action) | None | TypeScript | 39 | - | 2025-11-26 | 2026-12-27 | 2026-12-15 |
 | [kotlin-toolchain-plugins-tutorial](https://github.com/JetBrains/kotlin-toolchain-plugins-tutorial) | Step-by-step tutorial for developing an Amper plugin, as described at https://kotlin-toolchain.org/latest/user-guide/plugins/quick-start/ | Shell | 1 | MIT License | 2025-11-26 | 2026-08-07 | 2025-11-26 |
 | [ldbc-snb-interactive-gremlin](https://github.com/JetBrains/ldbc-snb-interactive-gremlin) | None | Java | 3 | Apache License 2.0 | 2025-12-02 | 2026-07-15 | 2026-03-02 |
 | [codex-acp-releases](https://github.com/JetBrains/codex-acp-releases) | None | None | 0 | - | 2025-12-09 | 2025-12-09 | 2025-12-09 |
 | [remdev-otlp](https://github.com/JetBrains/remdev-otlp) | Simple filtering for OT messages for RD installations | Kotlin | 2 | Apache License 2.0 | 2025-12-19 | 2026-11-04 | 2026-11-20 |
-| [hexana](https://github.com/JetBrains/hexana) | Hexana — WebAssembly and binary analysis toolkit by JetBrains (IntelliJ Platform plugin + VS Code extension). This repo hosts the docs, issue tracker, and the Hexana MCP plugin for Claude Code and Codex. | Kotlin | 35 | Apache License 2.0 | 2025-12-22 | 2027-01-01 | 2027-01-01 |
+| [hexana](https://github.com/JetBrains/hexana) | Hexana — WebAssembly and binary analysis toolkit by JetBrains (IntelliJ Platform plugin + VS Code extension). This repo hosts the docs, issue tracker, and the Hexana MCP plugin for Claude Code and Codex. | Kotlin | 39 | Apache License 2.0 | 2025-12-22 | 2027-01-02 | 2027-01-02 |
 | [qodana-jbr](https://github.com/JetBrains/qodana-jbr) | Qodana CLI embedded java runtime environment | None | 0 | GNU General Public License v2.0 | 2026-01-19 | 2026-03-04 | 2026-11-16 |
 | [teamcity-cli](https://github.com/JetBrains/teamcity-cli) | TeamCity from your terminal – or your AI's. Builds, logs, agents, agent terminals, queues. | Go | 136 | Apache License 2.0 | 2026-01-22 | 2026-12-31 | 2027-01-01 |
 | [mcp-steroid](https://github.com/JetBrains/mcp-steroid) | Give your AI Agent a whole IDE, not just the files | Kotlin | 87 | Apache License 2.0 | 2026-01-26 | 2026-12-10 | 2026-11-02 |
@@ -817,7 +817,7 @@
 | [sysbox-mgr](https://github.com/JetBrains/sysbox-mgr) | Sysbox-mgr repository | None | 0 | Apache License 2.0 | 2026-02-26 | 2026-02-26 | 2026-01-19 |
 | [sysbox-pkgr](https://github.com/JetBrains/sysbox-pkgr) | Sysbox-pkgr repository | None | 0 | - | 2026-02-26 | 2026-02-26 | 2026-02-17 |
 | [sysbox-runc](https://github.com/JetBrains/sysbox-runc) | Sysbox-runc repository | None | 0 | Apache License 2.0 | 2026-02-26 | 2026-02-26 | 2026-01-19 |
-| [youtrack-cli](https://github.com/JetBrains/youtrack-cli) | Official command-line client for YouTrack, covering the day-to-day – issues, commands, projects, users — plus the odd jobs: knowledge-base articles, agile boards, admin settings, and raw REST calls when nothing else fits. Built for people at a terminal and AI agents driving YouTrack in a pipeline. | Go | 26 | Other | 2026-02-27 | 2026-12-30 | 2026-12-31 |
+| [youtrack-cli](https://github.com/JetBrains/youtrack-cli) | Official command-line client for YouTrack, covering the day-to-day – issues, commands, projects, users — plus the odd jobs: knowledge-base articles, agile boards, admin settings, and raw REST calls when nothing else fits. Built for people at a terminal and AI agents driving YouTrack in a pipeline. | Go | 26 | Other | 2026-02-27 | 2026-12-30 | 2027-01-01 |
 | [intellij-aspect](https://github.com/JetBrains/intellij-aspect) | The IntelliJ Bazel Aspect | Starlark | 4 | Apache License 2.0 | 2026-03-02 | 2026-12-19 | 2026-12-28 |
 | [qodana-kotlin-cli](https://github.com/JetBrains/qodana-kotlin-cli) | None | Kotlin | 2 | Apache License 2.0 | 2026-03-06 | 2026-07-22 | 2026-11-27 |
 | [JetBrainsDevContainerSamples](https://github.com/JetBrains/JetBrainsDevContainerSamples) | Series of Dockerfiles and Container specifications for setting up remote environments or containers for isolated local developer environments. | None | 0 | - | 2026-03-09 | 2026-03-13 | 2026-03-10 |
@@ -834,7 +834,7 @@
 | [alacritty](https://github.com/JetBrains/alacritty) | A cross-platform, OpenGL terminal emulator. | None | 0 | Apache License 2.0 | 2026-05-01 | 2026-05-04 | 2026-06-22 |
 | [vte](https://github.com/JetBrains/vte) | Parser for virtual terminal emulators | None | 0 | Apache License 2.0 | 2026-05-01 | 2026-05-04 | 2026-05-29 |
 | [ide-starter-examples](https://github.com/JetBrains/ide-starter-examples) | None | Kotlin | 0 | - | 2026-05-11 | 2026-10-06 | 2026-12-22 |
-| [kotlin-toolchain](https://github.com/JetBrains/kotlin-toolchain) | A set of tools for the Kotlin language, with a focus on user experience and tooling | Kotlin | 568 | Apache License 2.0 | 2026-05-11 | 2026-12-30 | 2026-12-31 |
+| [kotlin-toolchain](https://github.com/JetBrains/kotlin-toolchain) | A set of tools for the Kotlin language, with a focus on user experience and tooling | Kotlin | 568 | Apache License 2.0 | 2026-05-11 | 2027-01-02 | 2026-12-31 |
 | [rider-skills](https://github.com/JetBrains/rider-skills) | Collection of skills related for .NET and GameDev | None | 50 | Apache License 2.0 | 2026-05-12 | 2026-12-30 | 2026-12-29 |
 | [sdkman-db-migrations](https://github.com/JetBrains/sdkman-db-migrations) | Database migrations for the sdkman API (fork) | Scala | 0 | Apache License 2.0 | 2026-05-13 | 2026-05-19 | 2026-05-19 |
 | [rider-roslyn-visualizer](https://github.com/JetBrains/rider-roslyn-visualizer) | None | C# | 1 | Apache License 2.0 | 2026-05-17 | 2026-06-02 | 2026-05-17 |
@@ -851,7 +851,7 @@
 | [platform-playground](https://github.com/JetBrains/platform-playground) | A playground repository for the Platform Advocacy team | Kotlin | 1 | Apache License 2.0 | 2026-07-10 | 2026-09-25 | 2026-12-08 |
 | [teamcity-s3-artifacts-api-plugin](https://github.com/JetBrains/teamcity-s3-artifacts-api-plugin) | TeamCity server-side plugin exposing build artifacts over an S3-compatible HTTP API | Kotlin | 0 | Apache License 2.0 | 2026-07-14 | 2026-10-30 | 2026-10-30 |
 | [junie-acp-release](https://github.com/JetBrains/junie-acp-release) | Junie ACP release feed | None | 6 | - | 2026-07-14 | 2026-12-23 | 2026-12-23 |
-| [ytdb-slate](https://github.com/JetBrains/ytdb-slate) |  Design-first feature development for the pi coding agent. Slate researches, designs, implements and reviews each change. You judge the design and keep control of the code without reading every line. | TypeScript | 10 | Apache License 2.0 | 2026-07-16 | 2026-12-10 | 2027-01-01 |
+| [ytdb-slate](https://github.com/JetBrains/ytdb-slate) |  Design-first feature development for the pi coding agent. Slate researches, designs, implements and reviews each change. You judge the design and keep control of the code without reading every line. | TypeScript | 10 | Apache License 2.0 | 2026-07-16 | 2026-12-10 | 2027-01-02 |
 | [junie-live-fake](https://github.com/JetBrains/junie-live-fake) | None | TypeScript | 0 | - | 2026-07-17 | 2026-08-12 | 2026-08-12 |
 | [digma-helm-chart](https://github.com/JetBrains/digma-helm-chart) | None | None | 0 | - | 2026-07-17 | 2026-07-17 | 2026-06-04 |
 | [digma-vscode-plugin](https://github.com/JetBrains/digma-vscode-plugin) | 🧑‍💻 Visual Studio Code extension for Digma | None | 0 | MIT License | 2026-07-17 | 2026-07-17 | 2025-09-05 |
@@ -883,7 +883,7 @@
 | [fswatcher](https://github.com/JetBrains/fswatcher) | fswatcher is used to track file system events that happen to a particular watched file or directory | Rust | 3 | Apache License 2.0 | 2026-09-16 | 2026-12-17 | 2026-12-23 |
 | [teamcity-demo-pipeline-simple](https://github.com/JetBrains/teamcity-demo-pipeline-simple) | A simple demo Pipeline to show TeamCity features | None | 2 | - | 2026-09-18 | 2026-10-19 | 2026-10-19 |
 | [nopressure-grok-bot-plugin](https://github.com/JetBrains/nopressure-grok-bot-plugin) | NoPressure x Grok Bot: Use NoPressure MCP App with your Grok Bot | JavaScript | 2 | MIT License | 2026-09-28 | 2026-12-21 | 2026-10-29 |
-| [intellij-lsp.nvim](https://github.com/JetBrains/intellij-lsp.nvim) | Neovim Plugin providing IntelliJ IDEA LSP Support | Lua | 239 | Apache License 2.0 | 2026-09-30 | 2026-12-30 | 2026-12-23 |
+| [intellij-lsp.nvim](https://github.com/JetBrains/intellij-lsp.nvim) | Neovim Plugin providing IntelliJ IDEA LSP Support | Lua | 241 | Apache License 2.0 | 2026-09-30 | 2027-01-02 | 2026-12-23 |
 | [modelcontextprotocol-csharp-sdk](https://github.com/JetBrains/modelcontextprotocol-csharp-sdk) | The official C# SDK for Model Context Protocol servers and clients. Maintained in collaboration with Microsoft. | None | 0 | Other | 2026-10-15 | 2026-10-15 | 2026-10-19 |
 | [air-goland-demo](https://github.com/JetBrains/air-goland-demo) | None | Go | 0 | MIT License | 2026-10-21 | 2026-11-16 | 2026-11-20 |
 | [infer](https://github.com/JetBrains/infer) | A static analyzer for Java, C, C++, and Objective-C | None | 0 | MIT License | 2026-10-26 | 2026-10-26 | 2026-11-02 |

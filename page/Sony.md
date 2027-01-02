@@ -1,14 +1,14 @@
 # Sony
 
-共 157 个项目，近半年内活跃项目 39 个，1 个团队， 18650 个 Star。
+共 157 个项目，近半年内活跃项目 39 个，1 个团队， 18652 个 Star。
 
 语言 Top 3：Python, C++, JavaScript
 
-统计时间：2027-01-01 16:28:37
+统计时间：2027-01-02 15:11:46
 
 | 项目 | 简介 | 语言 | Star 数 | 协议 | 创建时间 | 最后更新时间 | 最后提交时间 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [gobreaker](https://github.com/sony/gobreaker) | Circuit Breaker implemented in Go | Go | 3724 | MIT License | 2015-05-29 | 2026-12-31 | 2026-02-07 |
+| [gobreaker](https://github.com/sony/gobreaker) | Circuit Breaker implemented in Go | Go | 3726 | MIT License | 2015-05-29 | 2027-01-02 | 2026-02-07 |
 | [sonyflake](https://github.com/sony/sonyflake) | A distributed unique ID generator inspired by Twitter's Snowflake | Go | 4427 | MIT License | 2015-05-29 | 2026-12-31 | 2026-02-12 |
 | [generator-cordova-plugin-devbed](https://github.com/sony/generator-cordova-plugin-devbed) | None | JavaScript | 14 | Apache License 2.0 | 2015-06-08 | 2017-02-19 | 2016-05-26 |
 | [cordova-plugin-cdp-nativebridge](https://github.com/sony/cordova-plugin-cdp-nativebridge) | None | JavaScript | 16 | Apache License 2.0 | 2015-09-01 | 2022-09-17 | 2016-11-24 |
@@ -160,7 +160,7 @@
 | [niwashi-recipe](https://github.com/sony/niwashi-recipe) | None | Shell | 0 | Apache License 2.0 | 2026-09-18 | 2026-10-01 | 2026-09-29 |
 | [far](https://github.com/sony/far) | None | Python | 2 | Other | 2026-09-29 | 2026-11-06 | 2026-11-06 |
 | [syn-omni](https://github.com/sony/syn-omni) | None | Python | 6 | Apache License 2.0 | 2026-10-07 | 2026-11-14 | 2026-12-03 |
-| [ALVR_webclient](https://github.com/sony/ALVR_webclient) | None | Rust | 0 | MIT License | 2026-11-24 | 2026-11-27 | 2026-12-29 |
+| [ALVR_webclient](https://github.com/sony/ALVR_webclient) | None | Rust | 0 | MIT License | 2026-11-24 | 2026-11-27 | 2027-01-01 |
 | [utadoli](https://github.com/sony/utadoli) | utadoli helps you meet the license obligations of the open source software in what you provide. For one package at one version, it works out the license and obligations of each file that goes into what it builds, keeps the evidence, and has a person approve every conclusion. | Python | 9 | Other | 2026-11-25 | 2026-12-31 | 2026-12-30 |
 | [pp-dac-open](https://github.com/sony/pp-dac-open) | None | Python | 1 | MIT License | 2026-11-26 | 2026-12-26 | 2026-12-21 |
 | [pianopoet-open](https://github.com/sony/pianopoet-open) | None | Python | 3 | MIT License | 2026-11-26 | 2026-12-26 | 2026-12-21 |
